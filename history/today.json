@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:12:29.707695+00:00",
+  "updated_at_utc": "2026-11-29T16:15:18.838308+00:00",
   "stations": {
     "kis": [
       {
@@ -670,6 +670,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-11-29T16:15:18.735872+00:00"
+      },
       {
         "artist": "Kygo & Selena Gomez",
         "title": "It Ain't Me",
