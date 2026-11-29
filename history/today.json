@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T04:56:16.053591+00:00",
+  "updated_at_utc": "2026-11-29T04:58:19.019904+00:00",
   "stations": {
     "kis": [
       {
@@ -95,6 +95,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Vertical Horizon",
+        "title": "Best I Ever Had (Grey Sky Morning)",
+        "detected_at_utc": "2026-11-29T04:58:18.856794+00:00"
+      },
       {
         "artist": "JENNIE",
         "title": "Less than a Lover",
