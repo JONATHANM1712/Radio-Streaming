@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:53:54.454847+00:00",
+  "updated_at_utc": "2026-11-29T15:55:53.911576+00:00",
   "stations": {
     "kis": [
       {
@@ -645,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Khalid",
+        "title": "Better",
+        "detected_at_utc": "2026-11-29T15:55:53.813321+00:00"
+      },
       {
         "artist": "Britney Spears",
         "title": "Gimme More",
