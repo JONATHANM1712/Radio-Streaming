@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:16:21.497624+00:00",
+  "updated_at_utc": "2026-11-29T16:18:22.525580+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "What's My Name? (feat. Drake)",
+        "detected_at_utc": "2026-11-29T16:18:22.433876+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
