@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T10:53:47.553933+00:00",
+  "updated_at_utc": "2026-11-29T10:55:39.828888+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Daft Punk",
+        "title": "Something About Us",
+        "detected_at_utc": "2026-11-29T10:55:39.670989+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "drop dead",
