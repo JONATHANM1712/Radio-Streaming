@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:47:33.213993+00:00",
+  "updated_at_utc": "2026-11-29T11:49:22.649425+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Drake",
+        "title": "Hotline Bling",
+        "detected_at_utc": "2026-11-29T11:49:22.488203+00:00"
+      },
       {
         "artist": "Britney Spears",
         "title": "Circus",
