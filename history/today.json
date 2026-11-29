@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:00:31.920502+00:00",
+  "updated_at_utc": "2026-11-29T07:02:35.301116+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sam Smith",
+        "title": "Too Good at Goodbyes",
+        "detected_at_utc": "2026-11-29T07:02:35.196310+00:00"
+      },
       {
         "artist": "Charice",
         "title": "Pyramid (feat. Iyaz)",
