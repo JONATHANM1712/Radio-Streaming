@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:21:27.555264+00:00",
+  "updated_at_utc": "2026-11-29T16:22:30.185104+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "DJ K.O.",
+        "title": "Wild Ones",
+        "detected_at_utc": "2026-11-29T16:22:28.716409+00:00"
+      },
       {
         "artist": "Flo Rida",
         "title": "Wild Ones (feat. Sia)",
@@ -680,6 +685,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ZAYN",
+        "title": "Dusk Till Dawn (feat. Sia)",
+        "detected_at_utc": "2026-11-29T16:22:27.260020+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "What's My Name? (feat. Drake)",
