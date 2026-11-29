@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T06:16:29.335677+00:00",
+  "updated_at_utc": "2026-11-29T06:17:32.205747+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lenka",
+        "title": "The Show",
+        "detected_at_utc": "2026-11-29T06:17:31.841431+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
@@ -392,6 +397,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lenny Kravitz",
+        "title": "Thinking of You",
+        "detected_at_utc": "2026-11-29T06:17:29.234656+00:00"
+      },
       {
         "artist": "Bush",
         "title": "Glycerine (Remastered)",
