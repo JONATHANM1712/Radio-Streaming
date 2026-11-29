@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:21:06.073679+00:00",
+  "updated_at_utc": "2026-11-29T15:22:08.767091+00:00",
   "stations": {
     "kis": [
       {
@@ -605,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Little Mix",
+        "title": "Secret Love Song (feat. Jason Derulo)",
+        "detected_at_utc": "2026-11-29T15:22:05.651369+00:00"
+      },
       {
         "artist": "Dido",
         "title": "White Flag",
