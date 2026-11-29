@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:44:28.222814+00:00",
+  "updated_at_utc": "2026-11-29T11:45:32.365034+00:00",
   "stations": {
     "kis": [
       {
@@ -365,6 +365,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Britney Spears",
+        "title": "Circus",
+        "detected_at_utc": "2026-11-29T11:45:14.023446+00:00"
+      },
       {
         "artist": "Miley Cyrus",
         "title": "Bass Persuades",
