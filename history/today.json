@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:47:46.724454+00:00",
+  "updated_at_utc": "2026-11-29T15:48:49.588948+00:00",
   "stations": {
     "kis": [
       {
@@ -1387,6 +1387,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cranberries",
+        "title": "Sunday (Remastered 2026)",
+        "detected_at_utc": "2026-11-29T15:47:50.747755+00:00"
+      },
       {
         "artist": "Kool & The Gang",
         "title": "Fresh",
