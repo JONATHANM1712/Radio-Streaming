@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-29T17:44:12.065317+00:00",
+  "updated_at_utc": "2026-11-29T17:45:14.770635+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started",
+        "detected_at_utc": "2026-11-29T17:45:13.189287+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "Let's Get It Started (Radio Version)",
@@ -142,6 +147,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Journey",
+        "title": "Open Arms (2022 Remaster)",
+        "detected_at_utc": "2026-11-29T17:44:26.175381+00:00"
+      },
       {
         "artist": "Electric Light Orchestra",
         "title": "Evil Woman",
