@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:14:16.353767+00:00",
+  "updated_at_utc": "2026-11-29T11:15:20.333278+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tommy Richman",
+        "title": "MILLION DOLLAR BABY",
+        "detected_at_utc": "2026-11-29T11:15:16.266141+00:00"
+      },
       {
         "artist": "Tommy Richman",
         "title": "MILLION DOLLAR BABY (VHS)",
