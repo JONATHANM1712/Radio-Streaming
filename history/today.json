@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:36:20.765172+00:00",
+  "updated_at_utc": "2026-11-29T07:38:24.969364+00:00",
   "stations": {
     "kis": [
       {
@@ -285,6 +285,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "P!nk",
+        "title": "Never Gonna Not Dance Again",
+        "detected_at_utc": "2026-11-29T07:38:24.844316+00:00"
+      },
       {
         "artist": "Nelly Furtado",
         "title": "Say It Right",
