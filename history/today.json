@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:58:19.008605+00:00",
+  "updated_at_utc": "2026-11-29T16:59:21.731261+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Evanescence",
+        "title": "My Immortal",
+        "detected_at_utc": "2026-11-29T16:59:14.483012+00:00"
+      },
       {
         "artist": "Diamond Beats",
         "title": "Evanescence My Immortal (Bootleg;Explicit)",
@@ -745,6 +750,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "2AM Club",
+        "title": "Worry About You",
+        "detected_at_utc": "2026-11-29T16:59:13.722519+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
