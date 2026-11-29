@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:33:59.181121+00:00",
+  "updated_at_utc": "2026-11-29T11:35:02.921308+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charlie Puth",
+        "title": "Light Switch",
+        "detected_at_utc": "2026-11-29T11:34:53.091096+00:00"
+      },
       {
         "artist": "India.Arie",
         "title": "Can I Walk With You",
