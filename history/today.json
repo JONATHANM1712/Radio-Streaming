@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:22:43.915131+00:00",
+  "updated_at_utc": "2026-11-29T12:24:39.616959+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avicii",
+        "title": "Without You (feat. Sandro Cavazza)",
+        "detected_at_utc": "2026-11-29T12:24:39.515798+00:00"
+      },
       {
         "artist": "Avicii & Sandro Cavazza",
         "title": "Without You",
