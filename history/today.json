@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:35:07.156684+00:00",
+  "updated_at_utc": "2026-11-29T12:38:09.978244+00:00",
   "stations": {
     "kis": [
       {
@@ -425,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ding Chengxin",
+        "title": "我在人民广场吃炸鸡 (Live)",
+        "detected_at_utc": "2026-11-29T12:38:09.892297+00:00"
+      },
       {
         "artist": "NIKI",
         "title": "Lose",
