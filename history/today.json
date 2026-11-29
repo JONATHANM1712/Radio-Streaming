@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T14:37:03.481536+00:00",
+  "updated_at_utc": "2026-11-29T14:39:12.498285+00:00",
   "stations": {
     "kis": [
       {
@@ -570,6 +570,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Corrs",
+        "title": "Summer Sunshine",
+        "detected_at_utc": "2026-11-29T14:39:12.287122+00:00"
+      },
       {
         "artist": "Lady Gaga & Bradley Cooper",
         "title": "Shallow",
