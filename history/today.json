@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:28:50.725136+00:00",
+  "updated_at_utc": "2026-11-29T11:29:54.333180+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "India.Arie",
+        "title": "Can I Walk With You",
+        "detected_at_utc": "2026-11-29T11:29:42.182542+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
