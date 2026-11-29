@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:05:57.444696+00:00",
+  "updated_at_utc": "2026-11-29T15:07:00.892126+00:00",
   "stations": {
     "kis": [
       {
@@ -590,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-11-29T15:06:43.444023+00:00"
+      },
       {
         "artist": "twenty one pilots",
         "title": "Ride",
