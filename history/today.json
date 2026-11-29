@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-29T17:15:37.315354+00:00",
+  "updated_at_utc": "2026-11-29T17:16:39.911797+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Demi Lovato",
+        "title": "Skyscraper",
+        "detected_at_utc": "2026-11-29T17:16:37.786819+00:00"
+      },
       {
         "artist": "Salma Salsabil",
         "title": "Boleh Juga",
