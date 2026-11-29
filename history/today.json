@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:29:47.620279+00:00",
+  "updated_at_utc": "2026-11-29T16:30:50.272561+00:00",
   "stations": {
     "kis": [
       {
@@ -700,6 +700,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "David Cook",
+        "title": "Always Be My Baby (American Idol Studio Version)",
+        "detected_at_utc": "2026-11-29T16:30:37.140332+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
