@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:22:30.588816+00:00",
+  "updated_at_utc": "2026-11-29T11:23:34.050112+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Misery",
+        "detected_at_utc": "2026-11-29T11:23:31.975192+00:00"
+      },
       {
         "artist": "HIT-Bande",
         "title": "Cheerleader",
@@ -687,6 +692,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mono",
+        "title": "Life in Mono",
+        "detected_at_utc": "2026-11-29T11:22:35.518512+00:00"
+      },
       {
         "artist": "Level 42",
         "title": "Love in a Peaceful World",
