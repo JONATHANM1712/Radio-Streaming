@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:49:56.893351+00:00",
+  "updated_at_utc": "2026-11-29T13:50:59.693561+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Abhijeet & Shah Rukh Khan",
+        "title": "Main To Hoon Pagal",
+        "detected_at_utc": "2026-11-29T13:50:57.039972+00:00"
+      },
       {
         "artist": "JENNIE",
         "title": "Less than a Lover",
