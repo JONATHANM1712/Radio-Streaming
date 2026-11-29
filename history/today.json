@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:04:04.213382+00:00",
+  "updated_at_utc": "2026-11-29T12:06:04.322782+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pamungkas",
+        "title": "Berapa Kali Kita Akan Saling Memaafkan",
+        "detected_at_utc": "2026-11-29T12:06:04.232962+00:00"
+      },
       {
         "artist": "Selena Gomez & The Scene",
         "title": "Who Says",
