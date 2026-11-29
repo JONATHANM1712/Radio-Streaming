@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:51:40.728954+00:00",
+  "updated_at_utc": "2026-11-29T12:52:43.349682+00:00",
   "stations": {
     "kis": [
       {
@@ -445,6 +445,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-11-29T12:51:42.373027+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Viva La Vida",
