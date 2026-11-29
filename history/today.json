@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:43:07.248845+00:00",
+  "updated_at_utc": "2026-11-29T16:44:55.760264+00:00",
   "stations": {
     "kis": [
       {
@@ -720,6 +720,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "CAN'T STOP THE FEELING! (Original Song From DreamWorks Animation's \"TROLLS\")",
+        "detected_at_utc": "2026-11-29T16:44:55.662333+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "Can't Stop the Feeling! (Original Song From Dreamworks Animation \"Trolls\")",
