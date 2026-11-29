@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T14:35:59.780836+00:00",
+  "updated_at_utc": "2026-11-29T14:37:03.481536+00:00",
   "stations": {
     "kis": [
       {
@@ -1217,6 +1217,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Skid Row",
+        "title": "Wasted Time",
+        "detected_at_utc": "2026-11-29T14:36:00.752737+00:00"
+      },
       {
         "artist": "Lauren Wood",
         "title": "Fallen",
