@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:08:14.901430+00:00",
+  "updated_at_utc": "2026-11-29T13:10:17.824160+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Boyzone",
+        "title": "Picture of You",
+        "detected_at_utc": "2026-11-29T13:10:17.738150+00:00"
+      },
       {
         "artist": "Gwen Stefani",
         "title": "Rich Girl (feat. Eve) [Remastered 2019]",
