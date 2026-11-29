@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:59:00.271591+00:00",
+  "updated_at_utc": "2026-11-29T13:00:03.341764+00:00",
   "stations": {
     "kis": [
       {
@@ -455,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fergie",
+        "title": "London Bridge (Radio Edit) [Oh Snap]",
+        "detected_at_utc": "2026-11-29T12:59:58.111026+00:00"
+      },
       {
         "artist": "Howie Day",
         "title": "Collide (Chris Lord-Alge Mix aka Radio Edit)",
