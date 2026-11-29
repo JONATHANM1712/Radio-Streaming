@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:03:06.954191+00:00",
+  "updated_at_utc": "2026-11-29T16:05:06.466012+00:00",
   "stations": {
     "kis": [
       {
@@ -655,6 +655,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jordin Sparks",
+        "title": "Tattoo",
+        "detected_at_utc": "2026-11-29T16:05:06.381367+00:00"
+      },
       {
         "artist": "Blue",
         "title": "Best In Me",
