@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T04:43:38.379781+00:00",
+  "updated_at_utc": "2026-11-29T04:44:41.744674+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "Paradise",
+        "detected_at_utc": "2026-11-29T04:43:55.284075+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "Side To Side (feat. Nicki Minaj)",
