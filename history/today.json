@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:27:03.334175+00:00",
+  "updated_at_utc": "2026-11-29T13:28:06.072626+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shawn Mendes & Camila Cabello",
+        "title": "I Know What You Did Last Summer",
+        "detected_at_utc": "2026-11-29T13:28:04.893787+00:00"
+      },
       {
         "artist": "K-Ci & JoJo",
         "title": "All My Life",
@@ -490,6 +495,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "It Will Rain",
+        "detected_at_utc": "2026-11-29T13:27:58.747242+00:00"
+      },
       {
         "artist": "mgk & Camila Cabello",
         "title": "Bad Things",
