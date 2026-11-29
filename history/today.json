@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:36:06.647706+00:00",
+  "updated_at_utc": "2026-11-29T11:37:58.841978+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "Wish You Were Here",
+        "detected_at_utc": "2026-11-29T11:37:58.636464+00:00"
+      },
       {
         "artist": "Charlie Puth",
         "title": "Light Switch",
