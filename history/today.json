@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:11:20.473657+00:00",
+  "updated_at_utc": "2026-11-29T13:12:23.140435+00:00",
   "stations": {
     "kis": [
       {
@@ -470,6 +470,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gwen Stefani",
+        "title": "The Sweet Escape (feat. Akon)",
+        "detected_at_utc": "2026-11-29T13:12:23.052792+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
