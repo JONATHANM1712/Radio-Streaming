@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:24:37.200068+00:00",
+  "updated_at_utc": "2026-11-29T11:26:36.909539+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-11-29T11:26:36.720538+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Misery",
