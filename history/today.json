@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-29T17:47:20.222617+00:00",
+  "updated_at_utc": "2026-11-29T17:48:22.868887+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Never Knew I Needed",
+        "detected_at_utc": "2026-11-29T17:48:17.039252+00:00"
+      },
       {
         "artist": "The Pussycat Dolls",
         "title": "Don't Cha (feat. Busta Rhymes) [More Booty Mix]",
@@ -162,6 +167,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Rolling Stones",
+        "title": "Fool to Cry",
+        "detected_at_utc": "2026-11-29T17:47:29.911464+00:00"
+      },
       {
         "artist": "Journey",
         "title": "Open Arms (2022 Remaster)",
