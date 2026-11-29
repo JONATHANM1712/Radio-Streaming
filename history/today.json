@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:17:40.648989+00:00",
+  "updated_at_utc": "2026-11-29T13:18:43.742994+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Madonna",
+        "title": "4 Minutes (feat. Justin Timberlake & Timbaland)",
+        "detected_at_utc": "2026-11-29T13:18:34.986935+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Hadapi Dengan Senyuman",
@@ -475,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bianca Leony",
+        "title": "Lose Control (Cover)",
+        "detected_at_utc": "2026-11-29T13:18:34.427094+00:00"
+      },
       {
         "artist": "Teddy Swims",
         "title": "Lose Control",
