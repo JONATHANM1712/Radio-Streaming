@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:48:13.150780+00:00",
+  "updated_at_utc": "2026-11-29T16:50:02.632064+00:00",
   "stations": {
     "kis": [
       {
@@ -725,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Abhijeet & Shah Rukh Khan",
+        "title": "Main To Hoon Pagal",
+        "detected_at_utc": "2026-11-29T16:50:02.536948+00:00"
+      },
       {
         "artist": "Christina Aguilera",
         "title": "Ain't No Other Man",
