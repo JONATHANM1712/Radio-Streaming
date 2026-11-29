@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:37:37.902120+00:00",
+  "updated_at_utc": "2026-11-29T15:39:31.396311+00:00",
   "stations": {
     "kis": [
       {
@@ -625,6 +625,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rizky Febian & Ziva Magnolya",
+        "title": "Terlukis Indah",
+        "detected_at_utc": "2026-11-29T15:39:31.288298+00:00"
+      },
       {
         "artist": "JoJo",
         "title": "Leave (Get Out)",
