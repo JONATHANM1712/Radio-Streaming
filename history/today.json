@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:38:09.978244+00:00",
+  "updated_at_utc": "2026-11-29T12:39:12.689573+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ecoutez",
+        "title": "Tunjuk 1 Bintang",
+        "detected_at_utc": "2026-11-29T12:38:14.648281+00:00"
+      },
       {
         "artist": "Modjo",
         "title": "Lady (Hear Me Tonight)",
@@ -425,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Aguilera, Lil' Kim, Mýa & P!nk",
+        "title": "Lady Marmalade",
+        "detected_at_utc": "2026-11-29T12:39:12.341028+00:00"
+      },
       {
         "artist": "Ding Chengxin",
         "title": "我在人民广场吃炸鸡 (Live)",
@@ -897,6 +907,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "FireHouse",
+        "title": "I Live My Life for You",
+        "detected_at_utc": "2026-11-29T12:38:14.648166+00:00"
+      },
       {
         "artist": "Itsuwa Mayumi",
         "title": "Kokoronotomo (Toki No Nagareni Live)",
