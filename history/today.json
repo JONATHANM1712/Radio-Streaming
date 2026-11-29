@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:35:02.921308+00:00",
+  "updated_at_utc": "2026-11-29T11:36:06.647706+00:00",
   "stations": {
     "kis": [
       {
@@ -722,6 +722,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Eruption",
+        "title": "One Way Ticket",
+        "detected_at_utc": "2026-11-29T11:36:01.387006+00:00"
+      },
       {
         "artist": "Mötley Crüe",
         "title": "You're All I Need",
