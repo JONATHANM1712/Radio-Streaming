@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T14:29:27.526674+00:00",
+  "updated_at_utc": "2026-11-29T14:30:42.106487+00:00",
   "stations": {
     "kis": [
       {
@@ -565,6 +565,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Rolling In the Deep",
+        "detected_at_utc": "2026-11-29T14:30:41.910932+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
