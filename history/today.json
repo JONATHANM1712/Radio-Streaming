@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:22:04.012761+00:00",
+  "updated_at_utc": "2026-11-29T07:25:06.387135+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Suede",
+        "title": "She's In Fashion",
+        "detected_at_utc": "2026-11-29T07:25:06.290170+00:00"
+      },
       {
         "artist": "Taio Cruz",
         "title": "Hangover (feat. Flo Rida)",
