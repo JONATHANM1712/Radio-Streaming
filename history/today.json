@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T14:33:44.994947+00:00",
+  "updated_at_utc": "2026-11-29T14:34:48.433589+00:00",
   "stations": {
     "kis": [
       {
@@ -570,6 +570,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Marco Olsenelli",
+        "title": "Shallow",
+        "detected_at_utc": "2026-11-29T14:33:52.688975+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Rolling In the Deep",
