@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:26:36.909539+00:00",
+  "updated_at_utc": "2026-11-29T11:28:50.725136+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rihanna",
+        "title": "What's My Name? (feat. Drake)",
+        "detected_at_utc": "2026-11-29T11:28:50.526864+00:00"
+      },
       {
         "artist": "Bryan Adams",
         "title": "When You're Gone (feat. Melanie C)",
