@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T06:14:31.689317+00:00",
+  "updated_at_utc": "2026-11-29T06:16:29.335677+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rio Febrian",
+        "title": "Jenuh",
+        "detected_at_utc": "2026-11-29T06:16:29.234695+00:00"
+      },
       {
         "artist": "Jason Mraz",
         "title": "I'm Yours",
