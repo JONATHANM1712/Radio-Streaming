@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:26:08.996027+00:00",
+  "updated_at_utc": "2026-11-29T05:27:12.347015+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "David Guetta",
+        "title": "Titanium (feat. Sia)",
+        "detected_at_utc": "2026-11-29T05:26:09.874714+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Don't You Remember",
