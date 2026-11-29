@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-29T17:20:43.432688+00:00",
+  "updated_at_utc": "2026-11-29T17:23:44.333400+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mario Vazquez",
+        "title": "Gallery",
+        "detected_at_utc": "2026-11-29T17:23:44.198950+00:00"
+      },
       {
         "artist": "All Saints",
         "title": "Pure Shores",
