@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:12:46.057563+00:00",
+  "updated_at_utc": "2026-11-29T07:13:49.914056+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Henry Moodie",
+        "title": "drunk text",
+        "detected_at_utc": "2026-11-29T07:13:49.817453+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "Part of Me",
