@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:40:06.874857+00:00",
+  "updated_at_utc": "2026-11-29T11:42:08.329411+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Miley Cyrus",
+        "title": "Bass Persuades",
+        "detected_at_utc": "2026-11-29T11:42:08.128194+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Wish You Were Here",
