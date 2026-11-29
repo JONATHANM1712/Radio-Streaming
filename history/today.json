@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T04:36:35.288972+00:00",
+  "updated_at_utc": "2026-11-29T04:38:45.762358+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-11-29T04:38:45.522398+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Sexy Love",
