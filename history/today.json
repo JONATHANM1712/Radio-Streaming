@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:24:41.600383+00:00",
+  "updated_at_utc": "2026-11-29T16:25:44.416865+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "M2M",
+        "title": "Pretty Boy",
+        "detected_at_utc": "2026-11-29T16:25:32.547506+00:00"
+      },
       {
         "artist": "Flo Rida",
         "title": "Wild Ones (feat. Sia)",
