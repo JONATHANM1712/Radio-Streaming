@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T10:58:53.351479+00:00",
+  "updated_at_utc": "2026-11-29T10:59:56.875282+00:00",
   "stations": {
     "kis": [
       {
@@ -622,6 +622,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wham!",
+        "title": "Everything She Wants",
+        "detected_at_utc": "2026-11-29T10:58:53.834288+00:00"
+      },
       {
         "artist": "Rick Astley",
         "title": "It Would Take a Strong Strong Man",
