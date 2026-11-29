@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:39:12.689573+00:00",
+  "updated_at_utc": "2026-11-29T12:42:23.161481+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Not a Bad Thing",
+        "detected_at_utc": "2026-11-29T12:42:23.070648+00:00"
+      },
       {
         "artist": "Christina Aguilera, Lil' Kim, Mýa & P!nk",
         "title": "Lady Marmalade",
