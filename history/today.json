@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-29T17:50:16.500995+00:00",
+  "updated_at_utc": "2026-11-29T17:52:22.041556+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "OneRepublic",
+        "title": "Counting Stars",
+        "detected_at_utc": "2026-11-29T17:52:21.938516+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Never Knew I Needed",
