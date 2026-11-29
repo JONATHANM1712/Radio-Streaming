@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:42:04.528433+00:00",
+  "updated_at_utc": "2026-11-29T16:43:07.248845+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "TLC",
+        "title": "Creep",
+        "detected_at_utc": "2026-11-29T16:42:54.510144+00:00"
+      },
       {
         "artist": "The Fly",
         "title": "Terbang",
@@ -715,6 +720,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Can't Stop the Feeling! (Original Song From Dreamworks Animation \"Trolls\")",
+        "detected_at_utc": "2026-11-29T16:42:52.239643+00:00"
+      },
       {
         "artist": "Mary J. Blige",
         "title": "Be Without You (Kendu Mix)",
