@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-29T17:01:27.021133+00:00",
+  "updated_at_utc": "2026-11-29T17:02:29.730335+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gwen Stefani",
+        "title": "Cool (Remastered 2019)",
+        "detected_at_utc": "2026-11-29T17:02:18.146699+00:00"
+      },
       {
         "artist": "Evanescence",
         "title": "My Immortal",
