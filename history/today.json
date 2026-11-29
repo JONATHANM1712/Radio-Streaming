@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:27:49.728087+00:00",
+  "updated_at_utc": "2026-11-29T16:29:47.620279+00:00",
   "stations": {
     "kis": [
       {
@@ -1507,6 +1507,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Poison",
+        "title": "Every Rose Has Its Thorn",
+        "detected_at_utc": "2026-11-29T16:29:47.529903+00:00"
+      },
       {
         "artist": "Poison",
         "title": "World Premiere Interview",
