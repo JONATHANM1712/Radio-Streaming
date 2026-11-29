@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T06:25:42.217802+00:00",
+  "updated_at_utc": "2026-11-29T06:26:45.060969+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-11-29T06:25:42.551827+00:00"
+      },
       {
         "artist": "Zedd & Alessia Cara",
         "title": "Stay",
