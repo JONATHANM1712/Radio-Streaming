@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:03:04.277307+00:00",
+  "updated_at_utc": "2026-11-29T13:05:08.694410+00:00",
   "stations": {
     "kis": [
       {
@@ -460,6 +460,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Echosmith",
+        "title": "Cool Kids",
+        "detected_at_utc": "2026-11-29T13:05:08.598869+00:00"
+      },
       {
         "artist": "Fergie",
         "title": "London Bridge (Radio Edit) [Oh Snap]",
