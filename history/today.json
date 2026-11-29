@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:15:50.071964+00:00",
+  "updated_at_utc": "2026-11-29T07:16:52.815851+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Afgan & Raisa",
+        "title": "Percayalah",
+        "detected_at_utc": "2026-11-29T07:15:53.132336+00:00"
+      },
       {
         "artist": "TLC",
         "title": "I Miss You So Much",
@@ -527,6 +532,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sade",
+        "title": "Kiss of Life",
+        "detected_at_utc": "2026-11-29T07:16:51.212548+00:00"
+      },
       {
         "artist": "Sade",
         "title": "キス・オヴ・ライフ",
