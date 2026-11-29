@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-29T17:42:26.554384+00:00",
+  "updated_at_utc": "2026-11-29T17:44:12.065317+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started (Radio Version)",
+        "detected_at_utc": "2026-11-29T17:44:11.979122+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
