@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:37:49.752027+00:00",
+  "updated_at_utc": "2026-11-29T16:38:52.683239+00:00",
   "stations": {
     "kis": [
       {
@@ -710,6 +710,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mary J. Blige",
+        "title": "Be Without You (Kendu Mix)",
+        "detected_at_utc": "2026-11-29T16:38:47.385954+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "You Need To Calm Down",
