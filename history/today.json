@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:35:15.114708+00:00",
+  "updated_at_utc": "2026-11-29T13:36:17.863134+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "ADA Band",
+        "title": "Setengah Hati",
+        "detected_at_utc": "2026-11-29T13:35:22.185589+00:00"
+      },
       {
         "artist": "Shakira",
         "title": "Whenever, Wherever",
@@ -500,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "No Doubt",
+        "title": "Running",
+        "detected_at_utc": "2026-11-29T13:36:16.749200+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
