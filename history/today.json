@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:28:10.443271+00:00",
+  "updated_at_utc": "2026-11-29T07:29:13.244635+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Winky Wiryawan",
+        "title": "Aura (feat. Afgan & Maxime Bouttier)",
+        "detected_at_utc": "2026-11-29T07:29:12.546091+00:00"
+      },
       {
         "artist": "Amy Winehouse",
         "title": "Rehab",
