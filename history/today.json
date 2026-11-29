@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:21:01.385695+00:00",
+  "updated_at_utc": "2026-11-29T07:22:04.012761+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Calvin Harris",
+        "title": "Summer",
+        "detected_at_utc": "2026-11-29T07:22:02.260109+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "She Will Be Loved",
