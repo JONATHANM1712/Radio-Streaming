@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:08:38.368343+00:00",
+  "updated_at_utc": "2026-11-29T05:09:42.641923+00:00",
   "stations": {
     "kis": [
       {
@@ -222,6 +222,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "George Kranz",
+        "title": "Din Daa Daa (U.S. Remix)",
+        "detected_at_utc": "2026-11-29T05:09:27.275683+00:00"
+      },
       {
         "artist": "Natalie Imbruglia",
         "title": "Wishing I Was There",
