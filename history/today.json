@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:14:48.224643+00:00",
+  "updated_at_utc": "2026-11-29T05:15:52.039189+00:00",
   "stations": {
     "kis": [
       {
@@ -120,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Muni Long",
+        "title": "Made For Me",
+        "detected_at_utc": "2026-11-29T05:14:50.120497+00:00"
+      },
       {
         "artist": "Phillip Phillips",
         "title": "Home",
