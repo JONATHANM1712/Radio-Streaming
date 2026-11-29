@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:35:27.104364+00:00",
+  "updated_at_utc": "2026-11-29T05:36:30.586558+00:00",
   "stations": {
     "kis": [
       {
@@ -292,6 +292,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Ugly Kid Joe",
+        "title": "Cats in the Cradle",
+        "detected_at_utc": "2026-11-29T05:36:21.162498+00:00"
+      },
       {
         "artist": "Gin Blossoms",
         "title": "Follow You Down",
