@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:18:43.742994+00:00",
+  "updated_at_utc": "2026-11-29T13:19:48.344534+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Creed",
+        "title": "One Last Breath",
+        "detected_at_utc": "2026-11-29T13:19:36.115034+00:00"
+      },
       {
         "artist": "Bianca Leony",
         "title": "Lose Control (Cover)",
