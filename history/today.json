@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:55:47.948695+00:00",
+  "updated_at_utc": "2026-11-29T11:57:44.735425+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Far East Movement, The Cataracs & DEV",
+        "title": "Like a G6",
+        "detected_at_utc": "2026-11-29T11:57:44.633207+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Brown Eyes",
