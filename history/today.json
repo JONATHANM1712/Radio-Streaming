@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:16:52.815851+00:00",
+  "updated_at_utc": "2026-11-29T07:17:55.754851+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "She Will Be Loved",
+        "detected_at_utc": "2026-11-29T07:17:54.802700+00:00"
+      },
       {
         "artist": "Henry Moodie",
         "title": "drunk text",
