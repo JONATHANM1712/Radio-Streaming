@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:44:38.043190+00:00",
+  "updated_at_utc": "2026-11-29T05:46:46.572188+00:00",
   "stations": {
     "kis": [
       {
@@ -155,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-11-29T05:46:46.399756+00:00"
+      },
       {
         "artist": "Pamungkas",
         "title": "To the Bone",
