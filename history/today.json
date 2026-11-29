@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:57:16.305859+00:00",
+  "updated_at_utc": "2026-11-29T16:58:19.008605+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Diamond Beats",
+        "title": "Evanescence My Immortal (Bootleg;Explicit)",
+        "detected_at_utc": "2026-11-29T16:58:13.242748+00:00"
+      },
       {
         "artist": "Evanescence",
         "title": "My Immortal",
@@ -740,6 +745,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-11-29T16:58:12.476264+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Since U Been Gone",
