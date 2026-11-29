@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:03:51.044933+00:00",
+  "updated_at_utc": "2026-11-29T15:04:54.613923+00:00",
   "stations": {
     "kis": [
       {
@@ -590,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Woldensa",
+        "title": "Ssl",
+        "detected_at_utc": "2026-11-29T15:04:40.740708+00:00"
+      },
       {
         "artist": "twenty one pilots",
         "title": "Ride",
