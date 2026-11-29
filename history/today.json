@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:54:48.596788+00:00",
+  "updated_at_utc": "2026-11-29T12:55:51.297698+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Howie Day",
+        "title": "Collide (Chris Lord-Alge Mix aka Radio Edit)",
+        "detected_at_utc": "2026-11-29T12:55:48.591852+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
