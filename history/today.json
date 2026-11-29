@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-28T17:43:48.854107+00:00",
+  "updated_at_utc": "2026-11-29T04:26:47.330389+00:00",
   "stations": {
     "kis": [
       {
@@ -66,6 +66,11 @@
     ],
     "jak": [
       {
+        "artist": "Flo Rida",
+        "title": "Club Can't Handle Me (feat. David Guetta)",
+        "detected_at_utc": "2026-11-29T04:26:04.963888+00:00"
+      },
+      {
         "artist": "Dhruv",
         "title": "double take",
         "detected_at_utc": "2026-11-28T17:43:48.766713+00:00"
@@ -127,6 +132,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madonna",
+        "title": "Cherish",
+        "detected_at_utc": "2026-11-29T04:25:48.948832+00:00"
+      },
       {
         "artist": "B.J. Thomas",
         "title": "As Long as We Got Each Other (with Dusty Springfield) [Theme from 'Growing Pains']",
