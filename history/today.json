@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T04:30:17.112299+00:00",
+  "updated_at_utc": "2026-11-29T04:31:20.629617+00:00",
   "stations": {
     "kis": [
       {
@@ -71,6 +71,11 @@
     ],
     "jak": [
       {
+        "artist": "Diskoria",
+        "title": "Serenata Jiwa Lara (feat. Dian Sastrowardoyo)",
+        "detected_at_utc": "2026-11-29T04:30:32.524671+00:00"
+      },
+      {
         "artist": "Flo Rida",
         "title": "Club Can't Handle Me (feat. David Guetta)",
         "detected_at_utc": "2026-11-29T04:26:04.963888+00:00"
@@ -137,6 +142,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Santana",
+        "title": "Maria Maria (feat. The Product G&B) [Radio Mix]",
+        "detected_at_utc": "2026-11-29T04:31:18.473237+00:00"
+      },
       {
         "artist": "Santana",
         "title": "Maria Maria (feat. The Product G&B) [Wyclef Remix]",
