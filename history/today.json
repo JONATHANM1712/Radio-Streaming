@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T06:21:37.090330+00:00",
+  "updated_at_utc": "2026-11-29T06:22:39.998398+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Zedd & Alessia Cara",
+        "title": "Stay",
+        "detected_at_utc": "2026-11-29T06:21:37.420096+00:00"
+      },
       {
         "artist": "Lenka",
         "title": "The Show",
