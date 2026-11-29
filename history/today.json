@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:42:32.430076+00:00",
+  "updated_at_utc": "2026-11-29T13:44:41.318368+00:00",
   "stations": {
     "kis": [
       {
@@ -510,6 +510,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "Next To You (feat. Justin Bieber)",
+        "detected_at_utc": "2026-11-29T13:44:41.224928+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "34+35",
