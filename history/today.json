@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:55:57.460768+00:00",
+  "updated_at_utc": "2026-11-29T13:57:00.825528+00:00",
   "stations": {
     "kis": [
       {
@@ -525,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "OneRepublic",
+        "title": "If I Lose Myself",
+        "detected_at_utc": "2026-11-29T13:56:06.276237+00:00"
+      },
       {
         "artist": "Nelly Furtado",
         "title": "Promiscuous (feat. Timbaland)",
