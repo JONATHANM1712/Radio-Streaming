@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:46:34.659252+00:00",
+  "updated_at_utc": "2026-11-29T12:47:37.663432+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "Viva La Vida",
+        "detected_at_utc": "2026-11-29T12:47:34.785421+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "Not a Bad Thing",
