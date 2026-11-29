@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:08:10.184455+00:00",
+  "updated_at_utc": "2026-11-29T16:09:12.989503+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gnarls Barkley",
+        "title": "Crazy",
+        "detected_at_utc": "2026-11-29T16:09:12.148669+00:00"
+      },
       {
         "artist": "Bryan Adams",
         "title": "I'll Always Be Right There",
