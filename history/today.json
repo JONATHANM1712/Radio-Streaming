@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:07:43.747142+00:00",
+  "updated_at_utc": "2026-11-29T07:09:44.850715+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Katy Perry",
+        "title": "Part of Me",
+        "detected_at_utc": "2026-11-29T07:09:44.754620+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
