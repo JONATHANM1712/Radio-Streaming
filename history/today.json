@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:22:01.471327+00:00",
+  "updated_at_utc": "2026-11-29T05:23:05.355046+00:00",
   "stations": {
     "kis": [
       {
@@ -131,6 +131,11 @@
     ],
     "jak": [
       {
+        "artist": "Adele",
+        "title": "Don't You Remember",
+        "detected_at_utc": "2026-11-29T05:22:02.767137+00:00"
+      },
+      {
         "artist": "Simple Plan",
         "title": "Welcome to My Life",
         "detected_at_utc": "2026-11-29T05:17:55.666753+00:00"
@@ -257,6 +262,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Janet Jackson",
+        "title": "That's the Way Love Goes",
+        "detected_at_utc": "2026-11-29T05:22:54.771035+00:00"
+      },
       {
         "artist": "U2",
         "title": "With or Without You",
