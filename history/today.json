@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:26:47.045099+00:00",
+  "updated_at_utc": "2026-11-29T16:27:49.728087+00:00",
   "stations": {
     "kis": [
       {
@@ -700,6 +700,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-11-29T16:27:33.519461+00:00"
+      },
       {
         "artist": "ZAYN",
         "title": "Dusk Till Dawn (feat. Sia)",
@@ -1502,6 +1507,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Poison",
+        "title": "World Premiere Interview",
+        "detected_at_utc": "2026-11-29T16:27:45.159480+00:00"
+      },
       {
         "artist": "Stevie Wonder",
         "title": "Overjoyed",
