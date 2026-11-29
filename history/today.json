@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:17:26.241025+00:00",
+  "updated_at_utc": "2026-11-29T12:18:28.996045+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Eminem",
+        "title": "Love the Way You Lie (feat. Rihanna)",
+        "detected_at_utc": "2026-11-29T12:18:26.723154+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
