@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:03:27.539637+00:00",
+  "updated_at_utc": "2026-11-29T05:04:31.575239+00:00",
   "stations": {
     "kis": [
       {
@@ -105,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-11-29T05:04:31.370978+00:00"
+      },
       {
         "artist": "Vertical Horizon",
         "title": "Best I Ever Had (Grey Sky Morning)",
