@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:17:45.201119+00:00",
+  "updated_at_utc": "2026-11-29T05:18:49.129071+00:00",
   "stations": {
     "kis": [
       {
@@ -120,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Simple Plan",
+        "title": "Welcome to My Life",
+        "detected_at_utc": "2026-11-29T05:17:55.666753+00:00"
+      },
       {
         "artist": "Muni Long",
         "title": "Made For Me",
