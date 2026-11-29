@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T06:10:20.561238+00:00",
+  "updated_at_utc": "2026-11-29T06:11:23.376240+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Michael Bublé",
+        "title": "It's a Beautiful Day",
+        "detected_at_utc": "2026-11-29T06:10:21.584440+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Rabun Jauh",
