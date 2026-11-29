@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T04:34:23.405870+00:00",
+  "updated_at_utc": "2026-11-29T04:35:26.791366+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Sexy Love",
+        "detected_at_utc": "2026-11-29T04:34:39.193994+00:00"
+      },
       {
         "artist": "Diskoria",
         "title": "Serenata Jiwa Lara (feat. Dian Sastrowardoyo)",
