@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T06:36:55.589827+00:00",
+  "updated_at_utc": "2026-11-29T06:37:58.173544+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Blue",
+        "title": "All Rise",
+        "detected_at_utc": "2026-11-29T06:36:59.566617+00:00"
+      },
       {
         "artist": "SZA & Justin Timberlake",
         "title": "The Other Side",
