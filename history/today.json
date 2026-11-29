@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:40:34.112715+00:00",
+  "updated_at_utc": "2026-11-29T15:43:37.800883+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "Girlfriend",
+        "detected_at_utc": "2026-11-29T15:43:37.711990+00:00"
+      },
       {
         "artist": "Rizky Febian & Ziva Magnolya",
         "title": "Terlukis Indah",
