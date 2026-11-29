@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:07:34.809184+00:00",
+  "updated_at_utc": "2026-11-29T05:08:38.368343+00:00",
   "stations": {
     "kis": [
       {
@@ -110,6 +110,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-11-29T05:07:36.494515+00:00"
+      },
       {
         "artist": "Capital Cities",
         "title": "Safe and Sound",
