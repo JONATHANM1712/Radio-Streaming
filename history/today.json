@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T04:38:45.762358+00:00",
+  "updated_at_utc": "2026-11-29T04:39:49.521842+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "Side To Side (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-11-29T04:39:47.619174+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
@@ -162,6 +167,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Style Council",
+        "title": "Walls Come Tumbling Down",
+        "detected_at_utc": "2026-11-29T04:39:31.090751+00:00"
+      },
       {
         "artist": "Lynyrd Skynyrd",
         "title": "Sweet Home Alabama",
