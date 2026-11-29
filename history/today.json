@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:27:24.278227+00:00",
+  "updated_at_utc": "2026-11-29T15:29:14.432097+00:00",
   "stations": {
     "kis": [
       {
@@ -610,6 +610,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-11-29T15:29:14.335556+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Touch My Body",
