@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:59:54.861337+00:00",
+  "updated_at_utc": "2026-11-29T12:01:55.368092+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Selena Gomez & The Scene",
+        "title": "Who Says",
+        "detected_at_utc": "2026-11-29T12:01:55.264057+00:00"
+      },
       {
         "artist": "Far East Movement, The Cataracs & DEV",
         "title": "Like a G6",
