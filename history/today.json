@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:59:58.845332+00:00",
+  "updated_at_utc": "2026-11-29T16:01:01.536824+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Blue",
+        "title": "Best In Me",
+        "detected_at_utc": "2026-11-29T16:01:00.167509+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
