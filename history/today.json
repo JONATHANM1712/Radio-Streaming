@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:19:25.648922+00:00",
+  "updated_at_utc": "2026-11-29T11:20:34.618876+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Grenade",
+        "detected_at_utc": "2026-11-29T11:20:34.395593+00:00"
+      },
       {
         "artist": "Sheila On 7",
         "title": "Sahabat Sejati",
