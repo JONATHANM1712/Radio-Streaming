@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:28:50.336803+00:00",
+  "updated_at_utc": "2026-11-29T12:29:53.297566+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "アリーヤ",
+        "title": "Are You That Somebody",
+        "detected_at_utc": "2026-11-29T12:28:53.789346+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Hate That I Love You (feat. Ne-Yo)",
@@ -410,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dom Kennedy",
+        "title": "Come Back Home",
+        "detected_at_utc": "2026-11-29T12:29:49.508779+00:00"
+      },
       {
         "artist": "Winky Wiryawan",
         "title": "Aura (feat. Afgan & Maxime Bouttier)",
