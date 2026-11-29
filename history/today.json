@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:10:47.558225+00:00",
+  "updated_at_utc": "2026-11-29T07:12:46.057563+00:00",
   "stations": {
     "kis": [
       {
@@ -522,6 +522,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Suede",
+        "title": "Trash",
+        "detected_at_utc": "2026-11-29T07:12:45.960748+00:00"
+      },
       {
         "artist": "Sting",
         "title": "Englishman In New York",
