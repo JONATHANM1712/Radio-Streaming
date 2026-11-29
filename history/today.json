@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:18:49.129071+00:00",
+  "updated_at_utc": "2026-11-29T05:19:52.629871+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Bad Romance",
+        "detected_at_utc": "2026-11-29T05:18:55.350198+00:00"
+      },
       {
         "artist": "Ari Lasso",
         "title": "Mengejar Matahari",
