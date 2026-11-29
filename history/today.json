@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:53:58.932928+00:00",
+  "updated_at_utc": "2026-11-29T05:55:58.133208+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "P!nk",
+        "title": "Raise Your Glass",
+        "detected_at_utc": "2026-11-29T05:55:58.047621+00:00"
+      },
       {
         "artist": "Regina Spektor",
         "title": "Fidelity",
