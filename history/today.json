@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:54:08.364985+00:00",
+  "updated_at_utc": "2026-11-29T16:55:11.034029+00:00",
   "stations": {
     "kis": [
       {
@@ -735,6 +735,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-11-29T16:55:08.791043+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "MORNING DEW (DONK)",
