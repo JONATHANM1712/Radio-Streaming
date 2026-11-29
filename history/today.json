@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T06:39:00.788923+00:00",
+  "updated_at_utc": "2026-11-29T06:41:05.033861+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Anne-Marie & Marshmello",
+        "title": "FRIENDS",
+        "detected_at_utc": "2026-11-29T06:41:04.939655+00:00"
+      },
       {
         "artist": "Blue",
         "title": "All Rise",
