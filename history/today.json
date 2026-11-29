@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:25:06.387135+00:00",
+  "updated_at_utc": "2026-11-29T07:26:09.185503+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Amy Winehouse",
+        "title": "Rehab",
+        "detected_at_utc": "2026-11-29T07:25:06.884958+00:00"
+      },
       {
         "artist": "Calvin Harris",
         "title": "Summer",
@@ -552,6 +557,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Depeche Mode",
+        "title": "Just Can't Get Enough",
+        "detected_at_utc": "2026-11-29T07:26:05.004903+00:00"
+      },
       {
         "artist": "Jon Secada",
         "title": "Just Another Day",
