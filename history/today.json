@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:00:28.208543+00:00",
+  "updated_at_utc": "2026-11-29T15:02:46.975535+00:00",
   "stations": {
     "kis": [
       {
@@ -1267,6 +1267,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Frente!",
+        "title": "Labour of Love (2014 remaster)",
+        "detected_at_utc": "2026-11-29T15:02:46.814131+00:00"
+      },
       {
         "artist": "A Flock of Seagulls",
         "title": "Space Age Love Song",
