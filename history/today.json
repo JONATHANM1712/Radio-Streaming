@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T05:34:23.432485+00:00",
+  "updated_at_utc": "2026-11-29T05:35:27.104364+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Michelle Branch",
+        "title": "All You Wanted",
+        "detected_at_utc": "2026-11-29T05:34:24.847280+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Arah Labuh",
