@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:23:34.050112+00:00",
+  "updated_at_utc": "2026-11-29T11:24:37.200068+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bryan Adams",
+        "title": "When You're Gone (feat. Melanie C)",
+        "detected_at_utc": "2026-11-29T11:23:39.619047+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Grenade",
