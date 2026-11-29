@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:10:24.163899+00:00",
+  "updated_at_utc": "2026-11-29T16:11:26.975067+00:00",
   "stations": {
     "kis": [
       {
@@ -665,6 +665,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kygo & Selena Gomez",
+        "title": "It Ain't Me",
+        "detected_at_utc": "2026-11-29T16:11:13.885338+00:00"
+      },
       {
         "artist": "Sabrina Carpenter",
         "title": "Taste",
