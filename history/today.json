@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T15:04:54.613923+00:00",
+  "updated_at_utc": "2026-11-29T15:05:57.444696+00:00",
   "stations": {
     "kis": [
       {
@@ -590,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "twenty one pilots",
+        "title": "Ride",
+        "detected_at_utc": "2026-11-29T15:05:42.170914+00:00"
+      },
       {
         "artist": "Woldensa",
         "title": "Ssl",
@@ -1282,6 +1287,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bob Marley & The Wailers",
+        "title": "Redemption Song",
+        "detected_at_utc": "2026-11-29T15:05:54.353131+00:00"
+      },
       {
         "artist": "Frente!",
         "title": "Labour of Love (2014 remaster)",
