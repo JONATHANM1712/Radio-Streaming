@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T06:55:32.595434+00:00",
+  "updated_at_utc": "2026-11-29T06:57:27.874151+00:00",
   "stations": {
     "kis": [
       {
@@ -240,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charice",
+        "title": "Pyramid (feat. Iyaz)",
+        "detected_at_utc": "2026-11-29T06:57:27.790945+00:00"
+      },
       {
         "artist": "Jesse McCartney",
         "title": "Beautiful Soul",
