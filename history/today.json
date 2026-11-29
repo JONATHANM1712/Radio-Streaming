@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:41:29.576409+00:00",
+  "updated_at_utc": "2026-11-29T13:42:32.430076+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Céline Dion",
+        "title": "Overjoyed (with Stevie Wonder)",
+        "detected_at_utc": "2026-11-29T13:41:37.659646+00:00"
+      },
       {
         "artist": "ADA Band",
         "title": "Setengah Hati",
@@ -505,6 +510,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "34+35",
+        "detected_at_utc": "2026-11-29T13:41:32.030898+00:00"
+      },
       {
         "artist": "No Doubt",
         "title": "Running",
