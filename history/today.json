@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T11:15:20.333278+00:00",
+  "updated_at_utc": "2026-11-29T11:16:23.876278+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dido",
+        "title": "Thank You",
+        "detected_at_utc": "2026-11-29T11:16:18.994645+00:00"
+      },
       {
         "artist": "Tommy Richman",
         "title": "MILLION DOLLAR BABY",
