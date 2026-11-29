@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T13:22:53.886080+00:00",
+  "updated_at_utc": "2026-11-29T13:23:56.703980+00:00",
   "stations": {
     "kis": [
       {
@@ -485,6 +485,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "mgk & Camila Cabello",
+        "title": "Bad Things",
+        "detected_at_utc": "2026-11-29T13:23:49.748007+00:00"
+      },
       {
         "artist": "Creed",
         "title": "One Last Breath",
