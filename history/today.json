@@ -1,8 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:45:58.587648+00:00",
+  "updated_at_utc": "2026-11-29T16:47:01.347268+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Hot Chelle Rae",
+        "title": "Tonight Tonight",
+        "detected_at_utc": "2026-11-29T16:46:59.557563+00:00"
+      },
       {
         "artist": "TLC",
         "title": "Creep",
@@ -720,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "Ain't No Other Man",
+        "detected_at_utc": "2026-11-29T16:46:58.104328+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "CAN'T STOP THE FEELING! (Original Song From DreamWorks Animation's \"TROLLS\")",
