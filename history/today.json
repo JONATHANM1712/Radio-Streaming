@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-29T17:31:08.537144+00:00",
+  "updated_at_utc": "2026-11-29T17:32:11.464038+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tiara Andini",
+        "title": "Maafkan Aku #terlanjurmencinta",
+        "detected_at_utc": "2026-11-29T17:31:56.453905+00:00"
+      },
       {
         "artist": "Gwen Stefani",
         "title": "Cool (Remastered 2019)",
