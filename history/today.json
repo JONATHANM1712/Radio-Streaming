@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:38:26.534287+00:00",
+  "updated_at_utc": "2026-11-30T17:39:29.389705+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sheila On 7",
+        "title": "Sederhana",
+        "detected_at_utc": "2026-11-30T17:38:26.958868+00:00"
+      },
       {
         "artist": "Incubus",
         "title": "Wish You Were Here",
