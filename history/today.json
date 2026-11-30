@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T07:42:38.314583+00:00",
+  "updated_at_utc": "2026-11-30T07:43:42.283964+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Brand New Heavies",
+        "title": "You Are The Universe (Radio Version)",
+        "detected_at_utc": "2026-11-30T07:43:35.264804+00:00"
+      },
       {
         "artist": "The Brand New Heavies",
         "title": "You Are the Universe",
@@ -742,6 +747,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Cyndi Lauper",
+        "title": "Time After Time",
+        "detected_at_utc": "2026-11-30T07:43:34.377001+00:00"
+      },
       {
         "artist": "Top Billin",
         "title": "One for the Ladies",
