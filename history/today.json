@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T07:46:39.883421+00:00",
+  "updated_at_utc": "2026-11-30T07:47:43.766673+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-11-30T07:46:42.887186+00:00"
+      },
       {
         "artist": "The Pussycat Dolls",
         "title": "Stickwitu",
