@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T14:46:03.193054+00:00",
+  "updated_at_utc": "2026-11-30T14:48:11.100893+00:00",
   "stations": {
     "kis": [
       {
@@ -540,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-11-30T14:48:11.013004+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Pupus",
