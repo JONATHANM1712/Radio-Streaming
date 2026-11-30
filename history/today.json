@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T14:16:57.369716+00:00",
+  "updated_at_utc": "2026-11-30T14:18:00.437656+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jordan Hill",
+        "title": "Remember Me This Way",
+        "detected_at_utc": "2026-11-30T14:16:57.437269+00:00"
+      },
       {
         "artist": "Sam Smith",
         "title": "Like I Can",
@@ -505,6 +510,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rio Febrian",
+        "title": "Jenuh",
+        "detected_at_utc": "2026-11-30T14:17:00.821735+00:00"
+      },
       {
         "artist": "Passion Pit",
         "title": "Where the Sky Hangs",
