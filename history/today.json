@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T04:32:04.843730+00:00",
+  "updated_at_utc": "2026-11-30T04:35:05.629327+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Halsey",
+        "title": "Without Me",
+        "detected_at_utc": "2026-11-30T04:35:05.485828+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "Señorita",
