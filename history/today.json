@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T18:06:21.734291+00:00",
+  "updated_at_utc": "2026-11-30T18:09:20.589127+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "David Archuleta",
+        "title": "A Little Too Not Over You",
+        "detected_at_utc": "2026-11-30T18:09:20.486065+00:00"
+      },
       {
         "artist": "Janet Jackson",
         "title": "Whoops Now",
