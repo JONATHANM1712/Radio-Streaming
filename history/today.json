@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T05:09:03.924816+00:00",
+  "updated_at_utc": "2026-11-30T05:10:07.969548+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The 1975",
+        "title": "Robbers",
+        "detected_at_utc": "2026-11-30T05:09:06.592273+00:00"
+      },
       {
         "artist": "Selena Gomez & The Scene",
         "title": "Love You Like A Love Song",
