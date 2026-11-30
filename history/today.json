@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T07:11:52.174141+00:00",
+  "updated_at_utc": "2026-11-30T07:14:44.074146+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Girls Like You (feat. Cardi B)",
+        "detected_at_utc": "2026-11-30T07:14:43.867533+00:00"
+      },
       {
         "artist": "Madison Beer",
         "title": "Reckless",
