@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T05:45:15.008640+00:00",
+  "updated_at_utc": "2026-11-30T05:46:17.913330+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "A Sky Full of Stars",
+        "detected_at_utc": "2026-11-30T05:46:17.104368+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
