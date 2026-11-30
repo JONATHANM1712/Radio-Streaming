@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T06:52:17.928725+00:00",
+  "updated_at_utc": "2026-11-30T07:01:20.148324+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Tove Lo",
+        "title": "Talking Body",
+        "detected_at_utc": "2026-11-30T07:01:19.990078+00:00"
+      },
       {
         "artist": "Sugar Ray",
         "title": "Someday",
@@ -265,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Little Mix",
+        "title": "Love Me Like You",
+        "detected_at_utc": "2026-11-30T07:01:20.060771+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "drop dead",
