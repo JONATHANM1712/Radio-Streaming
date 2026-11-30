@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T05:33:57.371564+00:00",
+  "updated_at_utc": "2026-11-30T05:37:01.464706+00:00",
   "stations": {
     "kis": [
       {
@@ -190,6 +190,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Calling",
+        "title": "Wherever You Will Go",
+        "detected_at_utc": "2026-11-30T05:37:01.353394+00:00"
+      },
       {
         "artist": "Nadin Amizah",
         "title": "Rayuan Perempuan Gila",
