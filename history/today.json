@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:13:52.537999+00:00",
+  "updated_at_utc": "2026-11-30T17:14:55.513599+00:00",
   "stations": {
     "kis": [
       {
@@ -26,6 +26,11 @@
     ],
     "jak": [
       {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-11-30T17:14:53.636549+00:00"
+      },
+      {
         "artist": "Bruno Mars",
         "title": "Risk It All",
         "detected_at_utc": "2026-11-30T17:13:52.453483+00:00"
@@ -47,6 +52,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Cheap Trick",
+        "title": "The Flame",
+        "detected_at_utc": "2026-11-30T17:14:48.872741+00:00"
+      },
       {
         "artist": "Incognito",
         "title": "Don't You Worry 'Bout a Thing",
