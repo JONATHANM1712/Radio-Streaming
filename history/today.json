@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T16:54:17.504142+00:00",
+  "updated_at_utc": "2026-11-30T16:55:20.365979+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lighthouse Family",
+        "title": "Lost In Space",
+        "detected_at_utc": "2026-11-30T16:55:18.985400+00:00"
+      },
       {
         "artist": "Mandy Moore",
         "title": "I Wanna Be With You",
@@ -690,6 +695,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "hate that i made you love me",
+        "detected_at_utc": "2026-11-30T16:54:23.092440+00:00"
+      },
       {
         "artist": "The Fray",
         "title": "How to Save a Life (Single Mix)",
