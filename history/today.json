@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T06:45:57.868569+00:00",
+  "updated_at_utc": "2026-11-30T06:47:00.695953+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sugar Ray",
+        "title": "Someday",
+        "detected_at_utc": "2026-11-30T06:46:42.292651+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "You da One",
@@ -260,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-11-30T06:46:06.798586+00:00"
+      },
       {
         "artist": "Idgitaf",
         "title": "Satu-Satu",
