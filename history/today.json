@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T05:59:37.192625+00:00",
+  "updated_at_utc": "2026-11-30T06:00:40.044546+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Aaliyah",
+        "title": "More Than A Woman",
+        "detected_at_utc": "2026-11-30T06:00:10.620602+00:00"
+      },
       {
         "artist": "Wet Wet Wet",
         "title": "Julia Says",
