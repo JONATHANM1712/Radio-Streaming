@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T11:00:21.158261+00:00",
+  "updated_at_utc": "2026-11-30T11:05:31.035949+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "3 Doors Down",
+        "title": "Here Without You",
+        "detected_at_utc": "2026-11-30T11:05:30.888697+00:00"
+      },
       {
         "artist": "Mishari Rashid Alafasy",
         "title": "Recitation 1",
