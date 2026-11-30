@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T16:48:09.150870+00:00",
+  "updated_at_utc": "2026-11-30T16:49:11.887085+00:00",
   "stations": {
     "kis": [
       {
@@ -1417,6 +1417,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mr. Big",
+        "title": "Goin' Where the Wind Blows",
+        "detected_at_utc": "2026-11-30T16:49:09.849453+00:00"
+      },
       {
         "artist": "UB40",
         "title": "Kingston Town",
