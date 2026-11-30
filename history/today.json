@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T04:12:19.069437+00:00",
+  "updated_at_utc": "2026-11-30T04:14:21.739232+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Blue",
+        "title": "If You Come Back",
+        "detected_at_utc": "2026-11-30T04:14:21.554241+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "Dance The Night (From Barbie The Album)",
