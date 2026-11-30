@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T14:28:24.508724+00:00",
+  "updated_at_utc": "2026-11-30T14:29:27.310868+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Clean Bandit",
+        "title": "Solo (feat. Demi Lovato)",
+        "detected_at_utc": "2026-11-30T14:28:30.397322+00:00"
+      },
       {
         "artist": "Shaggy",
         "title": "It Wasn't Me (feat. Ricardo Ducent)",
