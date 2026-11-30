@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:06:37.405557+00:00",
+  "updated_at_utc": "2026-11-30T17:08:44.373329+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Binocular",
+        "title": "Deep",
+        "detected_at_utc": "2026-11-30T17:08:44.281066+00:00"
+      },
       {
         "artist": "NIKI",
         "title": "High School in Jakarta",
