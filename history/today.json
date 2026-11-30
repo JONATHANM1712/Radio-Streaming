@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T12:30:55.608483+00:00",
+  "updated_at_utc": "2026-11-30T12:31:58.628255+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Charli xcx",
+        "title": "Boom Clap",
+        "detected_at_utc": "2026-11-30T12:30:57.226533+00:00"
+      },
       {
         "artist": "Gwen Stefani",
         "title": "The Sweet Escape (feat. Akon)",
@@ -450,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JVKE",
+        "title": "this is what falling in love feels like",
+        "detected_at_utc": "2026-11-30T12:31:57.775763+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Kita Buat Menyenangkan",
