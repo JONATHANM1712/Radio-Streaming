@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T16:50:14.631073+00:00",
+  "updated_at_utc": "2026-11-30T16:51:17.423196+00:00",
   "stations": {
     "kis": [
       {
@@ -690,6 +690,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Fray",
+        "title": "How to Save a Life (New Version)",
+        "detected_at_utc": "2026-11-30T16:50:18.312146+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
