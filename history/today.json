@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T18:03:11.010716+00:00",
+  "updated_at_utc": "2026-11-30T18:04:14.678376+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Peter Bjorn and John",
+        "title": "Young Folks",
+        "detected_at_utc": "2026-11-30T18:04:03.636590+00:00"
+      },
       {
         "artist": "Peter Bjorn and John",
         "title": "The Chills (Mixed By Thee Bang Gang Deejays)",
@@ -172,6 +177,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bryan Adams",
+        "title": "Please Forgive Me",
+        "detected_at_utc": "2026-11-30T18:04:12.136464+00:00"
+      },
       {
         "artist": "Gustaf Ljunggren & Skúli Sverrisson",
         "title": "Codimar",
