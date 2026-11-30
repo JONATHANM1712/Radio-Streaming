@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T06:08:59.270691+00:00",
+  "updated_at_utc": "2026-11-30T06:10:01.976584+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Destiny's Child",
+        "title": "Lose My Breath",
+        "detected_at_utc": "2026-11-30T06:09:29.988256+00:00"
+      },
       {
         "artist": "Eve",
         "title": "Who's That Girl?",
