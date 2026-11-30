@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T15:54:55.561440+00:00",
+  "updated_at_utc": "2026-11-30T15:56:01.054934+00:00",
   "stations": {
     "kis": [
       {
@@ -620,6 +620,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-11-30T15:56:00.967479+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Obsessed",
