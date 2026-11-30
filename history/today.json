@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T14:23:14.887212+00:00",
+  "updated_at_utc": "2026-11-30T14:24:17.827548+00:00",
   "stations": {
     "kis": [
       {
@@ -515,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shaggy",
+        "title": "It Wasn't Me (feat. Ricardo Ducent)",
+        "detected_at_utc": "2026-11-30T14:23:15.621355+00:00"
+      },
       {
         "artist": "Gracie Abrams",
         "title": "That’s So True",
