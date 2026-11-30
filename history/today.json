@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T10:55:07.924857+00:00",
+  "updated_at_utc": "2026-11-30T10:56:11.374403+00:00",
   "stations": {
     "kis": [
       {
@@ -772,6 +772,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kid Rock",
+        "title": "Only God Knows Why",
+        "detected_at_utc": "2026-11-30T10:56:10.482054+00:00"
+      },
       {
         "artist": "The Cars",
         "title": "Drive",
