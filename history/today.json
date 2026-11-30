@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T05:03:55.407905+00:00",
+  "updated_at_utc": "2026-11-30T05:04:59.333412+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Selena Gomez & The Scene",
+        "title": "Love You Like A Love Song",
+        "detected_at_utc": "2026-11-30T05:04:59.245176+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Work (feat. Drake) [Lost Kings Remix]",
