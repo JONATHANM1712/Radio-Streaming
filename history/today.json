@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:50:53.722423+00:00",
+  "updated_at_utc": "2026-11-30T17:53:49.410074+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "drop dead",
+        "detected_at_utc": "2026-11-30T17:53:49.302519+00:00"
+      },
       {
         "artist": "Owl City & Carly Rae Jepsen",
         "title": "Good Time",
