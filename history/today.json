@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T06:26:37.226045+00:00",
+  "updated_at_utc": "2026-11-30T06:27:39.945250+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fergie",
+        "title": "Clumsy",
+        "detected_at_utc": "2026-11-30T06:27:37.661329+00:00"
+      },
       {
         "artist": "Avicii",
         "title": "The Nights",
