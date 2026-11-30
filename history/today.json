@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:05:34.720927+00:00",
+  "updated_at_utc": "2026-11-30T17:06:37.405557+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nada Surf",
+        "title": "Inside of Love",
+        "detected_at_utc": "2026-11-30T17:06:35.998177+00:00"
+      },
       {
         "artist": "Demi Lovato",
         "title": "Let It Go (Single Version)",
@@ -15,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "NIKI",
+        "title": "High School in Jakarta",
+        "detected_at_utc": "2026-11-30T17:05:37.888582+00:00"
+      },
       {
         "artist": "Shakira",
         "title": "Can't Remember to Forget You (feat. Rihanna)",
