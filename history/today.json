@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T12:49:24.205583+00:00",
+  "updated_at_utc": "2026-11-30T12:50:43.677213+00:00",
   "stations": {
     "kis": [
       {
@@ -470,6 +470,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Script",
+        "title": "Superheroes",
+        "detected_at_utc": "2026-11-30T12:50:43.540120+00:00"
+      },
       {
         "artist": "Ecoutez",
         "title": "Tunjuk 1 Bintang",
