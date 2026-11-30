@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T12:16:52.119108+00:00",
+  "updated_at_utc": "2026-11-30T12:17:54.961784+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "M.E Voices",
+        "title": "Inikah Cinta",
+        "detected_at_utc": "2026-11-30T12:17:20.074095+00:00"
+      },
       {
         "artist": "Pearl Jam",
         "title": "Last Kiss",
