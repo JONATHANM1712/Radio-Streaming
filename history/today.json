@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T11:34:27.418796+00:00",
+  "updated_at_utc": "2026-11-30T11:35:30.969018+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Let Me Love You (Until You Learn to Love Yourself)",
+        "detected_at_utc": "2026-11-30T11:35:28.896948+00:00"
+      },
       {
         "artist": "Capital Cities",
         "title": "Safe and Sound",
