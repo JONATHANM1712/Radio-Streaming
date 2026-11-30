@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T13:08:14.202468+00:00",
+  "updated_at_utc": "2026-11-30T13:09:20.155639+00:00",
   "stations": {
     "kis": [
       {
@@ -1017,6 +1017,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lisa Stansfield",
+        "title": "This Is the Right Time (Remastered)",
+        "detected_at_utc": "2026-11-30T13:09:20.032146+00:00"
+      },
       {
         "artist": "Talking Heads",
         "title": "Once In a Lifetime",
