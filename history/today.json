@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T07:10:48.409998+00:00",
+  "updated_at_utc": "2026-11-30T07:11:52.174141+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Madison Beer",
+        "title": "Reckless",
+        "detected_at_utc": "2026-11-30T07:11:38.381251+00:00"
+      },
       {
         "artist": "Wiz Khalifa & Snoop Dogg",
         "title": "Young, Wild & Free (feat. Bruno Mars) [Radio]",
