@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T06:05:47.525515+00:00",
+  "updated_at_utc": "2026-11-30T06:06:53.555200+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Eve",
+        "title": "Who's That Girl? (Karaoke)",
+        "detected_at_utc": "2026-11-30T06:06:24.863814+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "My Humps",
