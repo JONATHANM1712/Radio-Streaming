@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T04:57:20.233382+00:00",
+  "updated_at_utc": "2026-11-30T04:58:46.033214+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Work (feat. Drake) [Lost Kings Remix]",
+        "detected_at_utc": "2026-11-30T04:58:45.946110+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Say (All I Need)",
