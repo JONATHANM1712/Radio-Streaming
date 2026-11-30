@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:37:22.458330+00:00",
+  "updated_at_utc": "2026-11-30T17:38:26.534287+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Geisha",
+        "title": "Jika Cinta Dia",
+        "detected_at_utc": "2026-11-30T17:38:26.426604+00:00"
+      },
       {
         "artist": "Sugar Ray",
         "title": "When It's Over (David Kahne Main)",
