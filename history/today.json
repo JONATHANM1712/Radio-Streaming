@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T12:35:52.736723+00:00",
+  "updated_at_utc": "2026-11-30T12:36:55.563392+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Agnes Monica",
+        "title": "Bilang Saja",
+        "detected_at_utc": "2026-11-30T12:36:12.690109+00:00"
+      },
       {
         "artist": "Charli xcx",
         "title": "Boom Clap",
