@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:25:06.113371+00:00",
+  "updated_at_utc": "2026-11-30T17:26:08.778687+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nu Flavor",
+        "title": "Heaven",
+        "detected_at_utc": "2026-11-30T17:25:07.484255+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "Listen (From the Motion Picture \"Dreamgirls\")",
