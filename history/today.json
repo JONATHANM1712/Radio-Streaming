@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T04:36:09.209052+00:00",
+  "updated_at_utc": "2026-11-30T04:39:13.149623+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Noize Audio",
+        "title": "Work Love Balance (Official In-Ear Cinema)",
+        "detected_at_utc": "2026-11-30T04:39:13.060908+00:00"
+      },
       {
         "artist": "Halsey",
         "title": "Without Me",
