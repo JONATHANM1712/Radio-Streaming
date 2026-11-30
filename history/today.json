@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:09:47.203179+00:00",
+  "updated_at_utc": "2026-11-30T17:11:45.686198+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Whitney Houston",
+        "title": "Why Does It Hurt So Bad (from \"Waiting to Exhale\" - Original Soundtrack)",
+        "detected_at_utc": "2026-11-30T17:11:45.594213+00:00"
+      },
       {
         "artist": "Nada Surf",
         "title": "Inside of Love",
