@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T12:55:57.142317+00:00",
+  "updated_at_utc": "2026-11-30T12:57:05.524668+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Anggun",
+        "title": "In Your Mind",
+        "detected_at_utc": "2026-11-30T12:57:05.401613+00:00"
+      },
       {
         "artist": "Kings of Convenience",
         "title": "Homesick",
