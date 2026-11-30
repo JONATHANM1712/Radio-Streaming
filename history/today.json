@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T13:13:40.395296+00:00",
+  "updated_at_utc": "2026-11-30T13:14:43.786031+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-11-30T13:14:38.151659+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Something I Need",
