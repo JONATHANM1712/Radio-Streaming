@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:34:21.532090+00:00",
+  "updated_at_utc": "2026-11-30T17:37:22.458330+00:00",
   "stations": {
     "kis": [
       {
@@ -102,6 +102,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Supertramp",
+        "title": "The Logical Song (Remastered 2026)",
+        "detected_at_utc": "2026-11-30T17:37:22.344252+00:00"
+      },
       {
         "artist": "Jason Donovan",
         "title": "Rhythm of the Rain",
