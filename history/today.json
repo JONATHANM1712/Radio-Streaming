@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T06:40:49.940293+00:00",
+  "updated_at_utc": "2026-11-30T06:43:36.857810+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rihanna",
+        "title": "You da One",
+        "detected_at_utc": "2026-11-30T06:43:36.763840+00:00"
+      },
       {
         "artist": "No Doubt",
         "title": "Don't Speak",
