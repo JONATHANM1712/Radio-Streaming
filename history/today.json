@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T15:33:19.274072+00:00",
+  "updated_at_utc": "2026-11-30T15:34:22.477568+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "Forever (Main Version)",
+        "detected_at_utc": "2026-11-30T15:33:28.297403+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
