@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T03:54:00.914623+00:00",
+  "updated_at_utc": "2026-11-30T03:57:22.015673+00:00",
   "stations": {
     "kis": [
       {
@@ -237,6 +237,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Culture Club",
+        "title": "Love Is Love",
+        "detected_at_utc": "2026-11-30T03:57:21.846954+00:00"
+      },
       {
         "artist": "Scorpions",
         "title": "Still Loving You (2015 - Remaster)",
