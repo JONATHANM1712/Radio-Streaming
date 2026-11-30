@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T15:27:12.282621+00:00",
+  "updated_at_utc": "2026-11-30T15:28:15.141346+00:00",
   "stations": {
     "kis": [
       {
@@ -590,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ZAYN",
+        "title": "PILLOWTALK",
+        "detected_at_utc": "2026-11-30T15:27:20.712858+00:00"
+      },
       {
         "artist": "Soulvibe",
         "title": "Biarlah (Hapuslah Cinta)",
