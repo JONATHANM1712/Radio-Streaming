@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T11:36:34.201655+00:00",
+  "updated_at_utc": "2026-11-30T11:38:31.152766+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mark McCafferty",
+        "title": "On the Street (III) [II] [I]",
+        "detected_at_utc": "2026-11-30T11:38:31.012636+00:00"
+      },
       {
         "artist": "Alexis Jordan",
         "title": "Happiness",
