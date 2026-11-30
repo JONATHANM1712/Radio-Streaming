@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T11:31:15.334829+00:00",
+  "updated_at_utc": "2026-11-30T11:34:27.418796+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-11-30T11:34:27.284788+00:00"
+      },
       {
         "artist": "Ellie Goulding, Diplo & Swae Lee",
         "title": "Close to Me",
