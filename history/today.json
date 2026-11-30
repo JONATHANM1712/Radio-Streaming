@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T16:43:01.120250+00:00",
+  "updated_at_utc": "2026-11-30T16:44:04.165981+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mark McCafferty",
+        "title": "On the Street (III) [II] [I]",
+        "detected_at_utc": "2026-11-30T16:44:01.829979+00:00"
+      },
       {
         "artist": "Ten2Five",
         "title": "Hanya Untuk Mu",
@@ -675,6 +680,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sara Bareilles",
+        "title": "Gravity",
+        "detected_at_utc": "2026-11-30T16:43:08.522824+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Don't Love You No More (I'm Sorry)",
