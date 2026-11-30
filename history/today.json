@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T06:43:36.857810+00:00",
+  "updated_at_utc": "2026-11-30T06:45:57.868569+00:00",
   "stations": {
     "kis": [
       {
@@ -602,6 +602,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "U2",
+        "title": "Bad",
+        "detected_at_utc": "2026-11-30T06:45:57.780767+00:00"
+      },
       {
         "artist": "George Michael",
         "title": "Hard Day",
