@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T12:50:43.677213+00:00",
+  "updated_at_utc": "2026-11-30T12:51:53.090671+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kings of Convenience",
+        "title": "Homesick",
+        "detected_at_utc": "2026-11-30T12:51:52.962186+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "The Way (feat. Mac Miller)",
