@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T12:23:33.146536+00:00",
+  "updated_at_utc": "2026-11-30T12:25:42.218859+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gwen Stefani",
+        "title": "The Sweet Escape (feat. Akon)",
+        "detected_at_utc": "2026-11-30T12:25:42.129967+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "I'm with You",
