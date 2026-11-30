@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T05:27:40.150743+00:00",
+  "updated_at_utc": "2026-11-30T05:28:42.924827+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Michael Learns to Rock",
+        "title": "I'm Gonna Be Around (Remastered)",
+        "detected_at_utc": "2026-11-30T05:28:13.078639+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Payphone (feat. Wiz Khalifa)",
@@ -432,6 +437,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Paula Abdul",
+        "title": "Forever Your Girl",
+        "detected_at_utc": "2026-11-30T05:28:40.767873+00:00"
+      },
       {
         "artist": "Tears for Fears",
         "title": "Head Over Heels (Dave Bascombe 7\" N.Mix)",
