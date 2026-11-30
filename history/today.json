@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T11:26:05.330862+00:00",
+  "updated_at_utc": "2026-11-30T11:28:16.098672+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ellie Goulding, Diplo & Swae Lee",
+        "title": "Close to Me",
+        "detected_at_utc": "2026-11-30T11:28:15.955022+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Animals",
