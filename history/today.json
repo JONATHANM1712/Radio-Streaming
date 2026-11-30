@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:00:56.929411+00:00",
+  "updated_at_utc": "2026-11-30T17:01:59.614132+00:00",
   "stations": {
     "kis": [
       {
@@ -9,7 +9,13 @@
         "detected_at_utc": "2026-11-30T17:00:27.825942+00:00"
       }
     ],
-    "jak": [],
+    "jak": [
+      {
+        "artist": "Shakira",
+        "title": "Can't Remember to Forget You (feat. Rihanna)",
+        "detected_at_utc": "2026-11-30T17:01:32.461704+00:00"
+      }
+    ],
     "most": [
       {
         "artist": "Michael Jackson",
