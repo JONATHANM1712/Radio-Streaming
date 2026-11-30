@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T05:26:10.888326+00:00",
+  "updated_at_utc": "2026-11-30T05:27:40.150743+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Go On Girl",
+        "detected_at_utc": "2026-11-30T05:27:40.052581+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
