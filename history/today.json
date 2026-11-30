@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T05:57:36.752629+00:00",
+  "updated_at_utc": "2026-11-30T05:59:37.192625+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Norah Jones",
+        "title": "Don't Know Why",
+        "detected_at_utc": "2026-11-30T05:59:37.060993+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
