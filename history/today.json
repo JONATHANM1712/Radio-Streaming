@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T18:04:14.678376+00:00",
+  "updated_at_utc": "2026-11-30T18:05:17.885391+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Janet Jackson",
+        "title": "Whoops Now",
+        "detected_at_utc": "2026-11-30T18:05:12.954811+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "Thunder",
