@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T16:27:42.652259+00:00",
+  "updated_at_utc": "2026-11-30T16:28:47.794697+00:00",
   "stations": {
     "kis": [
       {
@@ -660,6 +660,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers",
+        "title": "Closer (feat. Halsey)",
+        "detected_at_utc": "2026-11-30T16:27:48.685061+00:00"
+      },
       {
         "artist": "The Chainsmokers & Halsey",
         "title": "Closer",
@@ -1362,6 +1367,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "DJ Jazzy Jeff & The Fresh Prince",
+        "title": "Summertime",
+        "detected_at_utc": "2026-11-30T16:28:42.862423+00:00"
+      },
       {
         "artist": "DJ Jazzy Jeff & The Fresh Prince",
         "title": "Summertime (Single Edit)",
