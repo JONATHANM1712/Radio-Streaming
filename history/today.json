@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T11:43:43.111657+00:00",
+  "updated_at_utc": "2026-11-30T11:44:46.457823+00:00",
   "stations": {
     "kis": [
       {
@@ -400,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kerispatih",
+        "title": "Tapi Bukan Aku",
+        "detected_at_utc": "2026-11-30T11:43:46.235031+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Let Me Love You (Until You Learn to Love Yourself)",
@@ -862,6 +867,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Phil Collins",
+        "title": "Like China",
+        "detected_at_utc": "2026-11-30T11:43:51.245315+00:00"
+      },
       {
         "artist": "Radiohead",
         "title": "High and Dry",
