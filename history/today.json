@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T06:16:05.908076+00:00",
+  "updated_at_utc": "2026-11-30T06:19:12.090777+00:00",
   "stations": {
     "kis": [
       {
@@ -240,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Groove",
+        "title": "Khayalan",
+        "detected_at_utc": "2026-11-30T06:19:11.985634+00:00"
+      },
       {
         "artist": "Shaboozey",
         "title": "A Bar Song (Tipsy)",
