@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T17:31:16.231744+00:00",
+  "updated_at_utc": "2026-11-30T17:33:18.541324+00:00",
   "stations": {
     "kis": [
       {
@@ -45,6 +45,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Incubus",
+        "title": "Wish You Were Here",
+        "detected_at_utc": "2026-11-30T17:33:18.385998+00:00"
+      },
       {
         "artist": "JoJo",
         "title": "How To Touch A Girl",
