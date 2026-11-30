@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T10:50:00.611503+00:00",
+  "updated_at_utc": "2026-11-30T10:51:06.817122+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "John Mayer",
+        "title": "Your Body Is a Wonderland",
+        "detected_at_utc": "2026-11-30T10:51:00.287537+00:00"
+      },
       {
         "artist": "The Brand New Heavies",
         "title": "You Are The Universe (Radio Version)",
@@ -325,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Corinne Bailey Rae",
+        "title": "Put Your Records On",
+        "detected_at_utc": "2026-11-30T10:50:02.015795+00:00"
+      },
       {
         "artist": "Kunto Aji",
         "title": "Ekspektasi",
