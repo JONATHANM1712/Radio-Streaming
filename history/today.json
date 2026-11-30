@@ -1,8 +1,13 @@
 {
   "date": "2026-11-30",
-  "updated_at_utc": "2026-11-30T05:21:28.556561+00:00",
+  "updated_at_utc": "2026-11-30T05:23:01.804151+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Maroon 5",
+        "title": "Payphone (feat. Wiz Khalifa)",
+        "detected_at_utc": "2026-11-30T05:23:01.720880+00:00"
+      },
       {
         "artist": "All Saints",
         "title": "Black Coffee",
