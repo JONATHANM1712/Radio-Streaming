@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:19:35.300048+00:00",
+  "updated_at_utc": "2026-12-01T17:20:39.519003+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Meghan Trainor",
+        "title": "Whoops",
+        "detected_at_utc": "2026-12-01T17:20:39.410990+00:00"
+      },
       {
         "artist": "Saybia",
         "title": "The Second You Sleep",
