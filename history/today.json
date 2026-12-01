@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:58:16.491159+00:00",
+  "updated_at_utc": "2026-12-01T16:59:19.633363+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Count on Me",
+        "detected_at_utc": "2026-12-01T16:59:16.804677+00:00"
+      },
       {
         "artist": "Monica",
         "title": "Angel of Mine",
