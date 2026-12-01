@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:30:18.115133+00:00",
+  "updated_at_utc": "2026-12-01T15:31:22.429121+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Katy Perry",
+        "title": "Unconditionally",
+        "detected_at_utc": "2026-12-01T15:31:04.335066+00:00"
+      },
       {
         "artist": "Collective Soul",
         "title": "Run",
@@ -725,6 +730,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-01T15:30:33.106050+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Sing",
