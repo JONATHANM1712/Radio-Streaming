@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T08:28:25.636565+00:00",
+  "updated_at_utc": "2026-12-01T08:29:28.494247+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Imogen Heap",
+        "title": "Goodnight and Go",
+        "detected_at_utc": "2026-12-01T08:29:04.692023+00:00"
+      },
       {
         "artist": "Padi",
         "title": "Begitu Indah",
@@ -922,6 +927,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madonna",
+        "title": "Justify My Love",
+        "detected_at_utc": "2026-12-01T08:28:27.291759+00:00"
+      },
       {
         "artist": "STROKEMANENT",
         "title": "My City",
