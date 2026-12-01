@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T11:52:14.970002+00:00",
+  "updated_at_utc": "2026-12-01T11:53:30.205301+00:00",
   "stations": {
     "kis": [
       {
@@ -1037,6 +1037,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dire Straits",
+        "title": "Lady Writer",
+        "detected_at_utc": "2026-12-01T11:53:30.017419+00:00"
+      },
       {
         "artist": "a-ha",
         "title": "The Sun Always Shines On T.V. (2015 Remastered Version)",
