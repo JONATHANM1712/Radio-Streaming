@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:57:13.612458+00:00",
+  "updated_at_utc": "2026-12-01T16:58:16.491159+00:00",
   "stations": {
     "kis": [
       {
@@ -840,6 +840,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Watershed",
+        "title": "Indigo Girl",
+        "detected_at_utc": "2026-12-01T16:57:23.226878+00:00"
+      },
       {
         "artist": "Voluminous Swath",
         "title": "Carousel of Fears (Remastered 2026)",
