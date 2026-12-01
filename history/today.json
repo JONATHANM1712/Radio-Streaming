@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:23:21.643311+00:00",
+  "updated_at_utc": "2026-12-01T15:24:25.073822+00:00",
   "stations": {
     "kis": [
       {
@@ -1552,6 +1552,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wham!",
+        "title": "Last Christmas (Pudding Mix)",
+        "detected_at_utc": "2026-12-01T15:24:07.614088+00:00"
+      },
       {
         "artist": "Aerosmith",
         "title": "What It Takes",
