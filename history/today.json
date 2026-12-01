@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:57:17.710454+00:00",
+  "updated_at_utc": "2026-12-01T07:58:44.130569+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Train",
+        "title": "Marry Me",
+        "detected_at_utc": "2026-12-01T07:58:44.038671+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "XO",
