@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T11:06:50.627482+00:00",
+  "updated_at_utc": "2026-12-01T11:11:58.864194+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Enrique Iglesias",
+        "title": "Could I Have This Kiss Forever (feat. Whitney Houston)",
+        "detected_at_utc": "2026-12-01T11:11:58.646335+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Sewindu",
