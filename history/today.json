@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T08:26:29.902983+00:00",
+  "updated_at_utc": "2026-12-01T08:28:25.636565+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-01T08:28:25.539877+00:00"
+      },
       {
         "artist": "Steve Aoki & Louis Tomlinson",
         "title": "Just Hold On",
