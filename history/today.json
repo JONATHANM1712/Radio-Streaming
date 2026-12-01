@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:16:30.792503+00:00",
+  "updated_at_utc": "2026-12-01T16:17:43.377962+00:00",
   "stations": {
     "kis": [
       {
@@ -785,6 +785,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Marcell",
+        "title": "Peri Cintaku",
+        "detected_at_utc": "2026-12-01T16:17:43.277980+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
