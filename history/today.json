@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T08:02:54.079143+00:00",
+  "updated_at_utc": "2026-12-01T08:04:52.887988+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Makes Me Wonder",
+        "detected_at_utc": "2026-12-01T08:04:52.787372+00:00"
+      },
       {
         "artist": "Train",
         "title": "Marry Me",
