@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:55:06.566592+00:00",
+  "updated_at_utc": "2026-12-01T16:56:09.967298+00:00",
   "stations": {
     "kis": [
       {
@@ -1782,6 +1782,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stone Temple Pilots",
+        "title": "And So I Know",
+        "detected_at_utc": "2026-12-01T16:55:12.738936+00:00"
+      },
       {
         "artist": "Tina Arena",
         "title": "Show Me Heaven",
