@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T10:58:31.529448+00:00",
+  "updated_at_utc": "2026-12-01T10:59:34.693333+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mishari Rashid Alafasy",
+        "title": "Recitation 1",
+        "detected_at_utc": "2026-12-01T10:59:33.032614+00:00"
+      },
       {
         "artist": "LeAnn Rimes",
         "title": "Can't Fight the Moonlight",
@@ -957,6 +962,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Genesis",
+        "title": "In Too Deep (2007 Remaster)",
+        "detected_at_utc": "2026-12-01T10:58:32.860735+00:00"
+      },
       {
         "artist": "The Black Crowes",
         "title": "Hard To Handle",
