@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:35:50.874773+00:00",
+  "updated_at_utc": "2026-12-01T15:36:56.559202+00:00",
   "stations": {
     "kis": [
       {
@@ -735,6 +735,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Reza Chandika, Rendha Rais & Laleilmanino",
+        "title": "Sampai Kapan",
+        "detected_at_utc": "2026-12-01T15:36:50.573335+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Unbelievable (Radio Edit)",
