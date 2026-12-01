@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T04:24:26.212866+00:00",
+  "updated_at_utc": "2026-12-01T04:25:29.962540+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ella Mai",
+        "title": "Trip",
+        "detected_at_utc": "2026-12-01T04:24:56.905852+00:00"
+      },
       {
         "artist": "Hot Chelle Rae",
         "title": "Tonight Tonight",
@@ -337,6 +342,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Police",
+        "title": "Every Breath You Take (Remastered 2003)",
+        "detected_at_utc": "2026-12-01T04:24:59.693548+00:00"
+      },
       {
         "artist": "Joe Z \"Retro Man\"",
         "title": "Every Breath You Take",
