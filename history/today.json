@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:27:35.020239+00:00",
+  "updated_at_utc": "2026-12-01T14:28:39.938941+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Winky Wiryawan",
+        "title": "Aura (feat. Afgan & Maxime Bouttier)",
+        "detected_at_utc": "2026-12-01T14:28:02.648729+00:00"
+      },
       {
         "artist": "Zedd",
         "title": "Stay the Night (feat. Hayley Williams)",
@@ -1402,6 +1407,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Radios",
+        "title": "She Goes Nana",
+        "detected_at_utc": "2026-12-01T14:28:37.155525+00:00"
+      },
       {
         "artist": "GULCIN AND ZEYNEP",
         "title": "LA ISLA (feat. FADIME)",
