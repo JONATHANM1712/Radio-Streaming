@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T11:13:03.486064+00:00",
+  "updated_at_utc": "2026-12-01T11:14:07.911862+00:00",
   "stations": {
     "kis": [
       {
@@ -445,6 +445,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alicia Keys",
+        "title": "If I Ain't Got You",
+        "detected_at_utc": "2026-12-01T11:14:05.788249+00:00"
+      },
       {
         "artist": "peterpan",
         "title": "Tak Bisakah (From \"Alexandria\" Soundtrack)",
