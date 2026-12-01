@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:37:43.766105+00:00",
+  "updated_at_utc": "2026-12-01T06:39:19.300558+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Once Mekel",
+        "title": "Dealova",
+        "detected_at_utc": "2026-12-01T06:39:19.056936+00:00"
+      },
       {
         "artist": "Melanie Martinez",
         "title": "Play Date",
