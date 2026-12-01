@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:48:16.405042+00:00",
+  "updated_at_utc": "2026-12-01T12:50:47.869600+00:00",
   "stations": {
     "kis": [
       {
@@ -525,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SZA",
+        "title": "Good Days",
+        "detected_at_utc": "2026-12-01T12:50:47.769299+00:00"
+      },
       {
         "artist": "Mocca",
         "title": "Once Upon a Time / Secret Admirer",
