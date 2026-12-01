@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:49:22.170278+00:00",
+  "updated_at_utc": "2026-12-01T06:50:54.880611+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jay Sean",
+        "title": "Down (feat. Lil Wayne)",
+        "detected_at_utc": "2026-12-01T06:50:54.708693+00:00"
+      },
       {
         "artist": "Sean Paul",
         "title": "No Lie (feat. Dua Lipa)",
