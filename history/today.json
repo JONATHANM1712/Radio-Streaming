@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T04:09:23.747203+00:00",
+  "updated_at_utc": "2026-12-01T04:10:27.541734+00:00",
   "stations": {
     "kis": [
       {
@@ -302,6 +302,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wham!",
+        "title": "Club Tropicana",
+        "detected_at_utc": "2026-12-01T04:10:26.704420+00:00"
+      },
       {
         "artist": "Break Machine",
         "title": "Break Dance Party (Original Version 1984)",
