@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:25:12.578186+00:00",
+  "updated_at_utc": "2026-12-01T05:26:15.372984+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "The Lazy Song",
+        "detected_at_utc": "2026-12-01T05:25:47.790309+00:00"
+      },
       {
         "artist": "Raisa",
         "title": "Teka Teki",
