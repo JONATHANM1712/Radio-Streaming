@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:07:12.714580+00:00",
+  "updated_at_utc": "2026-12-01T06:08:20.734097+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Eve",
+        "title": "Who's That Girl? (Karaoke)",
+        "detected_at_utc": "2026-12-01T06:07:13.210895+00:00"
+      },
       {
         "artist": "Eve",
         "title": "Who's That Girl?",
