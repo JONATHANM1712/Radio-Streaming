@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:36:43.668922+00:00",
+  "updated_at_utc": "2026-12-01T12:39:52.868693+00:00",
   "stations": {
     "kis": [
       {
@@ -1122,6 +1122,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rush",
+        "title": "Closer To The Heart (Remastered 2013)",
+        "detected_at_utc": "2026-12-01T12:39:52.719419+00:00"
+      },
       {
         "artist": "SHAKATAK",
         "title": "Down on the Street",
