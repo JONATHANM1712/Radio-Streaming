@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:51:01.630607+00:00",
+  "updated_at_utc": "2026-12-01T16:52:05.471086+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Frank Ocean",
+        "title": "Thinkin Bout You",
+        "detected_at_utc": "2026-12-01T16:51:56.408815+00:00"
+      },
       {
         "artist": "Céline Dion",
         "title": "All By Myself",
