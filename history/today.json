@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T08:14:43.810195+00:00",
+  "updated_at_utc": "2026-12-01T08:15:47.174206+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-01T08:15:07.217104+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "XO",
