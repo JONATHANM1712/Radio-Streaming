@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:53:11.636300+00:00",
+  "updated_at_utc": "2026-12-01T16:55:06.566592+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Monica",
+        "title": "Angel of Mine",
+        "detected_at_utc": "2026-12-01T16:55:06.464276+00:00"
+      },
       {
         "artist": "Frank Ocean",
         "title": "Thinkin Bout You",
