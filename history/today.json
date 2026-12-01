@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:18:24.061960+00:00",
+  "updated_at_utc": "2026-12-01T07:19:49.274588+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Blue",
+        "title": "One Love",
+        "detected_at_utc": "2026-12-01T07:19:49.192390+00:00"
+      },
       {
         "artist": "Billie Eilish",
         "title": "WILDFLOWER",
