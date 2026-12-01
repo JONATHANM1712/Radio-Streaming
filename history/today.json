@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:07:46.320651+00:00",
+  "updated_at_utc": "2026-12-01T14:08:50.122250+00:00",
   "stations": {
     "kis": [
       {
@@ -615,6 +615,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kehlani",
+        "title": "Folded",
+        "detected_at_utc": "2026-12-01T14:08:14.530878+00:00"
+      },
       {
         "artist": "Mario",
         "title": "How Do I Breathe",
