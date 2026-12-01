@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T11:16:15.542035+00:00",
+  "updated_at_utc": "2026-12-01T11:17:19.129391+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Newman",
+        "title": "Love Me Again",
+        "detected_at_utc": "2026-12-01T11:17:14.184985+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "If I Ain't Got You",
