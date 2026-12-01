@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T11:14:07.911862+00:00",
+  "updated_at_utc": "2026-12-01T11:15:11.921114+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rio Febrian",
+        "title": "Bukan Untukku",
+        "detected_at_utc": "2026-12-01T11:15:04.652597+00:00"
+      },
       {
         "artist": "Enrique Iglesias",
         "title": "Could I Have This Kiss Forever (feat. Whitney Houston)",
@@ -445,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Van Huy Nhat Anh",
+        "title": "Trai Tim Mat Khau 1",
+        "detected_at_utc": "2026-12-01T11:15:08.351527+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "If I Ain't Got You",
@@ -977,6 +987,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Alphaville",
+        "title": "Universal Daddy (2021 Remaster)",
+        "detected_at_utc": "2026-12-01T11:15:09.462467+00:00"
+      },
       {
         "artist": "La Bouche",
         "title": "Fallin' In Love",
