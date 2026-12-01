@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:52:24.587484+00:00",
+  "updated_at_utc": "2026-12-01T17:53:27.501208+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taio Cruz",
+        "title": "Break Your Heart (feat. Ludacris)",
+        "detected_at_utc": "2026-12-01T17:52:55.381940+00:00"
+      },
       {
         "artist": "James Blunt",
         "title": "You're Beautiful",
