@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:09:31.130735+00:00",
+  "updated_at_utc": "2026-12-01T06:10:38.757514+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jamelia",
+        "title": "Superstar",
+        "detected_at_utc": "2026-12-01T06:10:16.993458+00:00"
+      },
       {
         "artist": "Eve",
         "title": "Who's That Girl?",
@@ -622,6 +627,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "T-Connection",
+        "title": "Saturday Night",
+        "detected_at_utc": "2026-12-01T06:10:08.646237+00:00"
+      },
       {
         "artist": "Paula Abdul",
         "title": "Straight Up",
