@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T03:48:40.831770+00:00",
+  "updated_at_utc": "2026-12-01T03:50:13.553057+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ace of Base",
+        "title": "Beautiful Life (Remastered)",
+        "detected_at_utc": "2026-12-01T03:50:13.368550+00:00"
+      },
       {
         "artist": "Guy Sebastian",
         "title": "Angels Brought Me Here",
