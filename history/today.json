@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T03:56:53.286206+00:00",
+  "updated_at_utc": "2026-12-01T03:57:56.908711+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "P!nk",
+        "title": "Just Give Me a Reason (feat. Nate Ruess)",
+        "detected_at_utc": "2026-12-01T03:57:24.236608+00:00"
+      },
       {
         "artist": "Michael Bublé",
         "title": "Everything",
@@ -272,6 +277,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Procol Harum",
+        "title": "A Whiter Shade of Pale (Original Single Version (2007 Remaster))",
+        "detected_at_utc": "2026-12-01T03:57:55.562305+00:00"
+      },
       {
         "artist": "Morcheeba",
         "title": "Let Me See",
