@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:04:09.887490+00:00",
+  "updated_at_utc": "2026-12-01T13:05:13.888173+00:00",
   "stations": {
     "kis": [
       {
@@ -540,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-01T13:04:35.364780+00:00"
+      },
       {
         "artist": "Pitbull & Kesha",
         "title": "Timber",
