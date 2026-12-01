@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T11:15:11.921114+00:00",
+  "updated_at_utc": "2026-12-01T11:16:15.542035+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alicia Keys",
+        "title": "If I Ain't Got You",
+        "detected_at_utc": "2026-12-01T11:16:10.284023+00:00"
+      },
       {
         "artist": "Van Huy Nhat Anh",
         "title": "Trai Tim Mat Khau 1",
