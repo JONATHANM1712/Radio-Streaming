@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:23:44.639974+00:00",
+  "updated_at_utc": "2026-12-01T16:26:03.039630+00:00",
   "stations": {
     "kis": [
       {
@@ -795,6 +795,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-01T16:26:02.912775+00:00"
+      },
       {
         "artist": "5 Seconds of Summer",
         "title": "Amnesia",
