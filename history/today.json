@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:07:35.663839+00:00",
+  "updated_at_utc": "2026-12-01T07:08:38.648263+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-01T07:08:34.587311+00:00"
+      },
       {
         "artist": "Charlie Puth",
         "title": "Attention",
