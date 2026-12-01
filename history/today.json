@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:48:00.865601+00:00",
+  "updated_at_utc": "2026-12-01T13:49:04.385275+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "TLC",
+        "title": "Diggin' On You",
+        "detected_at_utc": "2026-12-01T13:48:53.840748+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "This Love",
@@ -590,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fifth Harmony",
+        "title": "I'm In Love With a Monster",
+        "detected_at_utc": "2026-12-01T13:48:26.513302+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "My Life Would Suck Without You",
