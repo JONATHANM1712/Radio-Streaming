@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:51:55.197560+00:00",
+  "updated_at_utc": "2026-12-01T05:52:57.860314+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lisa Loeb & Nine Stories",
+        "title": "Stay (I Missed You)",
+        "detected_at_utc": "2026-12-01T05:52:53.793880+00:00"
+      },
       {
         "artist": "Bosson",
         "title": "One In A Million",
