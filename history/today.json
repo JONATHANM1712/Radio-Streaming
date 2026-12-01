@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:44:51.623035+00:00",
+  "updated_at_utc": "2026-12-01T16:46:45.887179+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Céline Dion",
+        "title": "All By Myself",
+        "detected_at_utc": "2026-12-01T16:46:45.799484+00:00"
+      },
       {
         "artist": "Sheila On 7",
         "title": "Berhenti Berharap",
