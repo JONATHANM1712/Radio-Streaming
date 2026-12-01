@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:53:27.501208+00:00",
+  "updated_at_utc": "2026-12-01T17:54:30.336711+00:00",
   "stations": {
     "kis": [
       {
@@ -147,6 +147,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Europe",
+        "title": "Halfway to Heaven",
+        "detected_at_utc": "2026-12-01T17:53:50.994501+00:00"
+      },
       {
         "artist": "David Bowie",
         "title": "Fashion",
