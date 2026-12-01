@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:36:02.649460+00:00",
+  "updated_at_utc": "2026-12-01T05:37:17.418478+00:00",
   "stations": {
     "kis": [
       {
@@ -537,6 +537,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Eagles",
+        "title": "Hotel California",
+        "detected_at_utc": "2026-12-01T05:37:17.313565+00:00"
+      },
       {
         "artist": "Beck",
         "title": "Loser",
