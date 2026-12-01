@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:35:35.975216+00:00",
+  "updated_at_utc": "2026-12-01T06:36:39.927504+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Melanie Martinez",
+        "title": "Play Date",
+        "detected_at_utc": "2026-12-01T06:36:06.861601+00:00"
+      },
       {
         "artist": "The Click Five",
         "title": "Jenny",
