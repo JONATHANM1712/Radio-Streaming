@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:08:18.453980+00:00",
+  "updated_at_utc": "2026-12-01T16:10:13.123701+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rod Stewart",
+        "title": "All for Love",
+        "detected_at_utc": "2026-12-01T16:10:13.023347+00:00"
+      },
       {
         "artist": "Michael Learns to Rock",
         "title": "You Took My Heart Away (Remastered)",
