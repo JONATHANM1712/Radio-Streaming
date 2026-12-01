@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:37:26.555173+00:00",
+  "updated_at_utc": "2026-12-01T13:39:01.847790+00:00",
   "stations": {
     "kis": [
       {
@@ -580,6 +580,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "NIKI",
+        "title": "Every Summertime",
+        "detected_at_utc": "2026-12-01T13:39:01.750541+00:00"
+      },
       {
         "artist": "Jamie Cullum",
         "title": "Mind Trick",
