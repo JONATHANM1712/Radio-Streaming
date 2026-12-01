@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:17:43.377962+00:00",
+  "updated_at_utc": "2026-12-01T16:18:47.556103+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ahmad Band",
+        "title": "Sudah",
+        "detected_at_utc": "2026-12-01T16:18:30.976157+00:00"
+      },
       {
         "artist": "Nelly Furtado",
         "title": "Say It Right",
@@ -1682,6 +1687,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Ozzy Osbourne",
+        "title": "Mama, I'm Coming Home",
+        "detected_at_utc": "2026-12-01T16:18:39.736882+00:00"
+      },
       {
         "artist": "Shakin' Stevens",
         "title": "Because I Love You",
