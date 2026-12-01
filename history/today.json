@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:13:27.998917+00:00",
+  "updated_at_utc": "2026-12-01T15:14:31.046110+00:00",
   "stations": {
     "kis": [
       {
@@ -1527,6 +1527,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Peter Cetera",
+        "title": "Glory of Love (Theme from \"the Karate Kid, Pt. II\")",
+        "detected_at_utc": "2026-12-01T15:13:46.909657+00:00"
+      },
       {
         "artist": "Wilson Phillips",
         "title": "Release Me",
