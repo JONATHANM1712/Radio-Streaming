@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:56:22.533579+00:00",
+  "updated_at_utc": "2026-12-01T14:57:26.653016+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Color Me Badd",
+        "title": "All 4 Love",
+        "detected_at_utc": "2026-12-01T14:56:53.688802+00:00"
+      },
       {
         "artist": "Fergie",
         "title": "Clumsy",
