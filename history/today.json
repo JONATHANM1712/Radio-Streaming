@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:43:36.463263+00:00",
+  "updated_at_utc": "2026-12-01T06:46:42.257727+00:00",
   "stations": {
     "kis": [
       {
@@ -320,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-12-01T06:46:42.075720+00:00"
+      },
       {
         "artist": "Once Mekel",
         "title": "Dealova",
