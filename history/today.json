@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T03:51:46.091040+00:00",
+  "updated_at_utc": "2026-12-01T03:52:49.736521+00:00",
   "stations": {
     "kis": [
       {
@@ -120,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "hate that i made you love me",
+        "detected_at_utc": "2026-12-01T03:52:46.794917+00:00"
+      },
       {
         "artist": "MIKA",
         "title": "Love Today",
