@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:58:44.136515+00:00",
+  "updated_at_utc": "2026-12-01T12:59:47.565841+00:00",
   "stations": {
     "kis": [
       {
@@ -535,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Luke Knowles",
+        "title": "Disney Medley Instrumental (Instrumental)",
+        "detected_at_utc": "2026-12-01T12:59:09.717304+00:00"
+      },
       {
         "artist": "SZA",
         "title": "Good Days",
