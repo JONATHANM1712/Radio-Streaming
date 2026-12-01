@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:11:59.823467+00:00",
+  "updated_at_utc": "2026-12-01T15:13:27.998917+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sweetbox",
+        "title": "Everything's Gonna Be Alright",
+        "detected_at_utc": "2026-12-01T15:13:27.908873+00:00"
+      },
       {
         "artist": "Lenny Kravitz",
         "title": "Again",
