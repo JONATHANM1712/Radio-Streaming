@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:11:53.778990+00:00",
+  "updated_at_utc": "2026-12-01T14:12:57.212651+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Fatima Rainey",
+        "title": "Hey",
+        "detected_at_utc": "2026-12-01T14:12:54.891705+00:00"
+      },
       {
         "artist": "Fatima Rainey",
         "title": "Hey (Springtime Radio Edit)",
@@ -625,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Daylight",
+        "detected_at_utc": "2026-12-01T14:12:23.603898+00:00"
+      },
       {
         "artist": "Kehlani",
         "title": "Folded",
