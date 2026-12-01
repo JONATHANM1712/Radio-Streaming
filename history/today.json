@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:28:04.169388+00:00",
+  "updated_at_utc": "2026-12-01T05:29:07.453835+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-01T05:28:51.896406+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "The Lazy Song",
