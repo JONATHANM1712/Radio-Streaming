@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:52:05.471086+00:00",
+  "updated_at_utc": "2026-12-01T16:53:11.636300+00:00",
   "stations": {
     "kis": [
       {
@@ -835,6 +835,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "drop dead",
+        "detected_at_utc": "2026-12-01T16:53:11.532568+00:00"
+      },
       {
         "artist": "Colbie Caillat",
         "title": "Bubbly",
