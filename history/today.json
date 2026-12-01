@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:30:07.232472+00:00",
+  "updated_at_utc": "2026-12-01T16:31:10.262470+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sade",
+        "title": "Kiss of Life",
+        "detected_at_utc": "2026-12-01T16:31:01.762523+00:00"
+      },
       {
         "artist": "MAGIC!",
         "title": "Rude",
