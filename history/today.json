@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:58:30.806137+00:00",
+  "updated_at_utc": "2026-12-01T15:00:18.669635+00:00",
   "stations": {
     "kis": [
       {
@@ -1492,6 +1492,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Prince",
+        "title": "I Wanna Be Your Lover",
+        "detected_at_utc": "2026-12-01T15:00:18.552889+00:00"
+      },
       {
         "artist": "Miquel Brown",
         "title": "Close to Perfection",
