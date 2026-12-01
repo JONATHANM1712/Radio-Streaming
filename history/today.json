@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:27:28.304995+00:00",
+  "updated_at_utc": "2026-12-01T15:30:18.115133+00:00",
   "stations": {
     "kis": [
       {
@@ -1562,6 +1562,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "C+C Music Factory",
+        "title": "Forever",
+        "detected_at_utc": "2026-12-01T15:30:18.025470+00:00"
+      },
       {
         "artist": "Wham!",
         "title": "Last Christmas (Pudding Mix)",
