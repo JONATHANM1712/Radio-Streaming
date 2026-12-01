@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:12:41.977558+00:00",
+  "updated_at_utc": "2026-12-01T07:15:44.321768+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Billie Eilish",
+        "title": "WILDFLOWER",
+        "detected_at_utc": "2026-12-01T07:15:44.232873+00:00"
+      },
       {
         "artist": "Lil Wayne",
         "title": "Mrs. Officer (feat. Bobby V & Kidd Kidd) [feat. Bobby V & Kidd Kidd]",
