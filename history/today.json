@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:13:19.110228+00:00",
+  "updated_at_utc": "2026-12-01T17:16:01.290043+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "R.E.M.",
+        "title": "Imitation of Life",
+        "detected_at_utc": "2026-12-01T17:16:01.165010+00:00"
+      },
       {
         "artist": "Annie Lennox",
         "title": "Waiting In Vain",
