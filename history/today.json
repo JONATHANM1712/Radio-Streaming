@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:29:03.769310+00:00",
+  "updated_at_utc": "2026-12-01T16:30:07.232472+00:00",
   "stations": {
     "kis": [
       {
@@ -800,6 +800,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "One Less Lonely Girl",
+        "detected_at_utc": "2026-12-01T16:29:09.452480+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
