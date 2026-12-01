@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:32:13.493956+00:00",
+  "updated_at_utc": "2026-12-01T16:33:16.777160+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sade",
+        "title": "Kiss of Life",
+        "detected_at_utc": "2026-12-01T16:33:06.104017+00:00"
+      },
       {
         "artist": "Sade",
         "title": "キス・オヴ・ライフ",
@@ -1722,6 +1727,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lenny Kravitz",
+        "title": "Stand By My Woman",
+        "detected_at_utc": "2026-12-01T16:33:13.587091+00:00"
+      },
       {
         "artist": "Portishead",
         "title": "Sour Times",
