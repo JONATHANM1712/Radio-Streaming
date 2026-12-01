@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:22:14.910109+00:00",
+  "updated_at_utc": "2026-12-01T14:23:19.719062+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nelly Furtado",
+        "title": "I'm Like a Bird",
+        "detected_at_utc": "2026-12-01T14:23:18.816231+00:00"
+      },
       {
         "artist": "Chrisye",
         "title": "Andai Aku Bisa",
@@ -1387,6 +1392,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madonna",
+        "title": "La Isla Bonita",
+        "detected_at_utc": "2026-12-01T14:23:16.885646+00:00"
+      },
       {
         "artist": "Catharine Beahan",
         "title": "La Isla Bonita",
