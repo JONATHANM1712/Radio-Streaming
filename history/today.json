@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:16:01.290043+00:00",
+  "updated_at_utc": "2026-12-01T17:17:04.915660+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Saybia",
+        "title": "The Second You Sleep",
+        "detected_at_utc": "2026-12-01T17:16:27.843388+00:00"
+      },
       {
         "artist": "JENNIE",
         "title": "Less than a Lover",
@@ -47,6 +52,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madonna",
+        "title": "One More Chance",
+        "detected_at_utc": "2026-12-01T17:16:26.456146+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "Black or White",
