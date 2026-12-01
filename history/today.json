@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:05:20.253268+00:00",
+  "updated_at_utc": "2026-12-01T05:07:20.943322+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-01T05:07:20.837236+00:00"
+      },
       {
         "artist": "twenty one pilots",
         "title": "Heathens",
