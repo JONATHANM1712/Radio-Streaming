@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:10:25.958314+00:00",
+  "updated_at_utc": "2026-12-01T12:11:29.703770+00:00",
   "stations": {
     "kis": [
       {
@@ -485,6 +485,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Britney Spears",
+        "title": "I Wanna Go",
+        "detected_at_utc": "2026-12-01T12:10:38.421145+00:00"
+      },
       {
         "artist": "Passenger",
         "title": "Let Her Go",
