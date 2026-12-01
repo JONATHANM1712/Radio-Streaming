@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:48:29.178385+00:00",
+  "updated_at_utc": "2026-12-01T15:49:32.373397+00:00",
   "stations": {
     "kis": [
       {
@@ -1607,6 +1607,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Frente!",
+        "title": "Bizarre Love Triangle (2014 remaster)",
+        "detected_at_utc": "2026-12-01T15:49:24.511153+00:00"
+      },
       {
         "artist": "Red Hot Chili Peppers",
         "title": "Californication",
