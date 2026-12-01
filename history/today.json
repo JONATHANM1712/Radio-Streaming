@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:04:33.269312+00:00",
+  "updated_at_utc": "2026-12-01T07:07:35.663839+00:00",
   "stations": {
     "kis": [
       {
@@ -747,6 +747,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "George Benson",
+        "title": "20/20",
+        "detected_at_utc": "2026-12-01T07:07:35.542681+00:00"
+      },
       {
         "artist": "Culture Club",
         "title": "I'll Tumble 4 Ya",
