@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:58:44.130569+00:00",
+  "updated_at_utc": "2026-12-01T08:00:23.966620+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "La Luna",
+        "title": "Selepas Kau Pergi",
+        "detected_at_utc": "2026-12-01T08:00:23.854554+00:00"
+      },
       {
         "artist": "Third Eye Blind",
         "title": "Never Let You Go",
