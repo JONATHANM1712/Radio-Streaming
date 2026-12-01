@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:11:40.345533+00:00",
+  "updated_at_utc": "2026-12-01T13:12:50.689344+00:00",
   "stations": {
     "kis": [
       {
@@ -550,6 +550,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nelly",
+        "title": "Just a Dream",
+        "detected_at_utc": "2026-12-01T13:12:15.489667+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
