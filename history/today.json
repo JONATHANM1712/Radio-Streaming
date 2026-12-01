@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:27:28.876646+00:00",
+  "updated_at_utc": "2026-12-01T13:28:33.983234+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shawn Mendes",
+        "title": "Stitches",
+        "detected_at_utc": "2026-12-01T13:28:01.693728+00:00"
+      },
       {
         "artist": "Emilia",
         "title": "Big Big World",
@@ -1242,6 +1247,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "New Moon On Monday",
+        "detected_at_utc": "2026-12-01T13:27:58.849746+00:00"
+      },
       {
         "artist": "Sananda Maitreya",
         "title": "Delicate (feat. Des'ree)",
