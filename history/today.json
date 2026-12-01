@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:05:07.582368+00:00",
+  "updated_at_utc": "2026-12-01T12:07:03.326456+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lighthouse Family",
+        "title": "High",
+        "detected_at_utc": "2026-12-01T12:07:03.087208+00:00"
+      },
       {
         "artist": "Martina McBride",
         "title": "I Love You",
