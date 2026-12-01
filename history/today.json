@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:49:04.385275+00:00",
+  "updated_at_utc": "2026-12-01T13:50:08.451508+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "My Life Would Suck Without You",
+        "detected_at_utc": "2026-12-01T13:49:28.416875+00:00"
+      },
       {
         "artist": "Fifth Harmony",
         "title": "I'm In Love With a Monster",
