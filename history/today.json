@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:14:23.258466+00:00",
+  "updated_at_utc": "2026-12-01T16:15:27.130606+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lil Lucky",
+        "title": "Say It Right",
+        "detected_at_utc": "2026-12-01T16:15:25.012337+00:00"
+      },
       {
         "artist": "Nelly Furtado",
         "title": "Say It Right",
@@ -775,6 +780,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-01T16:14:36.822526+00:00"
+      },
       {
         "artist": "DNCE",
         "title": "Toothbrush",
