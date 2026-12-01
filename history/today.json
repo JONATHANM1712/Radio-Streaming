@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:17:04.915660+00:00",
+  "updated_at_utc": "2026-12-01T17:19:35.300048+00:00",
   "stations": {
     "kis": [
       {
@@ -52,6 +52,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Seduction",
+        "title": "(You're My One and Only) True Love",
+        "detected_at_utc": "2026-12-01T17:19:35.168485+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "One More Chance",
