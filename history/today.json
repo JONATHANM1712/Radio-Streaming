@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:00:50.751045+00:00",
+  "updated_at_utc": "2026-12-01T13:01:59.689457+00:00",
   "stations": {
     "kis": [
       {
@@ -1167,6 +1167,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "Sparkle",
+        "detected_at_utc": "2026-12-01T13:01:59.593716+00:00"
+      },
       {
         "artist": "Bee Gees",
         "title": "To Love Somebody",
