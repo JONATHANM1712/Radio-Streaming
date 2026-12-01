@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:17:18.402492+00:00",
+  "updated_at_utc": "2026-12-01T06:19:08.860088+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Jadi Gila",
+        "detected_at_utc": "2026-12-01T06:19:08.674930+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
