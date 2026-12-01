@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:00:23.231870+00:00",
+  "updated_at_utc": "2026-12-01T14:01:26.391364+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rick Price",
+        "title": "If You Were My Baby",
+        "detected_at_utc": "2026-12-01T14:00:24.122511+00:00"
+      },
       {
         "artist": "Olly Murs",
         "title": "Up (feat. Demi Lovato)",
