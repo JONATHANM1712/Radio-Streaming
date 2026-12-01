@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T11:37:59.954159+00:00",
+  "updated_at_utc": "2026-12-01T11:39:04.188006+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Spice Girls",
+        "title": "Stop",
+        "detected_at_utc": "2026-12-01T11:38:54.301039+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Walking Away",
@@ -460,6 +465,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lizzo",
+        "title": "Good As Hell",
+        "detected_at_utc": "2026-12-01T11:39:02.355178+00:00"
+      },
       {
         "artist": "Estelle",
         "title": "American Boy (feat. Kanye West)",
@@ -1017,6 +1027,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cardigans",
+        "title": "Rise & Shine",
+        "detected_at_utc": "2026-12-01T11:38:57.640851+00:00"
+      },
       {
         "artist": "U2",
         "title": "Sweetest Thing (The Single Mix)",
