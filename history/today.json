@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:20:55.521837+00:00",
+  "updated_at_utc": "2026-12-01T05:22:43.730204+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Raisa",
+        "title": "Teka Teki",
+        "detected_at_utc": "2026-12-01T05:22:43.631200+00:00"
+      },
       {
         "artist": "311",
         "title": "Amber",
