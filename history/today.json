@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:07:20.943322+00:00",
+  "updated_at_utc": "2026-12-01T05:08:38.128779+00:00",
   "stations": {
     "kis": [
       {
@@ -457,6 +457,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "J.J. Fad",
+        "title": "Supersonic",
+        "detected_at_utc": "2026-12-01T05:08:38.010824+00:00"
+      },
       {
         "artist": "Duran Duran",
         "title": "Notorious",
