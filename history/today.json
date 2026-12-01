@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:24:25.872455+00:00",
+  "updated_at_utc": "2026-12-01T14:26:30.810063+00:00",
   "stations": {
     "kis": [
       {
@@ -1397,6 +1397,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "GULCIN AND ZEYNEP",
+        "title": "LA ISLA (feat. FADIME)",
+        "detected_at_utc": "2026-12-01T14:26:30.646849+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "La Isla Bonita",
