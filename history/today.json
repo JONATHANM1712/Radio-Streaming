@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:46:13.458107+00:00",
+  "updated_at_utc": "2026-12-01T15:47:19.749849+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mario",
+        "title": "How Do I Breathe",
+        "detected_at_utc": "2026-12-01T15:46:55.701270+00:00"
+      },
       {
         "artist": "Anang & Kris Dayanti",
         "title": "Makin Aku CInta",
@@ -740,6 +745,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "Irreplaceable (Irreemplazable) [Spanish version]",
+        "detected_at_utc": "2026-12-01T15:46:21.499955+00:00"
+      },
       {
         "artist": "Reza Chandika, Rendha Rais & Laleilmanino",
         "title": "Sampai Kapan",
@@ -1592,6 +1602,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Californication",
+        "detected_at_utc": "2026-12-01T15:47:18.595295+00:00"
+      },
       {
         "artist": "Red Hot Chili Peppers",
         "title": "Fire (Live)",
