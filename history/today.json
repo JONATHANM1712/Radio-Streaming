@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:15:58.606880+00:00",
+  "updated_at_utc": "2026-12-01T05:17:01.658500+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "311",
+        "title": "Amber (Radio Edit)",
+        "detected_at_utc": "2026-12-01T05:16:34.460752+00:00"
+      },
       {
         "artist": "SZA",
         "title": "BMF",
