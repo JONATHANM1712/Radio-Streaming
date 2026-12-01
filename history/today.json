@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T03:35:50.056774+00:00",
+  "updated_at_utc": "2026-12-01T03:36:53.996935+00:00",
   "stations": {
     "kis": [
       {
@@ -105,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Incubus",
+        "title": "Drive",
+        "detected_at_utc": "2026-12-01T03:36:20.444313+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
@@ -227,6 +232,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "David Lee Roth",
+        "title": "Just Like Paradise",
+        "detected_at_utc": "2026-12-01T03:36:20.783248+00:00"
+      },
       {
         "artist": "Sade",
         "title": "No Ordinary Love",
