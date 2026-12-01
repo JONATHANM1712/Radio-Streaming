@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:16:38.630376+00:00",
+  "updated_at_utc": "2026-12-01T15:18:11.309107+00:00",
   "stations": {
     "kis": [
       {
@@ -715,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ciara",
+        "title": "1, 2 Step (feat. Missy Elliott)",
+        "detected_at_utc": "2026-12-01T15:18:11.212035+00:00"
+      },
       {
         "artist": "Ardhito Pramono",
         "title": "Sudah (Story of Kale - Original Motion Picture Soundtrack)",
