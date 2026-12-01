@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:04:16.998432+00:00",
+  "updated_at_utc": "2026-12-01T05:05:20.253268+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Selena Gomez",
+        "title": "Same Old Love",
+        "detected_at_utc": "2026-12-01T05:04:42.225960+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "My Happy Ending",
@@ -447,6 +452,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "Notorious",
+        "detected_at_utc": "2026-12-01T05:04:32.755929+00:00"
+      },
       {
         "artist": "Vanilla Ice",
         "title": "Roll 'Em Up",
