@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:29:07.453835+00:00",
+  "updated_at_utc": "2026-12-01T05:30:20.055726+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Iggy Azalea",
+        "title": "Fancy (feat. Charli XCX)",
+        "detected_at_utc": "2026-12-01T05:30:19.971221+00:00"
+      },
       {
         "artist": "DC Talk",
         "title": "Between You and Me (10th Anniversary Version)",
