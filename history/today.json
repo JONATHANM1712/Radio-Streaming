@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:18:11.309107+00:00",
+  "updated_at_utc": "2026-12-01T15:19:14.654047+00:00",
   "stations": {
     "kis": [
       {
@@ -1542,6 +1542,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Aerosmith",
+        "title": "What It Takes",
+        "detected_at_utc": "2026-12-01T15:18:58.389649+00:00"
+      },
       {
         "artist": "Peter Cetera",
         "title": "Glory of Love (Theme from \"the Karate Kid, Pt. II\")",
