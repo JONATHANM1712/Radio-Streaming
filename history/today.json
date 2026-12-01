@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T08:37:38.981936+00:00",
+  "updated_at_utc": "2026-12-01T08:38:41.788558+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "No Doubt",
+        "title": "Running",
+        "detected_at_utc": "2026-12-01T08:38:16.708147+00:00"
+      },
       {
         "artist": "DJ Curly",
         "title": "Gimme Strength",
@@ -942,6 +947,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Black Crowes",
+        "title": "Hard To Handle",
+        "detected_at_utc": "2026-12-01T08:38:40.150192+00:00"
+      },
       {
         "artist": "The Blow Monkeys",
         "title": "Digging Your Scene",
