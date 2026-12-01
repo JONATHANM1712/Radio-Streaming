@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:40:50.591107+00:00",
+  "updated_at_utc": "2026-12-01T06:43:36.463263+00:00",
   "stations": {
     "kis": [
       {
@@ -692,6 +692,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mr. Big",
+        "title": "Wild World",
+        "detected_at_utc": "2026-12-01T06:43:36.302571+00:00"
+      },
       {
         "artist": "The Pointer Sisters",
         "title": "Automatic",
