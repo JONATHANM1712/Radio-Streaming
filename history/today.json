@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:20:23.154725+00:00",
+  "updated_at_utc": "2026-12-01T13:21:28.901024+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jason Mraz",
+        "title": "Butterfly",
+        "detected_at_utc": "2026-12-01T13:20:30.930419+00:00"
+      },
       {
         "artist": "Titi DJ",
         "title": "Hanya Cinta Yang Bisa (with Agnes Monica)",
