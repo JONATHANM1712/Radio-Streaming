@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:25:55.134102+00:00",
+  "updated_at_utc": "2026-12-01T15:27:28.304995+00:00",
   "stations": {
     "kis": [
       {
@@ -725,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ed Sheeran",
+        "title": "Sing",
+        "detected_at_utc": "2026-12-01T15:27:28.207431+00:00"
+      },
       {
         "artist": "Jessie J",
         "title": "Domino",
