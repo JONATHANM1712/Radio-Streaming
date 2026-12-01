@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:19:14.856652+00:00",
+  "updated_at_utc": "2026-12-01T14:20:18.862282+00:00",
   "stations": {
     "kis": [
       {
@@ -640,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Grenade",
+        "detected_at_utc": "2026-12-01T14:19:45.133719+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
