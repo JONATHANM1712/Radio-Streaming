@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:59:47.565841+00:00",
+  "updated_at_utc": "2026-12-01T13:00:50.751045+00:00",
   "stations": {
     "kis": [
       {
@@ -535,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pitbull & Kesha",
+        "title": "Timber",
+        "detected_at_utc": "2026-12-01T13:00:13.932621+00:00"
+      },
       {
         "artist": "Luke Knowles",
         "title": "Disney Medley Instrumental (Instrumental)",
