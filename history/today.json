@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:12:20.835479+00:00",
+  "updated_at_utc": "2026-12-01T16:14:23.258466+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nelly Furtado",
+        "title": "Say It Right",
+        "detected_at_utc": "2026-12-01T16:14:23.143148+00:00"
+      },
       {
         "artist": "Rod Stewart",
         "title": "All for Love",
