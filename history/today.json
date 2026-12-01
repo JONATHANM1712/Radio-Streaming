@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:26:08.581135+00:00",
+  "updated_at_utc": "2026-12-01T12:27:29.479973+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-01T12:27:29.310726+00:00"
+      },
       {
         "artist": "DRIZZZ",
         "title": "VENTIN",
