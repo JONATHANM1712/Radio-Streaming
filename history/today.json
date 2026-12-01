@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:36:16.409994+00:00",
+  "updated_at_utc": "2026-12-01T07:38:17.143676+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Vanessa Carlton",
+        "title": "A Thousand Miles",
+        "detected_at_utc": "2026-12-01T07:38:17.022250+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Arah Labuh",
