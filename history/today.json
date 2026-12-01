@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:42:38.402722+00:00",
+  "updated_at_utc": "2026-12-01T13:45:48.811097+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Maroon 5",
+        "title": "This Love",
+        "detected_at_utc": "2026-12-01T13:45:48.710565+00:00"
+      },
       {
         "artist": "David Guetta",
         "title": "Titanium (feat. Sia)",
