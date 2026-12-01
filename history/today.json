@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T04:38:50.954052+00:00",
+  "updated_at_utc": "2026-12-01T04:39:54.452574+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashlee Simpson",
+        "title": "Pieces Of Me",
+        "detected_at_utc": "2026-12-01T04:39:38.078702+00:00"
+      },
       {
         "artist": "Kaleb J",
         "title": "It's Only Me (Studio Version)",
