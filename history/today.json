@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T04:15:37.652753+00:00",
+  "updated_at_utc": "2026-12-01T04:16:42.374284+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Warna",
+        "title": "Dalam Hati Saja",
+        "detected_at_utc": "2026-12-01T04:16:07.014210+00:00"
+      },
       {
         "artist": "Fort Minor",
         "title": "Where'd You Go (feat. Holly Brook & Jonah Matranga)",
@@ -145,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ROSÉ",
+        "title": "new trick",
+        "detected_at_utc": "2026-12-01T04:16:37.264514+00:00"
+      },
       {
         "artist": "benny blanco, BTS & Snoop Dogg",
         "title": "Bad Decisions",
