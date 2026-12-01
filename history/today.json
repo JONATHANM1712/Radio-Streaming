@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:08:38.648263+00:00",
+  "updated_at_utc": "2026-12-01T07:11:39.129208+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lil Wayne",
+        "title": "Mrs. Officer (feat. Bobby V & Kidd Kidd) [feat. Bobby V & Kidd Kidd]",
+        "detected_at_utc": "2026-12-01T07:11:39.035353+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
