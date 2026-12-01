@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:01:23.283537+00:00",
+  "updated_at_utc": "2026-12-01T15:04:45.916699+00:00",
   "stations": {
     "kis": [
       {
@@ -695,6 +695,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Calvin Harris",
+        "title": "Slide (feat. Frank Ocean & Migos)",
+        "detected_at_utc": "2026-12-01T15:04:45.819564+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "hate that i made you love me",
