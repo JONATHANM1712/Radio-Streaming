@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T04:44:12.784846+00:00",
+  "updated_at_utc": "2026-12-01T04:46:49.696564+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-01T04:46:49.491065+00:00"
+      },
       {
         "artist": "Ashlee Simpson",
         "title": "Pieces Of Me",
