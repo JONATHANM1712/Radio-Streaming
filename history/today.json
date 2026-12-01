@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:54:09.792663+00:00",
+  "updated_at_utc": "2026-12-01T06:56:08.220386+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-01T06:56:08.030351+00:00"
+      },
       {
         "artist": "Jay Sean",
         "title": "Down (feat. Lil Wayne)",
