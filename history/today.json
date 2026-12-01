@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:27:29.479973+00:00",
+  "updated_at_utc": "2026-12-01T12:28:34.899756+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Disclosure",
+        "title": "Latch (feat. Sam Smith)",
+        "detected_at_utc": "2026-12-01T12:28:31.411378+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
