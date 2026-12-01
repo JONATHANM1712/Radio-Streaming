@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:43:48.136652+00:00",
+  "updated_at_utc": "2026-12-01T16:44:51.623035+00:00",
   "stations": {
     "kis": [
       {
@@ -825,6 +825,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAUV",
+        "title": "Paris in the Rain",
+        "detected_at_utc": "2026-12-01T16:44:50.107496+00:00"
+      },
       {
         "artist": "The Pussycat Dolls",
         "title": "Don't Cha (feat. Busta Rhymes) [More Booty Mix]",
