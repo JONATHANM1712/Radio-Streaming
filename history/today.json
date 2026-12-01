@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T08:15:47.174206+00:00",
+  "updated_at_utc": "2026-12-01T08:18:11.413351+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Andra And The Backbone",
+        "title": "Tak Ada Yang Bisa",
+        "detected_at_utc": "2026-12-01T08:18:11.301242+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
