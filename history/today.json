@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:45:48.811097+00:00",
+  "updated_at_utc": "2026-12-01T13:46:51.885651+00:00",
   "stations": {
     "kis": [
       {
@@ -590,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "My Life Would Suck Without You",
+        "detected_at_utc": "2026-12-01T13:46:20.806497+00:00"
+      },
       {
         "artist": "NIKI",
         "title": "Every Summertime",
