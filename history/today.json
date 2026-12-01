@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:10:13.123701+00:00",
+  "updated_at_utc": "2026-12-01T16:11:16.072137+00:00",
   "stations": {
     "kis": [
       {
@@ -770,6 +770,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DNCE",
+        "title": "Toothbrush",
+        "detected_at_utc": "2026-12-01T16:10:27.661410+00:00"
+      },
       {
         "artist": "Madison Beer",
         "title": "bittersweet",
