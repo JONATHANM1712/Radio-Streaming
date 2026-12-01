@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:03:36.409650+00:00",
+  "updated_at_utc": "2026-12-01T17:04:40.774709+00:00",
   "stations": {
     "kis": [
       {
@@ -22,6 +22,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Richard Marx",
+        "title": "Right Here Waiting",
+        "detected_at_utc": "2026-12-01T17:03:49.362398+00:00"
+      },
       {
         "artist": "Phil Collins",
         "title": "One More Night (2016 Remastered)",
