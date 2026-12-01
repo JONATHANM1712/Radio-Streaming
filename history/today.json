@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:39:19.300558+00:00",
+  "updated_at_utc": "2026-12-01T06:40:50.591107+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kahitna",
+        "title": "Soulmate",
+        "detected_at_utc": "2026-12-01T06:40:50.388320+00:00"
+      },
       {
         "artist": "Seal",
         "title": "Kiss from a Rose",
