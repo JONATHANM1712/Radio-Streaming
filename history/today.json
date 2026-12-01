@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T11:39:04.188006+00:00",
+  "updated_at_utc": "2026-12-01T11:41:05.692598+00:00",
   "stations": {
     "kis": [
       {
@@ -465,6 +465,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Passenger",
+        "title": "Let Her Go",
+        "detected_at_utc": "2026-12-01T11:41:05.543108+00:00"
+      },
       {
         "artist": "Lizzo",
         "title": "Good As Hell",
