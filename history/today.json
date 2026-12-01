@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:01:26.503117+00:00",
+  "updated_at_utc": "2026-12-01T17:02:30.124494+00:00",
   "stations": {
     "kis": [
       {
@@ -9,7 +9,13 @@
         "detected_at_utc": "2026-12-01T17:00:19.320437+00:00"
       }
     ],
-    "jak": [],
+    "jak": [
+      {
+        "artist": "My Chemical Romance",
+        "title": "I Don't Love You",
+        "detected_at_utc": "2026-12-01T17:01:35.413478+00:00"
+      }
+    ],
     "most": [
       {
         "artist": "Phil Collins",
