@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:57:52.221386+00:00",
+  "updated_at_utc": "2026-12-01T15:58:55.596478+00:00",
   "stations": {
     "kis": [
       {
@@ -755,6 +755,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ZAYN",
+        "title": "Let Me",
+        "detected_at_utc": "2026-12-01T15:57:56.038997+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "When You're Gone",
