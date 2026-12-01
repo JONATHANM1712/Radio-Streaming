@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:11:14.100450+00:00",
+  "updated_at_utc": "2026-12-01T17:13:19.110228+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-01T17:13:19.021362+00:00"
+      },
       {
         "artist": "Naughty Boy",
         "title": "La La La (Running Trax 2014 Edit) [feat. Sam Smith]",
