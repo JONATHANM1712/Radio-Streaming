@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T08:24:24.214538+00:00",
+  "updated_at_utc": "2026-12-01T08:25:27.118356+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Steve Aoki & Louis Tomlinson",
+        "title": "Just Hold On",
+        "detected_at_utc": "2026-12-01T08:25:20.201861+00:00"
+      },
       {
         "artist": "Andra And The Backbone",
         "title": "Tak Ada Yang Bisa",
