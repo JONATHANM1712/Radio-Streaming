@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:44:00.557366+00:00",
+  "updated_at_utc": "2026-12-01T12:45:04.443987+00:00",
   "stations": {
     "kis": [
       {
@@ -1132,6 +1132,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stevie Wonder",
+        "title": "Isn't She Lovely",
+        "detected_at_utc": "2026-12-01T12:44:05.375305+00:00"
+      },
       {
         "artist": "Rush",
         "title": "Closer To The Heart (Remastered 2013)",
