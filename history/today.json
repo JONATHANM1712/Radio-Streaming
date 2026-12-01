@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:23:32.759012+00:00",
+  "updated_at_utc": "2026-12-01T06:24:59.796308+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Blank Space",
+        "detected_at_utc": "2026-12-01T06:24:59.631401+00:00"
+      },
       {
         "artist": "Five for Fighting",
         "title": "Superman (It's Not Easy)",
