@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:10:23.953983+00:00",
+  "updated_at_utc": "2026-12-01T15:11:59.823467+00:00",
   "stations": {
     "kis": [
       {
@@ -705,6 +705,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mamas Gun",
+        "title": "Pots of Gold",
+        "detected_at_utc": "2026-12-01T15:11:59.732897+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
