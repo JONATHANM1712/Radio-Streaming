@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:29:45.919712+00:00",
+  "updated_at_utc": "2026-12-01T06:31:52.282147+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Click Five",
+        "title": "Jenny",
+        "detected_at_utc": "2026-12-01T06:31:52.114570+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
