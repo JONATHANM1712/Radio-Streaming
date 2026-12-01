@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:33:18.483788+00:00",
+  "updated_at_utc": "2026-12-01T13:34:53.899340+00:00",
   "stations": {
     "kis": [
       {
@@ -575,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Cullum",
+        "title": "Mind Trick",
+        "detected_at_utc": "2026-12-01T13:34:53.804687+00:00"
+      },
       {
         "artist": "Estelle",
         "title": "American Boy (feat. Kanye West)",
