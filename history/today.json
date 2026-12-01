@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:08:30.216254+00:00",
+  "updated_at_utc": "2026-12-01T13:09:33.910575+00:00",
   "stations": {
     "kis": [
       {
@@ -545,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-01T13:09:07.801768+00:00"
+      },
       {
         "artist": "Rixton",
         "title": "Me and My Broken Heart",
