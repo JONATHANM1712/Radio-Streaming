@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:50:54.880611+00:00",
+  "updated_at_utc": "2026-12-01T06:52:01.695851+00:00",
   "stations": {
     "kis": [
       {
@@ -717,6 +717,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Splasher",
+        "title": "Peacemaker",
+        "detected_at_utc": "2026-12-01T06:52:01.550575+00:00"
+      },
       {
         "artist": "Taxxfree",
         "title": "Contentment Retention",
