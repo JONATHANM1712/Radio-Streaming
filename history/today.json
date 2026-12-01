@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:22:41.584733+00:00",
+  "updated_at_utc": "2026-12-01T16:23:44.639974+00:00",
   "stations": {
     "kis": [
       {
@@ -795,6 +795,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "5 Seconds of Summer",
+        "title": "Amnesia",
+        "detected_at_utc": "2026-12-01T16:22:53.902890+00:00"
+      },
       {
         "artist": "Marcell",
         "title": "Peri Cintaku",
@@ -1692,6 +1697,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Heatwave",
+        "title": "All I Am",
+        "detected_at_utc": "2026-12-01T16:22:49.791697+00:00"
+      },
       {
         "artist": "Ozzy Osbourne",
         "title": "Mama, I'm Coming Home",
