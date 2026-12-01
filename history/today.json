@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T08:36:36.162050+00:00",
+  "updated_at_utc": "2026-12-01T08:37:38.981936+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "DJ Curly",
+        "title": "Gimme Strength",
+        "detected_at_utc": "2026-12-01T08:37:15.356778+00:00"
+      },
       {
         "artist": "Imogen Heap",
         "title": "Goodnight and Go",
