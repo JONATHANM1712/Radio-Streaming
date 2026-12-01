@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:15:08.015234+00:00",
+  "updated_at_utc": "2026-12-01T13:16:25.132980+00:00",
   "stations": {
     "kis": [
       {
@@ -555,6 +555,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Espresso",
+        "detected_at_utc": "2026-12-01T13:16:25.046926+00:00"
+      },
       {
         "artist": "Nelly",
         "title": "Just a Dream",
