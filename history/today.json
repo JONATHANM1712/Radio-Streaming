@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T08:33:33.747429+00:00",
+  "updated_at_utc": "2026-12-01T08:36:36.162050+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande & Justin Bieber",
+        "title": "Stuck with U",
+        "detected_at_utc": "2026-12-01T08:36:36.052330+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "One In a Million",
