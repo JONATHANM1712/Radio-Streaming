@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:42:58.531906+00:00",
+  "updated_at_utc": "2026-12-01T07:46:01.612758+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Señorita",
+        "detected_at_utc": "2026-12-01T07:46:01.520519+00:00"
+      },
       {
         "artist": "Maria Montell",
         "title": "Imens Hun Sang (Di Da Di)",
