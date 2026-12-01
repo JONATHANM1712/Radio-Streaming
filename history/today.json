@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T04:46:49.696564+00:00",
+  "updated_at_utc": "2026-12-01T04:47:53.261770+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Katy Perry",
+        "title": "Dark Horse (feat. Juicy J)",
+        "detected_at_utc": "2026-12-01T04:47:51.178696+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
