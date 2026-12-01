@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T03:54:19.622588+00:00",
+  "updated_at_utc": "2026-12-01T03:56:53.286206+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Mraz",
+        "title": "Make It Mine",
+        "detected_at_utc": "2026-12-01T03:56:53.092915+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "hate that i made you love me",
