@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:51:37.037596+00:00",
+  "updated_at_utc": "2026-12-01T07:52:40.053061+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "no na",
+        "title": "honk!",
+        "detected_at_utc": "2026-12-01T07:52:36.088135+00:00"
+      },
       {
         "artist": "MIKA",
         "title": "Grace Kelly",
@@ -842,6 +847,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Hole",
+        "title": "Celebrity Skin",
+        "detected_at_utc": "2026-12-01T07:52:38.331938+00:00"
+      },
       {
         "artist": "Martin Landstrom",
         "title": "Midside Notes",
