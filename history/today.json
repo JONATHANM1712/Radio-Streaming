@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:46:42.257727+00:00",
+  "updated_at_utc": "2026-12-01T06:47:47.956283+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rihanna",
+        "title": "Hate That I Love You (feat. Ne-Yo)",
+        "detected_at_utc": "2026-12-01T06:47:16.165259+00:00"
+      },
       {
         "artist": "Kahitna",
         "title": "Soulmate",
@@ -320,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sean Paul",
+        "title": "No Lie (feat. Dua Lipa)",
+        "detected_at_utc": "2026-12-01T06:47:45.143879+00:00"
+      },
       {
         "artist": "Capital Cities",
         "title": "Safe and Sound",
@@ -697,6 +707,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Taxxfree",
+        "title": "Contentment Retention",
+        "detected_at_utc": "2026-12-01T06:46:47.236676+00:00"
+      },
       {
         "artist": "Mr. Big",
         "title": "Wild World",
