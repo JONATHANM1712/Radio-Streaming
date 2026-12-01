@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T04:33:29.596803+00:00",
+  "updated_at_utc": "2026-12-01T04:34:34.083038+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Brooklyn Brawler",
+        "title": "No One",
+        "detected_at_utc": "2026-12-01T04:34:27.513783+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "No One",
@@ -362,6 +367,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "U2",
+        "title": "Mysterious Ways",
+        "detected_at_utc": "2026-12-01T04:33:42.052251+00:00"
+      },
       {
         "artist": "Milli Vanilli",
         "title": "Blame It on the Rain",
