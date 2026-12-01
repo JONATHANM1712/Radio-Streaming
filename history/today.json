@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:29:35.986346+00:00",
+  "updated_at_utc": "2026-12-01T17:30:38.961200+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coldplay",
+        "title": "Clocks",
+        "detected_at_utc": "2026-12-01T17:30:34.030203+00:00"
+      },
       {
         "artist": "Divinyls",
         "title": "I'm Jealous",
@@ -30,6 +35,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Clean Bandit",
+        "title": "Rather Be (feat. Jess Glynne)",
+        "detected_at_utc": "2026-12-01T17:30:00.731738+00:00"
+      },
       {
         "artist": "Selena Gomez",
         "title": "Single Soon",
