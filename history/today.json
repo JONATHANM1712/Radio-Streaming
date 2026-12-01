@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:57:26.653016+00:00",
+  "updated_at_utc": "2026-12-01T14:58:30.806137+00:00",
   "stations": {
     "kis": [
       {
@@ -690,6 +690,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "hate that i made you love me",
+        "detected_at_utc": "2026-12-01T14:58:28.997748+00:00"
+      },
       {
         "artist": "Mamas Gun",
         "title": "Pots of Gold",
