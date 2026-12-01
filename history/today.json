@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:52:57.860314+00:00",
+  "updated_at_utc": "2026-12-01T05:54:00.758509+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kahitna",
+        "title": "Untukku",
+        "detected_at_utc": "2026-12-01T05:53:31.282536+00:00"
+      },
       {
         "artist": "Duffy",
         "title": "Mercy",
