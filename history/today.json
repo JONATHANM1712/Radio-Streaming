@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:06:40.670655+00:00",
+  "updated_at_utc": "2026-12-01T14:07:46.320651+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Blue",
+        "title": "U Make Me Wanna",
+        "detected_at_utc": "2026-12-01T14:06:42.150559+00:00"
+      },
       {
         "artist": "Rick Price",
         "title": "If You Were My Baby",
