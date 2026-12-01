@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:19:19.946890+00:00",
+  "updated_at_utc": "2026-12-01T13:20:23.154725+00:00",
   "stations": {
     "kis": [
       {
@@ -555,6 +555,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Terdiam",
+        "detected_at_utc": "2026-12-01T13:19:39.876610+00:00"
+      },
       {
         "artist": "Cash The Prophet",
         "title": "Espresso (Remix)",
