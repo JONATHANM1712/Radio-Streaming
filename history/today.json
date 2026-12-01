@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:26:03.039630+00:00",
+  "updated_at_utc": "2026-12-01T16:27:06.737816+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "MAGIC!",
+        "title": "Rude",
+        "detected_at_utc": "2026-12-01T16:26:49.135202+00:00"
+      },
       {
         "artist": "Mandy Moore",
         "title": "Cry",
