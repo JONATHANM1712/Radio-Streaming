@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T11:20:13.541337+00:00",
+  "updated_at_utc": "2026-12-01T11:26:32.116861+00:00",
   "stations": {
     "kis": [
       {
@@ -1002,6 +1002,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "U2",
+        "title": "Sweetest Thing (The Single Mix)",
+        "detected_at_utc": "2026-12-01T11:26:31.910440+00:00"
+      },
       {
         "artist": "Alphaville",
         "title": "Universal Daddy (2021 Remaster)",
