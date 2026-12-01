@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:46:59.872498+00:00",
+  "updated_at_utc": "2026-12-01T14:48:03.289199+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Marion Jola",
+        "title": "Jangan (feat. Rayi Putra)",
+        "detected_at_utc": "2026-12-01T14:48:01.623301+00:00"
+      },
       {
         "artist": "Nolan Greyson",
         "title": "For My Father",
