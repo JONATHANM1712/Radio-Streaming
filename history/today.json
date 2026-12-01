@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T12:50:47.869600+00:00",
+  "updated_at_utc": "2026-12-01T12:51:51.213278+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mêlée",
+        "title": "Built to Last",
+        "detected_at_utc": "2026-12-01T12:51:21.593557+00:00"
+      },
       {
         "artist": "Joy Enriquez & George Fenton",
         "title": "How Can I Not Love You",
@@ -1147,6 +1152,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Smiths",
+        "title": "There Is a Light That Never Goes Out",
+        "detected_at_utc": "2026-12-01T12:51:24.319167+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Animal Instinct",
