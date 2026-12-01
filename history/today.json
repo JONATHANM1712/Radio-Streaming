@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:52:14.924360+00:00",
+  "updated_at_utc": "2026-12-01T14:53:18.142039+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Fergie",
+        "title": "Clumsy",
+        "detected_at_utc": "2026-12-01T14:52:44.483761+00:00"
+      },
       {
         "artist": "Divine Destiny",
         "title": "Beautiful in White",
