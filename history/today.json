@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:05:01.131130+00:00",
+  "updated_at_utc": "2026-12-01T06:06:07.156667+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Eve",
+        "title": "Who's That Girl?",
+        "detected_at_utc": "2026-12-01T06:05:10.346650+00:00"
+      },
       {
         "artist": "Hailee Steinfeld & Alesso",
         "title": "Let Me Go (feat. Florida Georgia Line & watt)",
