@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:19:08.860088+00:00",
+  "updated_at_utc": "2026-12-01T06:20:45.177355+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Five for Fighting",
+        "title": "Superman (It's Not Easy)",
+        "detected_at_utc": "2026-12-01T06:20:45.004410+00:00"
+      },
       {
         "artist": "MIKA",
         "title": "Relax, Take It Easy",
