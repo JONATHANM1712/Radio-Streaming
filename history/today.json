@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:56:09.967298+00:00",
+  "updated_at_utc": "2026-12-01T16:57:13.612458+00:00",
   "stations": {
     "kis": [
       {
@@ -840,6 +840,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Voluminous Swath",
+        "title": "Carousel of Fears (Remastered 2026)",
+        "detected_at_utc": "2026-12-01T16:56:19.266378+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "drop dead",
