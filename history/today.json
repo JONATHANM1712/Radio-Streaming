@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T04:43:08.858352+00:00",
+  "updated_at_utc": "2026-12-01T04:44:12.784846+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Donna Lewis",
+        "title": "I Love You Always Forever",
+        "detected_at_utc": "2026-12-01T04:44:10.457938+00:00"
+      },
       {
         "artist": "UnKn0w4",
         "title": "Happy Once More",
@@ -392,6 +397,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "311",
+        "title": "Love Song",
+        "detected_at_utc": "2026-12-01T04:43:59.559774+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "Shoo-Bee-Doo",
