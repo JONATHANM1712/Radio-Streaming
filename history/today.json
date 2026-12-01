@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:31:52.282147+00:00",
+  "updated_at_utc": "2026-12-01T06:34:05.029702+00:00",
   "stations": {
     "kis": [
       {
@@ -672,6 +672,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Soft Cell",
+        "title": "Tainted Love",
+        "detected_at_utc": "2026-12-01T06:34:04.834248+00:00"
+      },
       {
         "artist": "Queen",
         "title": "Somebody To Love",
