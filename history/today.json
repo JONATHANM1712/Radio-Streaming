@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:12:55.795722+00:00",
+  "updated_at_utc": "2026-12-01T05:13:58.709687+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SZA",
+        "title": "BMF",
+        "detected_at_utc": "2026-12-01T05:13:29.955705+00:00"
+      },
       {
         "artist": "Olly Murs",
         "title": "Troublemaker (feat. Flo Rida)",
