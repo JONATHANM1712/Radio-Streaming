@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T07:28:05.667860+00:00",
+  "updated_at_utc": "2026-12-01T07:29:09.145970+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Skyfall",
+        "detected_at_utc": "2026-12-01T07:29:03.567153+00:00"
+      },
       {
         "artist": "Matt Corman",
         "title": "Tracks & Flows",
