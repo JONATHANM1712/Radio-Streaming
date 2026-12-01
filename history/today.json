@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T13:50:08.451508+00:00",
+  "updated_at_utc": "2026-12-01T13:51:12.232576+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-01T13:50:30.237369+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "My Life Would Suck Without You",
@@ -1302,6 +1307,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Phil Collins",
+        "title": "I Missed Again",
+        "detected_at_utc": "2026-12-01T13:50:57.147862+00:00"
+      },
       {
         "artist": "Morrissey",
         "title": "The More You Ignore Me, The Closer I Get (2014 - Remaster)",
