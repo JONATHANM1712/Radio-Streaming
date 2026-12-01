@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:05:48.934371+00:00",
+  "updated_at_utc": "2026-12-01T15:06:52.234142+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Meghan Trainor",
+        "title": "Like I'm Gonna Lose You (feat. John Legend)",
+        "detected_at_utc": "2026-12-01T15:06:15.125929+00:00"
+      },
       {
         "artist": "Westlife",
         "title": "When You Tell Me That You Love Me (with Diana Ross)",
