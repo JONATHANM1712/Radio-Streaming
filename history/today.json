@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T15:15:35.097186+00:00",
+  "updated_at_utc": "2026-12-01T15:16:38.630376+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Marcell",
+        "title": "Semusim",
+        "detected_at_utc": "2026-12-01T15:16:34.862358+00:00"
+      },
       {
         "artist": "Sweetbox",
         "title": "Everything's Gonna Be Alright",
