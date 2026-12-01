@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:31:10.262470+00:00",
+  "updated_at_utc": "2026-12-01T16:32:13.493956+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sade",
+        "title": "キス・オヴ・ライフ",
+        "detected_at_utc": "2026-12-01T16:32:03.788104+00:00"
+      },
       {
         "artist": "Sade",
         "title": "Kiss of Life",
