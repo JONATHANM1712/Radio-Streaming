@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-11-30T18:11:26.908260+00:00",
+  "updated_at_utc": "2026-12-01T03:28:07.238490+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Keala Settle & The Greatest Showman Ensemble",
+        "title": "This Is Me",
+        "detected_at_utc": "2026-12-01T03:28:06.161650+00:00"
+      },
       {
         "artist": "Kesha",
         "title": "Blow",
@@ -197,6 +202,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Michael Jackson",
+        "title": "P.Y.T. (Pretty Young Thing)",
+        "detected_at_utc": "2026-12-01T03:28:06.440559+00:00"
+      },
       {
         "artist": "The Beatles",
         "title": "Strawberry Fields Forever",
