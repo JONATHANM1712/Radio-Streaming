@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:24:59.796308+00:00",
+  "updated_at_utc": "2026-12-01T06:26:06.168010+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "James Arthur",
+        "title": "Say You Won't Let Go",
+        "detected_at_utc": "2026-12-01T06:25:29.766008+00:00"
+      },
       {
         "artist": "RAN",
         "title": "Jadi Gila",
