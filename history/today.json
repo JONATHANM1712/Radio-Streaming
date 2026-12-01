@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:11:53.027139+00:00",
+  "updated_at_utc": "2026-12-01T05:12:55.795722+00:00",
   "stations": {
     "kis": [
       {
@@ -472,6 +472,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Scorpions",
+        "title": "Under the Same Sun",
+        "detected_at_utc": "2026-12-01T05:12:43.128441+00:00"
+      },
       {
         "artist": "J.J. Fad",
         "title": "Supersonic",
