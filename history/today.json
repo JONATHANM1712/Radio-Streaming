@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:43:12.904068+00:00",
+  "updated_at_utc": "2026-12-01T05:44:30.499872+00:00",
   "stations": {
     "kis": [
       {
@@ -547,6 +547,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Aerosmith",
+        "title": "Crazy",
+        "detected_at_utc": "2026-12-01T05:44:30.399917+00:00"
+      },
       {
         "artist": "Eagles",
         "title": "Hotel California",
