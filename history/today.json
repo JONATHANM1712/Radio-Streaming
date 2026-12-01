@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T03:32:26.865081+00:00",
+  "updated_at_utc": "2026-12-01T03:33:30.531915+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-01T03:33:15.626487+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Miss Independent",
