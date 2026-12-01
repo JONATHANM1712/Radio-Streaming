@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T03:57:56.908711+00:00",
+  "updated_at_utc": "2026-12-01T03:59:00.488391+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "P!nk",
+        "title": "What About Us",
+        "detected_at_utc": "2026-12-01T03:58:56.120546+00:00"
+      },
       {
         "artist": "Jason Mraz",
         "title": "Make It Mine",
