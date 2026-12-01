@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T03:36:53.996935+00:00",
+  "updated_at_utc": "2026-12-01T03:40:26.743975+00:00",
   "stations": {
     "kis": [
       {
@@ -105,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Diskoria",
+        "title": "Balada Insan Muda",
+        "detected_at_utc": "2026-12-01T03:40:26.610562+00:00"
+      },
       {
         "artist": "Incubus",
         "title": "Drive",
