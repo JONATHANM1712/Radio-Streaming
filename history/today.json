@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:45:43.069761+00:00",
+  "updated_at_utc": "2026-12-01T05:47:19.793394+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "drop dead",
+        "detected_at_utc": "2026-12-01T05:47:19.701965+00:00"
+      },
       {
         "artist": "Iyaz",
         "title": "Solo",
