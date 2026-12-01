@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:08:02.906168+00:00",
+  "updated_at_utc": "2026-12-01T17:09:08.376239+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Naughty Boy",
+        "title": "La La La (feat. Sam Smith)",
+        "detected_at_utc": "2026-12-01T17:09:08.293106+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Sparks",
