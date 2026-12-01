@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T06:36:39.927504+00:00",
+  "updated_at_utc": "2026-12-01T06:37:43.766105+00:00",
   "stations": {
     "kis": [
       {
@@ -682,6 +682,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Pointer Sisters",
+        "title": "Automatic",
+        "detected_at_utc": "2026-12-01T06:37:13.993653+00:00"
+      },
       {
         "artist": "Soft Cell",
         "title": "Tainted Love",
