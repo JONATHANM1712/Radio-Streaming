@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T05:17:01.658500+00:00",
+  "updated_at_utc": "2026-12-01T05:18:04.814674+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "311",
+        "title": "Amber",
+        "detected_at_utc": "2026-12-01T05:17:36.142532+00:00"
+      },
       {
         "artist": "311",
         "title": "Amber (Radio Edit)",
@@ -487,6 +492,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mark McCafferty",
+        "title": "On the Street (III) [II] [I]",
+        "detected_at_utc": "2026-12-01T05:17:49.796783+00:00"
+      },
       {
         "artist": "Scorpions",
         "title": "Under the Same Sun",
