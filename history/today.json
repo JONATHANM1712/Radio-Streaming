@@ -1,8 +1,13 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T16:15:27.130606+00:00",
+  "updated_at_utc": "2026-12-01T16:16:30.792503+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nelly Furtado",
+        "title": "Say It Right",
+        "detected_at_utc": "2026-12-01T16:16:27.186032+00:00"
+      },
       {
         "artist": "Lil Lucky",
         "title": "Say It Right",
@@ -1672,6 +1677,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Shakin' Stevens",
+        "title": "Because I Love You",
+        "detected_at_utc": "2026-12-01T16:15:32.747793+00:00"
+      },
       {
         "artist": "No Doubt",
         "title": "Don't Speak",
