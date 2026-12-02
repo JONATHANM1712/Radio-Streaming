@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:39:27.805797+00:00",
+  "updated_at_utc": "2026-12-02T04:41:26.701846+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sam Smith & Normani",
+        "title": "Dancing With A Stranger",
+        "detected_at_utc": "2026-12-02T04:41:26.610508+00:00"
+      },
       {
         "artist": "Muse",
         "title": "Time is Running Out",
