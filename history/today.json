@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T02:50:20.196579+00:00",
+  "updated_at_utc": "2026-12-02T02:53:27.592086+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Reza Artamevia",
+        "title": "Pertama",
+        "detected_at_utc": "2026-12-02T02:53:27.482592+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "In My Place",
