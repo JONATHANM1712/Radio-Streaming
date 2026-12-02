@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:15:21.198504+00:00",
+  "updated_at_utc": "2026-12-02T17:16:24.020177+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Plain White T's",
+        "title": "Hey There Delilah",
+        "detected_at_utc": "2026-12-02T17:15:52.159974+00:00"
+      },
       {
         "artist": "Reza Artamevia",
         "title": "Keabadian",
@@ -77,6 +82,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Leo Sayer",
+        "title": "When I Need You",
+        "detected_at_utc": "2026-12-02T17:15:30.243350+00:00"
+      },
       {
         "artist": "Barry Manilow",
         "title": "Mandy",
