@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T05:29:41.875933+00:00",
+  "updated_at_utc": "2026-12-02T05:31:46.263388+00:00",
   "stations": {
     "kis": [
       {
@@ -567,6 +567,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Van Halen",
+        "title": "Can't Stop Lovin' You",
+        "detected_at_utc": "2026-12-02T05:31:46.177062+00:00"
+      },
       {
         "artist": "John Travolta & Olivia Newton-John",
         "title": "We Go Together",
