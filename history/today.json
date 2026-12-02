@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:22:40.796004+00:00",
+  "updated_at_utc": "2026-12-02T17:23:43.551393+00:00",
   "stations": {
     "kis": [
       {
@@ -51,6 +51,11 @@
     ],
     "jak": [
       {
+        "artist": "Katy Perry",
+        "title": "Chained to the Rhythm (feat. Skip Marley)",
+        "detected_at_utc": "2026-12-02T17:23:31.974922+00:00"
+      },
+      {
         "artist": "Kelly Clarkson",
         "title": "Breakaway",
         "detected_at_utc": "2026-12-02T17:19:26.713623+00:00"
@@ -92,6 +97,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sting",
+        "title": "They Dance Alone (Gueca Solo)",
+        "detected_at_utc": "2026-12-02T17:23:40.485342+00:00"
+      },
       {
         "artist": "Freddie Mercury",
         "title": "Love Kills",
