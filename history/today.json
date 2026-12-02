@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:46:26.438847+00:00",
+  "updated_at_utc": "2026-12-02T14:47:30.688650+00:00",
   "stations": {
     "kis": [
       {
@@ -746,6 +746,11 @@
     ],
     "jak": [
       {
+        "artist": "MIKA",
+        "title": "Relax, Take It Easy",
+        "detected_at_utc": "2026-12-02T14:46:57.208985+00:00"
+      },
+      {
         "artist": "Diskoria, Laleilmanino & Eva Celia",
         "title": "C.H.R.I.S.Y.E.",
         "detected_at_utc": "2026-12-02T14:37:17.314673+00:00"
@@ -1432,6 +1437,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Def Leppard",
+        "title": "Love Bites",
+        "detected_at_utc": "2026-12-02T14:47:18.900158+00:00"
+      },
       {
         "artist": "Paul Young",
         "title": "Every Time You Go Away",
