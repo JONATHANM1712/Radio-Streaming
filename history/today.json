@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:51:29.619251+00:00",
+  "updated_at_utc": "2026-12-02T14:54:43.033092+00:00",
   "stations": {
     "kis": [
       {
@@ -750,6 +750,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "What Lovers Do (feat. SZA)",
+        "detected_at_utc": "2026-12-02T14:54:42.894537+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "drop dead",
