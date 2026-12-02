@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T12:33:47.922713+00:00",
+  "updated_at_utc": "2026-12-02T12:34:51.083346+00:00",
   "stations": {
     "kis": [
       {
@@ -570,6 +570,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-02T12:34:36.911615+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "hate that i made you love me",
