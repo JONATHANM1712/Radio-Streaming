@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T12:34:51.083346+00:00",
+  "updated_at_utc": "2026-12-02T12:35:54.189571+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "No Mercy",
+        "title": "When I Die",
+        "detected_at_utc": "2026-12-02T12:35:34.932308+00:00"
+      },
       {
         "artist": "Andien",
         "title": "Sahabat Setia",
@@ -570,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Weeknd",
+        "title": "Blinding Lights",
+        "detected_at_utc": "2026-12-02T12:35:38.596549+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Beauty and a Beat (feat. Nicki Minaj)",
