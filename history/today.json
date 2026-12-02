@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:20:07.266605+00:00",
+  "updated_at_utc": "2026-12-02T06:21:10.834989+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Wanted",
+        "title": "Glad You Came",
+        "detected_at_utc": "2026-12-02T06:21:02.722124+00:00"
+      },
       {
         "artist": "Layla Kaylif",
         "title": "Shakespeare In Love",
@@ -682,6 +687,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Swing Out Sister",
+        "title": "La La (Means I Love You)",
+        "detected_at_utc": "2026-12-02T06:20:10.154314+00:00"
+      },
       {
         "artist": "Silverchair",
         "title": "Tomorrow (Remastered)",
