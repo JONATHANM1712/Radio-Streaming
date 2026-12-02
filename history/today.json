@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:12:18.349513+00:00",
+  "updated_at_utc": "2026-12-02T17:15:21.198504+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mario Vazquez",
+        "title": "Gallery",
+        "detected_at_utc": "2026-12-02T17:15:21.090106+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
