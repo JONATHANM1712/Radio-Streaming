@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T13:33:38.107271+00:00",
+  "updated_at_utc": "2026-12-02T13:34:55.739389+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "New Light",
+        "detected_at_utc": "2026-12-02T13:34:55.656935+00:00"
+      },
       {
         "artist": "Kesha",
         "title": "We R Who We R",
