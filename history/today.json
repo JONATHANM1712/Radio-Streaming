@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:21:48.725256+00:00",
+  "updated_at_utc": "2026-12-02T14:23:15.701744+00:00",
   "stations": {
     "kis": [
       {
@@ -1377,6 +1377,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Queen",
+        "title": "Good Old-Fashioned Lover Boy",
+        "detected_at_utc": "2026-12-02T14:23:15.578728+00:00"
+      },
       {
         "artist": "Skid Row",
         "title": "I Remember You",
