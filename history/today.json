@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T07:21:07.898208+00:00",
+  "updated_at_utc": "2026-12-02T07:23:29.770871+00:00",
   "stations": {
     "kis": [
       {
@@ -837,6 +837,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "R.E.M.",
+        "title": "Strange Currencies (Remastered)",
+        "detected_at_utc": "2026-12-02T07:23:29.448373+00:00"
+      },
       {
         "artist": "The Verve",
         "title": "Bitter Sweet Symphony",
