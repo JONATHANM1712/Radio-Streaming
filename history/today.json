@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T08:10:10.321439+00:00",
+  "updated_at_utc": "2026-12-02T08:11:14.451753+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-02T08:10:12.622080+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "Thunder",
