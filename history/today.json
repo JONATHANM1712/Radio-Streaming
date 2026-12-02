@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:29:24.506045+00:00",
+  "updated_at_utc": "2026-12-02T04:30:27.772525+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jessie J",
+        "title": "Price Tag (feat. B.o.B)",
+        "detected_at_utc": "2026-12-02T04:30:10.838776+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "When I Was Your Man",
