@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T02:03:57.381480+00:00",
+  "updated_at_utc": "2026-12-02T02:06:12.763632+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-02T02:06:12.623920+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Love Story",
