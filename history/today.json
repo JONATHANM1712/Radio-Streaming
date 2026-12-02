@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:33:25.128347+00:00",
+  "updated_at_utc": "2026-12-02T14:34:29.084826+00:00",
   "stations": {
     "kis": [
       {
@@ -725,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "*NSYNC",
+        "title": "It's Gonna Be Me",
+        "detected_at_utc": "2026-12-02T14:33:57.171498+00:00"
+      },
       {
         "artist": "Plain White T's",
         "title": "1, 2, 3, 4",
