@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:29:25.302825+00:00",
+  "updated_at_utc": "2026-12-02T14:30:29.749181+00:00",
   "stations": {
     "kis": [
       {
@@ -720,6 +720,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Plain White T's",
+        "title": "1, 2, 3, 4",
+        "detected_at_utc": "2026-12-02T14:30:29.624415+00:00"
+      },
       {
         "artist": "Fifth Harmony",
         "title": "Work from Home (feat. Ty Dolla $ign)",
