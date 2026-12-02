@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T11:26:07.767865+00:00",
+  "updated_at_utc": "2026-12-02T11:27:55.801426+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Pussycat Dolls & Busta Rhymes",
+        "title": "Don't Cha",
+        "detected_at_utc": "2026-12-02T11:27:55.661065+00:00"
+      },
       {
         "artist": "Empire Of The Sun",
         "title": "Walking on a Dream",
