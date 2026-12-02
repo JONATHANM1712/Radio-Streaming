@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:11:48.754938+00:00",
+  "updated_at_utc": "2026-12-02T15:12:52.053728+00:00",
   "stations": {
     "kis": [
       {
@@ -1497,6 +1497,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bruce Springsteen",
+        "title": "Secret Garden",
+        "detected_at_utc": "2026-12-02T15:12:37.402445+00:00"
+      },
       {
         "artist": "Chic",
         "title": "Good Times",
