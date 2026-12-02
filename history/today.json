@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:36:37.584157+00:00",
+  "updated_at_utc": "2026-12-02T06:37:40.705624+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Naif",
+        "title": "Karena Kamu Cuma Satu",
+        "detected_at_utc": "2026-12-02T06:37:35.632021+00:00"
+      },
       {
         "artist": "Jamie Cullum",
         "title": "Mind Trick",
@@ -732,6 +737,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Air Supply",
+        "title": "I Can Wait Forever (Digitally Remastered 1999)",
+        "detected_at_utc": "2026-12-02T06:36:41.570632+00:00"
+      },
       {
         "artist": "Alanis Morissette",
         "title": "Right Through You",
