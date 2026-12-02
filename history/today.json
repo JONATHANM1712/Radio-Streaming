@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:04:07.355680+00:00",
+  "updated_at_utc": "2026-12-02T17:05:10.190476+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nivea",
+        "title": "Don't Mess With My Man (Version 1)",
+        "detected_at_utc": "2026-12-02T17:04:38.029220+00:00"
+      },
       {
         "artist": "Lala Music Channel",
         "title": "脳内アップリンク",
@@ -25,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers",
+        "title": "High",
+        "detected_at_utc": "2026-12-02T17:05:06.466700+00:00"
+      },
       {
         "artist": "Icona Pop",
         "title": "All Night",
