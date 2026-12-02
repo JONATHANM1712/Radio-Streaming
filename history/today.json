@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T07:50:41.155956+00:00",
+  "updated_at_utc": "2026-12-02T07:54:39.537378+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kesha",
+        "title": "Your Love Is My Drug",
+        "detected_at_utc": "2026-12-02T07:54:39.391940+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "I Lived",
