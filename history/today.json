@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:32:30.919081+00:00",
+  "updated_at_utc": "2026-12-02T06:33:33.969024+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jamie Cullum",
+        "title": "Mind Trick",
+        "detected_at_utc": "2026-12-02T06:33:28.778901+00:00"
+      },
       {
         "artist": "Lenka",
         "title": "Trouble Is a Friend",
