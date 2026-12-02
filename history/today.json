@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T07:27:40.184032+00:00",
+  "updated_at_utc": "2026-12-02T07:40:15.457997+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Spice Girls",
+        "title": "Holler",
+        "detected_at_utc": "2026-12-02T07:40:15.315122+00:00"
+      },
       {
         "artist": "Adele",
         "title": "All I Ask",
@@ -410,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jordin Sparks",
+        "title": "One Step At a Time",
+        "detected_at_utc": "2026-12-02T07:40:15.250330+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "1000 Tahun Lamanya",
@@ -847,6 +857,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rita Coolidge",
+        "title": "All Time High (Remaster/2003)",
+        "detected_at_utc": "2026-12-02T07:40:15.291807+00:00"
+      },
       {
         "artist": "Basia",
         "title": "Astrud",
