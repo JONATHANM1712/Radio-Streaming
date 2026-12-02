@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:47:01.693138+00:00",
+  "updated_at_utc": "2026-12-02T17:48:04.568405+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Boyzone",
+        "title": "Words",
+        "detected_at_utc": "2026-12-02T17:47:32.488805+00:00"
+      },
       {
         "artist": "Sixpence None the Richer",
         "title": "Don't Dream It's Over",
