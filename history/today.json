@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:36:50.450337+00:00",
+  "updated_at_utc": "2026-12-02T17:39:22.175701+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Grenade",
+        "detected_at_utc": "2026-12-02T17:39:22.083324+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Risalah Hati",
