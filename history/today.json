@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:04:43.270598+00:00",
+  "updated_at_utc": "2026-12-02T14:05:57.051345+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "All I Ask",
+        "detected_at_utc": "2026-12-02T14:05:56.919364+00:00"
+      },
       {
         "artist": "Simple Plan",
         "title": "Perfect",
