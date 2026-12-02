@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T02:15:13.300955+00:00",
+  "updated_at_utc": "2026-12-02T02:18:27.812016+00:00",
   "stations": {
     "kis": [
       {
@@ -227,6 +227,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Frente!",
+        "title": "Ordinary Angels (2014 remaster)",
+        "detected_at_utc": "2026-12-02T02:18:27.654940+00:00"
+      },
       {
         "artist": "Trio Libels",
         "title": "Aku Suka Kamu",
