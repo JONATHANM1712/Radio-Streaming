@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:50:45.959029+00:00",
+  "updated_at_utc": "2026-12-02T15:51:48.829021+00:00",
   "stations": {
     "kis": [
       {
@@ -830,6 +830,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Mad",
+        "detected_at_utc": "2026-12-02T15:51:29.172157+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Emotion",
