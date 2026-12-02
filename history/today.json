@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:23:43.551393+00:00",
+  "updated_at_utc": "2026-12-02T17:26:05.006582+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shawn Mendes",
+        "title": "Treat You Better",
+        "detected_at_utc": "2026-12-02T17:26:04.920298+00:00"
+      },
       {
         "artist": "Regine Velasquez",
         "title": "In Love With You (feat. 張學友)",
