@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-01T17:56:01.480804+00:00",
+  "updated_at_utc": "2026-12-02T01:12:26.296869+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alan Menken, Howard Ashman, Benj Pasek & Justin Noble Paul",
+        "title": "Arabian Nights (2019) [Instrumental]",
+        "detected_at_utc": "2026-12-02T01:12:26.142959+00:00"
+      },
       {
         "artist": "冰块Johnnychris FT GL狮子",
         "title": "Break Your Heart-Remix",
