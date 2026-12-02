@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:01:32.660188+00:00",
+  "updated_at_utc": "2026-12-02T06:03:38.823893+00:00",
   "stations": {
     "kis": [
       {
@@ -642,6 +642,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Whitney Houston",
+        "title": "So Emotional",
+        "detected_at_utc": "2026-12-02T06:03:38.732778+00:00"
+      },
       {
         "artist": "Heatwave",
         "title": "Boogie Nights",
