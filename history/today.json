@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T13:17:16.091922+00:00",
+  "updated_at_utc": "2026-12-02T13:18:19.131290+00:00",
   "stations": {
     "kis": [
       {
@@ -1207,6 +1207,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "Perfect Day",
+        "detected_at_utc": "2026-12-02T13:17:24.597975+00:00"
+      },
       {
         "artist": "Elton John",
         "title": "Goodbye Yellow Brick Road (2014 Remaster)",
