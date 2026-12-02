@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:12:35.969271+00:00",
+  "updated_at_utc": "2026-12-02T04:13:45.087903+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pitbull",
+        "title": "I Know You Want Me (Calle Ocho)",
+        "detected_at_utc": "2026-12-02T04:13:44.995988+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
