@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:41:26.701846+00:00",
+  "updated_at_utc": "2026-12-02T04:43:32.650425+00:00",
   "stations": {
     "kis": [
       {
@@ -442,6 +442,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Guns N' Roses",
+        "title": "So Fine",
+        "detected_at_utc": "2026-12-02T04:43:32.495191+00:00"
+      },
       {
         "artist": "Bread",
         "title": "Aubrey",
