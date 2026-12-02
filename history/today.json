@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:28:20.697204+00:00",
+  "updated_at_utc": "2026-12-02T04:29:24.506045+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Janet Jackson",
+        "title": "That's the Way Love Goes",
+        "detected_at_utc": "2026-12-02T04:29:02.958437+00:00"
+      },
       {
         "artist": "Janet Jackson",
         "title": "That's The Way Love Goes (CJ R&B 7'' Mix)",
