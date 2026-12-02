@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:23:09.590231+00:00",
+  "updated_at_utc": "2026-12-02T15:25:50.249255+00:00",
   "stations": {
     "kis": [
       {
@@ -790,6 +790,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Winky Wiryawan",
+        "title": "Aura (feat. Afgan & Maxime Bouttier)",
+        "detected_at_utc": "2026-12-02T15:25:50.112844+00:00"
+      },
       {
         "artist": "Adele",
         "title": "All I Ask",
