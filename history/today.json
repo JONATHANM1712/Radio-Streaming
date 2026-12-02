@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:03:38.823893+00:00",
+  "updated_at_utc": "2026-12-02T06:04:42.031112+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "R. City",
+        "title": "Locked Away (feat. Adam Levine)",
+        "detected_at_utc": "2026-12-02T06:04:30.905210+00:00"
+      },
       {
         "artist": "The Corrs",
         "title": "Summer Sunshine",
@@ -310,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-02T06:04:38.370511+00:00"
+      },
       {
         "artist": "Khalid",
         "title": "Young Dumb & Broke",
