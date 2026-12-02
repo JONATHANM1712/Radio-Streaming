@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:09:07.996764+00:00",
+  "updated_at_utc": "2026-12-02T14:10:12.950866+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coldplay",
+        "title": "Speed of Sound",
+        "detected_at_utc": "2026-12-02T14:09:17.826151+00:00"
+      },
       {
         "artist": "Adele",
         "title": "All I Ask",
