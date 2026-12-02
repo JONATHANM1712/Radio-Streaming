@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T11:51:20.130090+00:00",
+  "updated_at_utc": "2026-12-02T11:56:12.843583+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Monita",
+        "title": "Kekasih Sejati",
+        "detected_at_utc": "2026-12-02T11:56:12.706201+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
