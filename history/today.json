@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:20:51.638916+00:00",
+  "updated_at_utc": "2026-12-02T15:21:55.140271+00:00",
   "stations": {
     "kis": [
       {
@@ -785,6 +785,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "All I Ask",
+        "detected_at_utc": "2026-12-02T15:21:43.201545+00:00"
+      },
       {
         "artist": "Far East Movement & Ryan Tedder",
         "title": "Rocketeer (feat. Ryan Tedder)",
