@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:53:55.446927+00:00",
+  "updated_at_utc": "2026-12-02T15:54:58.387180+00:00",
   "stations": {
     "kis": [
       {
@@ -835,6 +835,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Legend",
+        "title": "P.D.A. (We Just Don't Care)",
+        "detected_at_utc": "2026-12-02T15:54:32.841496+00:00"
+      },
       {
         "artist": "JENNIE",
         "title": "Less than a Lover",
