@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:23:46.918493+00:00",
+  "updated_at_utc": "2026-12-02T16:24:49.732106+00:00",
   "stations": {
     "kis": [
       {
@@ -880,6 +880,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sam Smith",
+        "title": "Like I Can",
+        "detected_at_utc": "2026-12-02T16:24:12.437355+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Emotion",
