@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T01:24:10.556611+00:00",
+  "updated_at_utc": "2026-12-02T01:30:42.018365+00:00",
   "stations": {
     "kis": [
       {
@@ -167,6 +167,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bros",
+        "title": "I Owe You Nothing",
+        "detected_at_utc": "2026-12-02T01:30:41.749964+00:00"
+      },
       {
         "artist": "Billy Idol",
         "title": "White Wedding (Pt.1)",
