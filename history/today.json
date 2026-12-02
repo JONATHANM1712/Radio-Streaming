@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:21:38.157579+00:00",
+  "updated_at_utc": "2026-12-02T17:22:40.796004+00:00",
   "stations": {
     "kis": [
       {
@@ -92,6 +92,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Freddie Mercury",
+        "title": "Love Kills",
+        "detected_at_utc": "2026-12-02T17:22:39.251933+00:00"
+      },
       {
         "artist": "Queen",
         "title": "Love Kills (The Ballad)",
