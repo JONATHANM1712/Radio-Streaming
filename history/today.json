@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T05:43:02.293392+00:00",
+  "updated_at_utc": "2026-12-02T05:44:05.313739+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Céline Dion",
+        "title": "Because You Loved Me (Theme from \"Up Close and Personal\")",
+        "detected_at_utc": "2026-12-02T05:43:57.764940+00:00"
+      },
       {
         "artist": "Ello",
         "title": "Masih Ada",
