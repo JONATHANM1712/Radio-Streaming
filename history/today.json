@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:58:58.618104+00:00",
+  "updated_at_utc": "2026-12-02T15:00:02.307970+00:00",
   "stations": {
     "kis": [
       {
@@ -1467,6 +1467,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sade",
+        "title": "Never As Good As the First Time",
+        "detected_at_utc": "2026-12-02T14:59:08.555551+00:00"
+      },
       {
         "artist": "L.A. Guns",
         "title": "The Ballad of Jayne",
