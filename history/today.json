@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:23:02.223109+00:00",
+  "updated_at_utc": "2026-12-02T04:24:07.516993+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jessica Jay",
+        "title": "Casablanca",
+        "detected_at_utc": "2026-12-02T04:23:55.328423+00:00"
+      },
       {
         "artist": "Jay Sean",
         "title": "Down (feat. Lil Wayne)",
