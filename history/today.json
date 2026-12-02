@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:26:14.999382+00:00",
+  "updated_at_utc": "2026-12-02T16:27:17.770077+00:00",
   "stations": {
     "kis": [
       {
@@ -1722,6 +1722,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Nazareth",
+        "title": "Love Hurts (Single Edit)",
+        "detected_at_utc": "2026-12-02T16:26:30.139857+00:00"
+      },
       {
         "artist": "Bruce Dickinson",
         "title": "Tears of the Dragon",
