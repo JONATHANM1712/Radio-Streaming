@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:46:30.757388+00:00",
+  "updated_at_utc": "2026-12-02T04:47:37.805249+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tompi",
+        "title": "Aku Jatuh Cinta",
+        "detected_at_utc": "2026-12-02T04:47:37.686441+00:00"
+      },
       {
         "artist": "Sam Smith & Normani",
         "title": "Dancing With A Stranger",
