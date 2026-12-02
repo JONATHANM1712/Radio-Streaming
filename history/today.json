@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T07:07:53.711824+00:00",
+  "updated_at_utc": "2026-12-02T07:09:55.249252+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Billie Eilish",
+        "title": "BIRDS OF A FEATHER",
+        "detected_at_utc": "2026-12-02T07:09:55.160655+00:00"
+      },
       {
         "artist": "Foster the People",
         "title": "Pumped Up Kicks",
