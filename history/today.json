@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:49:05.630347+00:00",
+  "updated_at_utc": "2026-12-02T06:52:00.871149+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shania Twain",
+        "title": "You're Still the One",
+        "detected_at_utc": "2026-12-02T06:52:00.786729+00:00"
+      },
       {
         "artist": "Fourplay",
         "title": "Let's Make Love",
