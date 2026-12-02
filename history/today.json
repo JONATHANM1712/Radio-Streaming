@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T05:22:30.754039+00:00",
+  "updated_at_utc": "2026-12-02T05:23:34.725202+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gotye",
+        "title": "Somebody That I Used to Know (feat. Kimbra)",
+        "detected_at_utc": "2026-12-02T05:23:26.613815+00:00"
+      },
       {
         "artist": "Lifehouse",
         "title": "You and Me",
