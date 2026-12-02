@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T13:22:14.899914+00:00",
+  "updated_at_utc": "2026-12-02T13:23:18.915124+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kesha",
+        "title": "We R Who We R",
+        "detected_at_utc": "2026-12-02T13:22:28.139085+00:00"
+      },
       {
         "artist": "Pitbull",
         "title": "Give Me Everything (feat. Ne-Yo, Afrojack & Nayer)",
