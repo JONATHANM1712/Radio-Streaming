@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:03:34.038575+00:00",
+  "updated_at_utc": "2026-12-02T15:04:38.065847+00:00",
   "stations": {
     "kis": [
       {
@@ -766,6 +766,11 @@
     ],
     "jak": [
       {
+        "artist": "OneRepublic",
+        "title": "Stop and Stare",
+        "detected_at_utc": "2026-12-02T15:04:14.702605+00:00"
+      },
+      {
         "artist": "India.Arie",
         "title": "Chocolate High (feat. Musiq Soulchild)",
         "detected_at_utc": "2026-12-02T14:57:53.605192+00:00"
@@ -1472,6 +1477,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Chic",
+        "title": "Good Times",
+        "detected_at_utc": "2026-12-02T15:04:22.789576+00:00"
+      },
       {
         "artist": "Sade",
         "title": "Never As Good As the First Time",
