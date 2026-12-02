@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:06:32.881837+00:00",
+  "updated_at_utc": "2026-12-02T16:07:35.865609+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sioen",
+        "title": "Cruisin'",
+        "detected_at_utc": "2026-12-02T16:07:21.184358+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "Dangerous Woman",
@@ -1677,6 +1682,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Toto",
+        "title": "99",
+        "detected_at_utc": "2026-12-02T16:07:06.836645+00:00"
+      },
       {
         "artist": "Dire Straits",
         "title": "So Far Away (Remastered 1996)",
