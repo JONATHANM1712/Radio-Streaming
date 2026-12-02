@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T02:31:12.308248+00:00",
+  "updated_at_utc": "2026-12-02T02:32:28.658520+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Duo Bahlul",
+        "title": "Apapun Bisa (feat. Reva Janice)",
+        "detected_at_utc": "2026-12-02T02:32:28.578104+00:00"
+      },
       {
         "artist": "Zedd",
         "title": "I Want You To Know (feat. Selena Gomez)",
