@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T10:50:49.927658+00:00",
+  "updated_at_utc": "2026-12-02T10:51:53.478352+00:00",
   "stations": {
     "kis": [
       {
@@ -460,6 +460,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alessia Cara",
+        "title": "How Far I'll Go (Alessia Cara Version)",
+        "detected_at_utc": "2026-12-02T10:51:21.858629+00:00"
+      },
       {
         "artist": "Keane",
         "title": "Somewhere Only We Know",
