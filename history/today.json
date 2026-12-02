@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:59:51.679266+00:00",
+  "updated_at_utc": "2026-12-02T05:03:01.096001+00:00",
   "stations": {
     "kis": [
       {
@@ -240,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Derulo",
+        "title": "Want to Want Me",
+        "detected_at_utc": "2026-12-02T05:03:00.997072+00:00"
+      },
       {
         "artist": "Daya",
         "title": "Sit Still, Look Pretty",
