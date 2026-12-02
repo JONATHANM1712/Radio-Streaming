@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T10:57:06.691026+00:00",
+  "updated_at_utc": "2026-12-02T10:59:08.667076+00:00",
   "stations": {
     "kis": [
       {
@@ -967,6 +967,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Pet Shop Boys",
+        "title": "Being Boring (2018 Remaster)",
+        "detected_at_utc": "2026-12-02T10:59:08.535909+00:00"
+      },
       {
         "artist": "Michael Bolton",
         "title": "To Love Somebody",
