@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:33:33.969024+00:00",
+  "updated_at_utc": "2026-12-02T06:34:36.670069+00:00",
   "stations": {
     "kis": [
       {
@@ -727,6 +727,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Alanis Morissette",
+        "title": "Right Through You",
+        "detected_at_utc": "2026-12-02T06:33:35.986061+00:00"
+      },
       {
         "artist": "Time Bandits",
         "title": "I'm Only Shooting Love",
