@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T13:58:50.036490+00:00",
+  "updated_at_utc": "2026-12-02T13:59:52.814001+00:00",
   "stations": {
     "kis": [
       {
@@ -686,6 +686,11 @@
     ],
     "jak": [
       {
+        "artist": "Ja Rule",
+        "title": "Always On Time (feat. Ashanti)",
+        "detected_at_utc": "2026-12-02T13:59:51.299799+00:00"
+      },
+      {
         "artist": "Plain White T's",
         "title": "1, 2, 3, 4",
         "detected_at_utc": "2026-12-02T13:57:46.806851+00:00"
@@ -1317,6 +1322,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sananda Maitreya",
+        "title": "Wishing Well (Remastered)",
+        "detected_at_utc": "2026-12-02T13:59:29.110879+00:00"
+      },
       {
         "artist": "Paul McCartney & Stevie Wonder",
         "title": "Ebony and Ivory",
