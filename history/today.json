@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T12:17:00.843966+00:00",
+  "updated_at_utc": "2026-12-02T12:20:05.357009+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sheila On 7",
+        "title": "Kita",
+        "detected_at_utc": "2026-12-02T12:20:05.266596+00:00"
+      },
       {
         "artist": "Texas",
         "title": "Say What You Want",
