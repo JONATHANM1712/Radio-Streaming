@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:23:15.299324+00:00",
+  "updated_at_utc": "2026-12-02T06:24:18.203658+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Fantasy",
+        "detected_at_utc": "2026-12-02T06:24:08.582022+00:00"
+      },
       {
         "artist": "The Wanted",
         "title": "Glad You Came",
