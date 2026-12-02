@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T13:07:43.515976+00:00",
+  "updated_at_utc": "2026-12-02T13:08:46.538989+00:00",
   "stations": {
     "kis": [
       {
@@ -610,6 +610,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Please Please Please",
+        "detected_at_utc": "2026-12-02T13:07:56.382526+00:00"
+      },
       {
         "artist": "The Temper Trap",
         "title": "Sweet Disposition",
