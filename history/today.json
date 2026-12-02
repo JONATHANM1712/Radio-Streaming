@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:49:42.987232+00:00",
+  "updated_at_utc": "2026-12-02T15:50:45.959029+00:00",
   "stations": {
     "kis": [
       {
@@ -830,6 +830,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Destiny's Child",
+        "title": "Emotion",
+        "detected_at_utc": "2026-12-02T15:50:27.862792+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Poker Face",
