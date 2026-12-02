@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:32:06.798143+00:00",
+  "updated_at_utc": "2026-12-02T15:33:11.096666+00:00",
   "stations": {
     "kis": [
       {
@@ -800,6 +800,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alicia Keys",
+        "title": "Like You'll Never See Me Again",
+        "detected_at_utc": "2026-12-02T15:33:01.964513+00:00"
+      },
       {
         "artist": "Beyoncé & Shakira",
         "title": "BEAUTIFUL LIAR",
