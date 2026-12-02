@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T02:44:49.661826+00:00",
+  "updated_at_utc": "2026-12-02T02:45:53.166489+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "Baby Boy (feat. Sean Paul)",
+        "detected_at_utc": "2026-12-02T02:45:01.263004+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
