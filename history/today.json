@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T01:55:23.292225+00:00",
+  "updated_at_utc": "2026-12-02T01:56:35.515510+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Love Story",
+        "detected_at_utc": "2026-12-02T01:56:35.266414+00:00"
+      },
       {
         "artist": "Sum 41",
         "title": "In Too Deep",
