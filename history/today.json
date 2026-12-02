@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T11:56:12.843583+00:00",
+  "updated_at_utc": "2026-12-02T11:57:17.971307+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "OneRepublic",
+        "title": "Good Life",
+        "detected_at_utc": "2026-12-02T11:57:17.871311+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Always Be My Baby",
