@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:12:29.701097+00:00",
+  "updated_at_utc": "2026-12-02T16:13:34.147586+00:00",
   "stations": {
     "kis": [
       {
@@ -870,6 +870,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Perunggu",
+        "title": "33x",
+        "detected_at_utc": "2026-12-02T16:12:58.807589+00:00"
+      },
       {
         "artist": "Jason Mraz",
         "title": "I'm Yours",
