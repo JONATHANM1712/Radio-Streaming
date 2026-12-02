@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T07:56:47.029439+00:00",
+  "updated_at_utc": "2026-12-02T07:58:49.781149+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Eric Clapton",
+        "title": "Change the World",
+        "detected_at_utc": "2026-12-02T07:58:49.484864+00:00"
+      },
       {
         "artist": "Amy Winehouse",
         "title": "Back To Black",
