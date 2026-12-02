@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T01:19:53.534062+00:00",
+  "updated_at_utc": "2026-12-02T01:24:10.556611+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Duo Bahlul",
+        "title": "Apapun Bisa (feat. Reva Janice)",
+        "detected_at_utc": "2026-12-02T01:24:10.132646+00:00"
+      },
       {
         "artist": "Alan Menken, Howard Ashman, Benj Pasek & Justin Noble Paul",
         "title": "Arabian Nights (2019) [Instrumental]",
