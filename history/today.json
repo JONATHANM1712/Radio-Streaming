@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:58:08.064665+00:00",
+  "updated_at_utc": "2026-12-02T15:59:11.382061+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ryan Cabrera",
+        "title": "True",
+        "detected_at_utc": "2026-12-02T15:58:09.663893+00:00"
+      },
       {
         "artist": "Whitney Houston",
         "title": "I Will Always Love You (Alternate Mix)",
