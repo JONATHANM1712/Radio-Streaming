@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T12:53:15.897727+00:00",
+  "updated_at_utc": "2026-12-02T12:55:18.142653+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nelly Furtado",
+        "title": "I'm Like a Bird",
+        "detected_at_utc": "2026-12-02T12:55:18.048786+00:00"
+      },
       {
         "artist": "Frankie J",
         "title": "Obsession (No Es Amor) [feat. Baby Bash]",
