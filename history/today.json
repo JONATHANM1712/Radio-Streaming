@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T10:59:08.667076+00:00",
+  "updated_at_utc": "2026-12-02T11:00:12.846226+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mishari Rashid Alafasy",
+        "title": "Recitation 1",
+        "detected_at_utc": "2026-12-02T11:00:08.964287+00:00"
+      },
       {
         "artist": "Xscape",
         "title": "Understanding",
