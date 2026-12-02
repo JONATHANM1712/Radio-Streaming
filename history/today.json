@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:40:25.037207+00:00",
+  "updated_at_utc": "2026-12-02T17:43:05.290099+00:00",
   "stations": {
     "kis": [
       {
@@ -137,6 +137,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bobby Caldwell",
+        "title": "Heart of Mine",
+        "detected_at_utc": "2026-12-02T17:43:05.209167+00:00"
+      },
       {
         "artist": "Tavares",
         "title": "More Than a Woman",
