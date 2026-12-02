@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:29:22.368729+00:00",
+  "updated_at_utc": "2026-12-02T06:30:25.432190+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lenka",
+        "title": "Trouble Is a Friend",
+        "detected_at_utc": "2026-12-02T06:30:23.382878+00:00"
+      },
       {
         "artist": "STROKEMANENT",
         "title": "My City",
