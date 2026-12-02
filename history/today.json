@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:24:19.819129+00:00",
+  "updated_at_utc": "2026-12-02T14:27:18.042966+00:00",
   "stations": {
     "kis": [
       {
@@ -715,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fifth Harmony",
+        "title": "Work from Home (feat. Ty Dolla $ign)",
+        "detected_at_utc": "2026-12-02T14:27:17.889312+00:00"
+      },
       {
         "artist": "Nidji",
         "title": "Hapus Aku",
