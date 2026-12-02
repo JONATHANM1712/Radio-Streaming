@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:06:39.105523+00:00",
+  "updated_at_utc": "2026-12-02T15:07:42.835211+00:00",
   "stations": {
     "kis": [
       {
@@ -770,6 +770,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Satu Bulan",
+        "detected_at_utc": "2026-12-02T15:07:19.737138+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Stop and Stare",
