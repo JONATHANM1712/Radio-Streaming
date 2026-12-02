@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:10:12.950866+00:00",
+  "updated_at_utc": "2026-12-02T14:11:45.827814+00:00",
   "stations": {
     "kis": [
       {
@@ -695,6 +695,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-02T14:11:45.687572+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Confident (feat. Chance The Rapper)",
