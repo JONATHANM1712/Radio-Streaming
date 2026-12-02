@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T13:48:16.096777+00:00",
+  "updated_at_utc": "2026-12-02T13:50:23.060000+00:00",
   "stations": {
     "kis": [
       {
@@ -1292,6 +1292,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Helloween",
+        "title": "Windmill (2024 Remaster)",
+        "detected_at_utc": "2026-12-02T13:50:12.183238+00:00"
+      },
       {
         "artist": "East 17",
         "title": "If You Ever (feat. Gabrielle) [Smoove Mix 7\"]",
