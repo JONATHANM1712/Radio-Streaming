@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T12:24:28.900321+00:00",
+  "updated_at_utc": "2026-12-02T12:28:27.006371+00:00",
   "stations": {
     "kis": [
       {
@@ -565,6 +565,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "hate that i made you love me",
+        "detected_at_utc": "2026-12-02T12:28:26.898844+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Lose My Breath",
