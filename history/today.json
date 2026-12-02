@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T07:49:36.819956+00:00",
+  "updated_at_utc": "2026-12-02T07:50:41.155956+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Eminem",
+        "title": "The Monster (feat. Rihanna)",
+        "detected_at_utc": "2026-12-02T07:50:33.767552+00:00"
+      },
       {
         "artist": "Everything But the Girl & Todd Terry",
         "title": "Missing (Todd Terry Club Mix / Us Radio Edit)",
@@ -425,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "OneRepublic",
+        "title": "I Lived",
+        "detected_at_utc": "2026-12-02T07:50:32.675224+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
