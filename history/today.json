@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T12:02:27.638876+00:00",
+  "updated_at_utc": "2026-12-02T12:04:52.506988+00:00",
   "stations": {
     "kis": [
       {
@@ -1057,6 +1057,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Pet Shop Boys",
+        "title": "It's a Sin",
+        "detected_at_utc": "2026-12-02T12:04:52.380098+00:00"
+      },
       {
         "artist": "The Wailers",
         "title": "I Shot the Sheriff",
