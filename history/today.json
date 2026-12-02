@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:42:52.459802+00:00",
+  "updated_at_utc": "2026-12-02T06:43:55.425904+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Katy Perry",
+        "title": "The One That Got Away",
+        "detected_at_utc": "2026-12-02T06:43:44.726428+00:00"
+      },
       {
         "artist": "Naif",
         "title": "Karena Kamu Cuma Satu",
@@ -355,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady Gaga",
+        "title": "The Edge Of Glory",
+        "detected_at_utc": "2026-12-02T06:43:50.223269+00:00"
+      },
       {
         "artist": "Mark McCafferty",
         "title": "On the Street (III) [II] [I]",
