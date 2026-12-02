@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:05:27.411289+00:00",
+  "updated_at_utc": "2026-12-02T04:06:33.072613+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Daniel Caesar",
+        "title": "Best Part (feat. H.E.R.)",
+        "detected_at_utc": "2026-12-02T04:06:32.970751+00:00"
+      },
       {
         "artist": "Hoobastank",
         "title": "The Reason",
