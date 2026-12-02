@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:37:03.723004+00:00",
+  "updated_at_utc": "2026-12-02T16:38:30.631039+00:00",
   "stations": {
     "kis": [
       {
@@ -895,6 +895,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "positions",
+        "detected_at_utc": "2026-12-02T16:38:30.542654+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Roman Picisan",
