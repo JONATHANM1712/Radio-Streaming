@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T05:05:07.461514+00:00",
+  "updated_at_utc": "2026-12-02T05:07:07.545785+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Tears",
+        "detected_at_utc": "2026-12-02T05:07:07.455510+00:00"
+      },
       {
         "artist": "Owl City",
         "title": "Fireflies",
