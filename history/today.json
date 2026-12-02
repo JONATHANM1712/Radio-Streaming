@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T05:14:18.397343+00:00",
+  "updated_at_utc": "2026-12-02T05:15:21.256352+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "The One",
+        "detected_at_utc": "2026-12-02T05:15:15.612091+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "One Thing",
@@ -527,6 +532,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "A Flock of Seagulls",
+        "title": "The More You Live, the More You Love",
+        "detected_at_utc": "2026-12-02T05:14:19.525436+00:00"
+      },
       {
         "artist": "Grace Jones",
         "title": "Pull Up To The Bumper",
