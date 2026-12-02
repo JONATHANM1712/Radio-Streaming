@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T02:53:27.592086+00:00",
+  "updated_at_utc": "2026-12-02T02:54:31.431072+00:00",
   "stations": {
     "kis": [
       {
@@ -287,6 +287,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "GTR",
+        "title": "When the Heart Rules the Mind",
+        "detected_at_utc": "2026-12-02T02:53:34.291362+00:00"
+      },
       {
         "artist": "Alanis Morissette",
         "title": "Hand In My Pocket (Live)",
