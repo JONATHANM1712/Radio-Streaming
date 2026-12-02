@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T11:58:37.128955+00:00",
+  "updated_at_utc": "2026-12-02T12:02:27.638876+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Diana King",
+        "title": "I Say a Little Prayer",
+        "detected_at_utc": "2026-12-02T12:02:27.550723+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Good Life",
