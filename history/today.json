@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:07:36.151305+00:00",
+  "updated_at_utc": "2026-12-02T04:09:39.647791+00:00",
   "stations": {
     "kis": [
       {
@@ -342,6 +342,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madonna",
+        "title": "Material Girl",
+        "detected_at_utc": "2026-12-02T04:09:39.554012+00:00"
+      },
       {
         "artist": "George Michael",
         "title": "Monkey (7\" Edit) [2010 Remastered Version]",
