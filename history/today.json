@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:35:47.770656+00:00",
+  "updated_at_utc": "2026-12-02T17:36:50.450337+00:00",
   "stations": {
     "kis": [
       {
@@ -127,6 +127,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Guess Who",
+        "title": "American Woman",
+        "detected_at_utc": "2026-12-02T17:35:56.683132+00:00"
+      },
       {
         "artist": "Sting",
         "title": "They Dance Alone (Gueca Solo)",
