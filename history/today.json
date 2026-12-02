@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T11:57:17.971307+00:00",
+  "updated_at_utc": "2026-12-02T11:58:37.128955+00:00",
   "stations": {
     "kis": [
       {
@@ -1052,6 +1052,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Wailers",
+        "title": "I Shot the Sheriff",
+        "detected_at_utc": "2026-12-02T11:58:37.015251+00:00"
+      },
       {
         "artist": "The Mo",
         "title": "Fred Astaire (Just a Summer Love Affair)",
