@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:55:47.184623+00:00",
+  "updated_at_utc": "2026-12-02T14:57:53.732771+00:00",
   "stations": {
     "kis": [
       {
@@ -755,6 +755,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "India.Arie",
+        "title": "Chocolate High (feat. Musiq Soulchild)",
+        "detected_at_utc": "2026-12-02T14:57:53.605192+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "What Lovers Do (feat. SZA)",
