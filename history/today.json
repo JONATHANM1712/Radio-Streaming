@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T08:00:57.226772+00:00",
+  "updated_at_utc": "2026-12-02T08:02:01.327657+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "MORNING DEW (DONK)",
+        "detected_at_utc": "2026-12-02T08:00:57.531654+00:00"
+      },
       {
         "artist": "Kesha",
         "title": "Your Love Is My Drug",
@@ -907,6 +912,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "ABBA",
+        "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+        "detected_at_utc": "2026-12-02T08:01:54.950763+00:00"
+      },
       {
         "artist": "Calogero Barino",
         "title": "Gimme! Gimme! Gimme (A Man After Midnight)",
