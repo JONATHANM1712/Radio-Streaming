@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:04:42.031112+00:00",
+  "updated_at_utc": "2026-12-02T06:07:45.452266+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "Charlie Brown",
+        "detected_at_utc": "2026-12-02T06:07:45.347222+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
