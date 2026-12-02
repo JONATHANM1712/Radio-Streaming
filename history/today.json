@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T07:48:32.343107+00:00",
+  "updated_at_utc": "2026-12-02T07:49:36.819956+00:00",
   "stations": {
     "kis": [
       {
@@ -425,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-02T07:49:31.113326+00:00"
+      },
       {
         "artist": "Lydia France",
         "title": "Without You",
