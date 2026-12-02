@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T07:17:08.400257+00:00",
+  "updated_at_utc": "2026-12-02T07:18:11.398352+00:00",
   "stations": {
     "kis": [
       {
@@ -400,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-02T07:17:11.394659+00:00"
+      },
       {
         "artist": "Martin Garrix & Troye Sivan",
         "title": "There for You",
