@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T05:52:11.073309+00:00",
+  "updated_at_utc": "2026-12-02T05:53:14.152178+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "no na",
+        "title": "honk!",
+        "detected_at_utc": "2026-12-02T05:52:16.509030+00:00"
+      },
       {
         "artist": "Float",
         "title": "3 Hari Untuk Selamanya",
@@ -617,6 +622,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "U2",
+        "title": "Angel of Harlem",
+        "detected_at_utc": "2026-12-02T05:52:19.615526+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Zombie",
