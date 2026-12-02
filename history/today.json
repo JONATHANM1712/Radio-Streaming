@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:41:29.927000+00:00",
+  "updated_at_utc": "2026-12-02T15:42:33.388717+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Damage",
+        "title": "Wonderful Tonight",
+        "detected_at_utc": "2026-12-02T15:41:42.673034+00:00"
+      },
       {
         "artist": "Lifehouse",
         "title": "You and Me",
@@ -815,6 +820,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-02T15:42:15.811666+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "Like You'll Never See Me Again",
