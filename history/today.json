@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:36:21.411912+00:00",
+  "updated_at_utc": "2026-12-02T14:37:26.383887+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Groove",
+        "title": "Satu Mimpiku",
+        "detected_at_utc": "2026-12-02T14:36:36.582537+00:00"
+      },
       {
         "artist": "Emanon",
         "title": "I Miss You",
@@ -726,6 +731,11 @@
     ],
     "jak": [
       {
+        "artist": "Diskoria, Laleilmanino & Eva Celia",
+        "title": "C.H.R.I.S.Y.E.",
+        "detected_at_utc": "2026-12-02T14:37:17.314673+00:00"
+      },
+      {
         "artist": "*NSYNC",
         "title": "It's Gonna Be Me",
         "detected_at_utc": "2026-12-02T14:33:57.171498+00:00"
@@ -1407,6 +1417,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "EXTREME",
+        "title": "Rest In Peace",
+        "detected_at_utc": "2026-12-02T14:37:24.895519+00:00"
+      },
       {
         "artist": "Kim Wilde",
         "title": "You Keep Me Hangin' On",
