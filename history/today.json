@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:07:35.865609+00:00",
+  "updated_at_utc": "2026-12-02T16:08:53.976515+00:00",
   "stations": {
     "kis": [
       {
@@ -865,6 +865,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Mraz",
+        "title": "I'm Yours",
+        "detected_at_utc": "2026-12-02T16:08:53.875258+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
