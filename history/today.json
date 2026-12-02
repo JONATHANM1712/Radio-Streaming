@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:08:49.887651+00:00",
+  "updated_at_utc": "2026-12-02T06:11:53.060714+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tyla",
+        "title": "PUSH 2 START",
+        "detected_at_utc": "2026-12-02T06:11:52.960192+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Charlie Brown",
