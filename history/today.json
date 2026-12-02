@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:25:21.185231+00:00",
+  "updated_at_utc": "2026-12-02T06:26:24.836508+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Timbaland",
+        "title": "Give It To Me (feat. Justin Timberlake & Nelly Furtado)",
+        "detected_at_utc": "2026-12-02T06:26:17.944931+00:00"
+      },
       {
         "artist": "Alpha 5.20",
         "title": "Give It to Me Remix Feat Nelly Furtado",
