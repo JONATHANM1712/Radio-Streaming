@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T02:06:12.763632+00:00",
+  "updated_at_utc": "2026-12-02T02:08:30.823062+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Neida",
+        "title": "Tenang Saja (feat. Laleilmanino)",
+        "detected_at_utc": "2026-12-02T02:08:30.655867+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
