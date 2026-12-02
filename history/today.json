@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:27:57.503486+00:00",
+  "updated_at_utc": "2026-12-02T15:29:57.718889+00:00",
   "stations": {
     "kis": [
       {
@@ -795,6 +795,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé & Shakira",
+        "title": "BEAUTIFUL LIAR",
+        "detected_at_utc": "2026-12-02T15:29:57.494769+00:00"
+      },
       {
         "artist": "Winky Wiryawan",
         "title": "Aura (feat. Afgan & Maxime Bouttier)",
