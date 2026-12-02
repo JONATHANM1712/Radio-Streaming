@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T02:08:30.823062+00:00",
+  "updated_at_utc": "2026-12-02T02:10:26.002313+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Arrested Development",
+        "title": "Calling All Ghetto Children",
+        "detected_at_utc": "2026-12-02T02:10:25.833438+00:00"
+      },
       {
         "artist": "Coolio",
         "title": "Gangsta's Paradise (feat. L.V.)",
