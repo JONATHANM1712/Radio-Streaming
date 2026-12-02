@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:56:06.493076+00:00",
+  "updated_at_utc": "2026-12-02T16:57:09.280830+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Eminem",
+        "title": "Love the Way You Lie (feat. Rihanna)",
+        "detected_at_utc": "2026-12-02T16:56:27.006274+00:00"
+      },
       {
         "artist": "Mr. Big",
         "title": "Just Take My Heart",
@@ -915,6 +920,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Liam Payne",
+        "title": "Strip That Down (feat. Quavo)",
+        "detected_at_utc": "2026-12-02T16:56:56.688488+00:00"
+      },
       {
         "artist": "no na",
         "title": "honk!",
