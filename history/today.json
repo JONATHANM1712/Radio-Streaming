@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:33:14.139982+00:00",
+  "updated_at_utc": "2026-12-02T17:35:47.770656+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Juicy Luicy",
+        "title": "Malapetaka",
+        "detected_at_utc": "2026-12-02T17:35:47.684315+00:00"
+      },
       {
         "artist": "Modjo",
         "title": "Lady (Hear Me Tonight)",
