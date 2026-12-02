@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:29:08.647210+00:00",
+  "updated_at_utc": "2026-12-02T17:31:42.713151+00:00",
   "stations": {
     "kis": [
       {
@@ -60,6 +60,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Modjo",
+        "title": "Lady (Hear Me Tonight)",
+        "detected_at_utc": "2026-12-02T17:31:42.561367+00:00"
+      },
       {
         "artist": "Moony",
         "title": "I Don't Know Why (Viale, Dj Ross New Radio Mix)",
