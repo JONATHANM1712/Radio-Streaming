@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:50:48.465431+00:00",
+  "updated_at_utc": "2026-12-02T16:51:51.782270+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mr. Big",
+        "title": "Just Take My Heart",
+        "detected_at_utc": "2026-12-02T16:51:20.823487+00:00"
+      },
       {
         "artist": "The Corrs",
         "title": "One Night",
