@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:19:26.802747+00:00",
+  "updated_at_utc": "2026-12-02T17:20:29.488012+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Regine Velasquez",
+        "title": "In Love With You (feat. 張學友)",
+        "detected_at_utc": "2026-12-02T17:19:57.220409+00:00"
+      },
       {
         "artist": "Plain White T's",
         "title": "Hey There Delilah",
@@ -87,6 +92,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Freddie Mercury",
+        "title": "Love Kills",
+        "detected_at_utc": "2026-12-02T17:19:35.659306+00:00"
+      },
       {
         "artist": "Leo Sayer",
         "title": "When I Need You",
