@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:34:36.670069+00:00",
+  "updated_at_utc": "2026-12-02T06:36:37.584157+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "7 rings",
+        "detected_at_utc": "2026-12-02T06:36:37.495154+00:00"
+      },
       {
         "artist": "Musiq Soulchild",
         "title": "Just Friends (Sunny)",
