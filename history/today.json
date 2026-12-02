@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:33:27.608791+00:00",
+  "updated_at_utc": "2026-12-02T16:34:30.371974+00:00",
   "stations": {
     "kis": [
       {
@@ -890,6 +890,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dewa 19",
+        "title": "Roman Picisan",
+        "detected_at_utc": "2026-12-02T16:34:25.507611+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
