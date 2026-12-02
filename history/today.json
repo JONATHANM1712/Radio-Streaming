@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:03:23.816241+00:00",
+  "updated_at_utc": "2026-12-02T16:04:26.608557+00:00",
   "stations": {
     "kis": [
       {
@@ -860,6 +860,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Finesse",
+        "detected_at_utc": "2026-12-02T16:03:47.592113+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Finesse (Remix) [feat. Cardi B]",
