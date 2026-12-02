@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T05:47:10.742678+00:00",
+  "updated_at_utc": "2026-12-02T05:49:06.119170+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Script",
+        "title": "Hall of Fame (feat. will.i.am)",
+        "detected_at_utc": "2026-12-02T05:49:06.023798+00:00"
+      },
       {
         "artist": "Céline Dion",
         "title": "Because You Loved Me (Theme from \"Up Close and Personal\")",
