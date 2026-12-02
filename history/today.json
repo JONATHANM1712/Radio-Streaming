@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:24:49.732106+00:00",
+  "updated_at_utc": "2026-12-02T16:26:14.999382+00:00",
   "stations": {
     "kis": [
       {
@@ -880,6 +880,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jordin Sparks",
+        "title": "No Air Duet With Chris Brown (feat. Chris Brown & Chris Brown)",
+        "detected_at_utc": "2026-12-02T16:26:14.904664+00:00"
+      },
       {
         "artist": "Sam Smith",
         "title": "Like I Can",
