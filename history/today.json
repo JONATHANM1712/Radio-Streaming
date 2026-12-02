@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:16:43.984979+00:00",
+  "updated_at_utc": "2026-12-02T04:17:52.724070+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Disco Lines & Tinashe",
+        "title": "No Broke Boys",
+        "detected_at_utc": "2026-12-02T04:17:52.622221+00:00"
+      },
       {
         "artist": "Pitbull",
         "title": "I Know You Want Me (Calle Ocho)",
