@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T01:30:42.018365+00:00",
+  "updated_at_utc": "2026-12-02T01:35:51.199239+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kylie Minogue",
+        "title": "Love at First Sight",
+        "detected_at_utc": "2026-12-02T01:35:51.013228+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "Remember The Time",
