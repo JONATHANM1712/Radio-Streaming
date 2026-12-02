@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:59:18.214651+00:00",
+  "updated_at_utc": "2026-12-02T07:00:22.924781+00:00",
   "stations": {
     "kis": [
       {
@@ -782,6 +782,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Pet Shop Boys",
+        "title": "Suburbia",
+        "detected_at_utc": "2026-12-02T06:59:28.136333+00:00"
+      },
       {
         "artist": "Siouxsie & The Banshees",
         "title": "The Passenger",
