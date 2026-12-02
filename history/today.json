@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:06:33.072613+00:00",
+  "updated_at_utc": "2026-12-02T04:07:36.151305+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sting",
+        "title": "Desert Rose (feat. Cheb Mami)",
+        "detected_at_utc": "2026-12-02T04:07:27.900958+00:00"
+      },
       {
         "artist": "Alex Fregoe",
         "title": "Preview",
