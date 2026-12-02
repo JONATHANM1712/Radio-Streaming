@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:19:00.518516+00:00",
+  "updated_at_utc": "2026-12-02T14:20:05.471169+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "The Lazy Song",
+        "detected_at_utc": "2026-12-02T14:20:05.348159+00:00"
+      },
       {
         "artist": "Sheila On 7",
         "title": "Buat Aku Tersenyum",
