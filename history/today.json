@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:30:25.432190+00:00",
+  "updated_at_utc": "2026-12-02T06:32:30.919081+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Musiq Soulchild",
+        "title": "Just Friends (Sunny)",
+        "detected_at_utc": "2026-12-02T06:32:30.819935+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
