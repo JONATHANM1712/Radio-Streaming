@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:13:45.087903+00:00",
+  "updated_at_utc": "2026-12-02T04:14:50.873777+00:00",
   "stations": {
     "kis": [
       {
@@ -357,6 +357,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "FireHouse",
+        "title": "Love of a Lifetime (2024 Remaster)",
+        "detected_at_utc": "2026-12-02T04:13:46.221654+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "Material Girl",
