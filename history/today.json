@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:50:36.772629+00:00",
+  "updated_at_utc": "2026-12-02T04:51:39.519080+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-02T04:50:43.386682+00:00"
+      },
       {
         "artist": "Tompi",
         "title": "Aku Jatuh Cinta",
