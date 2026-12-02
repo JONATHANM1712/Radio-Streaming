@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T02:45:53.166489+00:00",
+  "updated_at_utc": "2026-12-02T02:48:12.727983+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "Baby Boy (Instrumental)",
+        "detected_at_utc": "2026-12-02T02:48:12.631055+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "Baby Boy (feat. Sean Paul)",
