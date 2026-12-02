@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T15:45:50.407262+00:00",
+  "updated_at_utc": "2026-12-02T15:47:24.227537+00:00",
   "stations": {
     "kis": [
       {
@@ -825,6 +825,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Poker Face",
+        "detected_at_utc": "2026-12-02T15:47:24.136153+00:00"
+      },
       {
         "artist": "The Rain",
         "title": "Terlatih Patah Hati (feat. Endank Soekamti)",
