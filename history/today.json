@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:00:14.270422+00:00",
+  "updated_at_utc": "2026-12-02T16:01:17.652661+00:00",
   "stations": {
     "kis": [
       {
@@ -855,6 +855,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Perunggu",
+        "title": "33x",
+        "detected_at_utc": "2026-12-02T16:00:43.962831+00:00"
+      },
       {
         "artist": "John Legend",
         "title": "P.D.A. (We Just Don't Care)",
