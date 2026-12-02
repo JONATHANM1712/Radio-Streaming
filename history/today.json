@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:27:17.770077+00:00",
+  "updated_at_utc": "2026-12-02T16:28:53.911269+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rachel Platten",
+        "title": "Fight Song",
+        "detected_at_utc": "2026-12-02T16:28:53.811051+00:00"
+      },
       {
         "artist": "Sisqó",
         "title": "Incomplete",
