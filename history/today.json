@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T07:25:14.014085+00:00",
+  "updated_at_utc": "2026-12-02T07:26:35.739043+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "1000 Tahun Lamanya",
+        "detected_at_utc": "2026-12-02T07:26:35.572925+00:00"
+      },
       {
         "artist": "Green Day",
         "title": "21 Guns",
