@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T10:56:03.091509+00:00",
+  "updated_at_utc": "2026-12-02T10:57:06.691026+00:00",
   "stations": {
     "kis": [
       {
@@ -465,6 +465,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Teddy Swims",
+        "title": "Mr. Know It All",
+        "detected_at_utc": "2026-12-02T10:56:33.189185+00:00"
+      },
       {
         "artist": "Alessia Cara",
         "title": "How Far I'll Go (Alessia Cara Version)",
