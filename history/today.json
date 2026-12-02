@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T16:43:53.554878+00:00",
+  "updated_at_utc": "2026-12-02T16:46:43.252360+00:00",
   "stations": {
     "kis": [
       {
@@ -905,6 +905,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Mad",
+        "detected_at_utc": "2026-12-02T16:46:43.161012+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "positions",
