@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T14:42:50.980349+00:00",
+  "updated_at_utc": "2026-12-02T14:43:54.973072+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Robin Thicke",
+        "title": "The Sweetest Love",
+        "detected_at_utc": "2026-12-02T14:43:07.755504+00:00"
+      },
       {
         "artist": "Mark McCafferty",
         "title": "On the Street (III) [II] [I]",
