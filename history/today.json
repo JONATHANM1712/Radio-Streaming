@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:44:08.009369+00:00",
+  "updated_at_utc": "2026-12-02T17:47:01.693138+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Landon Pigg",
+        "title": "Falling In Love At a Coffee Shop",
+        "detected_at_utc": "2026-12-02T17:47:01.603852+00:00"
+      },
       {
         "artist": "Mae Stephens & Meghan Trainor",
         "title": "Mr Right",
