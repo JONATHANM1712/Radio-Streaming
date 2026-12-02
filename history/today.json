@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:37:40.705624+00:00",
+  "updated_at_utc": "2026-12-02T06:41:46.732744+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mark McCafferty",
+        "title": "On the Street (III) [II] [I]",
+        "detected_at_utc": "2026-12-02T06:41:46.644025+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "7 rings",
