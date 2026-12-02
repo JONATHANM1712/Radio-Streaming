@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:00:24.259189+00:00",
+  "updated_at_utc": "2026-12-02T06:01:32.660188+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Khalid",
+        "title": "Young Dumb & Broke",
+        "detected_at_utc": "2026-12-02T06:01:32.569727+00:00"
+      },
       {
         "artist": "Vertical Horizon",
         "title": "Everything You Want",
