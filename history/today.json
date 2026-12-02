@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T04:02:20.124235+00:00",
+  "updated_at_utc": "2026-12-02T04:04:23.713053+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Maroon 5",
+        "title": "Moves Like Jagger (feat. Christina Aguilera)",
+        "detected_at_utc": "2026-12-02T04:04:23.617227+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Don't Love You No More (I'm Sorry)",
