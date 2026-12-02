@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T13:54:27.732265+00:00",
+  "updated_at_utc": "2026-12-02T13:55:30.786184+00:00",
   "stations": {
     "kis": [
       {
@@ -1307,6 +1307,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Paul McCartney & Stevie Wonder",
+        "title": "Ebony and Ivory",
+        "detected_at_utc": "2026-12-02T13:55:22.179085+00:00"
+      },
       {
         "artist": "Helloween",
         "title": "Windmill (2024 Remaster)",
