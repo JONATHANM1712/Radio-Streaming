@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:09:21.489184+00:00",
+  "updated_at_utc": "2026-12-02T17:11:15.310607+00:00",
   "stations": {
     "kis": [
       {
@@ -35,6 +35,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-12-02T17:11:15.212579+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "Don't Lie",
