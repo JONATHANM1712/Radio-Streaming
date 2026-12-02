@@ -1,8 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T10:49:46.121353+00:00",
+  "updated_at_utc": "2026-12-02T10:50:49.927658+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Beyoncé",
+        "title": "Xo",
+        "detected_at_utc": "2026-12-02T10:50:47.001456+00:00"
+      },
       {
         "artist": "Backstreet Boys",
         "title": "All I Have to Give",
