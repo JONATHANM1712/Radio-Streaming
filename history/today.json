@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T11:11:35.928268+00:00",
+  "updated_at_utc": "2026-12-02T11:12:41.611835+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Empire Of The Sun",
+        "title": "Walking on a Dream",
+        "detected_at_utc": "2026-12-02T11:12:14.801455+00:00"
+      },
       {
         "artist": "Teddy Swims",
         "title": "Mr. Know It All",
@@ -982,6 +987,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Van Halen",
+        "title": "Love Walks In",
+        "detected_at_utc": "2026-12-02T11:12:41.512709+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Linger",
