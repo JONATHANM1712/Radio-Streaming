@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T06:28:19.288900+00:00",
+  "updated_at_utc": "2026-12-02T06:29:22.368729+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-02T06:28:23.548444+00:00"
+      },
       {
         "artist": "Timbaland",
         "title": "Give It To Me (feat. Justin Timberlake & Nelly Furtado)",
@@ -707,6 +712,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Time Bandits",
+        "title": "I'm Only Shooting Love",
+        "detected_at_utc": "2026-12-02T06:28:26.447505+00:00"
+      },
       {
         "artist": "Arjan Brass",
         "title": "Leonie",
