@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:35:47.719891+00:00",
+  "updated_at_utc": "2026-12-03T15:39:04.917471+00:00",
   "stations": {
     "kis": [
       {
@@ -780,6 +780,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Stacey Ryan",
+        "title": "Fall In Love Alone",
+        "detected_at_utc": "2026-12-03T15:39:04.830172+00:00"
+      },
       {
         "artist": "Guy Sebastian",
         "title": "Angels Brought Me Here",
