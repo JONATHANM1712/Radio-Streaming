@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T06:22:49.382628+00:00",
+  "updated_at_utc": "2026-12-03T06:23:52.359680+00:00",
   "stations": {
     "kis": [
       {
@@ -305,6 +305,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Bye Bye",
+        "detected_at_utc": "2026-12-03T06:22:53.194237+00:00"
+      },
       {
         "artist": "Bad Meets Evil",
         "title": "Lighters (feat. Bruno Mars)",
