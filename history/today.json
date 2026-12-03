@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:32:58.804229+00:00",
+  "updated_at_utc": "2026-12-03T16:34:13.423704+00:00",
   "stations": {
     "kis": [
       {
@@ -855,6 +855,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Super Furry Animals",
+        "title": "Juxtapozed with U",
+        "detected_at_utc": "2026-12-03T16:34:13.322107+00:00"
+      },
       {
         "artist": "Calvin Harris, Dua Lipa & Young Thug",
         "title": "Potion",
