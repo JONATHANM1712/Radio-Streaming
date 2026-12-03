@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T17:50:30.942760+00:00",
+  "updated_at_utc": "2026-12-03T17:52:40.713390+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rihanna",
+        "title": "Unfaithful",
+        "detected_at_utc": "2026-12-03T17:52:40.606977+00:00"
+      },
       {
         "artist": "Ariana Grande & The Weeknd",
         "title": "Love Me Harder",
