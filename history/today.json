@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T08:21:29.049207+00:00",
+  "updated_at_utc": "2026-12-03T08:23:49.887281+00:00",
   "stations": {
     "kis": [
       {
@@ -400,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avicii & Sandro Cavazza",
+        "title": "Without You",
+        "detected_at_utc": "2026-12-03T08:23:49.798166+00:00"
+      },
       {
         "artist": "Phillip Phillips",
         "title": "Home",
