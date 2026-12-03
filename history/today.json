@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T12:32:48.064660+00:00",
+  "updated_at_utc": "2026-12-03T12:34:51.944990+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Save Ferris",
+        "title": "Come On Eileen",
+        "detected_at_utc": "2026-12-03T12:34:51.845535+00:00"
+      },
       {
         "artist": "Robin Thicke",
         "title": "Lost Without U",
