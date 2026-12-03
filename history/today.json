@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:08:00.031799+00:00",
+  "updated_at_utc": "2026-12-03T15:09:03.300506+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jewel",
+        "title": "Stand",
+        "detected_at_utc": "2026-12-03T15:08:09.476905+00:00"
+      },
       {
         "artist": "Gym Class Heroes",
         "title": "Stereo Hearts (feat. Adam Levine)",
@@ -740,6 +745,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Antonio George",
+        "title": "To Be Perfect",
+        "detected_at_utc": "2026-12-03T15:08:25.762025+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Perfect",
