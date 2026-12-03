@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:00:43.404736+00:00",
+  "updated_at_utc": "2026-12-03T14:01:47.373282+00:00",
   "stations": {
     "kis": [
       {
@@ -671,6 +671,11 @@
     ],
     "jak": [
       {
+        "artist": "Surfaces",
+        "title": "Sunday Best",
+        "detected_at_utc": "2026-12-03T14:00:45.753616+00:00"
+      },
+      {
         "artist": "John Legend",
         "title": "Someday (From the August Rush Soundtrack)",
         "detected_at_utc": "2026-12-03T13:59:41.639977+00:00"
@@ -1272,6 +1277,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Michael Jackson",
+        "title": "Thriller",
+        "detected_at_utc": "2026-12-03T14:01:44.908063+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "Thriller (2003 Edit)",
