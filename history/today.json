@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:44:13.012544+00:00",
+  "updated_at_utc": "2026-12-03T15:45:15.816064+00:00",
   "stations": {
     "kis": [
       {
@@ -790,6 +790,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "Say",
+        "detected_at_utc": "2026-12-03T15:45:12.555298+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
