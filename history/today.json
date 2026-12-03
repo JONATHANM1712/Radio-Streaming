@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:50:05.127362+00:00",
+  "updated_at_utc": "2026-12-03T07:52:07.860699+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dominic Fike",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-03T07:52:07.644125+00:00"
+      },
       {
         "artist": "Vierra",
         "title": "Dengarkan Curhatku",
