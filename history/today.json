@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T17:08:57.960490+00:00",
+  "updated_at_utc": "2026-12-03T17:10:02.527879+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Dj Nutscratch",
+        "title": "Lovin Life!",
+        "detected_at_utc": "2026-12-03T17:09:43.046667+00:00"
+      },
       {
         "artist": "Owl City",
         "title": "Vanilla Twilight",
