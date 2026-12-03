@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:51:11.749438+00:00",
+  "updated_at_utc": "2026-12-03T13:52:15.404028+00:00",
   "stations": {
     "kis": [
       {
@@ -655,6 +655,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-03T13:51:22.856405+00:00"
+      },
       {
         "artist": "Britney Spears",
         "title": "Toxic",
