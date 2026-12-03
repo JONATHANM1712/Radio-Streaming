@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:30:29.878824+00:00",
+  "updated_at_utc": "2026-12-03T14:31:33.293278+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Matchbox Twenty",
+        "title": "Push (Acoustic) [Bonus Track]",
+        "detected_at_utc": "2026-12-03T14:31:05.550157+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "One Last Time",
@@ -700,6 +705,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Khalid",
+        "title": "Talk (feat. Disclosure)",
+        "detected_at_utc": "2026-12-03T14:31:19.477973+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Bad Romance",
