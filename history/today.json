@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-02T17:51:07.061863+00:00",
+  "updated_at_utc": "2026-12-03T03:36:30.250591+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,16 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sheila On 7",
+        "title": "Itu Aku",
+        "detected_at_utc": "2026-12-03T03:36:27.645528+00:00"
+      },
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-03T03:35:47.811199+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
@@ -162,6 +172,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Chantal Kreviazuk",
+        "title": "Leaving On a Jet Plane",
+        "detected_at_utc": "2026-12-03T03:35:31.747179+00:00"
+      },
       {
         "artist": "David Bowie",
         "title": "Space Oddity (1979 Version) [2017 Remastered Version]",
