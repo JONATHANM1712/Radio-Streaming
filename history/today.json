@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T08:04:27.112624+00:00",
+  "updated_at_utc": "2026-12-03T08:06:08.856413+00:00",
   "stations": {
     "kis": [
       {
@@ -807,6 +807,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Genesis",
+        "title": "Mama",
+        "detected_at_utc": "2026-12-03T08:06:08.765389+00:00"
+      },
       {
         "artist": "Survivor",
         "title": "Eye of the Tiger",
