@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:27:24.742932+00:00",
+  "updated_at_utc": "2026-12-03T07:28:28.208789+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Versace On The Floor",
+        "detected_at_utc": "2026-12-03T07:27:27.787024+00:00"
+      },
       {
         "artist": "Audy",
         "title": "Arti Hadirmu",
