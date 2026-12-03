@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:29:57.095596+00:00",
+  "updated_at_utc": "2026-12-03T15:31:00.196075+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Roxette",
+        "title": "Milk and Toast and Honey",
+        "detected_at_utc": "2026-12-03T15:30:38.497291+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Stop and Stare",
@@ -770,6 +775,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Katy Perry",
+        "title": "The One That Got Away (Radio Mix)",
+        "detected_at_utc": "2026-12-03T15:30:54.660106+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "The One That Got Away",
