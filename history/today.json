@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:22:48.223254+00:00",
+  "updated_at_utc": "2026-12-03T14:24:05.161855+00:00",
   "stations": {
     "kis": [
       {
@@ -695,6 +695,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bebe Rexha & Florida Georgia Line",
+        "title": "Meant to Be",
+        "detected_at_utc": "2026-12-03T14:24:04.997306+00:00"
+      },
       {
         "artist": "John Legend",
         "title": "Someday (From the August Rush Soundtrack)",
