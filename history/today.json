@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:00:14.661004+00:00",
+  "updated_at_utc": "2026-12-03T07:01:19.435388+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JoJo",
+        "title": "Leave (Get Out)",
+        "detected_at_utc": "2026-12-03T07:00:28.222348+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
