@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T08:26:53.693061+00:00",
+  "updated_at_utc": "2026-12-03T08:29:57.979770+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SAMSONS",
+        "title": "Tak Bisa Memiliki",
+        "detected_at_utc": "2026-12-03T08:29:57.888818+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
