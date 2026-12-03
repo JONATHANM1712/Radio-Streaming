@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T18:03:02.176078+00:00",
+  "updated_at_utc": "2026-12-03T18:04:05.518719+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "John Mayer",
+        "title": "You're Gonna Live Forever in Me",
+        "detected_at_utc": "2026-12-03T18:03:54.444571+00:00"
+      },
       {
         "artist": "P!nk",
         "title": "Just Like a Pill (Main)",
@@ -187,6 +192,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rick James",
+        "title": "Give It to Me Baby",
+        "detected_at_utc": "2026-12-03T18:03:43.519475+00:00"
+      },
       {
         "artist": "Cat Stevens",
         "title": "Wild World",
