@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T05:24:23.076222+00:00",
+  "updated_at_utc": "2026-12-03T05:27:08.704988+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "Send My Love (To Your New Lover)",
+        "detected_at_utc": "2026-12-03T05:27:08.625444+00:00"
+      },
       {
         "artist": "Lauren Wood",
         "title": "Fallen (Bonus Track)",
