@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:40:55.282913+00:00",
+  "updated_at_utc": "2026-12-03T13:41:58.874838+00:00",
   "stations": {
     "kis": [
       {
@@ -640,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Britney Spears",
+        "title": "Toxic",
+        "detected_at_utc": "2026-12-03T13:41:56.040180+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Take My Breath",
