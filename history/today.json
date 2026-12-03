@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T12:05:43.867096+00:00",
+  "updated_at_utc": "2026-12-03T12:10:54.970584+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "Keep Holding On",
+        "detected_at_utc": "2026-12-03T12:10:54.883527+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Honey",
