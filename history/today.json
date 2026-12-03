@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T12:52:35.562965+00:00",
+  "updated_at_utc": "2026-12-03T12:55:42.785835+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Third Eye Blind",
+        "title": "How's It Going To Be",
+        "detected_at_utc": "2026-12-03T12:55:42.677465+00:00"
+      },
       {
         "artist": "Rida Sita Dewi",
         "title": "Kusadari",
