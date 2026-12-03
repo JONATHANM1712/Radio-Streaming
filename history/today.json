@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T04:13:12.362502+00:00",
+  "updated_at_utc": "2026-12-03T04:15:11.131204+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "POTRET",
+        "title": "Diam",
+        "detected_at_utc": "2026-12-03T04:15:10.988030+00:00"
+      },
       {
         "artist": "Elliott Yamin",
         "title": "Wait for You",
