@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T17:53:43.594923+00:00",
+  "updated_at_utc": "2026-12-03T17:54:46.492189+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rihanna",
+        "title": "Unfaithful",
+        "detected_at_utc": "2026-12-03T17:54:42.997098+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Unfaithfull",
@@ -90,6 +95,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-03T17:53:51.221673+00:00"
+      },
       {
         "artist": "Frankie J",
         "title": "Don't Wanna Try (Spanglish)",
