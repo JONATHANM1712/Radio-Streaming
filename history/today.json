@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:06:11.784462+00:00",
+  "updated_at_utc": "2026-12-03T13:07:24.511426+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jonas Blue & JP Cooper",
+        "title": "Perfect Strangers",
+        "detected_at_utc": "2026-12-03T13:07:24.389252+00:00"
+      },
       {
         "artist": "Ava Max",
         "title": "Sweet but Psycho",
