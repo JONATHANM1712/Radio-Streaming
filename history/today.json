@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:51:43.289396+00:00",
+  "updated_at_utc": "2026-12-03T14:52:57.924081+00:00",
   "stations": {
     "kis": [
       {
@@ -725,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "no na",
+        "title": "honk!",
+        "detected_at_utc": "2026-12-03T14:52:57.792978+00:00"
+      },
       {
         "artist": "ROSÉ",
         "title": "new trick",
