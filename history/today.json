@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T17:00:32.540722+00:00",
+  "updated_at_utc": "2026-12-03T17:01:35.307049+00:00",
   "stations": {
     "kis": [
       {
@@ -9,7 +9,13 @@
         "detected_at_utc": "2026-12-03T17:00:30.651728+00:00"
       }
     ],
-    "jak": [],
+    "jak": [
+      {
+        "artist": "Lily Allen",
+        "title": "Smile",
+        "detected_at_utc": "2026-12-03T17:00:46.337349+00:00"
+      }
+    ],
     "most": [
       {
         "artist": "R.E.M.",
