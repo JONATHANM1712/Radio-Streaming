@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T12:25:28.463852+00:00",
+  "updated_at_utc": "2026-12-03T12:26:31.490155+00:00",
   "stations": {
     "kis": [
       {
@@ -1057,6 +1057,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "System of Survival",
+        "detected_at_utc": "2026-12-03T12:25:30.084864+00:00"
+      },
       {
         "artist": "Scorpions",
         "title": "Rock You Like a Hurricane (2015 - Remaster)",
