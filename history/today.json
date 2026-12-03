@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T04:40:15.327361+00:00",
+  "updated_at_utc": "2026-12-03T04:41:18.811982+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Norah Jones",
+        "title": "Come Away with Me",
+        "detected_at_utc": "2026-12-03T04:40:16.438945+00:00"
+      },
       {
         "artist": "Bazzi",
         "title": "Beautiful (feat. Camila Cabello)",
