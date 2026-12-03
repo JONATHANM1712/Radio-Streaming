@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:06:59.995176+00:00",
+  "updated_at_utc": "2026-12-03T14:08:03.804863+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nicky Youre & hey daisy",
+        "title": "Sunroof (Manuel Turizo Remix)",
+        "detected_at_utc": "2026-12-03T14:08:01.735931+00:00"
+      },
       {
         "artist": "The Ting Tings",
         "title": "Shut Up and Let Me Go",
