@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:18:37.333554+00:00",
+  "updated_at_utc": "2026-12-03T16:20:56.336464+00:00",
   "stations": {
     "kis": [
       {
@@ -840,6 +840,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Major Lazer",
+        "title": "Lean On (feat. MØ & DJ Snake)",
+        "detected_at_utc": "2026-12-03T16:20:56.201823+00:00"
+      },
       {
         "artist": "Joeniar Arief",
         "title": "Rapuh",
