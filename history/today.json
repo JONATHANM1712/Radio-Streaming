@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T17:45:25.006850+00:00",
+  "updated_at_utc": "2026-12-03T17:46:42.407001+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-03T17:46:42.318536+00:00"
+      },
       {
         "artist": "Zara Larsson",
         "title": "Ain't My Fault",
