@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:25:10.222505+00:00",
+  "updated_at_utc": "2026-12-03T13:28:19.927203+00:00",
   "stations": {
     "kis": [
       {
@@ -625,6 +625,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "thank u, next",
+        "detected_at_utc": "2026-12-03T13:28:19.839012+00:00"
+      },
       {
         "artist": "Nidji",
         "title": "Bila Aku Jatuh Cinta",
