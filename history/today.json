@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:53:20.671580+00:00",
+  "updated_at_utc": "2026-12-03T13:54:23.969687+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Demi Lovato",
+        "title": "Let It Go (Single Version)",
+        "detected_at_utc": "2026-12-03T13:54:19.479330+00:00"
+      },
       {
         "artist": "Secondhand Serenade",
         "title": "Fall For You",
