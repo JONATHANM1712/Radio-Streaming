@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:28:28.208789+00:00",
+  "updated_at_utc": "2026-12-03T07:29:31.700224+00:00",
   "stations": {
     "kis": [
       {
@@ -727,6 +727,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Joan Jett & The Blackhearts",
+        "title": "I Hate Myself for Loving You",
+        "detected_at_utc": "2026-12-03T07:29:08.409814+00:00"
+      },
       {
         "artist": "Chicago",
         "title": "If You Leave Me Now (2007 Remaster)",
