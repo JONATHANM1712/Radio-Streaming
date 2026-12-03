@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:41:42.324749+00:00",
+  "updated_at_utc": "2026-12-03T15:43:10.176082+00:00",
   "stations": {
     "kis": [
       {
@@ -785,6 +785,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-03T15:43:10.070033+00:00"
+      },
       {
         "artist": "Stacey Ryan",
         "title": "Fall In Love Alone",
