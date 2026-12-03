@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T10:59:04.342451+00:00",
+  "updated_at_utc": "2026-12-03T11:01:05.491343+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mishari Rashid Alafasy",
+        "title": "Recitation 1",
+        "detected_at_utc": "2026-12-03T11:01:05.350932+00:00"
+      },
       {
         "artist": "Regina Spektor",
         "title": "Fidelity",
