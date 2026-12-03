@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T05:47:48.444470+00:00",
+  "updated_at_utc": "2026-12-03T05:49:04.250563+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-03T05:49:04.152736+00:00"
+      },
       {
         "artist": "Miley Cyrus",
         "title": "Bass Persuades",
