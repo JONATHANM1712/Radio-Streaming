@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:15:39.133381+00:00",
+  "updated_at_utc": "2026-12-03T14:16:42.956435+00:00",
   "stations": {
     "kis": [
       {
@@ -685,6 +685,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-03T14:16:37.718854+00:00"
+      },
       {
         "artist": "Clean Bandit",
         "title": "Rockabye (feat. Sean Paul & Anne-Marie)",
