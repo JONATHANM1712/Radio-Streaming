@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T17:19:51.649633+00:00",
+  "updated_at_utc": "2026-12-03T17:20:57.480203+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jason Mraz",
+        "title": "You and I Both",
+        "detected_at_utc": "2026-12-03T17:20:57.390157+00:00"
+      },
       {
         "artist": "Sherina Munaf",
         "title": "Cinta Pertama Dan Terakhir",
