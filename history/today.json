@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T11:52:09.116375+00:00",
+  "updated_at_utc": "2026-12-03T11:54:18.998165+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Goo Goo Dolls",
+        "title": "Iris",
+        "detected_at_utc": "2026-12-03T11:54:18.911523+00:00"
+      },
       {
         "artist": "Sheila On 7",
         "title": "J.A.P. (Jadikan Aku Pacarmu)",
