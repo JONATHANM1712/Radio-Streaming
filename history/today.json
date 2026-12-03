@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:29:45.097704+00:00",
+  "updated_at_utc": "2026-12-03T16:30:48.059568+00:00",
   "stations": {
     "kis": [
       {
@@ -850,6 +850,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Calvin Harris, Dua Lipa & Young Thug",
+        "title": "Potion",
+        "detected_at_utc": "2026-12-03T16:30:07.404582+00:00"
+      },
       {
         "artist": "Selena Gomez & The Scene",
         "title": "Who Says",
