@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:21:27.603181+00:00",
+  "updated_at_utc": "2026-12-03T15:23:19.391135+00:00",
   "stations": {
     "kis": [
       {
@@ -1472,6 +1472,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Tears for Fears",
+        "title": "Everybody Wants to Rule the World",
+        "detected_at_utc": "2026-12-03T15:23:19.303804+00:00"
+      },
       {
         "artist": "Soundgarden",
         "title": "Black Hole Sun",
