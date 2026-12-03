@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T08:03:23.888377+00:00",
+  "updated_at_utc": "2026-12-03T08:04:27.112624+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "B.o.B",
+        "title": "Airplanes (feat. Hayley Williams of Paramore)",
+        "detected_at_utc": "2026-12-03T08:04:23.658866+00:00"
+      },
       {
         "artist": "Christina Perri",
         "title": "jar of hearts (epic version)",
