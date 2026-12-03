@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T12:13:58.834055+00:00",
+  "updated_at_utc": "2026-12-03T12:15:01.904111+00:00",
   "stations": {
     "kis": [
       {
@@ -540,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Mraz & Colbie Caillat",
+        "title": "Lucky",
+        "detected_at_utc": "2026-12-03T12:15:01.149299+00:00"
+      },
       {
         "artist": "Leon Thomas",
         "title": "MUTT",
