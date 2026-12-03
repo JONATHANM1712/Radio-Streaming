@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:04:55.969517+00:00",
+  "updated_at_utc": "2026-12-03T15:05:58.987387+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gym Class Heroes",
+        "title": "Stereo Hearts (feat. Adam Levine)",
+        "detected_at_utc": "2026-12-03T15:05:04.627047+00:00"
+      },
       {
         "artist": "Aqua",
         "title": "Turn Back Time",
@@ -735,6 +740,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ed Sheeran",
+        "title": "Perfect",
+        "detected_at_utc": "2026-12-03T15:05:21.665466+00:00"
+      },
       {
         "artist": "Jamiroquai",
         "title": "Little L",
