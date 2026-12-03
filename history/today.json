@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T04:44:21.554543+00:00",
+  "updated_at_utc": "2026-12-03T04:45:25.229762+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Cranberries",
+        "title": "Free To Decide",
+        "detected_at_utc": "2026-12-03T04:45:00.760328+00:00"
+      },
       {
         "artist": "Afgan",
         "title": "Bukan Cinta Biasa",
@@ -170,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-03T04:45:24.312690+00:00"
+      },
       {
         "artist": "Norah Jones",
         "title": "Come Away with Me",
