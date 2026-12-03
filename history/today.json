@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:07:24.511426+00:00",
+  "updated_at_utc": "2026-12-03T13:09:17.033762+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Take That",
+        "title": "How Deep Is Your Love",
+        "detected_at_utc": "2026-12-03T13:09:16.937690+00:00"
+      },
       {
         "artist": "DJ Hitman",
         "title": "Bonnie and Clyde",
