@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T12:36:55.716285+00:00",
+  "updated_at_utc": "2026-12-03T12:40:06.279430+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Destiny's Child",
+        "title": "Bills, Bills, Bills",
+        "detected_at_utc": "2026-12-03T12:40:06.189758+00:00"
+      },
       {
         "artist": "Save Ferris",
         "title": "Come On Eileen",
