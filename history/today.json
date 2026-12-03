@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T04:57:23.013144+00:00",
+  "updated_at_utc": "2026-12-03T04:59:46.223837+00:00",
   "stations": {
     "kis": [
       {
@@ -372,6 +372,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "John Travolta & Olivia Newton-John",
+        "title": "The Grease Megamix",
+        "detected_at_utc": "2026-12-03T04:59:46.043957+00:00"
+      },
       {
         "artist": "U2",
         "title": "Until the End of the World",
