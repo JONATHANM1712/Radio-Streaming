@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:23:03.363468+00:00",
+  "updated_at_utc": "2026-12-03T16:24:06.511798+00:00",
   "stations": {
     "kis": [
       {
@@ -845,6 +845,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Winky Wiryawan",
+        "title": "Aura (feat. Afgan & Maxime Bouttier)",
+        "detected_at_utc": "2026-12-03T16:24:00.044365+00:00"
+      },
       {
         "artist": "Major Lazer",
         "title": "Lean On (feat. MØ & DJ Snake)",
