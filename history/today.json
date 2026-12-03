@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T08:42:22.985796+00:00",
+  "updated_at_utc": "2026-12-03T10:50:47.259121+00:00",
   "stations": {
     "kis": [
       {
@@ -892,6 +892,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Gank Pegangsaan",
+        "title": "Dirimu",
+        "detected_at_utc": "2026-12-03T10:50:46.950053+00:00"
+      },
       {
         "artist": "Yes",
         "title": "It Can Happen",
