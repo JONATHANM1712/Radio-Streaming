@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:24:05.161855+00:00",
+  "updated_at_utc": "2026-12-03T14:25:08.844650+00:00",
   "stations": {
     "kis": [
       {
@@ -1332,6 +1332,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Arcadia",
+        "title": "The Promise (2010 Remastered Version)",
+        "detected_at_utc": "2026-12-03T14:25:08.548790+00:00"
+      },
       {
         "artist": "U2",
         "title": "I Still Haven't Found What I'm Looking For",
