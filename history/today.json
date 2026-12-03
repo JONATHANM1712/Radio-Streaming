@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:21:59.880590+00:00",
+  "updated_at_utc": "2026-12-03T16:23:03.363468+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Alejandro Sanz",
+        "title": "The Hardest Day (con the Corrs)",
+        "detected_at_utc": "2026-12-03T16:22:43.282800+00:00"
+      },
       {
         "artist": "ADA Band",
         "title": "Manusia Bodoh",
@@ -840,6 +845,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Major Lazer",
+        "title": "Lean On (feat. MØ & DJ Snake)",
+        "detected_at_utc": "2026-12-03T16:22:58.817932+00:00"
+      },
       {
         "artist": "Major Lazer Feat. MØ & DJ Snake",
         "title": "Lean On (Prince Fox Bootleg)",
