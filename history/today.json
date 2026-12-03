@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:29:22.765476+00:00",
+  "updated_at_utc": "2026-12-03T13:31:30.969638+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jesse McCartney",
+        "title": "Leavin'",
+        "detected_at_utc": "2026-12-03T13:31:30.883282+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "thank u, next",
