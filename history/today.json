@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:16:20.835201+00:00",
+  "updated_at_utc": "2026-12-03T15:17:25.353638+00:00",
   "stations": {
     "kis": [
       {
@@ -755,6 +755,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Gabriela",
+        "detected_at_utc": "2026-12-03T15:16:36.511978+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "Just Can’t Get Enough",
