@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T17:04:35.482029+00:00",
+  "updated_at_utc": "2026-12-03T17:05:38.302350+00:00",
   "stations": {
     "kis": [
       {
@@ -16,12 +16,22 @@
     ],
     "jak": [
       {
+        "artist": "Charlie Puth",
+        "title": "How Long",
+        "detected_at_utc": "2026-12-03T17:04:51.211251+00:00"
+      },
+      {
         "artist": "Lily Allen",
         "title": "Smile",
         "detected_at_utc": "2026-12-03T17:00:46.337349+00:00"
       }
     ],
     "most": [
+      {
+        "artist": "The Trammps",
+        "title": "Disco Inferno",
+        "detected_at_utc": "2026-12-03T17:05:32.056451+00:00"
+      },
       {
         "artist": "R.E.M.",
         "title": "Nightswimming",
