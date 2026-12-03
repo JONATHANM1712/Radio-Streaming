@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:15:43.120518+00:00",
+  "updated_at_utc": "2026-12-03T07:16:47.027917+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Caught In the Act",
+        "title": "Babe",
+        "detected_at_utc": "2026-12-03T07:16:09.687650+00:00"
+      },
       {
         "artist": "Norah Jones",
         "title": "Don't Know Why",
@@ -345,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Craig David",
+        "title": "Insomnia",
+        "detected_at_utc": "2026-12-03T07:15:59.627446+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
