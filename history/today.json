@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:19:34.125582+00:00",
+  "updated_at_utc": "2026-12-03T14:20:38.151650+00:00",
   "stations": {
     "kis": [
       {
@@ -691,6 +691,11 @@
     ],
     "jak": [
       {
+        "artist": "John Legend",
+        "title": "Someday (From the August Rush Soundtrack)",
+        "detected_at_utc": "2026-12-03T14:19:48.990511+00:00"
+      },
+      {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
         "detected_at_utc": "2026-12-03T14:16:37.718854+00:00"
@@ -1317,6 +1322,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "U2",
+        "title": "I Still Haven't Found What I'm Looking For",
+        "detected_at_utc": "2026-12-03T14:19:52.477422+00:00"
+      },
       {
         "artist": "Rod Stewart",
         "title": "Sailing",
