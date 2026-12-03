@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:41:22.898572+00:00",
+  "updated_at_utc": "2026-12-03T16:42:26.295346+00:00",
   "stations": {
     "kis": [
       {
@@ -865,6 +865,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Dekat Di Hati",
+        "detected_at_utc": "2026-12-03T16:42:24.025318+00:00"
+      },
       {
         "artist": "Capital Cities",
         "title": "Safe and Sound",
