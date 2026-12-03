@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:25:39.992864+00:00",
+  "updated_at_utc": "2026-12-03T16:26:48.461399+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coldplay",
+        "title": "Magic",
+        "detected_at_utc": "2026-12-03T16:26:48.361922+00:00"
+      },
       {
         "artist": "Alejandro Sanz",
         "title": "The Hardest Day (con the Corrs)",
