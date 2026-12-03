@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:57:11.259599+00:00",
+  "updated_at_utc": "2026-12-03T15:58:14.358312+00:00",
   "stations": {
     "kis": [
       {
@@ -820,6 +820,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "5 Seconds of Summer",
+        "title": "She Looks So Perfect",
+        "detected_at_utc": "2026-12-03T15:57:27.095364+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Take a Bow (Main)",
