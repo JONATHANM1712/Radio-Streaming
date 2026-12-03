@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T10:52:47.910809+00:00",
+  "updated_at_utc": "2026-12-03T10:53:52.251895+00:00",
   "stations": {
     "kis": [
       {
@@ -435,6 +435,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lyodra & Andi Rianto",
+        "title": "Sang Dewi",
+        "detected_at_utc": "2026-12-03T10:52:52.220528+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "In My Place",
