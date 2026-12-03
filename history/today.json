@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:23:56.916567+00:00",
+  "updated_at_utc": "2026-12-03T07:25:01.292851+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Audy",
+        "title": "Arti Hadirmu",
+        "detected_at_utc": "2026-12-03T07:24:22.910926+00:00"
+      },
       {
         "artist": "Caught In the Act",
         "title": "Babe",
