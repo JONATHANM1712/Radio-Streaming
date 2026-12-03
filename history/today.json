@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T04:07:54.291910+00:00",
+  "updated_at_utc": "2026-12-03T04:08:58.151777+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chappell Roan",
+        "title": "Good Luck, Babe!",
+        "detected_at_utc": "2026-12-03T04:08:02.066927+00:00"
+      },
       {
         "artist": "Rooney",
         "title": "When Did Your Heart Go Missing?",
