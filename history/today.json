@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T03:54:38.999658+00:00",
+  "updated_at_utc": "2026-12-03T03:55:42.999777+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bigga Rankin & Trae tha Truth",
+        "title": "Use Somebody",
+        "detected_at_utc": "2026-12-03T03:55:29.942226+00:00"
+      },
       {
         "artist": "Kings of Leon",
         "title": "Use Somebody",
@@ -217,6 +222,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Foo Fighters",
+        "title": "Walking After You",
+        "detected_at_utc": "2026-12-03T03:55:23.598008+00:00"
+      },
       {
         "artist": "Lighthouse Family",
         "title": "Let It All Change",
