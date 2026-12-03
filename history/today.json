@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:20:55.626249+00:00",
+  "updated_at_utc": "2026-12-03T13:22:06.666665+00:00",
   "stations": {
     "kis": [
       {
@@ -620,6 +620,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nidji",
+        "title": "Bila Aku Jatuh Cinta",
+        "detected_at_utc": "2026-12-03T13:22:06.553413+00:00"
+      },
       {
         "artist": "Tyla",
         "title": "Water",
