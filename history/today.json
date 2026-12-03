@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T17:46:42.407001+00:00",
+  "updated_at_utc": "2026-12-03T17:48:24.386349+00:00",
   "stations": {
     "kis": [
       {
@@ -132,6 +132,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bad Company",
+        "title": "Bad Company",
+        "detected_at_utc": "2026-12-03T17:48:24.298112+00:00"
+      },
       {
         "artist": "FireHouse",
         "title": "Don't Treat Me Bad (2024 Remaster)",
