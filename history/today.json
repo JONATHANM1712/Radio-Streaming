@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:38:23.719024+00:00",
+  "updated_at_utc": "2026-12-03T07:39:46.536497+00:00",
   "stations": {
     "kis": [
       {
@@ -365,6 +365,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Blue",
+        "title": "U Make Me Wanna",
+        "detected_at_utc": "2026-12-03T07:39:46.388911+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
