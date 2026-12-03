@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:01:19.435388+00:00",
+  "updated_at_utc": "2026-12-03T07:04:46.803808+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Favorite Girl",
+        "detected_at_utc": "2026-12-03T07:04:46.509080+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "Night Changes",
