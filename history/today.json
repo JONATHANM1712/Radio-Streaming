@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:40:50.425417+00:00",
+  "updated_at_utc": "2026-12-03T07:42:51.231465+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Halsey",
+        "title": "Without Me",
+        "detected_at_utc": "2026-12-03T07:42:50.979419+00:00"
+      },
       {
         "artist": "Blue",
         "title": "U Make Me Wanna",
