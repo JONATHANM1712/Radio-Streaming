@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:48:38.595623+00:00",
+  "updated_at_utc": "2026-12-03T14:49:52.438281+00:00",
   "stations": {
     "kis": [
       {
@@ -720,6 +720,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ROSÉ",
+        "title": "new trick",
+        "detected_at_utc": "2026-12-03T14:49:52.309950+00:00"
+      },
       {
         "artist": "Sara Bareilles",
         "title": "Love Song",
