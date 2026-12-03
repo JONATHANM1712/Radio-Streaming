@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:31:33.293278+00:00",
+  "updated_at_utc": "2026-12-03T14:34:25.035222+00:00",
   "stations": {
     "kis": [
       {
@@ -705,6 +705,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "Beautiful",
+        "detected_at_utc": "2026-12-03T14:34:24.907268+00:00"
+      },
       {
         "artist": "Khalid",
         "title": "Talk (feat. Disclosure)",
