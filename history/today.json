@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T11:59:22.699786+00:00",
+  "updated_at_utc": "2026-12-03T12:00:25.769848+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Aaliyah",
+        "title": "Try Again",
+        "detected_at_utc": "2026-12-03T11:59:31.658955+00:00"
+      },
       {
         "artist": "The Goo Goo Dolls",
         "title": "Iris",
@@ -525,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Leon Thomas",
+        "title": "MUTT",
+        "detected_at_utc": "2026-12-03T11:59:26.151306+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "One More Night",
