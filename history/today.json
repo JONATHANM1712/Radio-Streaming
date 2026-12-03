@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:30:48.059568+00:00",
+  "updated_at_utc": "2026-12-03T16:31:55.825462+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "No Doubt",
+        "title": "Sunday Morning",
+        "detected_at_utc": "2026-12-03T16:31:55.740737+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Magic",
