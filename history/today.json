@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:16:47.027917+00:00",
+  "updated_at_utc": "2026-12-03T07:19:08.444943+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Artemas",
+        "title": "i like the way you kiss me",
+        "detected_at_utc": "2026-12-03T07:19:08.256298+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Insomnia",
