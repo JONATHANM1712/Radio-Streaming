@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T04:24:29.281882+00:00",
+  "updated_at_utc": "2026-12-03T04:25:33.041779+00:00",
   "stations": {
     "kis": [
       {
@@ -155,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Portugal. The Man",
+        "title": "Feel It Still",
+        "detected_at_utc": "2026-12-03T04:24:53.087951+00:00"
+      },
       {
         "artist": "Plain White T's",
         "title": "Hey There Delilah",
