@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T04:25:33.041779+00:00",
+  "updated_at_utc": "2026-12-03T04:26:55.354749+00:00",
   "stations": {
     "kis": [
       {
@@ -297,6 +297,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Queen",
+        "title": "Cool Cat",
+        "detected_at_utc": "2026-12-03T04:26:55.233777+00:00"
+      },
       {
         "artist": "Shai",
         "title": "If I Ever Fall In Love (Grooves Bedroom Mix)",
