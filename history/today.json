@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T06:17:46.715917+00:00",
+  "updated_at_utc": "2026-12-03T06:18:50.113219+00:00",
   "stations": {
     "kis": [
       {
@@ -577,6 +577,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Snow",
+        "title": "Lonely Monday Morning",
+        "detected_at_utc": "2026-12-03T06:18:43.599044+00:00"
+      },
       {
         "artist": "Faith No More",
         "title": "Easy",
