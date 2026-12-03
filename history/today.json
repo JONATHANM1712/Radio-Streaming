@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T11:34:25.893291+00:00",
+  "updated_at_utc": "2026-12-03T11:35:38.409180+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Mencuri Hati",
+        "detected_at_utc": "2026-12-03T11:35:38.312771+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "History",
