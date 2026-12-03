@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T08:18:25.119800+00:00",
+  "updated_at_utc": "2026-12-03T08:19:27.885954+00:00",
   "stations": {
     "kis": [
       {
@@ -400,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Phillip Phillips",
+        "title": "Home",
+        "detected_at_utc": "2026-12-03T08:18:43.248907+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
@@ -832,6 +837,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Alan Sorrenti",
+        "title": "If you need me now",
+        "detected_at_utc": "2026-12-03T08:19:26.430740+00:00"
+      },
       {
         "artist": "Alan Sorrenti",
         "title": "Non So Che Darei",
