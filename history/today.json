@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T11:47:00.598268+00:00",
+  "updated_at_utc": "2026-12-03T11:52:09.116375+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "One More Night",
+        "detected_at_utc": "2026-12-03T11:52:09.028798+00:00"
+      },
       {
         "artist": "Surfaces",
         "title": "Sunday Best",
