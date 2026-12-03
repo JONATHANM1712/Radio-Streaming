@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T05:00:49.900022+00:00",
+  "updated_at_utc": "2026-12-03T05:02:30.976899+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Charlie Puth",
+        "title": "One Call Away (feat. Tyga) [Remix]",
+        "detected_at_utc": "2026-12-03T05:02:30.722280+00:00"
+      },
       {
         "artist": "Aerosmith",
         "title": "I Don't Want To Miss A Thing (From \"Armageddon\" Soundtrack)",
