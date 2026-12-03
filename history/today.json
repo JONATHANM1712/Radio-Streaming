@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T06:00:25.053181+00:00",
+  "updated_at_utc": "2026-12-03T06:03:27.201152+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Wanted",
+        "title": "Glad You Came",
+        "detected_at_utc": "2026-12-03T06:03:27.093882+00:00"
+      },
       {
         "artist": "Shawn Mendes",
         "title": "Treat You Better",
