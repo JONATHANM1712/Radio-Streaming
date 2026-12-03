@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T05:04:38.629958+00:00",
+  "updated_at_utc": "2026-12-03T05:05:42.375775+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Don't Wanna Know (feat. Kendrick Lamar)",
+        "detected_at_utc": "2026-12-03T05:04:55.173225+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
