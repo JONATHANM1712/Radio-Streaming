@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T11:42:50.334404+00:00",
+  "updated_at_utc": "2026-12-03T11:45:56.108090+00:00",
   "stations": {
     "kis": [
       {
@@ -1002,6 +1002,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dire Straits",
+        "title": "Money For Nothing (Remastered 1996)",
+        "detected_at_utc": "2026-12-03T11:45:56.021810+00:00"
+      },
       {
         "artist": "Real McCoy",
         "title": "Come and Get Your Love (Radio Edit)",
