@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:13:58.559517+00:00",
+  "updated_at_utc": "2026-12-03T07:15:43.120518+00:00",
   "stations": {
     "kis": [
       {
@@ -692,6 +692,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Alice Cooper",
+        "title": "Love's a Loaded Gun",
+        "detected_at_utc": "2026-12-03T07:15:42.940916+00:00"
+      },
       {
         "artist": "Dennis Edwards",
         "title": "Don't Look Any Further",
