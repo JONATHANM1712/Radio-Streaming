@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T11:13:38.234183+00:00",
+  "updated_at_utc": "2026-12-03T11:14:41.629022+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rihanna",
+        "title": "Unfaithful",
+        "detected_at_utc": "2026-12-03T11:14:35.921525+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Unfaithfull",
@@ -471,6 +476,11 @@
     ],
     "jak": [
       {
+        "artist": "Black Eyed Peas & Justin Timberlake",
+        "title": "Where Is the Love?",
+        "detected_at_utc": "2026-12-03T11:13:39.078913+00:00"
+      },
+      {
         "artist": "Lyodra & Andi Rianto",
         "title": "Sang Dewi",
         "detected_at_utc": "2026-12-03T10:52:52.220528+00:00"
@@ -937,6 +947,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Von Groove",
+        "title": "Once In A Lifetime",
+        "detected_at_utc": "2026-12-03T11:14:37.472552+00:00"
+      },
       {
         "artist": "Lisa Loeb & Nine Stories",
         "title": "Stay (I Missed You)",
