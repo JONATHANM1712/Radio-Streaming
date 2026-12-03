@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:19:08.444943+00:00",
+  "updated_at_utc": "2026-12-03T07:20:51.634598+00:00",
   "stations": {
     "kis": [
       {
@@ -707,6 +707,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Fool's Garden",
+        "title": "Lemon Tree",
+        "detected_at_utc": "2026-12-03T07:20:51.466397+00:00"
+      },
       {
         "artist": "Alice Cooper",
         "title": "Love's a Loaded Gun",
