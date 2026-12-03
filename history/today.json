@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T08:06:08.856413+00:00",
+  "updated_at_utc": "2026-12-03T08:07:11.673922+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hindia",
+        "title": "Kita Ke Sana",
+        "detected_at_utc": "2026-12-03T08:06:26.395840+00:00"
+      },
       {
         "artist": "B.o.B",
         "title": "Airplanes (feat. Hayley Williams of Paramore)",
