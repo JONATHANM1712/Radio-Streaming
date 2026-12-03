@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T17:11:05.500610+00:00",
+  "updated_at_utc": "2026-12-03T17:12:08.287722+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Green Day",
+        "title": "Wake Me Up When September Ends",
+        "detected_at_utc": "2026-12-03T17:11:59.572455+00:00"
+      },
       {
         "artist": "Miley Cyrus",
         "title": "Bass Persuades",
