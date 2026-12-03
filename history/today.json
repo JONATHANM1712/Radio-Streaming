@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:29:31.700224+00:00",
+  "updated_at_utc": "2026-12-03T07:31:33.166230+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "Heartbreak Warfare",
+        "detected_at_utc": "2026-12-03T07:31:32.859620+00:00"
+      },
       {
         "artist": "Raisa",
         "title": "Kali Kedua",
