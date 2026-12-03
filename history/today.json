@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:53:52.424661+00:00",
+  "updated_at_utc": "2026-12-03T07:54:56.234089+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "In My Place",
+        "detected_at_utc": "2026-12-03T07:54:10.527234+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
