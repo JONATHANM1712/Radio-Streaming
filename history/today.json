@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T05:45:42.554246+00:00",
+  "updated_at_utc": "2026-12-03T05:46:45.526310+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Miley Cyrus",
+        "title": "Bass Persuades",
+        "detected_at_utc": "2026-12-03T05:45:59.125416+00:00"
+      },
       {
         "artist": "peterpan",
         "title": "Walau Habis Terang",
