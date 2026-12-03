@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:11:26.597694+00:00",
+  "updated_at_utc": "2026-12-03T13:13:29.533744+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Tulus",
+        "title": "Sepatu",
+        "detected_at_utc": "2026-12-03T13:13:29.450837+00:00"
+      },
       {
         "artist": "Take That",
         "title": "How Deep Is Your Love",
