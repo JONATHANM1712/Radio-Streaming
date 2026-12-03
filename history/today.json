@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:59:39.864703+00:00",
+  "updated_at_utc": "2026-12-03T14:00:43.404736+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kula Shaker",
+        "title": "Govinda - 2011 Remastered",
+        "detected_at_utc": "2026-12-03T14:00:33.745366+00:00"
+      },
       {
         "artist": "Ren Tobing",
         "title": "Indahnya Sepi",
@@ -666,6 +671,11 @@
     ],
     "jak": [
       {
+        "artist": "John Legend",
+        "title": "Someday (From the August Rush Soundtrack)",
+        "detected_at_utc": "2026-12-03T13:59:41.639977+00:00"
+      },
+      {
         "artist": "JENNIE",
         "title": "Less than a Lover",
         "detected_at_utc": "2026-12-03T13:56:34.684453+00:00"
@@ -1262,6 +1272,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Michael Jackson",
+        "title": "Thriller (2003 Edit)",
+        "detected_at_utc": "2026-12-03T14:00:42.299840+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "Thriller",
