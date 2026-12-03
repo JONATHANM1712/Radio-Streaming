@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:08:24.936364+00:00",
+  "updated_at_utc": "2026-12-03T16:09:42.060087+00:00",
   "stations": {
     "kis": [
       {
@@ -830,6 +830,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "twenty one pilots",
+        "title": "Stressed Out",
+        "detected_at_utc": "2026-12-03T16:09:41.970833+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Late Night Talking",
