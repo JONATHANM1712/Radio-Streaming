@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:17:25.353638+00:00",
+  "updated_at_utc": "2026-12-03T15:18:28.688067+00:00",
   "stations": {
     "kis": [
       {
@@ -1462,6 +1462,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Soundgarden",
+        "title": "Black Hole Sun",
+        "detected_at_utc": "2026-12-03T15:18:13.175111+00:00"
+      },
       {
         "artist": "Lisa Lisa & Cult Jam",
         "title": "Lost In Emotion",
