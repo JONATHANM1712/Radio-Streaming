@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:52:15.404028+00:00",
+  "updated_at_utc": "2026-12-03T13:53:20.671580+00:00",
   "stations": {
     "kis": [
       {
@@ -655,6 +655,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Yovie & Nuno",
+        "title": "Sejuta Cinta",
+        "detected_at_utc": "2026-12-03T13:52:25.089828+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
