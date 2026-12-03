@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T03:57:50.615575+00:00",
+  "updated_at_utc": "2026-12-03T03:58:54.668168+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Style",
+        "detected_at_utc": "2026-12-03T03:58:36.057693+00:00"
+      },
       {
         "artist": "Kings of Leon",
         "title": "Use Somebody",
