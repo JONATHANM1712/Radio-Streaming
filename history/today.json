@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T12:56:45.733235+00:00",
+  "updated_at_utc": "2026-12-03T12:57:56.838616+00:00",
   "stations": {
     "kis": [
       {
@@ -585,6 +585,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Core Music Publishing",
+        "title": "Sweet but Psycho + Kings & Queens",
+        "detected_at_utc": "2026-12-03T12:57:56.730463+00:00"
+      },
       {
         "artist": "Pitbull & Ne-Yo",
         "title": "Time of Our Lives",
