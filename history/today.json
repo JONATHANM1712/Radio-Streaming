@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:02:33.715606+00:00",
+  "updated_at_utc": "2026-12-03T16:03:37.063353+00:00",
   "stations": {
     "kis": [
       {
@@ -820,6 +820,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Madella Clinton",
+        "title": "Make You Feel My Love",
+        "detected_at_utc": "2026-12-03T16:03:34.738781+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Make You Feel My Love",
