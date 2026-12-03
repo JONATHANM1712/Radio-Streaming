@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:44:56.847840+00:00",
+  "updated_at_utc": "2026-12-03T14:46:00.722711+00:00",
   "stations": {
     "kis": [
       {
@@ -715,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sara Bareilles",
+        "title": "Love Song",
+        "detected_at_utc": "2026-12-03T14:45:45.371414+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Monokrom",
