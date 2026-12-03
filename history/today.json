@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T11:28:09.117247+00:00",
+  "updated_at_utc": "2026-12-03T11:29:20.967816+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "One Direction",
+        "title": "History",
+        "detected_at_utc": "2026-12-03T11:29:20.871464+00:00"
+      },
       {
         "artist": "Black Eyed Peas & Justin Timberlake",
         "title": "Where Is the Love?",
