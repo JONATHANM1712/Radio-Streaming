@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:54:23.345972+00:00",
+  "updated_at_utc": "2026-12-03T16:55:40.537526+00:00",
   "stations": {
     "kis": [
       {
@@ -880,6 +880,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "What Goes Around...Comes Around (Radio Edit)",
+        "detected_at_utc": "2026-12-03T16:55:40.442757+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "MORNING DEW (DONK)",
