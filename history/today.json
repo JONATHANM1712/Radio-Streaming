@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T11:04:16.342751+00:00",
+  "updated_at_utc": "2026-12-03T11:06:17.874242+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "K-Ci & JoJo",
+        "title": "Crazy",
+        "detected_at_utc": "2026-12-03T11:06:17.711612+00:00"
+      },
       {
         "artist": "Mishari Rashid Alafasy",
         "title": "Recitation 1",
