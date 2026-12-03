@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T05:23:20.210834+00:00",
+  "updated_at_utc": "2026-12-03T05:24:23.076222+00:00",
   "stations": {
     "kis": [
       {
@@ -432,6 +432,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sade",
+        "title": "Smooth Operator (Single Version)",
+        "detected_at_utc": "2026-12-03T05:23:20.588643+00:00"
+      },
       {
         "artist": "R.E.M.",
         "title": "Daysleeper",
