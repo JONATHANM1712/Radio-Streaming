@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T04:03:45.715245+00:00",
+  "updated_at_utc": "2026-12-03T04:04:56.718313+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rooney",
+        "title": "When Did Your Heart Go Missing?",
+        "detected_at_utc": "2026-12-03T04:04:56.541225+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "The Way (feat. Mac Miller)",
