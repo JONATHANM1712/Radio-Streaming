@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T06:47:38.856307+00:00",
+  "updated_at_utc": "2026-12-03T06:49:06.075324+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Go On Girl",
+        "detected_at_utc": "2026-12-03T06:49:05.860050+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Here's to Never Growing Up",
