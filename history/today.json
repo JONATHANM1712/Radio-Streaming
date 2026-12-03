@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T11:27:05.419889+00:00",
+  "updated_at_utc": "2026-12-03T11:28:09.117247+00:00",
   "stations": {
     "kis": [
       {
@@ -962,6 +962,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Achmad Albar",
+        "title": "Lenggang Puspita",
+        "detected_at_utc": "2026-12-03T11:27:08.096909+00:00"
+      },
       {
         "artist": "Hot Chocolate",
         "title": "You Sexy Thing",
