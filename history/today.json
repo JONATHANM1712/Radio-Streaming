@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:05:08.534820+00:00",
+  "updated_at_utc": "2026-12-03T13:06:11.784462+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "DJ Hitman",
+        "title": "Bonnie and Clyde",
+        "detected_at_utc": "2026-12-03T13:06:10.589234+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "Kiss You",
