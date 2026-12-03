@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T06:44:26.553766+00:00",
+  "updated_at_utc": "2026-12-03T06:45:31.633323+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "Here's to Never Growing Up",
+        "detected_at_utc": "2026-12-03T06:45:31.195480+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
