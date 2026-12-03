@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:34:43.980037+00:00",
+  "updated_at_utc": "2026-12-03T15:35:47.719891+00:00",
   "stations": {
     "kis": [
       {
@@ -781,6 +781,11 @@
     ],
     "jak": [
       {
+        "artist": "Guy Sebastian",
+        "title": "Angels Brought Me Here",
+        "detected_at_utc": "2026-12-03T15:35:00.099476+00:00"
+      },
+      {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
         "detected_at_utc": "2026-12-03T15:31:56.125405+00:00"
@@ -1512,6 +1517,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Erasure",
+        "title": "A Little Respect (2009 - Remaster)",
+        "detected_at_utc": "2026-12-03T15:35:34.809225+00:00"
+      },
       {
         "artist": "Merril Bainbridge",
         "title": "Mouth",
