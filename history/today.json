@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T15:12:14.761134+00:00",
+  "updated_at_utc": "2026-12-03T15:13:17.752987+00:00",
   "stations": {
     "kis": [
       {
@@ -751,6 +751,11 @@
     ],
     "jak": [
       {
+        "artist": "Black Eyed Peas",
+        "title": "Just Can’t Get Enough",
+        "detected_at_utc": "2026-12-03T15:12:30.674787+00:00"
+      },
+      {
         "artist": "ROSÉ",
         "title": "new trick",
         "detected_at_utc": "2026-12-03T15:09:27.050772+00:00"
@@ -1447,6 +1452,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lisa Lisa & Cult Jam",
+        "title": "Lost In Emotion",
+        "detected_at_utc": "2026-12-03T15:13:06.551395+00:00"
+      },
       {
         "artist": "White Lion",
         "title": "Til Death do Us Part",
