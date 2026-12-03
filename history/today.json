@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:03:37.063353+00:00",
+  "updated_at_utc": "2026-12-03T16:04:39.986924+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Destiny's Child",
+        "title": "Brown Eyes",
+        "detected_at_utc": "2026-12-03T16:04:19.961224+00:00"
+      },
       {
         "artist": "Breeze",
         "title": "Just a Feeling",
@@ -820,6 +825,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Make You Feel My Love",
+        "detected_at_utc": "2026-12-03T16:04:35.929789+00:00"
+      },
       {
         "artist": "Madella Clinton",
         "title": "Make You Feel My Love",
