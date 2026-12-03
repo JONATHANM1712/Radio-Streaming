@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:13:17.538233+00:00",
+  "updated_at_utc": "2026-12-03T14:14:28.953708+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Script",
+        "title": "For the First Time",
+        "detected_at_utc": "2026-12-03T14:14:08.112014+00:00"
+      },
       {
         "artist": "Garbage",
         "title": "The World Is Not Enough",
