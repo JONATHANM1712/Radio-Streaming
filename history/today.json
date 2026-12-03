@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:05:51.013374+00:00",
+  "updated_at_utc": "2026-12-03T07:06:54.976843+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Sign of the Times",
+        "detected_at_utc": "2026-12-03T07:06:41.086631+00:00"
+      },
       {
         "artist": "JoJo",
         "title": "Leave (Get Out)",
