@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T06:09:30.496345+00:00",
+  "updated_at_utc": "2026-12-03T06:10:33.408755+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nadhif Basalamah",
+        "title": "kota ini tak sama tanpamu",
+        "detected_at_utc": "2026-12-03T06:09:36.018738+00:00"
+      },
       {
         "artist": "Zara Larsson",
         "title": "Lush Life",
