@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T13:56:32.247404+00:00",
+  "updated_at_utc": "2026-12-03T13:57:35.683492+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ren Tobing",
+        "title": "Indahnya Sepi",
+        "detected_at_utc": "2026-12-03T13:57:26.755650+00:00"
+      },
       {
         "artist": "Demi Lovato",
         "title": "Let It Go (Single Version)",
@@ -660,6 +665,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-03T13:56:34.684453+00:00"
+      },
       {
         "artist": "Braiden Ramsey",
         "title": "Flipping Through Music",
