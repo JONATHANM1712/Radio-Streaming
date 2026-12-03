@@ -1,8 +1,13 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T06:05:33.566082+00:00",
+  "updated_at_utc": "2026-12-03T06:06:36.549810+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Eve",
+        "title": "Who's That Girl? (Karaoke)",
+        "detected_at_utc": "2026-12-03T06:06:05.091808+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "My Humps (Radio Edit)",
@@ -285,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Zara Larsson",
+        "title": "Lush Life",
+        "detected_at_utc": "2026-12-03T06:06:31.199038+00:00"
+      },
       {
         "artist": "The Wanted",
         "title": "Glad You Came",
