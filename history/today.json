@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-03T18:04:05.518719+00:00",
+  "updated_at_utc": "2026-12-03T18:06:05.776533+00:00",
   "stations": {
     "kis": [
       {
@@ -110,6 +110,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sezairi",
+        "title": "It's You",
+        "detected_at_utc": "2026-12-03T18:06:05.695121+00:00"
+      },
       {
         "artist": "Julia Michaels",
         "title": "Issues",
