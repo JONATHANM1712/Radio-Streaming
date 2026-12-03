@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T07:49:01.681921+00:00",
+  "updated_at_utc": "2026-12-03T07:50:05.127362+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Vierra",
+        "title": "Dengarkan Curhatku",
+        "detected_at_utc": "2026-12-03T07:50:03.054809+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Since U Been Gone",
