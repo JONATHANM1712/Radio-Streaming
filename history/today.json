@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T16:15:26.405561+00:00",
+  "updated_at_utc": "2026-12-03T16:16:29.643142+00:00",
   "stations": {
     "kis": [
       {
@@ -835,6 +835,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Joeniar Arief",
+        "title": "Rapuh",
+        "detected_at_utc": "2026-12-03T16:15:49.649456+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
