@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T05:28:11.555405+00:00",
+  "updated_at_utc": "2026-12-03T05:29:14.432976+00:00",
   "stations": {
     "kis": [
       {
@@ -447,6 +447,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "Let's Groove",
+        "detected_at_utc": "2026-12-03T05:28:27.307133+00:00"
+      },
       {
         "artist": "Sade",
         "title": "Smooth Operator (Single Version)",
