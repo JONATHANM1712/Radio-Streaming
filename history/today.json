@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at_utc": "2026-12-03T14:40:49.336980+00:00",
+  "updated_at_utc": "2026-12-03T14:41:53.319667+00:00",
   "stations": {
     "kis": [
       {
@@ -715,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-03T14:41:37.543818+00:00"
+      },
       {
         "artist": "Christina Aguilera",
         "title": "Beautiful",
