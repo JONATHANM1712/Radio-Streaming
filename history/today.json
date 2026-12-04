@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:19:39.392869+00:00",
+  "updated_at_utc": "2026-12-04T15:21:43.733926+00:00",
   "stations": {
     "kis": [
       {
@@ -755,6 +755,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Steve Aoki & Louis Tomlinson",
+        "title": "Just Hold On",
+        "detected_at_utc": "2026-12-04T15:21:43.588640+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "I Gotta Feeling",
