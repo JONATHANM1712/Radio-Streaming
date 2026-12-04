@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:06:27.444436+00:00",
+  "updated_at_utc": "2026-12-04T05:07:30.505090+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nelly Furtado",
+        "title": "Promiscuous (feat. Timbaland)",
+        "detected_at_utc": "2026-12-04T05:06:33.673455+00:00"
+      },
       {
         "artist": "The Ting Tings",
         "title": "Great DJ",
