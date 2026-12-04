@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T16:36:51.576145+00:00",
+  "updated_at_utc": "2026-12-04T16:37:58.104354+00:00",
   "stations": {
     "kis": [
       {
@@ -835,6 +835,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Billie Eilish & Khalid",
+        "title": "lovely",
+        "detected_at_utc": "2026-12-04T16:37:52.273808+00:00"
+      },
       {
         "artist": "Keane",
         "title": "Somewhere Only We Know",
