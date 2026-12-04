@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:53:59.058416+00:00",
+  "updated_at_utc": "2026-12-04T13:55:19.228536+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Incubus",
+        "title": "Love Hurts",
+        "detected_at_utc": "2026-12-04T13:55:19.149192+00:00"
+      },
       {
         "artist": "BOYS LIKE GIRLS",
         "title": "Two Is Better Than One (feat. Taylor Swift)",
