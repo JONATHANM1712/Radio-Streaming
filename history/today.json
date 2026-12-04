@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:34:44.951365+00:00",
+  "updated_at_utc": "2026-12-04T04:35:52.578667+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dua Lipa",
+        "title": "Don't Start Now",
+        "detected_at_utc": "2026-12-04T04:35:52.471395+00:00"
+      },
       {
         "artist": "ADA Band",
         "title": "Manusia Bodoh",
