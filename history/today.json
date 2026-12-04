@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:04:34.290618+00:00",
+  "updated_at_utc": "2026-12-04T05:06:27.444436+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Marc Anthony & Tina Arena",
+        "title": "I Want to Spend My Lifetime Loving You (Duet With Marc Anthony)",
+        "detected_at_utc": "2026-12-04T05:06:27.361102+00:00"
+      },
       {
         "artist": "Kings of Convenience",
         "title": "Know How (feat. Feist)",
