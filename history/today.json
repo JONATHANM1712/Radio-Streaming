@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T12:52:50.033035+00:00",
+  "updated_at_utc": "2026-12-04T12:53:53.832052+00:00",
   "stations": {
     "kis": [
       {
@@ -586,6 +586,11 @@
     ],
     "jak": [
       {
+        "artist": "Charlie Puth",
+        "title": "How Long",
+        "detected_at_utc": "2026-12-04T12:53:02.387387+00:00"
+      },
+      {
         "artist": "Imagine Dragons",
         "title": "On Top of the World",
         "detected_at_utc": "2026-12-04T12:47:42.507955+00:00"
@@ -1077,6 +1082,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stone Temple Pilots",
+        "title": "Plush",
+        "detected_at_utc": "2026-12-04T12:53:34.747265+00:00"
+      },
       {
         "artist": "Bananarama",
         "title": "Cruel Summer",
