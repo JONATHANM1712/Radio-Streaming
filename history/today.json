@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:23:57.829286+00:00",
+  "updated_at_utc": "2026-12-04T05:26:58.932460+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hailee Steinfeld & Alesso",
+        "title": "Let Me Go (feat. Florida Georgia Line & watt)",
+        "detected_at_utc": "2026-12-04T05:26:58.838105+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
