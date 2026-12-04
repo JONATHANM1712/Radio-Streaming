@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:24:07.216485+00:00",
+  "updated_at_utc": "2026-12-04T14:25:10.130072+00:00",
   "stations": {
     "kis": [
       {
@@ -691,6 +691,11 @@
     ],
     "jak": [
       {
+        "artist": "Emir Hermono",
+        "title": "Summer",
+        "detected_at_utc": "2026-12-04T14:24:08.923760+00:00"
+      },
+      {
         "artist": "Jesse McCartney",
         "title": "Beautiful Soul",
         "detected_at_utc": "2026-12-04T14:17:59.859097+00:00"
@@ -1317,6 +1322,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Thompson Twins",
+        "title": "Hold Me Now",
+        "detected_at_utc": "2026-12-04T14:25:06.054435+00:00"
+      },
       {
         "artist": "Joe Shyna",
         "title": "Simp Report (Skit)",
