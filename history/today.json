@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T12:15:25.194348+00:00",
+  "updated_at_utc": "2026-12-04T12:17:40.567553+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "DJ Yoshi's",
+        "title": "Superman's in Love",
+        "detected_at_utc": "2026-12-04T12:17:40.432177+00:00"
+      },
       {
         "artist": "Anda Perdana",
         "title": "Tentang Seseorang",
