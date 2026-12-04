@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T12:47:42.632693+00:00",
+  "updated_at_utc": "2026-12-04T12:48:46.344603+00:00",
   "stations": {
     "kis": [
       {
@@ -1067,6 +1067,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bananarama",
+        "title": "Cruel Summer",
+        "detected_at_utc": "2026-12-04T12:48:19.393380+00:00"
+      },
       {
         "artist": "The Black Crowes",
         "title": "Remedy",
