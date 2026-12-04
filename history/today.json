@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:43:24.702304+00:00",
+  "updated_at_utc": "2026-12-04T13:44:28.727526+00:00",
   "stations": {
     "kis": [
       {
@@ -641,6 +641,11 @@
     ],
     "jak": [
       {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-04T13:43:48.878965+00:00"
+      },
+      {
         "artist": "Simple Plan",
         "title": "Welcome to My Life",
         "detected_at_utc": "2026-12-04T13:36:22.391541+00:00"
@@ -1197,6 +1202,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Big Mountain",
+        "title": "Baby, I Love Your Way",
+        "detected_at_utc": "2026-12-04T13:44:07.939424+00:00"
+      },
       {
         "artist": "Sade",
         "title": "Paradise",
