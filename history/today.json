@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:31:42.290914+00:00",
+  "updated_at_utc": "2026-12-04T03:33:35.705483+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Budapest",
+        "title": "Is This the Best It Gets?",
+        "detected_at_utc": "2026-12-04T03:33:35.546001+00:00"
+      },
       {
         "artist": "Selena",
         "title": "I Could Fall In Love",
