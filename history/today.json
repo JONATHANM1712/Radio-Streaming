@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:10:38.597990+00:00",
+  "updated_at_utc": "2026-12-04T05:11:41.409632+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "A1",
+        "title": "One More Try",
+        "detected_at_utc": "2026-12-04T05:11:33.471225+00:00"
+      },
       {
         "artist": "Marc Anthony & Tina Arena",
         "title": "I Want to Spend My Lifetime Loving You (Duet With Marc Anthony)",
