@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T16:16:10.209720+00:00",
+  "updated_at_utc": "2026-12-04T16:17:13.159741+00:00",
   "stations": {
     "kis": [
       {
@@ -815,6 +815,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Because of You",
+        "detected_at_utc": "2026-12-04T16:17:10.941965+00:00"
+      },
       {
         "artist": "Alex Warren",
         "title": "Ordinary",
