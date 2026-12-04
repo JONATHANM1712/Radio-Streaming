@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:36:27.249549+00:00",
+  "updated_at_utc": "2026-12-04T14:38:29.165585+00:00",
   "stations": {
     "kis": [
       {
@@ -1362,6 +1362,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mr. Rodger Hane PhD",
+        "title": "Blue and Green",
+        "detected_at_utc": "2026-12-04T14:38:29.039459+00:00"
+      },
       {
         "artist": "Spargo",
         "title": "Just for You",
