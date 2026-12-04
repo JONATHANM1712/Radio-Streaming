@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:45:07.762305+00:00",
+  "updated_at_utc": "2026-12-04T03:47:28.154126+00:00",
   "stations": {
     "kis": [
       {
@@ -176,6 +176,11 @@
     ],
     "jak": [
       {
+        "artist": "She",
+        "title": "Slow Down Baby",
+        "detected_at_utc": "2026-12-04T03:47:28.114209+00:00"
+      },
+      {
         "artist": "Naif",
         "title": "Jikalau",
         "detected_at_utc": "2026-12-04T03:39:05.313427+00:00"
@@ -312,6 +317,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Margareta",
+        "title": "Eve of Glamour",
+        "detected_at_utc": "2026-12-04T03:47:28.003369+00:00"
+      },
       {
         "artist": "The Rolling Stones",
         "title": "Mixed Emotions",
