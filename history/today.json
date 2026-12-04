@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:39:14.654738+00:00",
+  "updated_at_utc": "2026-12-04T15:43:14.087629+00:00",
   "stations": {
     "kis": [
       {
@@ -1507,6 +1507,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Styx",
+        "title": "Babe",
+        "detected_at_utc": "2026-12-04T15:43:14.001079+00:00"
+      },
       {
         "artist": "Sinéad O'Connor",
         "title": "Nothing Compares 2 U",
