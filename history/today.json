@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-04T17:12:15.932951+00:00",
+  "updated_at_utc": "2026-12-04T17:13:18.704728+00:00",
   "stations": {
     "kis": [
       {
@@ -36,6 +36,11 @@
     ],
     "jak": [
       {
+        "artist": "ROSÉ",
+        "title": "new trick",
+        "detected_at_utc": "2026-12-04T17:13:17.437149+00:00"
+      },
+      {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
         "detected_at_utc": "2026-12-04T17:12:15.839469+00:00"
@@ -62,6 +67,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "ABBA",
+        "title": "Waterloo (English Version)",
+        "detected_at_utc": "2026-12-04T17:12:21.264381+00:00"
+      },
       {
         "artist": "New Kids On the Block",
         "title": "Be My Girl",
