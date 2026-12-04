@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-04T17:27:55.266117+00:00",
+  "updated_at_utc": "2026-12-04T17:28:59.172353+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Paula Abdul",
+        "title": "My Love Is for Real",
+        "detected_at_utc": "2026-12-04T17:28:57.905205+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Kiss It Better",
@@ -107,6 +112,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Club Nouveau",
+        "title": "Why You Treat Me so Bad",
+        "detected_at_utc": "2026-12-04T17:27:56.924625+00:00"
+      },
       {
         "artist": "Smokey Robinson",
         "title": "Just to See Her",
