@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T06:21:00.204742+00:00",
+  "updated_at_utc": "2026-12-04T06:22:08.168376+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-04T06:22:08.020638+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Sexy Love",
