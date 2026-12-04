@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T08:25:41.319967+00:00",
+  "updated_at_utc": "2026-12-04T08:27:42.938617+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hot Chelle Rae",
+        "title": "Tonight Tonight",
+        "detected_at_utc": "2026-12-04T08:27:42.802923+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "The Hills",
