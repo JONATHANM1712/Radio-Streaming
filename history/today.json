@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T10:37:44.742119+00:00",
+  "updated_at_utc": "2026-12-04T10:38:47.631684+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-04T10:37:45.304127+00:00"
+      },
       {
         "artist": "Rex Orange County",
         "title": "THE SHADE",
@@ -837,6 +842,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cranberries",
+        "title": "Hollywood",
+        "detected_at_utc": "2026-12-04T10:38:46.004469+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "My Girl",
