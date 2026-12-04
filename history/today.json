@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T10:56:23.007505+00:00",
+  "updated_at_utc": "2026-12-04T10:57:29.336768+00:00",
   "stations": {
     "kis": [
       {
@@ -435,6 +435,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Billie Eilish",
+        "title": "What Was I Made For? (From The Motion Picture \"Barbie\")",
+        "detected_at_utc": "2026-12-04T10:57:29.246033+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Memories (feat. Nipsey Hussle & YG)",
