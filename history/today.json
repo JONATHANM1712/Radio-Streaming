@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:49:53.053687+00:00",
+  "updated_at_utc": "2026-12-04T14:50:56.771081+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Cranberries",
+        "title": "When You're Gone",
+        "detected_at_utc": "2026-12-04T14:50:50.623924+00:00"
+      },
       {
         "artist": "Secondhand Serenade",
         "title": "Fall For You",
