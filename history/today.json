@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:38:29.165585+00:00",
+  "updated_at_utc": "2026-12-04T14:39:32.725426+00:00",
   "stations": {
     "kis": [
       {
@@ -1362,6 +1362,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Smashing Pumpkins",
+        "title": "1979 (Remastered 2012)",
+        "detected_at_utc": "2026-12-04T14:39:30.571880+00:00"
+      },
       {
         "artist": "Mr. Rodger Hane PhD",
         "title": "Blue and Green",
