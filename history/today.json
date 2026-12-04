@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:49:38.770673+00:00",
+  "updated_at_utc": "2026-12-04T13:50:50.569985+00:00",
   "stations": {
     "kis": [
       {
@@ -645,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Because of You",
+        "detected_at_utc": "2026-12-04T13:50:08.100277+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Because of You (Radio Edit)",
