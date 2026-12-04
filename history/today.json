@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:35:24.161612+00:00",
+  "updated_at_utc": "2026-12-04T14:36:27.249549+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Babyface & Gwyneth Paltrow",
+        "title": "Just My Imagination (Running Away With Me)",
+        "detected_at_utc": "2026-12-04T14:36:26.162482+00:00"
+      },
       {
         "artist": "Michael Learns to Rock",
         "title": "Sleeping Child (Remastered)",
@@ -700,6 +705,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "She Will Be Loved",
+        "detected_at_utc": "2026-12-04T14:35:26.252282+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
