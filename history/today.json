@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T16:50:33.799358+00:00",
+  "updated_at_utc": "2026-12-04T16:53:44.163293+00:00",
   "stations": {
     "kis": [
       {
@@ -855,6 +855,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "My Chemical Romance",
+        "title": "I Don't Love You",
+        "detected_at_utc": "2026-12-04T16:53:44.062561+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
