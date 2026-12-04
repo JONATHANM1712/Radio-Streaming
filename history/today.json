@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:23:50.538267+00:00",
+  "updated_at_utc": "2026-12-04T15:24:53.460409+00:00",
   "stations": {
     "kis": [
       {
@@ -760,6 +760,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-04T15:24:48.617067+00:00"
+      },
       {
         "artist": "Steve Aoki & Louis Tomlinson",
         "title": "Just Hold On",
