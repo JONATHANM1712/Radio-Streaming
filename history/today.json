@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:40:35.775772+00:00",
+  "updated_at_utc": "2026-12-04T14:43:37.643669+00:00",
   "stations": {
     "kis": [
       {
@@ -1367,6 +1367,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Daryl Hall & John Oates",
+        "title": "Maneater",
+        "detected_at_utc": "2026-12-04T14:43:37.519618+00:00"
+      },
       {
         "artist": "The Smashing Pumpkins",
         "title": "1979 (Remastered 2012)",
