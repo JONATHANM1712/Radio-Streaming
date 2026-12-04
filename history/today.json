@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T07:57:17.372349+00:00",
+  "updated_at_utc": "2026-12-04T08:10:58.651335+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "I'm with You",
+        "detected_at_utc": "2026-12-04T08:10:58.524528+00:00"
+      },
       {
         "artist": "Dido",
         "title": "White Flag",
@@ -386,6 +391,11 @@
     ],
     "jak": [
       {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-04T08:10:58.524701+00:00"
+      },
+      {
         "artist": "Ariana Grande",
         "title": "hate that i made you love me",
         "detected_at_utc": "2026-12-04T07:57:13.403590+00:00"
@@ -762,6 +772,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lisa Stansfield",
+        "title": "All Around the World",
+        "detected_at_utc": "2026-12-04T08:10:58.528454+00:00"
+      },
       {
         "artist": "Blur",
         "title": "Star Shaped",
