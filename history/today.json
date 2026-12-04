@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:37:53.556194+00:00",
+  "updated_at_utc": "2026-12-04T03:39:05.506574+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Naif",
+        "title": "Jikalau",
+        "detected_at_utc": "2026-12-04T03:39:05.313427+00:00"
+      },
       {
         "artist": "Post Malone",
         "title": "I Like You (A Happier Song) [feat. Doja Cat]",
