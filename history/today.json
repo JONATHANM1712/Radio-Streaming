@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:06:56.246323+00:00",
+  "updated_at_utc": "2026-12-04T13:07:59.903337+00:00",
   "stations": {
     "kis": [
       {
@@ -605,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Djo",
+        "title": "End of Beginning",
+        "detected_at_utc": "2026-12-04T13:07:15.485320+00:00"
+      },
       {
         "artist": "Selena Gomez & The Scene",
         "title": "Love You Like A Love Song",
