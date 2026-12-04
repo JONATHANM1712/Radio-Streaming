@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:33:35.705483+00:00",
+  "updated_at_utc": "2026-12-04T03:35:44.664761+00:00",
   "stations": {
     "kis": [
       {
@@ -165,6 +165,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Post Malone",
+        "title": "I Like You (A Happier Song) [feat. Doja Cat]",
+        "detected_at_utc": "2026-12-04T03:35:44.357684+00:00"
+      },
       {
         "artist": "USHER",
         "title": "Omg (feat. will.i.am)",
