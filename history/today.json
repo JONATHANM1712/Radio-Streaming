@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:54:52.074924+00:00",
+  "updated_at_utc": "2026-12-04T03:56:55.606409+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamiroquai",
+        "title": "Seven Days in Sunny June (Radio Edit)",
+        "detected_at_utc": "2026-12-04T03:56:55.351989+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "MORNING DEW (DONK)",
