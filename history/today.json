@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T06:26:23.610717+00:00",
+  "updated_at_utc": "2026-12-04T06:27:35.040831+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Fray",
+        "title": "You Found Me",
+        "detected_at_utc": "2026-12-04T06:27:34.878249+00:00"
+      },
       {
         "artist": "Sia",
         "title": "Unstoppable",
