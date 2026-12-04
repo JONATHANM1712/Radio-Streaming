@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T09:16:55.476008+00:00",
+  "updated_at_utc": "2026-12-04T09:17:59.946607+00:00",
   "stations": {
     "kis": [
       {
@@ -832,6 +832,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stryper",
+        "title": "In God We Trust",
+        "detected_at_utc": "2026-12-04T09:17:41.117215+00:00"
+      },
       {
         "artist": "Europe",
         "title": "Rock the Night",
