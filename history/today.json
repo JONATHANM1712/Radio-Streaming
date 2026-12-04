@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:11:08.887082+00:00",
+  "updated_at_utc": "2026-12-04T03:13:08.504639+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-04T03:13:08.304798+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "One Way or Another (Teenage Kicks)",
