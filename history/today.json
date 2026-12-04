@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T07:45:51.275550+00:00",
+  "updated_at_utc": "2026-12-04T07:46:55.008469+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Omi",
+        "title": "Cheerleader (Felix Jaehn Remix) [Radio Edit]",
+        "detected_at_utc": "2026-12-04T07:46:53.052772+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
