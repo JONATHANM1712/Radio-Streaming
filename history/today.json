@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:09:20.893530+00:00",
+  "updated_at_utc": "2026-12-04T04:10:24.720533+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Cyran Wolf",
+        "title": "Fading Illusion",
+        "detected_at_utc": "2026-12-04T04:10:15.657505+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
