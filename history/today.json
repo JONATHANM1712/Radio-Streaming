@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-04T17:05:12.087305+00:00",
+  "updated_at_utc": "2026-12-04T17:06:14.861857+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Marc Anthony",
+        "title": "My Baby You",
+        "detected_at_utc": "2026-12-04T17:06:04.551951+00:00"
+      },
       {
         "artist": "Britney Spears",
         "title": "Oops I Did It Again",
@@ -25,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nicky Youre",
+        "title": "Eyes On You",
+        "detected_at_utc": "2026-12-04T17:06:04.864466+00:00"
+      },
       {
         "artist": "WALK THE MOON",
         "title": "Shut Up and Dance",
