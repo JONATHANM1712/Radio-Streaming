@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:29:05.655185+00:00",
+  "updated_at_utc": "2026-12-04T05:30:09.157408+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-04T05:30:03.188522+00:00"
+      },
       {
         "artist": "Hailee Steinfeld & Alesso",
         "title": "Let Me Go (feat. Florida Georgia Line & watt)",
