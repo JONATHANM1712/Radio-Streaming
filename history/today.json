@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T07:56:13.709015+00:00",
+  "updated_at_utc": "2026-12-04T07:57:17.372349+00:00",
   "stations": {
     "kis": [
       {
@@ -386,6 +386,11 @@
     ],
     "jak": [
       {
+        "artist": "Ariana Grande",
+        "title": "hate that i made you love me",
+        "detected_at_utc": "2026-12-04T07:57:13.403590+00:00"
+      },
+      {
         "artist": "HONNE",
         "title": "Crying Over You ◐ (feat. BEKA)",
         "detected_at_utc": "2026-12-04T07:55:09.661209+00:00"
@@ -757,6 +762,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Blur",
+        "title": "Star Shaped",
+        "detected_at_utc": "2026-12-04T07:57:10.232569+00:00"
+      },
       {
         "artist": "Queen",
         "title": "Hammer to Fall",
