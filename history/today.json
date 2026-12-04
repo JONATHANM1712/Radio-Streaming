@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:46:10.632783+00:00",
+  "updated_at_utc": "2026-12-04T04:49:09.936695+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Miley Cyrus",
+        "title": "Bass Persuades",
+        "detected_at_utc": "2026-12-04T04:49:09.838002+00:00"
+      },
       {
         "artist": "Peter Bjorn and John",
         "title": "Young Folks",
