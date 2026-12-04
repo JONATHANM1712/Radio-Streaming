@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:21:26.560066+00:00",
+  "updated_at_utc": "2026-12-04T04:22:35.319233+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jonas Blue",
+        "title": "Rise (feat. Jack & Jack)",
+        "detected_at_utc": "2026-12-04T04:22:35.172155+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "We Belong Together",
