@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:58:54.028075+00:00",
+  "updated_at_utc": "2026-12-04T06:03:55.349984+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Christian Bautista",
+        "title": "Since I Found You",
+        "detected_at_utc": "2026-12-04T06:03:54.474246+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Trouble",
