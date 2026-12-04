@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:53:55.450690+00:00",
+  "updated_at_utc": "2026-12-04T14:54:58.766692+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sasha",
+        "title": "Owner of My Heart",
+        "detected_at_utc": "2026-12-04T14:54:57.662100+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "When You're Gone",
@@ -725,6 +730,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taio Cruz",
+        "title": "Dynamite",
+        "detected_at_utc": "2026-12-04T14:53:57.251498+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "MORNING DEW (DONK)",
