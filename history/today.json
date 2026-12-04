@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-04T17:23:46.189277+00:00",
+  "updated_at_utc": "2026-12-04T17:24:51.179959+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rihanna",
+        "title": "Kiss It Better",
+        "detected_at_utc": "2026-12-04T17:24:47.559665+00:00"
+      },
       {
         "artist": "Lenny Kravitz",
         "title": "Again",
@@ -45,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bridgit Mendler",
+        "title": "Ready or Not",
+        "detected_at_utc": "2026-12-04T17:24:46.515666+00:00"
+      },
       {
         "artist": "Duncan Sheik",
         "title": "On a High",
