@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:36:04.968422+00:00",
+  "updated_at_utc": "2026-12-04T15:37:08.142485+00:00",
   "stations": {
     "kis": [
       {
@@ -775,6 +775,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "3 Doors Down",
+        "title": "Here Without You (17 Days Acoustic Version)",
+        "detected_at_utc": "2026-12-04T15:37:07.612801+00:00"
+      },
       {
         "artist": "88rising, Stephanie Poetri & Jackson Wang",
         "title": "I Love You 3000 II",
