@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:05:18.172240+00:00",
+  "updated_at_utc": "2026-12-04T15:06:21.099013+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Alejandro Sanz",
+        "title": "The Hardest Day (con the Corrs)",
+        "detected_at_utc": "2026-12-04T15:06:17.567298+00:00"
+      },
       {
         "artist": "Luther Vandross",
         "title": "The Closer I Get to You (feat. Beyoncé)",
