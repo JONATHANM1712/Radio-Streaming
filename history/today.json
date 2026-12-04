@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:44:28.727526+00:00",
+  "updated_at_utc": "2026-12-04T13:45:31.754964+00:00",
   "stations": {
     "kis": [
       {
@@ -640,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charlie Puth",
+        "title": "Marvin Gaye (feat. Meghan Trainor)",
+        "detected_at_utc": "2026-12-04T13:44:50.943436+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
