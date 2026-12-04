@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:00:07.105499+00:00",
+  "updated_at_utc": "2026-12-04T15:01:10.420786+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Luther Vandross",
+        "title": "The Closer I Get to You (feat. Beyoncé)",
+        "detected_at_utc": "2026-12-04T15:00:07.607168+00:00"
+      },
       {
         "artist": "Sasha",
         "title": "Owner of My Heart",
