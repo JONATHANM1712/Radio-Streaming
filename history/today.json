@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:03:48.200366+00:00",
+  "updated_at_utc": "2026-12-04T03:04:52.010838+00:00",
   "stations": {
     "kis": [
       {
@@ -222,6 +222,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire & Fatboy Slim",
+        "title": "September / The Joker",
+        "detected_at_utc": "2026-12-04T03:03:53.192167+00:00"
+      },
       {
         "artist": "Earth, Wind & Fire",
         "title": "September",
