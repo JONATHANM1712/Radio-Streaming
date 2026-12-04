@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:12:44.289693+00:00",
+  "updated_at_utc": "2026-12-04T05:13:47.087332+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Script",
+        "title": "Superheroes",
+        "detected_at_utc": "2026-12-04T05:13:42.248862+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
