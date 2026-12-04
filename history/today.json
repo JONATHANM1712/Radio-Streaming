@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:23:04.361198+00:00",
+  "updated_at_utc": "2026-12-04T14:24:07.216485+00:00",
   "stations": {
     "kis": [
       {
@@ -1317,6 +1317,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Joe Shyna",
+        "title": "Simp Report (Skit)",
+        "detected_at_utc": "2026-12-04T14:24:04.481417+00:00"
+      },
       {
         "artist": "Pink Floyd",
         "title": "The Great Gig In the Sky",
