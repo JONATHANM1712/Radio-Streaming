@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:52:56.252384+00:00",
+  "updated_at_utc": "2026-12-04T13:53:59.058416+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Dean",
+        "title": "So Easy (To Fall In Love)",
+        "detected_at_utc": "2026-12-04T13:53:16.779445+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Because of You",
