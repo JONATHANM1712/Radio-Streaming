@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:08:39.154099+00:00",
+  "updated_at_utc": "2026-12-04T05:10:38.597990+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-04T05:10:38.495790+00:00"
+      },
       {
         "artist": "Nelly Furtado",
         "title": "Promiscuous (feat. Timbaland)",
