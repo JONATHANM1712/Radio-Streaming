@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:54:58.766692+00:00",
+  "updated_at_utc": "2026-12-04T14:57:02.793693+00:00",
   "stations": {
     "kis": [
       {
@@ -730,6 +730,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Echosmith",
+        "title": "Cool Kids",
+        "detected_at_utc": "2026-12-04T14:57:02.683133+00:00"
+      },
       {
         "artist": "Taio Cruz",
         "title": "Dynamite",
