@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:09:03.403040+00:00",
+  "updated_at_utc": "2026-12-04T13:10:07.282591+00:00",
   "stations": {
     "kis": [
       {
@@ -605,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-12-04T13:09:32.583439+00:00"
+      },
       {
         "artist": "Djo",
         "title": "End of Beginning",
