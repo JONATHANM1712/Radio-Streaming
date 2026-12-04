@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:08:40.126519+00:00",
+  "updated_at_utc": "2026-12-04T14:09:43.309803+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Aaliyah",
+        "title": "Miss You",
+        "detected_at_utc": "2026-12-04T14:09:42.832864+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "Night Changes",
@@ -670,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-04T14:08:45.284047+00:00"
+      },
       {
         "artist": "Avicii",
         "title": "The Nights",
