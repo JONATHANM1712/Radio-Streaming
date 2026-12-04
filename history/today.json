@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:49:33.986828+00:00",
+  "updated_at_utc": "2026-12-04T03:50:41.135195+00:00",
   "stations": {
     "kis": [
       {
@@ -327,6 +327,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Jewel",
+        "title": "Hands",
+        "detected_at_utc": "2026-12-04T03:50:40.975787+00:00"
+      },
       {
         "artist": "David Lee Roth",
         "title": "That's Life",
