@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T16:21:14.291338+00:00",
+  "updated_at_utc": "2026-12-04T16:23:23.189168+00:00",
   "stations": {
     "kis": [
       {
@@ -820,6 +820,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kygo",
+        "title": "Stargazing (feat. Justin Jesso)",
+        "detected_at_utc": "2026-12-04T16:23:23.089436+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Because of You",
