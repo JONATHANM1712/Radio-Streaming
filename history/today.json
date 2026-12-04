@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:11:44.718364+00:00",
+  "updated_at_utc": "2026-12-04T14:12:48.079996+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bigga Rankin & Trae tha Truth",
+        "title": "Use Somebody",
+        "detected_at_utc": "2026-12-04T14:11:50.334158+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
