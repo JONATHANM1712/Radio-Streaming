@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:34:10.990205+00:00",
+  "updated_at_utc": "2026-12-04T13:36:22.513319+00:00",
   "stations": {
     "kis": [
       {
@@ -635,6 +635,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Simple Plan",
+        "title": "Welcome to My Life",
+        "detected_at_utc": "2026-12-04T13:36:22.391541+00:00"
+      },
       {
         "artist": "Paris Hilton",
         "title": "Stars Are Blind",
