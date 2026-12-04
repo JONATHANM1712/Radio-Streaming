@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:27:44.911522+00:00",
+  "updated_at_utc": "2026-12-04T04:28:47.849222+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-04T04:28:43.494002+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Paparazzi",
