@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T16:27:27.125976+00:00",
+  "updated_at_utc": "2026-12-04T16:28:30.036102+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Brandy",
+        "title": "Have You Ever",
+        "detected_at_utc": "2026-12-04T16:27:27.715733+00:00"
+      },
       {
         "artist": "Timbaland",
         "title": "Apologize (feat. OneRepublic)",
@@ -825,6 +830,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Train",
+        "title": "Marry Me",
+        "detected_at_utc": "2026-12-04T16:27:29.624903+00:00"
+      },
       {
         "artist": "Kygo",
         "title": "Stargazing (feat. Justin Jesso)",
