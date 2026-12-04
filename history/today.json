@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:46:22.778872+00:00",
+  "updated_at_utc": "2026-12-04T15:47:25.525302+00:00",
   "stations": {
     "kis": [
       {
@@ -786,6 +786,11 @@
     ],
     "jak": [
       {
+        "artist": "Clean Bandit",
+        "title": "Symphony (feat. Zara Larsson)",
+        "detected_at_utc": "2026-12-04T15:47:24.310801+00:00"
+      },
+      {
         "artist": "Capital Cities",
         "title": "Safe and Sound",
         "detected_at_utc": "2026-12-04T15:46:22.689347+00:00"
@@ -1517,6 +1522,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Aeroplane",
+        "detected_at_utc": "2026-12-04T15:47:19.926738+00:00"
+      },
       {
         "artist": "Styx",
         "title": "Babe",
