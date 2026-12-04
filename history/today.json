@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:38:50.350288+00:00",
+  "updated_at_utc": "2026-12-04T04:39:53.423262+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Abhijeet & Shah Rukh Khan",
+        "title": "Main To Hoon Pagal",
+        "detected_at_utc": "2026-12-04T04:38:56.363794+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "Don't Start Now",
