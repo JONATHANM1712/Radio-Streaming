@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:31:58.876414+00:00",
+  "updated_at_utc": "2026-12-04T15:33:01.721145+00:00",
   "stations": {
     "kis": [
       {
@@ -771,6 +771,11 @@
     ],
     "jak": [
       {
+        "artist": "88rising, Stephanie Poetri & Jackson Wang",
+        "title": "I Love You 3000 II",
+        "detected_at_utc": "2026-12-04T15:33:01.430342+00:00"
+      },
+      {
         "artist": "Michael Bublé",
         "title": "Everything",
         "detected_at_utc": "2026-12-04T15:29:56.903209+00:00"
@@ -1487,6 +1492,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bon Jovi",
+        "title": "I'll Be There for You",
+        "detected_at_utc": "2026-12-04T15:32:58.554506+00:00"
+      },
       {
         "artist": "Foreigner",
         "title": "I Want to Know What Love Is",
