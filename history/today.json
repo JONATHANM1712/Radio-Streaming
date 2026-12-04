@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:24:53.460409+00:00",
+  "updated_at_utc": "2026-12-04T15:25:56.543651+00:00",
   "stations": {
     "kis": [
       {
@@ -1472,6 +1472,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Foreigner",
+        "title": "I Want to Know What Love Is",
+        "detected_at_utc": "2026-12-04T15:25:47.686695+00:00"
+      },
       {
         "artist": "Stryper",
         "title": "I Believe In You",
