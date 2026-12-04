@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:17:16.469407+00:00",
+  "updated_at_utc": "2026-12-04T03:18:20.720312+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "John Legend",
+        "title": "Ordinary People",
+        "detected_at_utc": "2026-12-04T03:18:11.410841+00:00"
+      },
       {
         "artist": "Raisa",
         "title": "Kali Kedua",
