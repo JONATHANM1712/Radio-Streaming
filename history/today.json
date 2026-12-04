@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:43:02.025986+00:00",
+  "updated_at_utc": "2026-12-04T04:44:04.869640+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shade K",
+        "title": "Funk the Police",
+        "detected_at_utc": "2026-12-04T04:43:56.448205+00:00"
+      },
       {
         "artist": "Kahitna",
         "title": "Engga Ngerti",
@@ -235,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Peter Bjorn and John",
+        "title": "Young Folks",
+        "detected_at_utc": "2026-12-04T04:44:03.302479+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
