@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T06:32:53.708615+00:00",
+  "updated_at_utc": "2026-12-04T06:35:11.839113+00:00",
   "stations": {
     "kis": [
       {
@@ -365,6 +365,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dewa 19",
+        "title": "Separuh Nafas",
+        "detected_at_utc": "2026-12-04T06:35:11.687955+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
