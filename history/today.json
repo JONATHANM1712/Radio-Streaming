@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:50:27.589098+00:00",
+  "updated_at_utc": "2026-12-04T15:51:30.463665+00:00",
   "stations": {
     "kis": [
       {
@@ -790,6 +790,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "With You",
+        "detected_at_utc": "2026-12-04T15:50:28.936426+00:00"
+      },
       {
         "artist": "Clean Bandit",
         "title": "Symphony (feat. Zara Larsson)",
