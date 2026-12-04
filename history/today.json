@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:43:14.034762+00:00",
+  "updated_at_utc": "2026-12-04T03:45:07.762305+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Fumiya Fujii",
+        "title": "TRUE LOVE",
+        "detected_at_utc": "2026-12-04T03:45:07.588520+00:00"
+      },
       {
         "artist": "Geisha",
         "title": "Cinta Dan Benci",
