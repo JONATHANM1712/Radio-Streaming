@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T02:57:38.809181+00:00",
+  "updated_at_utc": "2026-12-04T02:58:42.682470+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DNCE",
+        "title": "Cake By The Ocean",
+        "detected_at_utc": "2026-12-04T02:57:42.821775+00:00"
+      },
       {
         "artist": "Sezairi",
         "title": "It's You",
