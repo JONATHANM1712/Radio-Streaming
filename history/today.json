@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T07:42:44.565274+00:00",
+  "updated_at_utc": "2026-12-04T07:45:51.275550+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-04T07:45:51.109459+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Separuh Nafas",
