@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:46:25.498458+00:00",
+  "updated_at_utc": "2026-12-04T05:47:28.261807+00:00",
   "stations": {
     "kis": [
       {
@@ -320,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-04T05:46:27.742046+00:00"
+      },
       {
         "artist": "Jet",
         "title": "Look What You've Done",
