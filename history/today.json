@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T16:10:01.811402+00:00",
+  "updated_at_utc": "2026-12-04T16:11:04.877988+00:00",
   "stations": {
     "kis": [
       {
@@ -810,6 +810,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Kulakukan Semua Untukmu",
+        "detected_at_utc": "2026-12-04T16:11:00.719346+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
