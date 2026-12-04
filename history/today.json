@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:13:08.504639+00:00",
+  "updated_at_utc": "2026-12-04T03:14:12.502492+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Raisa",
+        "title": "Kali Kedua",
+        "detected_at_utc": "2026-12-04T03:14:04.602839+00:00"
+      },
       {
         "artist": "Fastball",
         "title": "Out of My Head",
@@ -252,6 +257,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Band Aid",
+        "title": "Do They Know It's Christmas? (1984 Version)",
+        "detected_at_utc": "2026-12-04T03:14:11.004896+00:00"
+      },
       {
         "artist": "Aswad",
         "title": "Next To You",
