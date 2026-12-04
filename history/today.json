@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:14:17.463320+00:00",
+  "updated_at_utc": "2026-12-04T04:15:20.983477+00:00",
   "stations": {
     "kis": [
       {
@@ -206,6 +206,11 @@
     ],
     "jak": [
       {
+        "artist": "Farrel Hilal",
+        "title": "Keliling",
+        "detected_at_utc": "2026-12-04T04:14:21.775858+00:00"
+      },
+      {
         "artist": "Britney Spears",
         "title": "Circus",
         "detected_at_utc": "2026-12-04T04:11:17.195500+00:00"
@@ -382,6 +387,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mötley Crüe",
+        "title": "You're All I Need",
+        "detected_at_utc": "2026-12-04T04:14:24.990878+00:00"
+      },
       {
         "artist": "Kim Ngân Media",
         "title": "Holiday In Cambodia",
