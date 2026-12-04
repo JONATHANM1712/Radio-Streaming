@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:06:21.099013+00:00",
+  "updated_at_utc": "2026-12-04T15:07:24.138634+00:00",
   "stations": {
     "kis": [
       {
@@ -740,6 +740,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-04T15:07:19.842290+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "Gravity",
