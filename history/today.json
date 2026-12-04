@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T07:53:04.282461+00:00",
+  "updated_at_utc": "2026-12-04T07:55:09.794830+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "HONNE",
+        "title": "Crying Over You ◐ (feat. BEKA)",
+        "detected_at_utc": "2026-12-04T07:55:09.661209+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Obsessed",
