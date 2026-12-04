@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T11:25:24.798886+00:00",
+  "updated_at_utc": "2026-12-04T11:27:34.570504+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nathan Lane, Ernie Sabella, Jason Weaver & Joseph Williams",
+        "title": "Hakuna Matata",
+        "detected_at_utc": "2026-12-04T11:27:34.471128+00:00"
+      },
       {
         "artist": "Lea Salonga & Brad Kane",
         "title": "A Whole New World (Soundtrack Version)",
