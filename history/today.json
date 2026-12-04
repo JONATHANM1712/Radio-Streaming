@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:12:48.079996+00:00",
+  "updated_at_utc": "2026-12-04T14:13:51.538353+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Crash Test Dummies",
+        "title": "Mmm Mmm Mmm Mmm",
+        "detected_at_utc": "2026-12-04T14:13:49.289824+00:00"
+      },
       {
         "artist": "Aaliyah",
         "title": "Miss You",
@@ -675,6 +680,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kings of Leon",
+        "title": "Use Somebody",
+        "detected_at_utc": "2026-12-04T14:12:52.015589+00:00"
+      },
       {
         "artist": "Bigga Rankin & Trae tha Truth",
         "title": "Use Somebody",
