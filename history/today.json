@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T12:44:34.575830+00:00",
+  "updated_at_utc": "2026-12-04T12:47:42.632693+00:00",
   "stations": {
     "kis": [
       {
@@ -575,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Imagine Dragons",
+        "title": "On Top of the World",
+        "detected_at_utc": "2026-12-04T12:47:42.507955+00:00"
+      },
       {
         "artist": "Scott Buckley",
         "title": "Legacy (Special Version)",
