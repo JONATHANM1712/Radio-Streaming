@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T08:24:36.377181+00:00",
+  "updated_at_utc": "2026-12-04T08:25:41.319967+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "3T",
+        "title": "Didn't Mean to Hurt You",
+        "detected_at_utc": "2026-12-04T08:24:37.777808+00:00"
+      },
       {
         "artist": "Ruth Sahanaya",
         "title": "Ingin Kumiliki",
@@ -400,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Weeknd",
+        "title": "The Hills",
+        "detected_at_utc": "2026-12-04T08:24:38.230648+00:00"
+      },
       {
         "artist": "Jae Wickid",
         "title": "Kill Bill Reply (Cover)",
