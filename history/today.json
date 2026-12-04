@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:15:51.245440+00:00",
+  "updated_at_utc": "2026-12-04T14:16:54.357227+00:00",
   "stations": {
     "kis": [
       {
@@ -680,6 +680,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Dean",
+        "title": "So Easy (To Fall In Love)",
+        "detected_at_utc": "2026-12-04T14:15:56.752710+00:00"
+      },
       {
         "artist": "Kings of Leon",
         "title": "Use Somebody",
