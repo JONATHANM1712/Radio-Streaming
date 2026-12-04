@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T16:39:00.965311+00:00",
+  "updated_at_utc": "2026-12-04T16:41:05.986981+00:00",
   "stations": {
     "kis": [
       {
@@ -1642,6 +1642,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Warrant",
+        "title": "Heaven",
+        "detected_at_utc": "2026-12-04T16:41:05.868985+00:00"
+      },
       {
         "artist": "Culture Club",
         "title": "Time (Clock of the Heart)",
