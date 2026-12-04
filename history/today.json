@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:41:01.847923+00:00",
+  "updated_at_utc": "2026-12-04T04:43:02.025986+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-04T04:43:01.929972+00:00"
+      },
       {
         "artist": "Abhijeet & Shah Rukh Khan",
         "title": "Main To Hoon Pagal",
