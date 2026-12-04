@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:29:50.711114+00:00",
+  "updated_at_utc": "2026-12-04T04:31:47.429241+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADA Band",
+        "title": "Manusia Bodoh",
+        "detected_at_utc": "2026-12-04T04:31:47.311487+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
