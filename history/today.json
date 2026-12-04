@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-04T17:10:20.382689+00:00",
+  "updated_at_utc": "2026-12-04T17:12:15.932951+00:00",
   "stations": {
     "kis": [
       {
@@ -35,6 +35,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-04T17:12:15.839469+00:00"
+      },
       {
         "artist": "USHER",
         "title": "Confessions, Pt. II",
