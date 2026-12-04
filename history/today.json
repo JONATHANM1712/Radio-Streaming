@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T11:27:34.570504+00:00",
+  "updated_at_utc": "2026-12-04T11:29:40.512583+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-12-04T11:29:40.425370+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "Last Friday Night (T.G.I.F.)",
