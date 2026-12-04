@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:41:19.787417+00:00",
+  "updated_at_utc": "2026-12-04T05:43:27.513454+00:00",
   "stations": {
     "kis": [
       {
@@ -597,6 +597,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Smashing Pumpkins",
+        "title": "Bullet With Butterfly Wings (Remastered 2012)",
+        "detected_at_utc": "2026-12-04T05:43:27.420187+00:00"
+      },
       {
         "artist": "Edie Brickell & New Bohemians",
         "title": "What I Am",
