@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:06:59.329624+00:00",
+  "updated_at_utc": "2026-12-04T03:08:03.820643+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Crash Adams",
+        "title": "Good Side",
+        "detected_at_utc": "2026-12-04T03:08:00.269476+00:00"
+      },
       {
         "artist": "Fergie",
         "title": "London Bridge (Radio Edit) [Oh Snap]",
