@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T11:19:19.969787+00:00",
+  "updated_at_utc": "2026-12-04T11:20:22.663516+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Chuck Riley",
+        "title": "Aladdin (Storyteller Version)",
+        "detected_at_utc": "2026-12-04T11:20:17.472833+00:00"
+      },
       {
         "artist": "Angela Lansbury",
         "title": "Beauty and the Beast",
