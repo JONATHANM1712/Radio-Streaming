@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T11:16:04.690250+00:00",
+  "updated_at_utc": "2026-12-04T11:17:07.512745+00:00",
   "stations": {
     "kis": [
       {
@@ -897,6 +897,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Poison",
+        "title": "Every Rose Has Its Thorn",
+        "detected_at_utc": "2026-12-04T11:17:06.716326+00:00"
+      },
       {
         "artist": "Mark Owen",
         "title": "Child (Full Length)",
