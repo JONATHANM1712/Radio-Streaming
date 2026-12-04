@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:58:18.552780+00:00",
+  "updated_at_utc": "2026-12-04T04:59:24.860351+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Ting Tings",
+        "title": "Great DJ",
+        "detected_at_utc": "2026-12-04T04:59:24.771822+00:00"
+      },
       {
         "artist": "James Arthur",
         "title": "Impossible",
