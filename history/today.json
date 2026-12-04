@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:06:39.661139+00:00",
+  "updated_at_utc": "2026-12-04T14:08:40.126519+00:00",
   "stations": {
     "kis": [
       {
@@ -1272,6 +1272,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kool & The Gang",
+        "title": "Jungle Boogie",
+        "detected_at_utc": "2026-12-04T14:08:40.008126+00:00"
+      },
       {
         "artist": "Club Nouveau",
         "title": "Lean on Me",
