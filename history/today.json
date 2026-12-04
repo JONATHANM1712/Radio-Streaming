@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:44:40.820096+00:00",
+  "updated_at_utc": "2026-12-04T14:45:44.034640+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Luzian",
+        "title": "Look to My Face",
+        "detected_at_utc": "2026-12-04T14:45:41.816909+00:00"
+      },
       {
         "artist": "Chrisye",
         "title": "Untukku",
@@ -710,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ALEXA",
+        "title": "J.P.P. (Jangan Pernah Pergi)",
+        "detected_at_utc": "2026-12-04T14:44:40.949201+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Beauty and a Beat (feat. Nicki Minaj)",
