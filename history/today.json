@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:56:34.087384+00:00",
+  "updated_at_utc": "2026-12-04T15:57:40.174926+00:00",
   "stations": {
     "kis": [
       {
@@ -795,6 +795,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Miley Cyrus",
+        "title": "Bass Persuades",
+        "detected_at_utc": "2026-12-04T15:57:40.086918+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "With You",
