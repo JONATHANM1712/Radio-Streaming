@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-04T17:15:20.919273+00:00",
+  "updated_at_utc": "2026-12-04T17:16:24.071267+00:00",
   "stations": {
     "kis": [
       {
@@ -72,6 +72,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "a-ha",
+        "title": "Manhattan Skyline",
+        "detected_at_utc": "2026-12-04T17:15:25.889607+00:00"
+      },
       {
         "artist": "ABBA",
         "title": "Waterloo (English Version)",
