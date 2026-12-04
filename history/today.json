@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T12:56:16.017739+00:00",
+  "updated_at_utc": "2026-12-04T12:57:20.359931+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rihanna",
+        "title": "Unfaithfull",
+        "detected_at_utc": "2026-12-04T12:57:17.522814+00:00"
+      },
       {
         "artist": "Chicago",
         "title": "You Come to My Senses",
