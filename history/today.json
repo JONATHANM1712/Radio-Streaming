@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:04:52.010838+00:00",
+  "updated_at_utc": "2026-12-04T03:05:55.726128+00:00",
   "stations": {
     "kis": [
       {
@@ -131,6 +131,11 @@
     ],
     "jak": [
       {
+        "artist": "Fergie",
+        "title": "London Bridge (Radio Edit) [Oh Snap]",
+        "detected_at_utc": "2026-12-04T03:04:54.145370+00:00"
+      },
+      {
         "artist": "DNCE",
         "title": "Cake By The Ocean",
         "detected_at_utc": "2026-12-04T02:57:42.821775+00:00"
@@ -222,6 +227,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "September",
+        "detected_at_utc": "2026-12-04T03:04:54.780440+00:00"
+      },
       {
         "artist": "Earth, Wind & Fire & Fatboy Slim",
         "title": "September / The Joker",
