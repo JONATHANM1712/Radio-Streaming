@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T11:33:40.244538+00:00",
+  "updated_at_utc": "2026-12-04T11:39:03.088453+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Judy Kuhn",
+        "title": "Colors of the Wind",
+        "detected_at_utc": "2026-12-04T11:39:02.997306+00:00"
+      },
       {
         "artist": "Roy Dotrice",
         "title": "The Lion King (Storyteller)",
