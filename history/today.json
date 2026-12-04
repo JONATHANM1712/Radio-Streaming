@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T12:26:01.121365+00:00",
+  "updated_at_utc": "2026-12-04T12:27:04.347553+00:00",
   "stations": {
     "kis": [
       {
@@ -560,6 +560,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-04T12:26:56.230777+00:00"
+      },
       {
         "artist": "Calvin Harris & Rihanna",
         "title": "This Is What You Came For",
