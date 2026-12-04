@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T15:29:56.995905+00:00",
+  "updated_at_utc": "2026-12-04T15:31:58.876414+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Simply Red",
+        "title": "Say You Love Me",
+        "detected_at_utc": "2026-12-04T15:31:58.785325+00:00"
+      },
       {
         "artist": "Tommy Page",
         "title": "A Shoulder to Cry On",
