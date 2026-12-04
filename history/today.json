@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T14:47:45.639684+00:00",
+  "updated_at_utc": "2026-12-04T14:48:49.471623+00:00",
   "stations": {
     "kis": [
       {
@@ -720,6 +720,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "MORNING DEW (DONK)",
+        "detected_at_utc": "2026-12-04T14:48:48.120164+00:00"
+      },
       {
         "artist": "ALEXA",
         "title": "J.P.P. (Jangan Pernah Pergi)",
