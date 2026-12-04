@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T06:15:36.590102+00:00",
+  "updated_at_utc": "2026-12-04T06:17:57.795593+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Sexy Love",
+        "detected_at_utc": "2026-12-04T06:17:57.574351+00:00"
+      },
       {
         "artist": "Madonna & Sabrina Carpenter",
         "title": "Bring Your Love",
