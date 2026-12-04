@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T07:46:55.008469+00:00",
+  "updated_at_utc": "2026-12-04T07:47:58.878836+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Colbie Caillat",
+        "title": "Bubbly",
+        "detected_at_utc": "2026-12-04T07:47:55.102822+00:00"
+      },
       {
         "artist": "Color Me Badd",
         "title": "The Earth, The Sun, The Rain (David \"Frazerman\" Frazer Remix)",
