@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:10:04.367224+00:00",
+  "updated_at_utc": "2026-12-04T03:11:08.887082+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Fastball",
+        "title": "Out of My Head",
+        "detected_at_utc": "2026-12-04T03:10:59.492399+00:00"
+      },
       {
         "artist": "Pretenders",
         "title": "I'll Stand By You",
@@ -135,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "One Direction",
+        "title": "One Way or Another (Teenage Kicks)",
+        "detected_at_utc": "2026-12-04T03:11:04.980538+00:00"
+      },
       {
         "artist": "Crash Adams",
         "title": "Good Side",
