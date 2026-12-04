@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T04:32:51.085252+00:00",
+  "updated_at_utc": "2026-12-04T04:34:44.951365+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Goo Goo Dolls",
+        "title": "Iris",
+        "detected_at_utc": "2026-12-04T04:34:44.863583+00:00"
+      },
       {
         "artist": "Labrinth",
         "title": "Beneath Your Beautiful (feat. Emeli Sande)",
