@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T08:13:05.488676+00:00",
+  "updated_at_utc": "2026-12-04T08:14:09.105144+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Daughtry",
+        "title": "Home",
+        "detected_at_utc": "2026-12-04T08:14:03.612492+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
