@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:56:22.064477+00:00",
+  "updated_at_utc": "2026-12-04T13:58:28.742716+00:00",
   "stations": {
     "kis": [
       {
@@ -655,6 +655,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashanti",
+        "title": "Foolish",
+        "detected_at_utc": "2026-12-04T13:58:28.639443+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
