@@ -1,8 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T03:36:48.992483+00:00",
+  "updated_at_utc": "2026-12-04T03:37:53.556194+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Geisha",
+        "title": "Cinta Dan Benci",
+        "detected_at_utc": "2026-12-04T03:37:51.305314+00:00"
+      },
       {
         "artist": "Budapest",
         "title": "Is This the Best It Gets?",
