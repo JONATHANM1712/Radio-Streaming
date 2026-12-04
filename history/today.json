@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-04T17:24:51.179959+00:00",
+  "updated_at_utc": "2026-12-04T17:26:51.283861+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gorillaz",
+        "title": "Album Mix Tape (feat. Daley)",
+        "detected_at_utc": "2026-12-04T17:26:51.155366+00:00"
+      },
       {
         "artist": "Bridgit Mendler",
         "title": "Ready or Not",
