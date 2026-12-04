@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T16:15:06.806060+00:00",
+  "updated_at_utc": "2026-12-04T16:16:10.209720+00:00",
   "stations": {
     "kis": [
       {
@@ -1582,6 +1582,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bon Jovi",
+        "title": "Wanted Dead or Alive",
+        "detected_at_utc": "2026-12-04T16:16:06.443219+00:00"
+      },
       {
         "artist": "Freddie Mercury",
         "title": "There Must Be More to Life Than This (Special Edition)",
