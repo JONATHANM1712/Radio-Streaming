@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T05:53:46.179380+00:00",
+  "updated_at_utc": "2026-12-04T05:54:48.940323+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-04T05:54:38.209804+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Secrets",
