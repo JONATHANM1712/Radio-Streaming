@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T06:14:32.499130+00:00",
+  "updated_at_utc": "2026-12-04T06:15:36.590102+00:00",
   "stations": {
     "kis": [
       {
@@ -351,6 +351,11 @@
     ],
     "jak": [
       {
+        "artist": "Madonna & Sabrina Carpenter",
+        "title": "Bring Your Love",
+        "detected_at_utc": "2026-12-04T06:14:42.043757+00:00"
+      },
+      {
         "artist": "RAN",
         "title": "Hanya Untukmu",
         "detected_at_utc": "2026-12-04T06:10:26.769626+00:00"
@@ -667,6 +672,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Will Smith",
+        "title": "Gettin' Jiggy Wit It",
+        "detected_at_utc": "2026-12-04T06:14:46.879969+00:00"
+      },
       {
         "artist": "INXS",
         "title": "New Sensation",
