@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T08:17:10.396280+00:00",
+  "updated_at_utc": "2026-12-04T08:18:21.736664+00:00",
   "stations": {
     "kis": [
       {
@@ -400,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SZA",
+        "title": "Kill Bill",
+        "detected_at_utc": "2026-12-04T08:18:21.593919+00:00"
+      },
       {
         "artist": "Daughtry",
         "title": "Home",
