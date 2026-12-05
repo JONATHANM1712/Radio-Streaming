@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T13:21:18.234551+00:00",
+  "updated_at_utc": "2026-12-05T13:22:21.102929+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Simple Plan",
+        "title": "Perfect",
+        "detected_at_utc": "2026-12-05T13:21:23.970691+00:00"
+      },
       {
         "artist": "White Shoes & The Couples Company",
         "title": "Senandung Maaf (Remastered 2023)",
