@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:30:07.598202+00:00",
+  "updated_at_utc": "2026-12-05T15:31:10.233346+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Uncle Sam",
+        "title": "When I See You Smile",
+        "detected_at_utc": "2026-12-05T15:30:14.034048+00:00"
+      },
       {
         "artist": "Suede",
         "title": "Beautiful Ones",
