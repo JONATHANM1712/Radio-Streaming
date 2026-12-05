@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:38:26.723220+00:00",
+  "updated_at_utc": "2026-12-05T06:39:32.189592+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Reza Artamevia",
+        "title": "Aku Wanita",
+        "detected_at_utc": "2026-12-05T06:38:28.395383+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Fix You",
