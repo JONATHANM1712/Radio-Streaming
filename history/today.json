@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:06:25.108068+00:00",
+  "updated_at_utc": "2026-12-05T15:07:28.755510+00:00",
   "stations": {
     "kis": [
       {
@@ -715,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Post Malone",
+        "title": "I Had Some Help (feat. Morgan Wallen)",
+        "detected_at_utc": "2026-12-05T15:07:15.922576+00:00"
+      },
       {
         "artist": "StaticDaK",
         "title": "IHADSOMEHELP (CNA PARODY)",
