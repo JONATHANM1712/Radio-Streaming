@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:00:59.868384+00:00",
+  "updated_at_utc": "2026-12-05T05:02:03.930446+00:00",
   "stations": {
     "kis": [
       {
@@ -252,6 +252,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Anthrax",
+        "title": "Indians",
+        "detected_at_utc": "2026-12-05T05:01:48.027867+00:00"
+      },
       {
         "artist": "Rush",
         "title": "Freewill",
