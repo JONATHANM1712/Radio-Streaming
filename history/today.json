@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:17:15.880855+00:00",
+  "updated_at_utc": "2026-12-05T07:18:45.935387+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "One Direction",
+        "title": "What Makes You Beautiful",
+        "detected_at_utc": "2026-12-05T07:18:45.795386+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
