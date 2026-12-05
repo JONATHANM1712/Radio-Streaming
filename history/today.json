@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:03:24.143195+00:00",
+  "updated_at_utc": "2026-12-05T14:04:27.643285+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "P!nk",
+        "title": "What About Us",
+        "detected_at_utc": "2026-12-05T14:03:28.484146+00:00"
+      },
       {
         "artist": "Taio Cruz",
         "title": "Break Your Heart (feat. Ludacris)",
