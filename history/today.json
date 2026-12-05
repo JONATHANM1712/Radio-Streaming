@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:03:40.901875+00:00",
+  "updated_at_utc": "2026-12-05T16:04:43.900387+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rixton",
+        "title": "Me and My Broken Heart",
+        "detected_at_utc": "2026-12-05T16:03:55.876962+00:00"
+      },
       {
         "artist": "P!nk",
         "title": "Get the Party Started",
