@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:29:28.769220+00:00",
+  "updated_at_utc": "2026-12-05T16:30:31.517371+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "WALK THE MOON",
+        "title": "Shut Up and Dance",
+        "detected_at_utc": "2026-12-05T16:30:30.192579+00:00"
+      },
       {
         "artist": "Paula Cole",
         "title": "I Don't Want To Wait (Album Version)",
@@ -825,6 +830,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-05T16:30:12.522397+00:00"
+      },
       {
         "artist": "Gwen Stefani",
         "title": "4 In the Morning",
@@ -1747,6 +1757,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Suede",
+        "title": "Animal Nitrate",
+        "detected_at_utc": "2026-12-05T16:30:23.014231+00:00"
+      },
       {
         "artist": "Dokken",
         "title": "Dream Warriors",
