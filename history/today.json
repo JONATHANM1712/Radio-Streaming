@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:58:09.985870+00:00",
+  "updated_at_utc": "2026-12-05T14:59:12.639476+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coldplay",
+        "title": "Everglow",
+        "detected_at_utc": "2026-12-05T14:58:15.600733+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Unfaithful",
