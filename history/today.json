@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T13:46:18.582216+00:00",
+  "updated_at_utc": "2026-12-05T13:48:58.324075+00:00",
   "stations": {
     "kis": [
       {
@@ -1287,6 +1287,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Hole",
+        "title": "Petals",
+        "detected_at_utc": "2026-12-05T13:48:58.162128+00:00"
+      },
       {
         "artist": "Helloween",
         "title": "I Want Out (2024 Remaster)",
