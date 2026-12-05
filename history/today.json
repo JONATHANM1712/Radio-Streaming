@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:46:02.748686+00:00",
+  "updated_at_utc": "2026-12-05T07:47:06.075450+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Frank Ocean",
+        "title": "Thinkin Bout You",
+        "detected_at_utc": "2026-12-05T07:46:12.068181+00:00"
+      },
       {
         "artist": "M2M",
         "title": "Pretty Boy",
@@ -717,6 +722,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Genesis",
+        "title": "The Lamb Lies Down on Broadway (2007 Stereo Mix)",
+        "detected_at_utc": "2026-12-05T07:46:19.630622+00:00"
+      },
       {
         "artist": "Led Zeppelin",
         "title": "Thank You",
