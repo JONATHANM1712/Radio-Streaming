@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:36:00.127674+00:00",
+  "updated_at_utc": "2026-12-05T12:37:03.283132+00:00",
   "stations": {
     "kis": [
       {
@@ -525,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "GIVĒON",
+        "title": "HEARTBREAK ANNIVERSARY",
+        "detected_at_utc": "2026-12-05T12:36:03.604335+00:00"
+      },
       {
         "artist": "Panic! At the Disco",
         "title": "I Write Sins Not Tragedies",
