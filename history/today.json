@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:09:56.758091+00:00",
+  "updated_at_utc": "2026-12-05T16:10:59.466223+00:00",
   "stations": {
     "kis": [
       {
@@ -800,6 +800,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Train",
+        "title": "Hey, Soul Sister",
+        "detected_at_utc": "2026-12-05T16:10:48.089985+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
@@ -1682,6 +1687,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Van Halen",
+        "title": "Right Now",
+        "detected_at_utc": "2026-12-05T16:10:57.809250+00:00"
+      },
       {
         "artist": "OnePlan",
         "title": "ElementEffects",
