@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:04:41.656426+00:00",
+  "updated_at_utc": "2026-12-05T06:05:44.728109+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-05T06:05:26.239271+00:00"
+      },
       {
         "artist": "Little Mix",
         "title": "Love Me Like You",
