@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T04:19:57.896960+00:00",
+  "updated_at_utc": "2026-12-05T04:21:04.378071+00:00",
   "stations": {
     "kis": [
       {
@@ -60,6 +60,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started (Spike Mix)",
+        "detected_at_utc": "2026-12-05T04:20:37.100732+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "Let's Get It Started (Radio Version)",
