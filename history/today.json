@@ -1,8 +1,18 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T04:46:14.191803+00:00",
+  "updated_at_utc": "2026-12-05T04:47:18.848064+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started (Spike Mix)",
+        "detected_at_utc": "2026-12-05T04:47:18.637914+00:00"
+      },
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started (Radio Version)",
+        "detected_at_utc": "2026-12-05T04:46:16.800325+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "Let's Get It Started (Spike Mix)",
@@ -90,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Green Day",
+        "title": "21 Guns",
+        "detected_at_utc": "2026-12-05T04:46:25.699701+00:00"
+      },
       {
         "artist": "BENEE",
         "title": "Supalonely (feat. Gus Dapperton)",
