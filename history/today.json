@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:24:28.185935+00:00",
+  "updated_at_utc": "2026-12-05T16:25:30.803757+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Enrique Iglesias",
+        "title": "Could I Have This Kiss Forever (feat. Whitney Houston)",
+        "detected_at_utc": "2026-12-05T16:25:23.884980+00:00"
+      },
       {
         "artist": "Travie McCoy",
         "title": "Billionaire (feat. Bruno Mars)",
@@ -1732,6 +1737,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dokken",
+        "title": "Dream Warriors",
+        "detected_at_utc": "2026-12-05T16:25:16.483906+00:00"
+      },
       {
         "artist": "LIVE",
         "title": "Selling the Drama",
