@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:27:54.139998+00:00",
+  "updated_at_utc": "2026-12-05T15:29:04.692915+00:00",
   "stations": {
     "kis": [
       {
@@ -1567,6 +1567,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Skid Row",
+        "title": "Sweet Little Sister",
+        "detected_at_utc": "2026-12-05T15:29:04.600471+00:00"
+      },
       {
         "artist": "Europe",
         "title": "Superstitious",
