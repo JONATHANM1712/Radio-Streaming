@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:25:13.551404+00:00",
+  "updated_at_utc": "2026-12-05T05:26:16.251409+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "David Guetta",
+        "title": "Titanium (feat. Sia)",
+        "detected_at_utc": "2026-12-05T05:26:14.047008+00:00"
+      },
       {
         "artist": "David Guetta & Sia",
         "title": "Titanium (feat. Sia)",
@@ -317,6 +322,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Meat Loaf",
+        "title": "I'd Do Anything For Love (But I Won't Do That) [Single Edit]",
+        "detected_at_utc": "2026-12-05T05:26:03.461494+00:00"
+      },
       {
         "artist": "U2",
         "title": "Zooropa",
