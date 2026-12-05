@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:07:51.315109+00:00",
+  "updated_at_utc": "2026-12-05T14:09:04.439549+00:00",
   "stations": {
     "kis": [
       {
@@ -1337,6 +1337,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Soundgarden",
+        "title": "Jesus Christ Pose (Remastered 2016)",
+        "detected_at_utc": "2026-12-05T14:09:04.301782+00:00"
+      },
       {
         "artist": "The Smiths",
         "title": "Barbarism Begins at Home",
