@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T11:49:43.619256+00:00",
+  "updated_at_utc": "2026-12-05T11:50:46.276664+00:00",
   "stations": {
     "kis": [
       {
@@ -977,6 +977,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Living Colour",
+        "title": "Cult of Personality",
+        "detected_at_utc": "2026-12-05T11:49:49.823454+00:00"
+      },
       {
         "artist": "Rage Against the Machine",
         "title": "Township Rebellion",
