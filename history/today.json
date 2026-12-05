@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:04:43.900387+00:00",
+  "updated_at_utc": "2026-12-05T16:05:51.555862+00:00",
   "stations": {
     "kis": [
       {
@@ -1672,6 +1672,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Foo Fighters",
+        "title": "Hey, Johnny Park!",
+        "detected_at_utc": "2026-12-05T16:05:51.459681+00:00"
+      },
       {
         "artist": "Red Hot Chili Peppers",
         "title": "Higher Ground",
