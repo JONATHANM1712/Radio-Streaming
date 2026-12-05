@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:19:50.707294+00:00",
+  "updated_at_utc": "2026-12-05T07:21:31.697058+00:00",
   "stations": {
     "kis": [
       {
@@ -657,6 +657,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Danzig",
+        "title": "Mother",
+        "detected_at_utc": "2026-12-05T07:21:31.522318+00:00"
+      },
       {
         "artist": "Faith No More",
         "title": "Midlife Crisis",
