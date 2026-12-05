@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:17:44.523927+00:00",
+  "updated_at_utc": "2026-12-05T14:18:47.911418+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Craig David",
+        "title": "Walking Away",
+        "detected_at_utc": "2026-12-05T14:18:41.144664+00:00"
+      },
       {
         "artist": "Rema",
         "title": "Calm Down",
