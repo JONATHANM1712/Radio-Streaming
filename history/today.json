@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:53:41.732773+00:00",
+  "updated_at_utc": "2026-12-05T06:54:46.078610+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Good Charlotte",
+        "title": "I Just Wanna Live",
+        "detected_at_utc": "2026-12-05T06:54:43.890563+00:00"
+      },
       {
         "artist": "Estelle",
         "title": "American Boy (feat. Kanye West)",
@@ -577,6 +582,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Skid Row",
+        "title": "Forever",
+        "detected_at_utc": "2026-12-05T06:54:12.842528+00:00"
+      },
       {
         "artist": "Run-DMC",
         "title": "Walk This Way",
