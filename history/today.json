@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:49:52.102037+00:00",
+  "updated_at_utc": "2026-12-05T06:50:56.360291+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "P!nk",
+        "title": "Try",
+        "detected_at_utc": "2026-12-05T06:50:31.523417+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Only Girl (In the World)",
@@ -567,6 +572,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Run-DMC",
+        "title": "Walk This Way",
+        "detected_at_utc": "2026-12-05T06:49:55.540985+00:00"
+      },
       {
         "artist": "Radiohead",
         "title": "Paranoid Android",
