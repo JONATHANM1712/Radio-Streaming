@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:31:53.295752+00:00",
+  "updated_at_utc": "2026-12-05T12:32:56.061419+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Panic! At the Disco",
+        "title": "I Write Sins Not Tragedies",
+        "detected_at_utc": "2026-12-05T12:31:55.573793+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
@@ -1082,6 +1087,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Prodigy & Tom Morello",
+        "title": "ONE MAN ARMY",
+        "detected_at_utc": "2026-12-05T12:31:57.414420+00:00"
+      },
       {
         "artist": "Iggy Pop",
         "title": "Lust For Life",
