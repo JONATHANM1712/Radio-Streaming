@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:16:29.634497+00:00",
+  "updated_at_utc": "2026-12-05T05:17:32.863770+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-05T05:16:40.326724+00:00"
+      },
       {
         "artist": "Calvin Harris",
         "title": "Slide (feat. Frank Ocean & Migos)",
@@ -287,6 +292,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Temple of the Dog",
+        "title": "Hunger Strike",
+        "detected_at_utc": "2026-12-05T05:17:27.752849+00:00"
+      },
       {
         "artist": "New Order",
         "title": "Regret",
