@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T13:58:34.311176+00:00",
+  "updated_at_utc": "2026-12-05T13:59:39.030478+00:00",
   "stations": {
     "kis": [
       {
@@ -625,6 +625,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taio Cruz",
+        "title": "Break Your Heart (feat. Ludacris)",
+        "detected_at_utc": "2026-12-05T13:58:55.209637+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Beauty and a Beat (feat. Nicki Minaj)",
@@ -1312,6 +1317,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Who",
+        "title": "Won't Get Fooled Again (Single Edit)",
+        "detected_at_utc": "2026-12-05T13:58:57.671986+00:00"
+      },
       {
         "artist": "Mad Season",
         "title": "I Don't Know Anything",
