@@ -1,8 +1,14 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-05T17:00:03.153257+00:00",
+  "updated_at_utc": "2026-12-05T17:01:06.697694+00:00",
   "stations": {
-    "kis": [],
+    "kis": [
+      {
+        "artist": "Pitbull",
+        "title": "International Love (feat. Chris Brown)",
+        "detected_at_utc": "2026-12-05T17:00:18.511774+00:00"
+      }
+    ],
     "jak": [],
     "most": []
   }
