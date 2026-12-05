@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-05T17:01:06.697694+00:00",
+  "updated_at_utc": "2026-12-05T17:02:09.867070+00:00",
   "stations": {
     "kis": [
       {
@@ -9,7 +9,19 @@
         "detected_at_utc": "2026-12-05T17:00:18.511774+00:00"
       }
     ],
-    "jak": [],
-    "most": []
+    "jak": [
+      {
+        "artist": "Jamelia",
+        "title": "Superstar",
+        "detected_at_utc": "2026-12-05T17:02:05.045845+00:00"
+      }
+    ],
+    "most": [
+      {
+        "artist": "Swing Out Sister",
+        "title": "Notgonnachange",
+        "detected_at_utc": "2026-12-05T17:01:15.991020+00:00"
+      }
+    ]
   }
 }
