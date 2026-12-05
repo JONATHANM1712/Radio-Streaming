@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:36:15.354200+00:00",
+  "updated_at_utc": "2026-12-05T15:39:25.394485+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Pinkan Mambo",
+        "title": "Kasmaran",
+        "detected_at_utc": "2026-12-05T15:39:25.308785+00:00"
+      },
       {
         "artist": "Daft Punk",
         "title": "Around the World",
