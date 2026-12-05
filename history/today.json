@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T13:36:59.262418+00:00",
+  "updated_at_utc": "2026-12-05T13:38:02.038227+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Agnes Monica",
+        "title": "Cinta Di Ujung Jalan",
+        "detected_at_utc": "2026-12-05T13:37:50.999294+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Unbelievable (Radio Edit)",
@@ -600,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Robbie Williams",
+        "title": "Feel",
+        "detected_at_utc": "2026-12-05T13:37:57.563650+00:00"
+      },
       {
         "artist": "bbno$",
         "title": "edamame (feat. Rich Brian)",
