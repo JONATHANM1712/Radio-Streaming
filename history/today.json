@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:47:06.075450+00:00",
+  "updated_at_utc": "2026-12-05T07:49:07.451452+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-05T07:49:07.316395+00:00"
+      },
       {
         "artist": "Jason Mraz",
         "title": "Make It Mine",
