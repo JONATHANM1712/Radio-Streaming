@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T13:08:58.548021+00:00",
+  "updated_at_utc": "2026-12-05T13:10:01.202289+00:00",
   "stations": {
     "kis": [
       {
@@ -565,6 +565,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Idgitaf",
+        "title": "Sedia Aku Sebelum Hujan",
+        "detected_at_utc": "2026-12-05T13:09:05.470196+00:00"
+      },
       {
         "artist": "Britney Spears",
         "title": "I Wanna Go",
