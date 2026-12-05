@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:13:51.714387+00:00",
+  "updated_at_utc": "2026-12-05T16:14:54.326574+00:00",
   "stations": {
     "kis": [
       {
@@ -805,6 +805,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "The Fate of Ophelia",
+        "detected_at_utc": "2026-12-05T16:14:52.772452+00:00"
+      },
       {
         "artist": "She",
         "title": "Slow Down Baby",
