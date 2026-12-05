@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:18:04.959305+00:00",
+  "updated_at_utc": "2026-12-05T15:19:49.041168+00:00",
   "stations": {
     "kis": [
       {
@@ -1542,6 +1542,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Europe",
+        "title": "Superstitious",
+        "detected_at_utc": "2026-12-05T15:19:48.715729+00:00"
+      },
       {
         "artist": "Faith No More",
         "title": "Kindergarten",
