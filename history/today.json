@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:18:58.406590+00:00",
+  "updated_at_utc": "2026-12-05T16:20:01.579137+00:00",
   "stations": {
     "kis": [
       {
@@ -1712,6 +1712,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Clash",
+        "title": "Should I Stay or Should I Go",
+        "detected_at_utc": "2026-12-05T16:19:07.834840+00:00"
+      },
       {
         "artist": "Sex Pistols",
         "title": "God Save the Queen",
