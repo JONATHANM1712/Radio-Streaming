@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-05T17:09:28.179665+00:00",
+  "updated_at_utc": "2026-12-05T17:11:33.463267+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bryan Adams",
+        "title": "Cloud Number Nine (Chicane Mix)",
+        "detected_at_utc": "2026-12-05T17:11:33.368852+00:00"
+      },
       {
         "artist": "All Saints",
         "title": "Black Coffee",
