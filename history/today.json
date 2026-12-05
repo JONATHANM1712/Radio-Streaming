@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:59:43.446962+00:00",
+  "updated_at_utc": "2026-12-05T06:02:17.890463+00:00",
   "stations": {
     "kis": [
       {
@@ -190,6 +190,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Little Mix",
+        "title": "Love Me Like You",
+        "detected_at_utc": "2026-12-05T06:02:17.799071+00:00"
+      },
       {
         "artist": "Vertical Horizon",
         "title": "You're a God (Pop Mix)",
