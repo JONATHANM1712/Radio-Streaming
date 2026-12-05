@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T04:23:27.357072+00:00",
+  "updated_at_utc": "2026-12-05T04:24:44.010788+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Britney Spears",
+        "title": "Gimme More",
+        "detected_at_utc": "2026-12-05T04:24:43.853348+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "Let's Get It Started (Spike Mix)",
