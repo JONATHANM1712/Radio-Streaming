@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:37:34.789987+00:00",
+  "updated_at_utc": "2026-12-05T05:38:37.533438+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Five for Fighting",
+        "title": "Superman (It's Not Easy)",
+        "detected_at_utc": "2026-12-05T05:38:36.095025+00:00"
+      },
       {
         "artist": "Lizzo",
         "title": "Good As Hell",
@@ -352,6 +357,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Faster Pussycat",
+        "title": "House of Pain",
+        "detected_at_utc": "2026-12-05T05:38:24.860831+00:00"
+      },
       {
         "artist": "Yes",
         "title": "Roundabout (2013 Japan Remaster)",
