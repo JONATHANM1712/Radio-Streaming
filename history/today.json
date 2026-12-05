@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-05T17:11:33.463267+00:00",
+  "updated_at_utc": "2026-12-05T17:12:36.022044+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lukas Graham",
+        "title": "7 Years",
+        "detected_at_utc": "2026-12-05T17:12:19.116271+00:00"
+      },
       {
         "artist": "Budapest",
         "title": "Is This the Best It Gets?",
