@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:24:39.637752+00:00",
+  "updated_at_utc": "2026-12-05T07:26:06.676941+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-05T07:26:06.540597+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "If I Lose Myself",
