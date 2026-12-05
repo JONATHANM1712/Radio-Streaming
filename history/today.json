@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:31:10.233346+00:00",
+  "updated_at_utc": "2026-12-05T15:32:13.263379+00:00",
   "stations": {
     "kis": [
       {
@@ -750,6 +750,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JVKE",
+        "title": "golden hour",
+        "detected_at_utc": "2026-12-05T15:31:59.371861+00:00"
+      },
       {
         "artist": "Paula DeAnda",
         "title": "Walk Away (Remember Me)",
@@ -1577,6 +1582,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Beastie Boys",
+        "title": "Sure Shot",
+        "detected_at_utc": "2026-12-05T15:32:08.512927+00:00"
+      },
       {
         "artist": "Skid Row",
         "title": "Sweet Little Sister",
