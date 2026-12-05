@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:17:00.068384+00:00",
+  "updated_at_utc": "2026-12-05T15:18:04.959305+00:00",
   "stations": {
     "kis": [
       {
@@ -730,6 +730,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Script",
+        "title": "We Cry",
+        "detected_at_utc": "2026-12-05T15:17:34.144201+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
