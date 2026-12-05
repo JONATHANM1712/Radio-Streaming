@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:51:03.579673+00:00",
+  "updated_at_utc": "2026-12-05T14:53:54.580590+00:00",
   "stations": {
     "kis": [
       {
@@ -695,6 +695,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "When You're Gone",
+        "detected_at_utc": "2026-12-05T14:53:54.350801+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "hate that i made you love me",
