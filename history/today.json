@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:18:09.374757+00:00",
+  "updated_at_utc": "2026-12-05T06:19:12.536593+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Glen Hansard & Markéta Irglová",
+        "title": "Falling Slowly",
+        "detected_at_utc": "2026-12-05T06:18:40.750280+00:00"
+      },
       {
         "artist": "Gita Gutawa",
         "title": "Parasit",
@@ -477,6 +482,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "TOOL",
+        "title": "Sober",
+        "detected_at_utc": "2026-12-05T06:18:30.288356+00:00"
+      },
       {
         "artist": "Pulp",
         "title": "Sorted for E's & Wizz",
