@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:48:31.488805+00:00",
+  "updated_at_utc": "2026-12-05T15:49:34.159283+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "DJ K.O.",
+        "title": "Wild Ones",
+        "detected_at_utc": "2026-12-05T15:48:37.517435+00:00"
+      },
       {
         "artist": "Flo Rida",
         "title": "Wild Ones (feat. Sia)",
