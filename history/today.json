@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:53:22.288549+00:00",
+  "updated_at_utc": "2026-12-05T07:56:18.405664+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "Next To You (feat. Justin Bieber)",
+        "detected_at_utc": "2026-12-05T07:56:18.268262+00:00"
+      },
       {
         "artist": "Counting Crows",
         "title": "Accidentally In Love",
