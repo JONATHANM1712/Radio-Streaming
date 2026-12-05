@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:44:42.419248+00:00",
+  "updated_at_utc": "2026-12-05T06:46:22.416819+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Only Girl (In the World)",
+        "detected_at_utc": "2026-12-05T06:46:22.294200+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "hate that i made you love me",
