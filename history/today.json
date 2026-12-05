@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:09:04.439549+00:00",
+  "updated_at_utc": "2026-12-05T14:10:08.183926+00:00",
   "stations": {
     "kis": [
       {
@@ -635,6 +635,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Leona Lewis",
+        "title": "Better In Time",
+        "detected_at_utc": "2026-12-05T14:10:00.662507+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
