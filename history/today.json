@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:37:41.510828+00:00",
+  "updated_at_utc": "2026-12-05T16:39:30.097997+00:00",
   "stations": {
     "kis": [
       {
@@ -840,6 +840,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rizky Febian",
+        "title": "Seperti Kisah",
+        "detected_at_utc": "2026-12-05T16:39:29.868004+00:00"
+      },
       {
         "artist": "Natasha Bedingfield",
         "title": "Unwritten",
