@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T10:43:15.756617+00:00",
+  "updated_at_utc": "2026-12-05T10:44:18.535085+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "What the Hell",
+        "detected_at_utc": "2026-12-05T10:43:17.765344+00:00"
+      },
       {
         "artist": "Raisa & Andi Rianto",
         "title": "Bahasa Kalbu",
