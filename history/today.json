@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:15:32.215492+00:00",
+  "updated_at_utc": "2026-12-05T12:16:35.271452+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Pussycat Dolls",
+        "title": "Stickwitu",
+        "detected_at_utc": "2026-12-05T12:16:30.947349+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "Illusion",
