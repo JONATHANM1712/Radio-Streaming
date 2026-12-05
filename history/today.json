@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:51:01.615004+00:00",
+  "updated_at_utc": "2026-12-05T16:52:04.837958+00:00",
   "stations": {
     "kis": [
       {
@@ -855,6 +855,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "If I Never See Your Face Again (feat. Rihanna) [feat. Rihanna]",
+        "detected_at_utc": "2026-12-05T16:51:49.250718+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
@@ -1802,6 +1807,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Guns N' Roses",
+        "title": "November Rain",
+        "detected_at_utc": "2026-12-05T16:51:59.944253+00:00"
+      },
       {
         "artist": "Fugazi",
         "title": "Break",
