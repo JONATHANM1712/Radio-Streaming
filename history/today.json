@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:32:15.102228+00:00",
+  "updated_at_utc": "2026-12-05T05:33:18.339642+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mariah Carey",
+        "title": "It's Like That",
+        "detected_at_utc": "2026-12-05T05:32:25.787501+00:00"
+      },
       {
         "artist": "Robby Valentine",
         "title": "Over And Over Again",
@@ -150,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "One In a Million",
+        "detected_at_utc": "2026-12-05T05:32:26.704437+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
