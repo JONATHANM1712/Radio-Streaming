@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:44:32.231593+00:00",
+  "updated_at_utc": "2026-12-05T15:47:28.393346+00:00",
   "stations": {
     "kis": [
       {
@@ -1612,6 +1612,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mötley Crüe",
+        "title": "Don't Go Away Mad (Just Go Away)",
+        "detected_at_utc": "2026-12-05T15:47:28.297301+00:00"
+      },
       {
         "artist": "Metallica",
         "title": "The Unforgiven",
