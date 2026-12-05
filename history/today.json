@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:51:41.273190+00:00",
+  "updated_at_utc": "2026-12-05T15:52:43.866423+00:00",
   "stations": {
     "kis": [
       {
@@ -1637,6 +1637,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rush",
+        "title": "Vital Signs",
+        "detected_at_utc": "2026-12-05T15:52:34.684510+00:00"
+      },
       {
         "artist": "Mötley Crüe",
         "title": "Don't Go Away Mad (Just Go Away)",
