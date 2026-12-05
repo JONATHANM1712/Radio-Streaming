@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:02:06.383501+00:00",
+  "updated_at_utc": "2026-12-05T12:03:08.959523+00:00",
   "stations": {
     "kis": [
       {
@@ -485,6 +485,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Teddy Perry",
+        "title": "Burn vs. SMS (Bangerz) [feat. Britney Spears]",
+        "detected_at_utc": "2026-12-05T12:02:07.729325+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "Señorita",
