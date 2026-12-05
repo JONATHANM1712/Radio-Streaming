@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:40:39.888173+00:00",
+  "updated_at_utc": "2026-12-05T14:41:42.533074+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Alicia Keys",
+        "title": "Try Sleeping With a Broken Heart",
+        "detected_at_utc": "2026-12-05T14:41:41.398409+00:00"
+      },
       {
         "artist": "M2M",
         "title": "Don't Say You Love Me",
@@ -680,6 +685,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charlie Puth",
+        "title": "That's Hilarious",
+        "detected_at_utc": "2026-12-05T14:41:35.431074+00:00"
+      },
       {
         "artist": "Arrested Development",
         "title": "Calling All Ghetto Children",
