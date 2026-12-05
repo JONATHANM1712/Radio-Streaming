@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:58:46.412356+00:00",
+  "updated_at_utc": "2026-12-05T12:59:49.048343+00:00",
   "stations": {
     "kis": [
       {
@@ -555,6 +555,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Meet Me Halfway",
+        "detected_at_utc": "2026-12-05T12:59:43.329406+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Independent Women, Pt. 1",
