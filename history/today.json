@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:02:19.116450+00:00",
+  "updated_at_utc": "2026-12-05T14:03:24.143195+00:00",
   "stations": {
     "kis": [
       {
@@ -1322,6 +1322,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Smiths",
+        "title": "Barbarism Begins at Home",
+        "detected_at_utc": "2026-12-05T14:02:33.278516+00:00"
+      },
       {
         "artist": "The Who",
         "title": "Won't Get Fooled Again",
