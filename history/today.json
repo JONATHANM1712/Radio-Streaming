@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:30:39.120454+00:00",
+  "updated_at_utc": "2026-12-05T07:31:57.723000+00:00",
   "stations": {
     "kis": [
       {
@@ -682,6 +682,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mötley Crüe",
+        "title": "Same Ol' Situation (S.O.S.)",
+        "detected_at_utc": "2026-12-05T07:31:57.592853+00:00"
+      },
       {
         "artist": "Blind Melon",
         "title": "Tones of Home",
