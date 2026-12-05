@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:43:34.240627+00:00",
+  "updated_at_utc": "2026-12-05T05:44:36.927529+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Raisa",
+        "title": "Jatuh Hati",
+        "detected_at_utc": "2026-12-05T05:43:44.111122+00:00"
+      },
       {
         "artist": "Vinayak",
         "title": "Cartoon network",
