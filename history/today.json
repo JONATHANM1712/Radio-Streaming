@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:25:14.045816+00:00",
+  "updated_at_utc": "2026-12-05T14:26:17.435169+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Barbra Streisand",
+        "title": "I Finally Found Someone (Duet with Bryan Adams)",
+        "detected_at_utc": "2026-12-05T14:26:16.099953+00:00"
+      },
       {
         "artist": "A1",
         "title": "Like a Rose",
