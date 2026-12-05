@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T11:42:39.096820+00:00",
+  "updated_at_utc": "2026-12-05T11:44:35.860678+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Saigon Kick",
+        "title": "Love Is On the Way",
+        "detected_at_utc": "2026-12-05T11:44:35.774293+00:00"
+      },
       {
         "artist": "Gita Gutawa",
         "title": "Mau Tapi Malu (with Maia)",
