@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-04T17:30:59.247928+00:00",
+  "updated_at_utc": "2026-12-05T04:19:57.896960+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "George Michael & Mary J. Blige",
+        "title": "As",
+        "detected_at_utc": "2026-12-05T04:19:07.306596+00:00"
+      },
       {
         "artist": "Paula Abdul",
         "title": "My Love Is for Real",
@@ -55,6 +60,26 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started (Radio Version)",
+        "detected_at_utc": "2026-12-05T04:19:55.628621+00:00"
+      },
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started (Spike Mix)",
+        "detected_at_utc": "2026-12-05T04:19:34.062548+00:00"
+      },
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started (Radio Version)",
+        "detected_at_utc": "2026-12-05T04:19:22.462117+00:00"
+      },
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started",
+        "detected_at_utc": "2026-12-05T04:19:15.387688+00:00"
+      },
       {
         "artist": "Gwen Stefani",
         "title": "Hollaback Girl (Remastered 2019)",
@@ -117,6 +142,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Black Crowes",
+        "title": "Twice As Hard",
+        "detected_at_utc": "2026-12-05T04:18:59.253737+00:00"
+      },
       {
         "artist": "Club Nouveau",
         "title": "Why You Treat Me so Bad",
