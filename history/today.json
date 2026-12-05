@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:58:25.047505+00:00",
+  "updated_at_utc": "2026-12-05T08:01:25.673744+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers & Halsey",
+        "title": "Closer",
+        "detected_at_utc": "2026-12-05T08:01:25.531859+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "Next To You (feat. Justin Bieber)",
