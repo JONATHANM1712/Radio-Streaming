@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:14:59.132509+00:00",
+  "updated_at_utc": "2026-12-05T06:16:03.191531+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Room 5",
+        "title": "Make Luv",
+        "detected_at_utc": "2026-12-05T06:16:00.391563+00:00"
+      },
       {
         "artist": "ROSÉ & Bruno Mars",
         "title": "APT.",
@@ -462,6 +467,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Pulp",
+        "title": "Sorted for E's & Wizz",
+        "detected_at_utc": "2026-12-05T06:15:15.397030+00:00"
+      },
       {
         "artist": "Scorpions",
         "title": "Big City Nights (2015 - Remaster)",
