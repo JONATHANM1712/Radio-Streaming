@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:53:46.630751+00:00",
+  "updated_at_utc": "2026-12-05T15:54:49.451092+00:00",
   "stations": {
     "kis": [
       {
@@ -780,6 +780,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Never Say Never (feat. Jaden) [Single Version]",
+        "detected_at_utc": "2026-12-05T15:54:28.316066+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Since U Been Gone",
