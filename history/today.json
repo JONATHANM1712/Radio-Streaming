@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:12:51.798085+00:00",
+  "updated_at_utc": "2026-12-05T06:13:56.141722+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ROSÉ & Bruno Mars",
+        "title": "APT.",
+        "detected_at_utc": "2026-12-05T06:13:53.992264+00:00"
+      },
       {
         "artist": "Thee Police",
         "title": "AA Patiya",
