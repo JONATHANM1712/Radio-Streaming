@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:40:28.051674+00:00",
+  "updated_at_utc": "2026-12-05T15:41:30.601485+00:00",
   "stations": {
     "kis": [
       {
@@ -1602,6 +1602,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Metallica",
+        "title": "The Unforgiven",
+        "detected_at_utc": "2026-12-05T15:41:19.931614+00:00"
+      },
       {
         "artist": "Led Zeppelin",
         "title": "The Song Remains the Same",
