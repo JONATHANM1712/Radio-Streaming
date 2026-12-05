@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:37:23.476543+00:00",
+  "updated_at_utc": "2026-12-05T06:38:26.723220+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kesha",
+        "title": "TiK ToK",
+        "detected_at_utc": "2026-12-05T06:38:04.445808+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Interaksi",
