@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:05:07.516937+00:00",
+  "updated_at_utc": "2026-12-05T05:08:01.584670+00:00",
   "stations": {
     "kis": [
       {
@@ -262,6 +262,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Judas Priest",
+        "title": "You've Got Another Thing Comin'",
+        "detected_at_utc": "2026-12-05T05:08:01.467863+00:00"
+      },
       {
         "artist": "Anthrax",
         "title": "Indians",
