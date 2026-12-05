@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:39:32.189592+00:00",
+  "updated_at_utc": "2026-12-05T06:42:14.414872+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "hate that i made you love me",
+        "detected_at_utc": "2026-12-05T06:42:14.286766+00:00"
+      },
       {
         "artist": "Kesha",
         "title": "TiK ToK",
