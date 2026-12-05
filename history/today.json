@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:12:41.832300+00:00",
+  "updated_at_utc": "2026-12-05T15:13:46.344078+00:00",
   "stations": {
     "kis": [
       {
@@ -725,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-05T15:13:26.743616+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "XO",
