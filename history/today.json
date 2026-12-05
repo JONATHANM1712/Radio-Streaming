@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:34:21.086623+00:00",
+  "updated_at_utc": "2026-12-05T05:36:32.108031+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "GIGI",
+        "title": "Cinta Terakhir",
+        "detected_at_utc": "2026-12-05T05:36:32.024155+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "It's Like That",
