@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:47:53.852748+00:00",
+  "updated_at_utc": "2026-12-05T05:50:57.805830+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Paramore",
+        "title": "The Only Exception",
+        "detected_at_utc": "2026-12-05T05:50:57.721684+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Only Girl (In the World)",
