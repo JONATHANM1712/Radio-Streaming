@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:06:59.642976+00:00",
+  "updated_at_utc": "2026-12-05T16:08:02.347702+00:00",
   "stations": {
     "kis": [
       {
@@ -800,6 +800,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-05T16:07:44.486388+00:00"
+      },
       {
         "artist": "Disclosure & Sam Smith",
         "title": "Latch",
