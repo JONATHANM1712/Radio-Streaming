@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:42:31.597353+00:00",
+  "updated_at_utc": "2026-12-05T05:43:34.240627+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Whitney Houston",
+        "title": "My Love Is Your Love",
+        "detected_at_utc": "2026-12-05T05:42:41.698957+00:00"
+      },
       {
         "artist": "Ali Sabah",
         "title": "Sabah",
@@ -165,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Vinayak",
+        "title": "Cartoon network",
+        "detected_at_utc": "2026-12-05T05:42:42.525046+00:00"
+      },
       {
         "artist": "Five for Fighting",
         "title": "Superman (It's Not Easy)",
