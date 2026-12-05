@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T13:07:02.662250+00:00",
+  "updated_at_utc": "2026-12-05T13:08:58.548021+00:00",
   "stations": {
     "kis": [
       {
@@ -1182,6 +1182,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Suicidal Tendencies",
+        "title": "How Will I Laugh Tomorrow",
+        "detected_at_utc": "2026-12-05T13:08:58.466792+00:00"
+      },
       {
         "artist": "EMF",
         "title": "Children",
