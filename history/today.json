@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T04:21:04.378071+00:00",
+  "updated_at_utc": "2026-12-05T04:22:23.983745+00:00",
   "stations": {
     "kis": [
       {
@@ -147,6 +147,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Stone Roses",
+        "title": "Love Spreads",
+        "detected_at_utc": "2026-12-05T04:22:23.824501+00:00"
+      },
       {
         "artist": "The Black Crowes",
         "title": "Twice As Hard",
