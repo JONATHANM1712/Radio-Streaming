@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:07:19.840611+00:00",
+  "updated_at_utc": "2026-12-05T12:09:20.154902+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jessie J",
+        "title": "Domino",
+        "detected_at_utc": "2026-12-05T12:09:20.041218+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
