@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:03:08.959523+00:00",
+  "updated_at_utc": "2026-12-05T12:04:11.551001+00:00",
   "stations": {
     "kis": [
       {
@@ -485,6 +485,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ellie Goulding",
+        "title": "Burn",
+        "detected_at_utc": "2026-12-05T12:03:09.213096+00:00"
+      },
       {
         "artist": "Teddy Perry",
         "title": "Burn vs. SMS (Bangerz) [feat. Britney Spears]",
@@ -1007,6 +1012,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Iron Maiden",
+        "title": "The Trooper",
+        "detected_at_utc": "2026-12-05T12:03:09.034181+00:00"
+      },
       {
         "artist": "Sex Pistols",
         "title": "C'Mon Everybody",
