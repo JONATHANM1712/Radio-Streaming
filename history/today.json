@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T13:57:29.230808+00:00",
+  "updated_at_utc": "2026-12-05T13:58:34.311176+00:00",
   "stations": {
     "kis": [
       {
@@ -625,6 +625,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-05T13:57:52.466229+00:00"
+      },
       {
         "artist": "Shakira",
         "title": "Hips Don't Lie (feat. Wyclef Jean)",
