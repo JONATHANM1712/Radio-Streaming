@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:06:16.830114+00:00",
+  "updated_at_utc": "2026-12-05T12:07:19.840611+00:00",
   "stations": {
     "kis": [
       {
@@ -1022,6 +1022,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sonic Spark",
+        "title": "Alright Come On",
+        "detected_at_utc": "2026-12-05T12:07:14.611781+00:00"
+      },
       {
         "artist": "Iron Maiden",
         "title": "The Trooper",
