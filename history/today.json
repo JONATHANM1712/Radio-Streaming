@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:10:14.661100+00:00",
+  "updated_at_utc": "2026-12-05T05:13:16.492839+00:00",
   "stations": {
     "kis": [
       {
@@ -272,6 +272,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "New Order",
+        "title": "Regret",
+        "detected_at_utc": "2026-12-05T05:13:16.393873+00:00"
+      },
       {
         "artist": "Judas Priest",
         "title": "You've Got Another Thing Comin'",
