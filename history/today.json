@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:22:24.214839+00:00",
+  "updated_at_utc": "2026-12-05T06:23:28.197059+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Cher",
+        "title": "Believe",
+        "detected_at_utc": "2026-12-05T06:22:51.211329+00:00"
+      },
       {
         "artist": "Glen Hansard & Markéta Irglová",
         "title": "Falling Slowly",
