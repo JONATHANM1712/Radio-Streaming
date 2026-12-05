@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:43:19.903071+00:00",
+  "updated_at_utc": "2026-12-05T12:45:17.093337+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Arrested Development",
+        "title": "Calling All Ghetto Children",
+        "detected_at_utc": "2026-12-05T12:45:17.006326+00:00"
+      },
       {
         "artist": "Natasha Bedingfield",
         "title": "Pocketful of Sunshine",
