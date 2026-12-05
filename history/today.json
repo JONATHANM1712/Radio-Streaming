@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T11:23:10.075709+00:00",
+  "updated_at_utc": "2026-12-05T11:25:07.981283+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "When I Was Your Man",
+        "detected_at_utc": "2026-12-05T11:25:07.893687+00:00"
+      },
       {
         "artist": "Aaliyah",
         "title": "We Need A Resolution (feat. Timbaland)",
