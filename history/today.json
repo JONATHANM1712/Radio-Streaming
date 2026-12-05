@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:14:51.179744+00:00",
+  "updated_at_utc": "2026-12-05T15:15:55.646215+00:00",
   "stations": {
     "kis": [
       {
@@ -1532,6 +1532,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Faith No More",
+        "title": "Kindergarten",
+        "detected_at_utc": "2026-12-05T15:15:40.643710+00:00"
+      },
       {
         "artist": "U2",
         "title": "Bullet the Blue Sky",
