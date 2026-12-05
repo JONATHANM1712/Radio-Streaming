@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:49:34.159283+00:00",
+  "updated_at_utc": "2026-12-05T15:50:36.752142+00:00",
   "stations": {
     "kis": [
       {
@@ -775,6 +775,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kanye West",
+        "title": "Heard 'Em Say (feat. Maroon 5 & Adam Levine)",
+        "detected_at_utc": "2026-12-05T15:50:23.521122+00:00"
+      },
       {
         "artist": "no na",
         "title": "honk!",
