@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T11:08:47.594720+00:00",
+  "updated_at_utc": "2026-12-05T11:09:50.371190+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tyla",
+        "title": "CHANEL",
+        "detected_at_utc": "2026-12-05T11:08:51.609927+00:00"
+      },
       {
         "artist": "Estelle",
         "title": "American Boy (feat. Kanye West)",
