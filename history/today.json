@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:00:52.259876+00:00",
+  "updated_at_utc": "2026-12-05T16:02:38.144569+00:00",
   "stations": {
     "kis": [
       {
@@ -790,6 +790,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Disclosure & Sam Smith",
+        "title": "Latch",
+        "detected_at_utc": "2026-12-05T16:02:38.049695+00:00"
+      },
       {
         "artist": "Michael Jackson & Justin Timberlake",
         "title": "Love Never Felt So Good",
