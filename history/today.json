@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:13:46.344078+00:00",
+  "updated_at_utc": "2026-12-05T15:14:51.179744+00:00",
   "stations": {
     "kis": [
       {
@@ -725,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-05T15:14:28.585998+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
