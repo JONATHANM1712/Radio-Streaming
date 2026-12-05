@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T11:52:48.401975+00:00",
+  "updated_at_utc": "2026-12-05T11:54:57.273764+00:00",
   "stations": {
     "kis": [
       {
@@ -475,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dominic Fike",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-05T11:54:57.191402+00:00"
+      },
       {
         "artist": "Jason Mraz",
         "title": "I Won't Give Up",
