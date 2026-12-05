@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T04:27:49.878460+00:00",
+  "updated_at_utc": "2026-12-05T04:28:53.166259+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nico & Vinz",
+        "title": "Am I Wrong (Radio Edit)",
+        "detected_at_utc": "2026-12-05T04:28:51.810912+00:00"
+      },
       {
         "artist": "Nico & Vinz",
         "title": "Am I Wrong",
@@ -162,6 +167,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Green Day",
+        "title": "Longview",
+        "detected_at_utc": "2026-12-05T04:28:34.633948+00:00"
+      },
       {
         "artist": "The Stone Roses",
         "title": "Love Spreads",
