@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:53:32.281114+00:00",
+  "updated_at_utc": "2026-12-05T12:54:35.650069+00:00",
   "stations": {
     "kis": [
       {
@@ -1142,6 +1142,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Red Hot Chili Peppers",
+        "title": "The Greeting Song",
+        "detected_at_utc": "2026-12-05T12:54:35.566475+00:00"
+      },
       {
         "artist": "Guns N' Roses",
         "title": "Estranged",
