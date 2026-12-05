@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:14:29.072394+00:00",
+  "updated_at_utc": "2026-12-05T12:15:32.215492+00:00",
   "stations": {
     "kis": [
       {
@@ -1042,6 +1042,16 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lou Reed",
+        "title": "Perfect Day",
+        "detected_at_utc": "2026-12-05T12:15:31.882034+00:00"
+      },
+      {
+        "artist": "JR Ewing",
+        "title": "Perfect Moment Intro (feat. DJ Mirage)",
+        "detected_at_utc": "2026-12-05T12:14:30.133360+00:00"
+      },
       {
         "artist": "Sonic Spark",
         "title": "Alright Come On",
