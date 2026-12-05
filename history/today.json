@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T10:34:00.165219+00:00",
+  "updated_at_utc": "2026-12-05T10:35:12.463247+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "RAN",
+        "title": "Jadi Gila",
+        "detected_at_utc": "2026-12-05T10:35:04.565311+00:00"
+      },
       {
         "artist": "Alex Fregoe",
         "title": "Preview",
@@ -772,6 +777,16 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kula Shaker",
+        "title": "Govinda - 2011 Remastered",
+        "detected_at_utc": "2026-12-05T10:35:07.485625+00:00"
+      },
+      {
+        "artist": "Elastica",
+        "title": "Waking Up",
+        "detected_at_utc": "2026-12-05T10:34:06.185266+00:00"
+      },
       {
         "artist": "Ramones",
         "title": "Merry Christmas (I Don't Want to Fight Tonight)",
