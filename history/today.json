@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:55:49.657586+00:00",
+  "updated_at_utc": "2026-12-05T06:57:50.631111+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Demi Lovato",
+        "title": "Give Your Heart a Break",
+        "detected_at_utc": "2026-12-05T06:57:50.498409+00:00"
+      },
       {
         "artist": "Good Charlotte",
         "title": "I Just Wanna Live",
