@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T10:35:12.463247+00:00",
+  "updated_at_utc": "2026-12-05T10:37:10.173562+00:00",
   "stations": {
     "kis": [
       {
@@ -365,6 +365,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Raisa & Andi Rianto",
+        "title": "Bahasa Kalbu",
+        "detected_at_utc": "2026-12-05T10:37:10.073527+00:00"
+      },
       {
         "artist": "The Chainsmokers",
         "title": "Closer (feat. Halsey)",
