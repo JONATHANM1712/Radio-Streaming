@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:16:04.187098+00:00",
+  "updated_at_utc": "2026-12-05T07:17:15.880855+00:00",
   "stations": {
     "kis": [
       {
@@ -647,6 +647,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Faith No More",
+        "title": "Midlife Crisis",
+        "detected_at_utc": "2026-12-05T07:17:15.763718+00:00"
+      },
       {
         "artist": "Black Sabbath",
         "title": "Sabbath Bloody Sabbath (2009 - Remaster)",
