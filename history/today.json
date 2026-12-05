@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T04:31:57.096609+00:00",
+  "updated_at_utc": "2026-12-05T04:33:00.663820+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-05T04:32:58.781473+00:00"
+      },
       {
         "artist": "Nico & Vinz",
         "title": "Am I Wrong",
@@ -177,6 +182,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sonic Youth",
+        "title": "Sugar Kane",
+        "detected_at_utc": "2026-12-05T04:32:42.643462+00:00"
+      },
       {
         "artist": "Green Day",
         "title": "Longview",
