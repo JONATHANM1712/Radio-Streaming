@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:35:33.962928+00:00",
+  "updated_at_utc": "2026-12-05T14:37:39.213624+00:00",
   "stations": {
     "kis": [
       {
@@ -1417,6 +1417,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Anthrax",
+        "title": "Efilnikufesin (N.F.L.)",
+        "detected_at_utc": "2026-12-05T14:37:39.105919+00:00"
+      },
       {
         "artist": "Oasis",
         "title": "Hello",
