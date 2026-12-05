@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:04:34.705766+00:00",
+  "updated_at_utc": "2026-12-05T07:05:39.646696+00:00",
   "stations": {
     "kis": [
       {
@@ -285,6 +285,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Katy Perry",
+        "title": "E.T. (feat. Kanye West)",
+        "detected_at_utc": "2026-12-05T07:05:06.167054+00:00"
+      },
       {
         "artist": "Meghan Trainor",
         "title": "NO",
