@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:47:53.011545+00:00",
+  "updated_at_utc": "2026-12-05T14:48:55.988470+00:00",
   "stations": {
     "kis": [
       {
@@ -690,6 +690,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "hate that i made you love me",
+        "detected_at_utc": "2026-12-05T14:48:46.659724+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "No One",
