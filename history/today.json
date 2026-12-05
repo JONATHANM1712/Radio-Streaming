@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:47:28.393346+00:00",
+  "updated_at_utc": "2026-12-05T15:48:31.488805+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Flo Rida",
+        "title": "Wild Ones (feat. Sia)",
+        "detected_at_utc": "2026-12-05T15:47:36.311777+00:00"
+      },
       {
         "artist": "Carole King",
         "title": "Anyone At All",
@@ -765,6 +770,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "no na",
+        "title": "honk!",
+        "detected_at_utc": "2026-12-05T15:48:21.064390+00:00"
+      },
       {
         "artist": "Timbaland",
         "title": "If We Ever Meet Again (feat. Katy Perry)",
