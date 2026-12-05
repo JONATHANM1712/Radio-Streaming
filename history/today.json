@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:03:56.991356+00:00",
+  "updated_at_utc": "2026-12-05T05:05:07.516937+00:00",
   "stations": {
     "kis": [
       {
@@ -110,6 +110,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jordin Sparks",
+        "title": "No Air Duet With Chris Brown (feat. Chris Brown & Chris Brown)",
+        "detected_at_utc": "2026-12-05T05:05:07.398464+00:00"
+      },
       {
         "artist": "Jess Glynne",
         "title": "Hold My Hand",
