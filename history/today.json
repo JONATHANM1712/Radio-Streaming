@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:51:13.953273+00:00",
+  "updated_at_utc": "2026-12-05T07:52:17.296407+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Counting Crows",
+        "title": "Accidentally In Love",
+        "detected_at_utc": "2026-12-05T07:52:11.805272+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
@@ -732,6 +737,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rage Against the Machine",
+        "title": "Killing In the Name",
+        "detected_at_utc": "2026-12-05T07:51:27.101221+00:00"
+      },
       {
         "artist": "Rage Against The Machine",
         "title": "Killing In The Name (Just A Tune Flip)",
