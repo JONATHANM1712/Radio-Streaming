@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T04:24:44.010788+00:00",
+  "updated_at_utc": "2026-12-05T04:27:49.878460+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nico & Vinz",
+        "title": "Am I Wrong",
+        "detected_at_utc": "2026-12-05T04:27:49.749922+00:00"
+      },
       {
         "artist": "Britney Spears",
         "title": "Gimme More",
