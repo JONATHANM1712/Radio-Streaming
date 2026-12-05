@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T11:26:10.629295+00:00",
+  "updated_at_utc": "2026-12-05T11:27:13.572267+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "When I Was Your Man",
+        "detected_at_utc": "2026-12-05T11:27:10.574784+00:00"
+      },
       {
         "artist": "Bruce Maxwell",
         "title": "When I Was Your Man",
@@ -922,6 +927,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Whitesnake",
+        "title": "Is This Love (2018 Remaster)",
+        "detected_at_utc": "2026-12-05T11:26:14.472341+00:00"
+      },
       {
         "artist": "Pulp, Anne Dudley & Orchestra",
         "title": "I Spy",
