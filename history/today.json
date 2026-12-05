@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:56:02.006145+00:00",
+  "updated_at_utc": "2026-12-05T14:57:05.432266+00:00",
   "stations": {
     "kis": [
       {
@@ -705,6 +705,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Let Me Love You (Until You Learn to Love Yourself)",
+        "detected_at_utc": "2026-12-05T14:56:59.848931+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "When You're Gone",
