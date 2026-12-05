@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:21:31.697058+00:00",
+  "updated_at_utc": "2026-12-05T07:22:36.180515+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ariana Grande",
+        "title": "Break Free (feat. Zedd)",
+        "detected_at_utc": "2026-12-05T07:22:33.286700+00:00"
+      },
       {
         "artist": "Aaliyah",
         "title": "More Than A Woman",
@@ -305,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "OneRepublic",
+        "title": "If I Lose Myself",
+        "detected_at_utc": "2026-12-05T07:21:55.887395+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "What Makes You Beautiful",
