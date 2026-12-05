@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-05T17:06:27.558461+00:00",
+  "updated_at_utc": "2026-12-05T17:07:30.792059+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Budapest",
+        "title": "Is This the Best It Gets?",
+        "detected_at_utc": "2026-12-05T17:07:12.747583+00:00"
+      },
       {
         "artist": "MIKA",
         "title": "Love Today",
