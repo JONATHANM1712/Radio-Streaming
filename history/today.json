@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:47:25.718772+00:00",
+  "updated_at_utc": "2026-12-05T06:49:52.102037+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "98°",
+        "title": "Was It Something I Didn't Say",
+        "detected_at_utc": "2026-12-05T06:49:51.783463+00:00"
+      },
       {
         "artist": "Westlife",
         "title": "World of Our Own",
