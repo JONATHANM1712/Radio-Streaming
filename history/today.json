@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:42:49.461831+00:00",
+  "updated_at_utc": "2026-12-05T16:44:38.359088+00:00",
   "stations": {
     "kis": [
       {
@@ -845,6 +845,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Derulo",
+        "title": "It Girl",
+        "detected_at_utc": "2026-12-05T16:44:38.237228+00:00"
+      },
       {
         "artist": "Rizky Febian",
         "title": "Seperti Kisah",
