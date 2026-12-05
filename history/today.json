@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:52:43.866423+00:00",
+  "updated_at_utc": "2026-12-05T15:53:46.630751+00:00",
   "stations": {
     "kis": [
       {
@@ -780,6 +780,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-05T15:53:27.089347+00:00"
+      },
       {
         "artist": "Kanye West",
         "title": "Heard 'Em Say (feat. Maroon 5 & Adam Levine)",
