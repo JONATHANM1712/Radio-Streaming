@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:52:04.837958+00:00",
+  "updated_at_utc": "2026-12-05T16:54:54.427397+00:00",
   "stations": {
     "kis": [
       {
@@ -855,6 +855,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Send My Love (To Your New Lover)",
+        "detected_at_utc": "2026-12-05T16:54:54.302138+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "If I Never See Your Face Again (feat. Rihanna) [feat. Rihanna]",
