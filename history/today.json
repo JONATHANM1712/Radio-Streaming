@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T11:57:02.951408+00:00",
+  "updated_at_utc": "2026-12-05T12:01:03.416404+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Phillip Phillips",
+        "title": "Gone, Gone, Gone",
+        "detected_at_utc": "2026-12-05T12:01:03.278565+00:00"
+      },
       {
         "artist": "Stevie B",
         "title": "Waiting for Your Love",
