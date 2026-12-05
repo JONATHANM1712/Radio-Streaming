@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:29:22.426725+00:00",
+  "updated_at_utc": "2026-12-05T14:31:17.928835+00:00",
   "stations": {
     "kis": [
       {
@@ -665,6 +665,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-05T14:31:17.838241+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Marry You",
