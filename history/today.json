@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:36:32.108031+00:00",
+  "updated_at_utc": "2026-12-05T05:37:34.789987+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lizzo",
+        "title": "Good As Hell",
+        "detected_at_utc": "2026-12-05T05:36:32.981843+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "One In a Million",
