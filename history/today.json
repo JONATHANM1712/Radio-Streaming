@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:59:12.639476+00:00",
+  "updated_at_utc": "2026-12-05T15:02:07.065319+00:00",
   "stations": {
     "kis": [
       {
@@ -710,6 +710,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Fray",
+        "title": "Never Say Never",
+        "detected_at_utc": "2026-12-05T15:02:06.984577+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Let Me Love You (Until You Learn to Love Yourself)",
