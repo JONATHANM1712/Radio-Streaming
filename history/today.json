@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T04:39:15.249881+00:00",
+  "updated_at_utc": "2026-12-05T04:40:18.585907+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "BENEE",
+        "title": "Supalonely (feat. Gus Dapperton)",
+        "detected_at_utc": "2026-12-05T04:40:12.088162+00:00"
+      },
       {
         "artist": "Dj Rocket",
         "title": "Kau (Remix)",
