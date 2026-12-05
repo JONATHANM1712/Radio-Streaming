@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:37:06.291728+00:00",
+  "updated_at_utc": "2026-12-05T07:38:09.648843+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Simple Plan",
+        "title": "Perfect",
+        "detected_at_utc": "2026-12-05T07:37:50.299117+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "ME! (feat. Brendon Urie of Panic! At The Disco)",
