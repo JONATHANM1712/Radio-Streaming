@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T16:02:38.144569+00:00",
+  "updated_at_utc": "2026-12-05T16:03:40.901875+00:00",
   "stations": {
     "kis": [
       {
@@ -1667,6 +1667,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Higher Ground",
+        "detected_at_utc": "2026-12-05T16:02:47.367062+00:00"
+      },
       {
         "artist": "Rage Against the Machine",
         "title": "Fistful of Steel",
