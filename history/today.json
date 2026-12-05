@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:19:12.536593+00:00",
+  "updated_at_utc": "2026-12-05T06:20:16.005295+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lorde",
+        "title": "Royals",
+        "detected_at_utc": "2026-12-05T06:19:14.386852+00:00"
+      },
       {
         "artist": "Room 5",
         "title": "Make Luv",
