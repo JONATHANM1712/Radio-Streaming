@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T10:57:36.417912+00:00",
+  "updated_at_utc": "2026-12-05T10:58:39.315175+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruce Roberts & Donna Summer",
+        "title": "Whenever There Is Love",
+        "detected_at_utc": "2026-12-05T10:58:34.245869+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Style",
@@ -390,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gabrielle",
+        "title": "Out Of Reach",
+        "detected_at_utc": "2026-12-05T10:58:36.873650+00:00"
+      },
       {
         "artist": "Frank Ocean",
         "title": "Pink + White",
