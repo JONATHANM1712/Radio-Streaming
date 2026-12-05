@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:46:50.936804+00:00",
+  "updated_at_utc": "2026-12-05T05:47:53.852748+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nelly",
+        "title": "Just a Dream",
+        "detected_at_utc": "2026-12-05T05:47:53.683186+00:00"
+      },
       {
         "artist": "Raisa",
         "title": "Jatuh Hati",
@@ -382,6 +387,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Depeche Mode",
+        "title": "It's No Good",
+        "detected_at_utc": "2026-12-05T05:47:39.399328+00:00"
+      },
       {
         "artist": "Marilyn Manson",
         "title": "Sweet Dreams (Are Made of This)",
