@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T05:39:40.378798+00:00",
+  "updated_at_utc": "2026-12-05T05:42:31.597353+00:00",
   "stations": {
     "kis": [
       {
@@ -362,6 +362,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Marilyn Manson",
+        "title": "Sweet Dreams (Are Made of This)",
+        "detected_at_utc": "2026-12-05T05:42:31.499114+00:00"
+      },
       {
         "artist": "Faster Pussycat",
         "title": "House of Pain",
