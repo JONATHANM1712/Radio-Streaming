@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T11:14:55.247797+00:00",
+  "updated_at_utc": "2026-12-05T11:15:58.104861+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Katy Perry",
+        "title": "Last Friday Night (T.G.I.F.)",
+        "detected_at_utc": "2026-12-05T11:15:56.405016+00:00"
+      },
       {
         "artist": "Capt Kirk",
         "title": "Tgif (Club Dance Mix)",
@@ -420,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Pussycat Dolls & Busta Rhymes",
+        "title": "Don't Cha",
+        "detected_at_utc": "2026-12-05T11:14:59.658946+00:00"
+      },
       {
         "artist": "Lalahuta",
         "title": "Tunggu Apa Lagi",
@@ -877,6 +887,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Smashing Pumpkins",
+        "title": "Mayonaise",
+        "detected_at_utc": "2026-12-05T11:14:58.736325+00:00"
+      },
       {
         "artist": "Faith No More",
         "title": "The Real Thing",
