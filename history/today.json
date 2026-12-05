@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T04:29:56.381566+00:00",
+  "updated_at_utc": "2026-12-05T04:31:57.096609+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nico & Vinz",
+        "title": "Am I Wrong",
+        "detected_at_utc": "2026-12-05T04:31:56.959551+00:00"
+      },
       {
         "artist": "Nico & Vinz",
         "title": "Am I Wrong (Radio Edit)",
