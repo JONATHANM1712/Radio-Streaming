@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T13:38:02.038227+00:00",
+  "updated_at_utc": "2026-12-05T13:42:13.984078+00:00",
   "stations": {
     "kis": [
       {
@@ -605,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sia",
+        "title": "Cheap Thrills (feat. Sean Paul)",
+        "detected_at_utc": "2026-12-05T13:42:13.830064+00:00"
+      },
       {
         "artist": "Robbie Williams",
         "title": "Feel",
