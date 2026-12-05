@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T15:39:25.394485+00:00",
+  "updated_at_utc": "2026-12-05T15:40:28.051674+00:00",
   "stations": {
     "kis": [
       {
@@ -760,6 +760,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lorde",
+        "title": "Team",
+        "detected_at_utc": "2026-12-05T15:40:10.235415+00:00"
+      },
       {
         "artist": "Westlife",
         "title": "World of Our Own",
