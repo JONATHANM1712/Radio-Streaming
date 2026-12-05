@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:15:24.329893+00:00",
+  "updated_at_utc": "2026-12-05T14:16:27.613080+00:00",
   "stations": {
     "kis": [
       {
@@ -1362,6 +1362,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Marilyn Manson",
+        "title": "Lunchbox",
+        "detected_at_utc": "2026-12-05T14:15:35.669581+00:00"
+      },
       {
         "artist": "Soundgarden",
         "title": "Jesus Christ Pose (Remastered 2016)",
