@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T14:14:20.588536+00:00",
+  "updated_at_utc": "2026-12-05T14:15:24.329893+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rossa",
+        "title": "Atas Nama Cinta",
+        "detected_at_utc": "2026-12-05T14:14:30.021491+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Linger (Remastered 2026)",
@@ -640,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rema",
+        "title": "Calm Down",
+        "detected_at_utc": "2026-12-05T14:15:23.450735+00:00"
+      },
       {
         "artist": "Capital Cities",
         "title": "Safe and Sound",
