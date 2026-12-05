@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:02:05.293851+00:00",
+  "updated_at_utc": "2026-12-05T07:03:29.591858+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lemar",
+        "title": "I Believe In a Thing Called Love",
+        "detected_at_utc": "2026-12-05T07:03:29.447142+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Born This Way",
