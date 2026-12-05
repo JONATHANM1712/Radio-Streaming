@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:06:48.059779+00:00",
+  "updated_at_utc": "2026-12-05T06:08:36.370873+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "Ain't No Other Man",
+        "detected_at_utc": "2026-12-05T06:08:36.275309+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
