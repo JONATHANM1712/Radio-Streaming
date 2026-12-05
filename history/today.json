@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T07:42:08.231293+00:00",
+  "updated_at_utc": "2026-12-05T07:46:02.748686+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Mraz",
+        "title": "Make It Mine",
+        "detected_at_utc": "2026-12-05T07:46:02.542916+00:00"
+      },
       {
         "artist": "Omi",
         "title": "Hula Hoop",
