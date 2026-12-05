@@ -1,8 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T12:54:35.650069+00:00",
+  "updated_at_utc": "2026-12-05T12:55:38.323935+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Amy Winehouse",
+        "title": "Rehab",
+        "detected_at_utc": "2026-12-05T12:55:33.414110+00:00"
+      },
       {
         "artist": "Boyz II Men",
         "title": "On Bended Knee",
@@ -545,6 +550,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-05T12:55:35.941239+00:00"
+      },
       {
         "artist": "Adele",
         "title": "When We Were Young",
