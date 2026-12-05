@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_utc": "2026-12-05T06:10:45.458679+00:00",
+  "updated_at_utc": "2026-12-05T06:11:48.425261+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-05T06:11:48.303031+00:00"
+      },
       {
         "artist": "Christina Aguilera",
         "title": "Ain't No Other Man",
@@ -442,6 +447,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Scorpions",
+        "title": "Big City Nights (2015 - Remaster)",
+        "detected_at_utc": "2026-12-05T06:11:03.863021+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Salvation",
