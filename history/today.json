@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T10:40:26.822951+00:00",
+  "updated_at_utc": "2026-12-06T10:43:31.292216+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Perri",
+        "title": "A Thousand Years",
+        "detected_at_utc": "2026-12-06T10:43:31.094231+00:00"
+      },
       {
         "artist": "Ellie Goulding",
         "title": "Love Me Like You Do (From \"Fifty Shades of Grey\")",
