@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:46:07.488521+00:00",
+  "updated_at_utc": "2026-12-06T12:48:11.868316+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Daniel Caesar",
+        "title": "Best Part (feat. H.E.R.)",
+        "detected_at_utc": "2026-12-06T12:48:11.773928+00:00"
+      },
       {
         "artist": "Blue",
         "title": "One Love",
