@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:13:41.583803+00:00",
+  "updated_at_utc": "2026-12-06T15:14:44.229913+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ricky Martin",
+        "title": "Private Emotion (feat. Meja)",
+        "detected_at_utc": "2026-12-06T15:13:59.198901+00:00"
+      },
       {
         "artist": "Fat Joe",
         "title": "What's Luv? (feat. Ja-Rule & Ashanti)",
@@ -345,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charlie Puth",
+        "title": "That’s Not How This Works (feat. Dan + Shay)",
+        "detected_at_utc": "2026-12-06T15:14:37.943099+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
