@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:20:30.535910+00:00",
+  "updated_at_utc": "2026-12-06T12:22:30.584210+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Born This Way",
+        "detected_at_utc": "2026-12-06T12:22:30.463529+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
