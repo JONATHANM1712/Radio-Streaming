@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:14:41.789284+00:00",
+  "updated_at_utc": "2026-12-06T14:15:44.377074+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "peterpan",
+        "title": "Ku Katakan Dengan Indah",
+        "detected_at_utc": "2026-12-06T14:14:50.950415+00:00"
+      },
       {
         "artist": "Janet Jackson & Nelly",
         "title": "Call On Me",
@@ -632,6 +637,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "Ordinary World",
+        "detected_at_utc": "2026-12-06T14:14:47.885433+00:00"
+      },
       {
         "artist": "The Pointer Sisters",
         "title": "Fire (Re-Recorded Version)",
