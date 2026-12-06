@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:19:52.538200+00:00",
+  "updated_at_utc": "2026-12-06T15:20:55.316609+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sam Smith",
+        "title": "Like I Can",
+        "detected_at_utc": "2026-12-06T15:20:54.140654+00:00"
+      },
       {
         "artist": "LINKIN PARK",
         "title": "Numb",
