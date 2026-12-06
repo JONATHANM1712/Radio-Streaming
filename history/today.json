@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:04:33.484382+00:00",
+  "updated_at_utc": "2026-12-06T14:05:36.093949+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Diamonds (Remix) [feat. Kanye West]",
+        "detected_at_utc": "2026-12-06T14:05:26.123105+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Diamonds",
@@ -597,6 +602,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Journey",
+        "title": "Who's Crying Now (2022 Remaster)",
+        "detected_at_utc": "2026-12-06T14:05:29.305800+00:00"
+      },
       {
         "artist": "Roxette",
         "title": "Queen Of Rain",
