@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:05:30.281515+00:00",
+  "updated_at_utc": "2026-12-06T17:07:13.586377+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mocca",
+        "title": "Once Upon a Time / Secret Admirer",
+        "detected_at_utc": "2026-12-06T17:07:13.300049+00:00"
+      },
       {
         "artist": "Akon",
         "title": "Lonely",
