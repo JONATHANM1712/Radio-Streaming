@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:29:15.650514+00:00",
+  "updated_at_utc": "2026-12-06T14:32:11.456006+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gery Gany",
+        "title": "Sesaat Kau Hadir",
+        "detected_at_utc": "2026-12-06T14:32:11.358771+00:00"
+      },
       {
         "artist": "Mike Posner",
         "title": "Cooler Than Me (Single Mix)",
