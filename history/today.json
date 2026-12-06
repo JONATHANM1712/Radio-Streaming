@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:10:33.340330+00:00",
+  "updated_at_utc": "2026-12-06T15:11:36.192134+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Moves Like Jagger (feat. Christina Aguilera)",
+        "detected_at_utc": "2026-12-06T15:11:31.170267+00:00"
+      },
       {
         "artist": "Alex Fregoe",
         "title": "Preview",
