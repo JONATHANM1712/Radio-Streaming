@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:53:33.778739+00:00",
+  "updated_at_utc": "2026-12-06T11:56:33.936184+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Marry You",
+        "detected_at_utc": "2026-12-06T11:56:33.550567+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Fill Me In",
