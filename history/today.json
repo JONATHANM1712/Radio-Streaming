@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:20:00.714819+00:00",
+  "updated_at_utc": "2026-12-06T14:21:04.296176+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruce Maldison",
+        "title": "Just the Way You Are",
+        "detected_at_utc": "2026-12-06T14:20:52.161858+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Just the Way You Are",
@@ -647,6 +652,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rick Price",
+        "title": "Heaven Knows",
+        "detected_at_utc": "2026-12-06T14:20:58.831478+00:00"
+      },
       {
         "artist": "Bill Withers",
         "title": "Ain't No Sunshine",
