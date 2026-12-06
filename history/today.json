@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:33:55.648287+00:00",
+  "updated_at_utc": "2026-12-06T15:35:58.234843+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "CUFF IT",
+        "detected_at_utc": "2026-12-06T15:35:58.146986+00:00"
+      },
       {
         "artist": "Imogen Heap",
         "title": "Goodnight and Go",
