@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:42:53.422434+00:00",
+  "updated_at_utc": "2026-12-06T13:43:55.978386+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Script",
+        "title": "Nothing",
+        "detected_at_utc": "2026-12-06T13:42:58.446227+00:00"
+      },
       {
         "artist": "Naif",
         "title": "Benci Untuk Mencinta",
@@ -235,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dominic Fike",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-06T13:43:49.371241+00:00"
+      },
       {
         "artist": "The Ting Tings",
         "title": "That's Not My Name",
