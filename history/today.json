@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:32:45.727522+00:00",
+  "updated_at_utc": "2026-12-06T11:33:48.945939+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Cullum",
+        "title": "Mind Trick",
+        "detected_at_utc": "2026-12-06T11:32:51.721997+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
@@ -212,6 +217,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "a-ha",
+        "title": "Hunting High and Low (2015 Remastered Version)",
+        "detected_at_utc": "2026-12-06T11:32:51.479065+00:00"
+      },
       {
         "artist": "Night Ranger",
         "title": "Sister Christian",
