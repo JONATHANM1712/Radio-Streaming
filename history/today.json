@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:17:22.313606+00:00",
+  "updated_at_utc": "2026-12-06T12:18:25.103377+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Patient Zero",
+        "detected_at_utc": "2026-12-06T12:18:23.703694+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
