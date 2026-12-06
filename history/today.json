@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:00:32.379689+00:00",
+  "updated_at_utc": "2026-12-06T16:05:02.987025+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ciara",
+        "title": "Get Up (feat. Chamillionaire) [Radio Edit]",
+        "detected_at_utc": "2026-12-06T16:05:02.924905+00:00"
+      },
       {
         "artist": "JAŸ-Z",
         "title": "Holy Grail (feat. Justin Timberlake)",
@@ -922,6 +927,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "John Lennon",
+        "title": "Jealous Guy",
+        "detected_at_utc": "2026-12-06T16:05:02.904014+00:00"
+      },
       {
         "artist": "Guns N' Roses",
         "title": "Since I Don't Have You",
