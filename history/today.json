@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:54:20.479377+00:00",
+  "updated_at_utc": "2026-12-06T12:55:23.719507+00:00",
   "stations": {
     "kis": [
       {
@@ -190,6 +190,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-06T12:55:23.619625+00:00"
+      },
       {
         "artist": "Drake",
         "title": "Find Your Love",
