@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:48:20.308052+00:00",
+  "updated_at_utc": "2026-12-06T11:49:23.348011+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alicia Keys",
+        "title": "Try Sleeping With a Broken Heart",
+        "detected_at_utc": "2026-12-06T11:49:18.697077+00:00"
+      },
       {
         "artist": "Miley Cyrus",
         "title": "Bass Persuades",
