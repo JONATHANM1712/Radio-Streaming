@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T10:56:52.274922+00:00",
+  "updated_at_utc": "2026-12-06T10:57:56.071795+00:00",
   "stations": {
     "kis": [
       {
@@ -60,6 +60,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Legend",
+        "title": "Someday (From the August Rush Soundtrack)",
+        "detected_at_utc": "2026-12-06T10:57:55.888924+00:00"
+      },
       {
         "artist": "Nidji",
         "title": "Kau Dan Aku",
