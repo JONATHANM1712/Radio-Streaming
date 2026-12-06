@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:15:06.414402+00:00",
+  "updated_at_utc": "2026-12-06T13:16:09.138234+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Saybia",
+        "title": "The Second You Sleep",
+        "detected_at_utc": "2026-12-06T13:16:04.615093+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "the boy is mine",
@@ -467,6 +472,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Jim Diamond",
+        "title": "I Should Have Known Better",
+        "detected_at_utc": "2026-12-06T13:16:07.781562+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "Will You Be There (Single Version)",
