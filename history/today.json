@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:56:57.613099+00:00",
+  "updated_at_utc": "2026-12-06T14:58:55.866644+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dawin",
+        "title": "Dessert (feat. Silentó) [Remix]",
+        "detected_at_utc": "2026-12-06T14:58:55.772062+00:00"
+      },
       {
         "artist": "Fergie",
         "title": "Glamorous (feat. Ludacris)",
