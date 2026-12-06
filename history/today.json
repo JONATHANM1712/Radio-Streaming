@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:11:58.209594+00:00",
+  "updated_at_utc": "2026-12-06T13:13:01.278620+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "the boy is mine",
+        "detected_at_utc": "2026-12-06T13:12:59.654844+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
@@ -462,6 +467,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Michael Jackson",
+        "title": "Will You Be There (Single Version)",
+        "detected_at_utc": "2026-12-06T13:12:01.206620+00:00"
+      },
       {
         "artist": "Debbie Gibson",
         "title": "No More Rhyme",
