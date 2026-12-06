@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:43:36.173055+00:00",
+  "updated_at_utc": "2026-12-06T14:45:44.485641+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Weeknd",
+        "title": "Can't Feel My Face",
+        "detected_at_utc": "2026-12-06T14:45:44.389570+00:00"
+      },
       {
         "artist": "B*Witched",
         "title": "To You I Belong",
