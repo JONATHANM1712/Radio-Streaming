@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T10:48:34.517078+00:00",
+  "updated_at_utc": "2026-12-06T10:49:42.926758+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "MORNING DEW (DONK)",
+        "detected_at_utc": "2026-12-06T10:49:42.767265+00:00"
+      },
       {
         "artist": "Christina Perri",
         "title": "A Thousand Years",
