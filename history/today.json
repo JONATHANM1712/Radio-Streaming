@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:59:21.062509+00:00",
+  "updated_at_utc": "2026-12-06T14:00:23.987430+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Maroon 5",
+        "title": "Animals",
+        "detected_at_utc": "2026-12-06T13:59:24.315931+00:00"
+      },
       {
         "artist": "Akon Feat. Eminem",
         "title": "Smack That",
@@ -582,6 +587,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Roxette",
+        "title": "Queen Of Rain",
+        "detected_at_utc": "2026-12-06T14:00:21.293561+00:00"
+      },
       {
         "artist": "Aerosmith",
         "title": "Angel",
