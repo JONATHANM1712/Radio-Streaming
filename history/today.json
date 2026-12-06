@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:14:28.620578+00:00",
+  "updated_at_utc": "2026-12-06T17:15:32.102953+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Temper Trap",
+        "title": "Sweet Disposition",
+        "detected_at_utc": "2026-12-06T17:15:08.845840+00:00"
+      },
       {
         "artist": "Dave Koz",
         "title": "Careless Whisper",
