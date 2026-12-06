@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:34:21.491115+00:00",
+  "updated_at_utc": "2026-12-06T14:36:18.960396+00:00",
   "stations": {
     "kis": [
       {
@@ -305,6 +305,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sugababes",
+        "title": "Push the Button",
+        "detected_at_utc": "2026-12-06T14:36:18.868003+00:00"
+      },
       {
         "artist": "Gery Gany",
         "title": "Sesaat Kau Hadir",
