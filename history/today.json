@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:59:44.971875+00:00",
+  "updated_at_utc": "2026-12-06T12:00:48.387319+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gym Class Heroes",
+        "title": "The Fighter (feat. Ryan Tedder)",
+        "detected_at_utc": "2026-12-06T12:00:41.157160+00:00"
+      },
       {
         "artist": "Junior Senior",
         "title": "Move Your Feet (Rascal Extended Club)",
