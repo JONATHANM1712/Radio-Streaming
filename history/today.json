@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:08:32.156829+00:00",
+  "updated_at_utc": "2026-12-06T14:09:35.171423+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Cletus Parker",
+        "title": "Velvet Moonlight",
+        "detected_at_utc": "2026-12-06T14:09:32.626906+00:00"
+      },
       {
         "artist": "PinkPantheress",
         "title": "Stateside (with Zara Larsson)",
