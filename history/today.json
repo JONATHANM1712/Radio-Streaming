@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:13:21.967753+00:00",
+  "updated_at_utc": "2026-12-06T11:14:25.524503+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kerispatih",
+        "title": "Tapi Bukan Aku",
+        "detected_at_utc": "2026-12-06T11:14:16.104801+00:00"
+      },
       {
         "artist": "Phil Collins",
         "title": "Dance Into the Light",
@@ -167,6 +172,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Phil Collins",
+        "title": "Groovy Kind of Love",
+        "detected_at_utc": "2026-12-06T11:14:20.024535+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Electric Blue",
