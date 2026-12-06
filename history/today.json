@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:06:44.118788+00:00",
+  "updated_at_utc": "2026-12-06T15:07:46.716328+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-06T15:07:22.433242+00:00"
+      },
       {
         "artist": "Fifth Harmony",
         "title": "Work from Home (feat. Ty Dolla $ign)",
