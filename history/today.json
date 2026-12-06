@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:52:10.690079+00:00",
+  "updated_at_utc": "2026-12-06T13:54:08.040871+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-06T13:54:07.950108+00:00"
+      },
       {
         "artist": "Martin Garrix & Troye Sivan",
         "title": "There for You",
