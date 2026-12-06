@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:31:56.405148+00:00",
+  "updated_at_utc": "2026-12-06T16:32:59.217290+00:00",
   "stations": {
     "kis": [
       {
@@ -465,6 +465,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hindia",
+        "title": "Rumah Ke Rumah",
+        "detected_at_utc": "2026-12-06T16:32:11.024631+00:00"
+      },
       {
         "artist": "Jason Mraz & Colbie Caillat",
         "title": "Lucky",
@@ -1022,6 +1027,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Faith No More",
+        "title": "I Started a Joke (2016 Remastered Version)",
+        "detected_at_utc": "2026-12-06T16:32:31.014341+00:00"
+      },
       {
         "artist": "Air Supply",
         "title": "Lost in Love",
