@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:40:01.543489+00:00",
+  "updated_at_utc": "2026-12-06T17:41:05.557764+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Post Malone",
+        "title": "I Like You (A Happier Song) [feat. Doja Cat]",
+        "detected_at_utc": "2026-12-06T17:40:23.922147+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "The Edge Of Glory",
