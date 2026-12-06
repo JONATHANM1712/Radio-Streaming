@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:46:03.897918+00:00",
+  "updated_at_utc": "2026-12-06T15:47:06.517713+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JAŸ-Z",
+        "title": "Empire State Of Mind (feat. Alicia Keys)",
+        "detected_at_utc": "2026-12-06T15:47:05.260025+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "drop dead",
