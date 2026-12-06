@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:43:55.978386+00:00",
+  "updated_at_utc": "2026-12-06T13:45:54.088225+00:00",
   "stations": {
     "kis": [
       {
@@ -240,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kanye West",
+        "title": "Stronger",
+        "detected_at_utc": "2026-12-06T13:45:53.983158+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
