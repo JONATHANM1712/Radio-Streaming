@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:43:31.543283+00:00",
+  "updated_at_utc": "2026-12-06T17:44:34.917469+00:00",
   "stations": {
     "kis": [
       {
@@ -132,6 +132,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bonnie Tyler",
+        "title": "Total Eclipse of the Heart",
+        "detected_at_utc": "2026-12-06T17:43:57.165883+00:00"
+      },
       {
         "artist": "Spice Girls",
         "title": "Mama",
