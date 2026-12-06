@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:10:01.241665+00:00",
+  "updated_at_utc": "2026-12-06T17:11:43.132625+00:00",
   "stations": {
     "kis": [
       {
@@ -42,6 +42,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Hero",
+        "detected_at_utc": "2026-12-06T17:11:42.926983+00:00"
+      },
       {
         "artist": "Soul II Soul",
         "title": "Keep on Movin'",
