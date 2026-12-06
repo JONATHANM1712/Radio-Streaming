@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:09:35.171423+00:00",
+  "updated_at_utc": "2026-12-06T14:10:37.665845+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "American Authors",
+        "title": "Best Day of My Life",
+        "detected_at_utc": "2026-12-06T14:10:34.319740+00:00"
+      },
       {
         "artist": "Cletus Parker",
         "title": "Velvet Moonlight",
