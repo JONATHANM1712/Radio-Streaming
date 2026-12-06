@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:48:44.409751+00:00",
+  "updated_at_utc": "2026-12-06T14:49:46.987087+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Secondhand Serenade",
+        "title": "Fall For You",
+        "detected_at_utc": "2026-12-06T14:48:49.196117+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Can't Feel My Face",
