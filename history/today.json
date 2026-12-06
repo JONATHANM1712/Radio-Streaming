@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:22:16.778082+00:00",
+  "updated_at_utc": "2026-12-06T13:23:19.428962+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jennifer Hudson",
+        "title": "Spotlight",
+        "detected_at_utc": "2026-12-06T13:23:16.094953+00:00"
+      },
       {
         "artist": "Khalid",
         "title": "Young Dumb & Broke",
