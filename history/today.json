@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:29:27.441544+00:00",
+  "updated_at_utc": "2026-12-06T16:30:53.708638+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "M2M",
+        "title": "Pretty Boy",
+        "detected_at_utc": "2026-12-06T16:30:53.598050+00:00"
+      },
       {
         "artist": "DNCE",
         "title": "Cake By The Ocean",
