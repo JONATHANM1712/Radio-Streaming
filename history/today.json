@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:59:29.857759+00:00",
+  "updated_at_utc": "2026-12-06T16:00:32.379689+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Phillip Phillips",
+        "title": "Home",
+        "detected_at_utc": "2026-12-06T15:59:53.535295+00:00"
+      },
       {
         "artist": "Jennifer Lopez",
         "title": "Love Don't Cost a Thing",
@@ -917,6 +922,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Guns N' Roses",
+        "title": "Since I Don't Have You",
+        "detected_at_utc": "2026-12-06T16:00:31.732438+00:00"
+      },
       {
         "artist": "Dolly Parton & Kenny Rogers",
         "title": "Islands In the Stream",
