@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:45:00.436339+00:00",
+  "updated_at_utc": "2026-12-06T15:46:03.897918+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Katy Perry",
+        "title": "Thinking of You",
+        "detected_at_utc": "2026-12-06T15:45:33.622131+00:00"
+      },
       {
         "artist": "Bening",
         "title": "Ada Cinta",
@@ -872,6 +877,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Van Halen",
+        "title": "And the Cradle Will Rock...",
+        "detected_at_utc": "2026-12-06T15:45:14.052487+00:00"
+      },
       {
         "artist": "Lisa Stansfield",
         "title": "Never, Never Gonna Give You Up",
