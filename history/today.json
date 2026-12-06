@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:58:28.608647+00:00",
+  "updated_at_utc": "2026-12-06T12:59:31.127062+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ciara",
+        "title": "1, 2 Step (feat. Missy Elliott)",
+        "detected_at_utc": "2026-12-06T12:59:30.922619+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
@@ -422,6 +427,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "White Lion",
+        "title": "Cry for Freedom",
+        "detected_at_utc": "2026-12-06T12:58:33.948737+00:00"
+      },
       {
         "artist": "New Kids On the Block",
         "title": "I'll Be Loving You (Forever)",
