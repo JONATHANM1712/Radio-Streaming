@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:10:10.742253+00:00",
+  "updated_at_utc": "2026-12-06T12:11:13.729929+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Just Dance (feat. Colby O'Donis)",
+        "detected_at_utc": "2026-12-06T12:11:11.865522+00:00"
+      },
       {
         "artist": "Sarah McLachlan",
         "title": "Adia",
