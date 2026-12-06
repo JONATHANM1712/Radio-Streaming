@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:21:58.328501+00:00",
+  "updated_at_utc": "2026-12-06T15:23:01.665578+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "Heartbreak Warfare",
+        "detected_at_utc": "2026-12-06T15:22:58.578146+00:00"
+      },
       {
         "artist": "Sam Smith",
         "title": "Like I Can",
@@ -822,6 +827,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Def Leppard",
+        "title": "Two Steps Behind (String/Acoustic Version)",
+        "detected_at_utc": "2026-12-06T15:23:01.593849+00:00"
+      },
       {
         "artist": "Daryl Hall & John Oates",
         "title": "One on One",
