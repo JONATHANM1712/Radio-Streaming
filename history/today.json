@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:44:34.917469+00:00",
+  "updated_at_utc": "2026-12-06T17:45:39.740069+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Fly",
+        "title": "Terbang",
+        "detected_at_utc": "2026-12-06T17:45:35.382698+00:00"
+      },
       {
         "artist": "Ahmad Dhani & Andra Ramadhan",
         "title": "Kuldesak",
@@ -55,6 +60,16 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kungs & Cookin' On 3 Burners",
+        "title": "This Girl (Kungs Vs. Cookin' On 3 Burners)",
+        "detected_at_utc": "2026-12-06T17:45:37.293249+00:00"
+      },
+      {
+        "artist": "Kungs & Cookin' On 3 Burners",
+        "title": "This Girl",
+        "detected_at_utc": "2026-12-06T17:44:35.163540+00:00"
+      },
       {
         "artist": "Kungs & Cookin' On 3 Burners",
         "title": "This Girl (Kungs Vs. Cookin' On 3 Burners)",
