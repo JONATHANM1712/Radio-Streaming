@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:33:24.809076+00:00",
+  "updated_at_utc": "2026-12-06T17:35:07.398449+00:00",
   "stations": {
     "kis": [
       {
@@ -45,6 +45,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady Gaga",
+        "title": "The Edge Of Glory",
+        "detected_at_utc": "2026-12-06T17:35:07.231874+00:00"
+      },
       {
         "artist": "Demi Lovato",
         "title": "Cool for the Summer",
