@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:08:57.789049+00:00",
+  "updated_at_utc": "2026-12-06T17:10:01.241665+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olly Alexander",
+        "title": "King",
+        "detected_at_utc": "2026-12-06T17:09:17.511159+00:00"
+      },
       {
         "artist": "Mocca",
         "title": "Once Upon a Time / Secret Admirer",
