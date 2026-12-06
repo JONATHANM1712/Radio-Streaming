@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:06:03.496269+00:00",
+  "updated_at_utc": "2026-12-06T11:07:07.102142+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-06T11:06:08.620277+00:00"
+      },
       {
         "artist": "John Legend",
         "title": "Someday (From the August Rush Soundtrack)",
@@ -142,6 +147,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Police",
+        "title": "Spirits in the Material World (Remastered 2003)",
+        "detected_at_utc": "2026-12-06T11:06:06.986784+00:00"
+      },
       {
         "artist": "Billy Joel",
         "title": "Just the Way You Are",
