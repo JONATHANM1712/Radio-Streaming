@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:12:46.917519+00:00",
+  "updated_at_utc": "2026-12-06T14:14:41.789284+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-06T14:14:41.689170+00:00"
+      },
       {
         "artist": "American Authors",
         "title": "Best Day of My Life",
