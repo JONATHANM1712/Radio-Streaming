@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:42:28.746435+00:00",
+  "updated_at_utc": "2026-12-06T16:46:35.001730+00:00",
   "stations": {
     "kis": [
       {
@@ -475,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sean Kingston & Justin Bieber",
+        "title": "Eenie Meenie",
+        "detected_at_utc": "2026-12-06T16:46:34.908087+00:00"
+      },
       {
         "artist": "Paramore",
         "title": "Ain't It Fun",
