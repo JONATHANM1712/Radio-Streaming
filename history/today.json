@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:36:57.812533+00:00",
+  "updated_at_utc": "2026-12-06T11:39:02.092646+00:00",
   "stations": {
     "kis": [
       {
@@ -105,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Billie Eilish",
+        "title": "bad guy",
+        "detected_at_utc": "2026-12-06T11:39:01.953495+00:00"
+      },
       {
         "artist": "Jamie Cullum",
         "title": "Mind Trick",
