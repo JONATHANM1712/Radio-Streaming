@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:38:31.330669+00:00",
+  "updated_at_utc": "2026-12-06T14:39:33.844850+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Calvin Harris",
+        "title": "I Need Your Love (feat. Ellie Goulding)",
+        "detected_at_utc": "2026-12-06T14:39:23.804846+00:00"
+      },
       {
         "artist": "Sugababes",
         "title": "Push the Button",
