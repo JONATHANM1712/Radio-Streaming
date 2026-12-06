@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:23:24.713956+00:00",
+  "updated_at_utc": "2026-12-06T17:24:28.690561+00:00",
   "stations": {
     "kis": [
       {
@@ -35,6 +35,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lenka",
+        "title": "The Show",
+        "detected_at_utc": "2026-12-06T17:23:44.604286+00:00"
+      },
       {
         "artist": "VEDO & Chris Brown",
         "title": "Do You Mind",
