@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:29:21.856352+00:00",
+  "updated_at_utc": "2026-12-06T17:30:59.537466+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Demi Lovato",
+        "title": "Cool for the Summer",
+        "detected_at_utc": "2026-12-06T17:30:59.323436+00:00"
+      },
       {
         "artist": "Ava Max",
         "title": "Million Dollar Baby",
