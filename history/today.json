@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:29:50.638310+00:00",
+  "updated_at_utc": "2026-12-06T11:32:45.727522+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Because of You",
+        "detected_at_utc": "2026-12-06T11:32:45.580918+00:00"
+      },
       {
         "artist": "Ellie Goulding",
         "title": "Lights (Single Version)",
