@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:47:41.843659+00:00",
+  "updated_at_utc": "2026-12-06T14:48:44.409751+00:00",
   "stations": {
     "kis": [
       {
@@ -320,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-06T14:48:38.852101+00:00"
+      },
       {
         "artist": "Rooney",
         "title": "When Did Your Heart Go Missing?",
