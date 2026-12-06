@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:13:21.595628+00:00",
+  "updated_at_utc": "2026-12-06T16:14:24.221050+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-06T16:13:36.685346+00:00"
+      },
       {
         "artist": "ZAYN",
         "title": "PILLOWTALK",
@@ -957,6 +962,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Pet Shop Boys",
+        "title": "To Face the Truth (2018 Remaster)",
+        "detected_at_utc": "2026-12-06T16:13:57.397843+00:00"
+      },
       {
         "artist": "Rockwell",
         "title": "Knife",
