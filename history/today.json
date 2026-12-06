@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T10:54:46.299629+00:00",
+  "updated_at_utc": "2026-12-06T10:55:49.311173+00:00",
   "stations": {
     "kis": [
       {
@@ -122,6 +122,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Itsuwa Mayumi",
+        "title": "Amayadori",
+        "detected_at_utc": "2026-12-06T10:54:49.982054+00:00"
+      },
       {
         "artist": "Simply Red",
         "title": "For Your Babies",
