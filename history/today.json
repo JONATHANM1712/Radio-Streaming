@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:03:46.266812+00:00",
+  "updated_at_utc": "2026-12-06T13:05:48.486601+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-06T13:05:48.379128+00:00"
+      },
       {
         "artist": "Anne-Marie",
         "title": "2002",
