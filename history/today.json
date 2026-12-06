@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:24:36.375860+00:00",
+  "updated_at_utc": "2026-12-06T12:26:37.624315+00:00",
   "stations": {
     "kis": [
       {
@@ -155,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers",
+        "title": "Don't Let Me Down (feat. Daya)",
+        "detected_at_utc": "2026-12-06T12:26:37.472730+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Born This Way",
