@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:11:43.132625+00:00",
+  "updated_at_utc": "2026-12-06T17:13:25.073184+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-06T17:13:24.912717+00:00"
+      },
       {
         "artist": "Olly Alexander",
         "title": "King",
