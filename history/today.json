@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:23:57.170266+00:00",
+  "updated_at_utc": "2026-12-06T14:25:10.373825+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "All I Ask",
+        "detected_at_utc": "2026-12-06T14:24:07.303410+00:00"
+      },
       {
         "artist": "Oasis",
         "title": "Stop Crying Your Heart Out",
@@ -662,6 +667,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Chic",
+        "title": "Good Times",
+        "detected_at_utc": "2026-12-06T14:25:05.197160+00:00"
+      },
       {
         "artist": "Rick Price",
         "title": "Heaven Knows",
