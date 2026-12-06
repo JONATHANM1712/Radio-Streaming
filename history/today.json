@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:16:53.423856+00:00",
+  "updated_at_utc": "2026-12-06T17:17:56.674475+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Counting Crows",
+        "title": "4 White Stallions (Bonus Track)",
+        "detected_at_utc": "2026-12-06T17:17:32.307226+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
