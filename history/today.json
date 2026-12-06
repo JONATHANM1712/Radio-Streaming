@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T10:57:56.071795+00:00",
+  "updated_at_utc": "2026-12-06T11:01:57.080720+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mishari Rashid Alafasy",
+        "title": "Recitation 1",
+        "detected_at_utc": "2026-12-06T11:01:56.889493+00:00"
+      },
       {
         "artist": "Eric Benét",
         "title": "Georgy Porgy (feat. Faith Evans)",
