@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:56:33.936184+00:00",
+  "updated_at_utc": "2026-12-06T11:57:38.102596+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,16 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Junior Senior",
+        "title": "Move Your Feet",
+        "detected_at_utc": "2026-12-06T11:57:36.245128+00:00"
+      },
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-06T11:56:34.317898+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "IDGAF",
