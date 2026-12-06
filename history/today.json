@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:37:55.410805+00:00",
+  "updated_at_utc": "2026-12-06T12:38:58.152765+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Weeknd",
+        "title": "Call Out My Name",
+        "detected_at_utc": "2026-12-06T12:38:56.895112+00:00"
+      },
       {
         "artist": "Paramore",
         "title": "The Only Exception",
