@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:54:08.040871+00:00",
+  "updated_at_utc": "2026-12-06T13:55:10.657594+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Enrique Iglesias",
+        "title": "Hero",
+        "detected_at_utc": "2026-12-06T13:55:09.507948+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Since U Been Gone",
