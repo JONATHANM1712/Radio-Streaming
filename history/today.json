@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:08:18.481900+00:00",
+  "updated_at_utc": "2026-12-06T16:10:14.831440+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lisa Loeb",
+        "title": "I Do",
+        "detected_at_utc": "2026-12-06T16:10:14.709033+00:00"
+      },
       {
         "artist": "Ciara",
         "title": "Get Up (feat. Chamillionaire)",
