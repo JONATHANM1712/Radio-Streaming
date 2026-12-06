@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:39:02.092646+00:00",
+  "updated_at_utc": "2026-12-06T11:41:05.242910+00:00",
   "stations": {
     "kis": [
       {
@@ -105,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Human",
+        "detected_at_utc": "2026-12-06T11:41:05.080135+00:00"
+      },
       {
         "artist": "Billie Eilish",
         "title": "bad guy",
