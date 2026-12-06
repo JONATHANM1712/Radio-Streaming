@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:58:18.420640+00:00",
+  "updated_at_utc": "2026-12-06T13:59:21.062509+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Mr. Know It All",
+        "detected_at_utc": "2026-12-06T13:59:15.985242+00:00"
+      },
       {
         "artist": "Enrique Iglesias",
         "title": "Hero",
