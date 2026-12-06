@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:41:11.099579+00:00",
+  "updated_at_utc": "2026-12-06T16:42:28.746435+00:00",
   "stations": {
     "kis": [
       {
@@ -475,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Paramore",
+        "title": "Ain't It Fun",
+        "detected_at_utc": "2026-12-06T16:42:28.654797+00:00"
+      },
       {
         "artist": "Jack Johnson",
         "title": "Upside Down",
