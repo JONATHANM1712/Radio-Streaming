@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:58:41.183773+00:00",
+  "updated_at_utc": "2026-12-06T11:59:44.971875+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rachel Platten",
+        "title": "Fight Song",
+        "detected_at_utc": "2026-12-06T11:59:38.860493+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Marry You",
@@ -282,6 +287,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rainbow",
+        "title": "The Temple of the King",
+        "detected_at_utc": "2026-12-06T11:59:40.770401+00:00"
+      },
       {
         "artist": "Harold Melvin & The Blue Notes",
         "title": "The Love I Lost (feat. Teddy Pendergrass)",
