@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:15:26.768516+00:00",
+  "updated_at_utc": "2026-12-06T16:17:46.636278+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Amy Winehouse",
+        "title": "Rehab",
+        "detected_at_utc": "2026-12-06T16:17:46.548274+00:00"
+      },
       {
         "artist": "ROSÉ",
         "title": "new trick",
