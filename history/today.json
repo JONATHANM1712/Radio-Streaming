@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:13:25.073184+00:00",
+  "updated_at_utc": "2026-12-06T17:14:28.620578+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-06T17:14:26.740608+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
