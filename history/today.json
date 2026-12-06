@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:03:45.253976+00:00",
+  "updated_at_utc": "2026-12-06T12:05:54.284604+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Someone Like You",
+        "detected_at_utc": "2026-12-06T12:05:54.126303+00:00"
+      },
       {
         "artist": "Gym Class Heroes",
         "title": "The Fighter (feat. Ryan Tedder)",
