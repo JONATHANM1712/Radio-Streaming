@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T15:12:38.861906+00:00",
+  "updated_at_utc": "2026-12-06T15:13:41.583803+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-06T15:13:35.677017+00:00"
+      },
       {
         "artist": "Alex Fregoe",
         "title": "Preview",
@@ -787,6 +792,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wilson Phillips",
+        "title": "Release Me",
+        "detected_at_utc": "2026-12-06T15:13:39.069254+00:00"
+      },
       {
         "artist": "The Police",
         "title": "Bring On The Night (Remastered 2003)",
