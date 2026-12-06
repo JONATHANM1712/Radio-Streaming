@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T12:34:51.253803+00:00",
+  "updated_at_utc": "2026-12-06T12:36:52.794588+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Reza Artamevia",
+        "title": "Pertama",
+        "detected_at_utc": "2026-12-06T12:36:52.708762+00:00"
+      },
       {
         "artist": "Backstreet Boys",
         "title": "It's True",
