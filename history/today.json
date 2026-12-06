@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:10:14.831440+00:00",
+  "updated_at_utc": "2026-12-06T16:11:17.850939+00:00",
   "stations": {
     "kis": [
       {
@@ -425,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ZAYN",
+        "title": "PILLOWTALK",
+        "detected_at_utc": "2026-12-06T16:10:22.992906+00:00"
+      },
       {
         "artist": "Selena Gomez",
         "title": "Love On",
