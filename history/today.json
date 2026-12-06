@@ -1,8 +1,13 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T16:46:35.001730+00:00",
+  "updated_at_utc": "2026-12-06T16:47:37.503643+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "*NSYNC",
+        "title": "Tearin' Up My Heart (Radio Edit)",
+        "detected_at_utc": "2026-12-06T16:47:20.307841+00:00"
+      },
       {
         "artist": "Memes",
         "title": "Pesawatku",
@@ -1052,6 +1057,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dave Matthews Band",
+        "title": "Satellite",
+        "detected_at_utc": "2026-12-06T16:46:58.118276+00:00"
+      },
       {
         "artist": "Queen",
         "title": "Las Palabras De Amor (The Words of Love)",
