@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T14:03:30.924684+00:00",
+  "updated_at_utc": "2026-12-06T14:04:33.484382+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Diamonds",
+        "detected_at_utc": "2026-12-06T14:04:24.375801+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Mr. Know It All",
