@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:12:18.711188+00:00",
+  "updated_at_utc": "2026-12-06T11:13:21.967753+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gigi Perez",
+        "title": "Sailor Song",
+        "detected_at_utc": "2026-12-06T11:13:20.127052+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
