@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:24:32.330790+00:00",
+  "updated_at_utc": "2026-12-06T11:25:39.821727+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "will.i.am",
+        "title": "Scream & Shout (feat. Britney Spears)",
+        "detected_at_utc": "2026-12-06T11:25:39.663066+00:00"
+      },
       {
         "artist": "Post Malone",
         "title": "Better Now",
