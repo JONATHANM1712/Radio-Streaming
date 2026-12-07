@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:24:23.694694+00:00",
+  "updated_at_utc": "2026-12-07T15:25:26.418241+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jason Mraz",
+        "title": "I Won't Give Up",
+        "detected_at_utc": "2026-12-07T15:25:21.934153+00:00"
+      },
       {
         "artist": "Cassie",
         "title": "Me & U",
@@ -445,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "James Bay",
+        "title": "Let It Go (International Edit)",
+        "detected_at_utc": "2026-12-07T15:25:20.750022+00:00"
+      },
       {
         "artist": "James Bay",
         "title": "Let It Go",
