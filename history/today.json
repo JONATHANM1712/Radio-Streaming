@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T11:39:04.058647+00:00",
+  "updated_at_utc": "2026-12-07T11:43:11.706996+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Daniel Powter",
+        "title": "Bad Day",
+        "detected_at_utc": "2026-12-07T11:43:11.579195+00:00"
+      },
       {
         "artist": "Annie Lennox",
         "title": "No More \"I Love You's\"",
