@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:22:28.345657+00:00",
+  "updated_at_utc": "2026-12-07T16:23:31.470646+00:00",
   "stations": {
     "kis": [
       {
@@ -510,6 +510,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mariah Carey",
+        "title": "We Belong Together",
+        "detected_at_utc": "2026-12-07T16:22:43.729715+00:00"
+      },
       {
         "artist": "Emir Hermono",
         "title": "Autumn",
