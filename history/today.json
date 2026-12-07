@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T10:53:53.980130+00:00",
+  "updated_at_utc": "2026-12-07T10:55:58.027802+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avicii & Sandro Cavazza",
+        "title": "Without You",
+        "detected_at_utc": "2026-12-07T10:55:57.945717+00:00"
+      },
       {
         "artist": "Coldplay & BTS",
         "title": "My Universe",
