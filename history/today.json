@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:21:24.331448+00:00",
+  "updated_at_utc": "2026-12-07T16:22:28.345657+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Pussycat Dolls",
+        "title": "I Hate This Part",
+        "detected_at_utc": "2026-12-07T16:22:00.557657+00:00"
+      },
       {
         "artist": "Jaz",
         "title": "Kasmaran",
@@ -505,6 +510,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Emir Hermono",
+        "title": "Autumn",
+        "detected_at_utc": "2026-12-07T16:21:37.929181+00:00"
+      },
       {
         "artist": "Henry Moodie",
         "title": "drunk text",
