@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:05:18.934187+00:00",
+  "updated_at_utc": "2026-12-07T16:06:21.629712+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Zedd & Alessia Cara",
+        "title": "Stay",
+        "detected_at_utc": "2026-12-07T16:06:15.430200+00:00"
+      },
       {
         "artist": "Damien Rice",
         "title": "The Blower's Daughter",
