@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T14:05:33.133711+00:00",
+  "updated_at_utc": "2026-12-07T14:08:41.687824+00:00",
   "stations": {
     "kis": [
       {
@@ -687,6 +687,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sheryl Crow",
+        "title": "All I Wanna Do",
+        "detected_at_utc": "2026-12-07T14:08:41.482533+00:00"
+      },
       {
         "artist": "The Sugarhill Gang",
         "title": "Rapper's Delight",
