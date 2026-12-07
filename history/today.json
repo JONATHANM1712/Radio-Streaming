@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:23:20.739914+00:00",
+  "updated_at_utc": "2026-12-07T15:24:23.694694+00:00",
   "stations": {
     "kis": [
       {
@@ -446,6 +446,11 @@
     ],
     "jak": [
       {
+        "artist": "James Bay",
+        "title": "Let It Go",
+        "detected_at_utc": "2026-12-07T15:24:19.511989+00:00"
+      },
+      {
         "artist": "Akon",
         "title": "Right Now (Na Na Na)",
         "detected_at_utc": "2026-12-07T15:19:13.009734+00:00"
@@ -862,6 +867,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Itsuwa Mayumi",
+        "title": "Kokoronotomo (Toki No Nagareni Live)",
+        "detected_at_utc": "2026-12-07T15:23:55.190411+00:00"
+      },
       {
         "artist": "Itsuwa Mayumi",
         "title": "Kokorono Tomo",
