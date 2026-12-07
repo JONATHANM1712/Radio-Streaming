@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:52:15.140207+00:00",
+  "updated_at_utc": "2026-12-07T16:53:29.637399+00:00",
   "stations": {
     "kis": [
       {
@@ -540,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dominic Fike",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-07T16:53:29.544010+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Keep Holding On",
