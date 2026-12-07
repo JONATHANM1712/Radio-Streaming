@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T14:19:50.210274+00:00",
+  "updated_at_utc": "2026-12-07T14:20:55.344667+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Bad Romance",
+        "detected_at_utc": "2026-12-07T14:20:37.874934+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Larut",
