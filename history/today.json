@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T14:43:50.257531+00:00",
+  "updated_at_utc": "2026-12-07T14:44:55.318707+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sajan Yadav",
+        "title": "Naihar Wala Maza",
+        "detected_at_utc": "2026-12-07T14:44:16.843036+00:00"
+      },
       {
         "artist": "Ellie Goulding, Diplo & Swae Lee",
         "title": "Close to Me",
