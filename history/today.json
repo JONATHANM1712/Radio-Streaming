@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:17:04.053737+00:00",
+  "updated_at_utc": "2026-12-07T16:18:32.942379+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Henry Moodie",
+        "title": "drunk text",
+        "detected_at_utc": "2026-12-07T16:18:32.779340+00:00"
+      },
       {
         "artist": "Colbie Caillat",
         "title": "Fallin' For You",
