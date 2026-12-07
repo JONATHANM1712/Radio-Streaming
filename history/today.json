@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:19:53.144033+00:00",
+  "updated_at_utc": "2026-12-07T15:22:17.930295+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Cassie",
+        "title": "Me & U",
+        "detected_at_utc": "2026-12-07T15:22:17.838342+00:00"
+      },
       {
         "artist": "Sheila On 7",
         "title": "Dan...",
