@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:34:39.639367+00:00",
+  "updated_at_utc": "2026-12-07T16:35:42.190283+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+        "detected_at_utc": "2026-12-07T16:35:14.870820+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "Wide Awake",
