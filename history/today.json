@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T12:37:47.157153+00:00",
+  "updated_at_utc": "2026-12-07T12:39:50.696960+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Scott Buckley",
+        "title": "Legacy (Special Version)",
+        "detected_at_utc": "2026-12-07T12:39:50.597375+00:00"
+      },
       {
         "artist": "Chloe x Halle",
         "title": "Do It",
