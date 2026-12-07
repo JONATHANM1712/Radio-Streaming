@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T14:17:46.450252+00:00",
+  "updated_at_utc": "2026-12-07T14:19:50.210274+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tompi",
+        "title": "Selalu Denganmu",
+        "detected_at_utc": "2026-12-07T14:19:50.050575+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Opalite",
