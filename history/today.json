@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:00:49.250224+00:00",
+  "updated_at_utc": "2026-12-07T15:04:54.119978+00:00",
   "stations": {
     "kis": [
       {
@@ -420,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Fray",
+        "title": "You Found Me",
+        "detected_at_utc": "2026-12-07T15:04:54.013928+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
