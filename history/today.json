@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:49:04.632545+00:00",
+  "updated_at_utc": "2026-12-07T16:50:07.261578+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Robin Thicke",
+        "title": "The Sweetest Love",
+        "detected_at_utc": "2026-12-07T16:49:07.371025+00:00"
+      },
       {
         "artist": "Titi DJ",
         "title": "Sang Dewi",
