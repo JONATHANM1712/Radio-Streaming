@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-07T17:25:40.064418+00:00",
+  "updated_at_utc": "2026-12-07T17:26:44.107253+00:00",
   "stations": {
     "kis": [
       {
@@ -82,6 +82,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mac Band",
+        "title": "Roses Are Red",
+        "detected_at_utc": "2026-12-07T17:26:43.355709+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "Blood on the Dance Floor",
