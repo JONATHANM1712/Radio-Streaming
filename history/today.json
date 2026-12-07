@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:29:53.337303+00:00",
+  "updated_at_utc": "2026-12-07T16:32:09.603520+00:00",
   "stations": {
     "kis": [
       {
@@ -515,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Katy Perry",
+        "title": "Wide Awake",
+        "detected_at_utc": "2026-12-07T16:32:09.462944+00:00"
+      },
       {
         "artist": "Labrinth",
         "title": "Jealous",
