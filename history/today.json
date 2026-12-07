@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T13:15:09.230054+00:00",
+  "updated_at_utc": "2026-12-07T13:16:11.987374+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Andre Hehanussa",
+        "title": "Kkeb",
+        "detected_at_utc": "2026-12-07T13:16:08.944819+00:00"
+      },
       {
         "artist": "Brian McKnight",
         "title": "6, 8, 12",
@@ -305,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-07T13:16:09.493782+00:00"
+      },
       {
         "artist": "DJ Snake",
         "title": "Middle (feat. Bipolar Sunshine)",
