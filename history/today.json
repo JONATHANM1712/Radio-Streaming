@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T07:34:45.172765+00:00",
+  "updated_at_utc": "2026-12-07T07:35:47.791960+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay & BTS",
+        "title": "My Universe",
+        "detected_at_utc": "2026-12-07T07:35:44.974545+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
