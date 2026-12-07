@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:56:48.892723+00:00",
+  "updated_at_utc": "2026-12-07T16:57:51.445140+00:00",
   "stations": {
     "kis": [
       {
@@ -545,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Iur Jetto",
+        "title": "Outro",
+        "detected_at_utc": "2026-12-07T16:57:50.039888+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Skyfall",
