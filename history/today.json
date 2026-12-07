@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:46:52.476664+00:00",
+  "updated_at_utc": "2026-12-07T15:48:53.027193+00:00",
   "stations": {
     "kis": [
       {
@@ -475,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Kita Buat Menyenangkan",
+        "detected_at_utc": "2026-12-07T15:48:52.940178+00:00"
+      },
       {
         "artist": "USHER",
         "title": "Burn",
