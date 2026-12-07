@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:54:34.468547+00:00",
+  "updated_at_utc": "2026-12-07T15:57:03.544461+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-07T15:57:03.440418+00:00"
+      },
       {
         "artist": "Jay Sean",
         "title": "Down (feat. Lil Wayne)",
