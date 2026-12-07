@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:37:40.433916+00:00",
+  "updated_at_utc": "2026-12-07T15:39:40.336493+00:00",
   "stations": {
     "kis": [
       {
@@ -465,6 +465,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "USHER",
+        "title": "Burn",
+        "detected_at_utc": "2026-12-07T15:39:40.244192+00:00"
+      },
       {
         "artist": "Lady Gaga & Bradley Cooper",
         "title": "Shallow",
