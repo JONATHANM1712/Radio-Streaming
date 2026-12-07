@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T06:48:05.268381+00:00",
+  "updated_at_utc": "2026-12-07T06:49:08.488048+00:00",
   "stations": {
     "kis": [
       {
@@ -95,6 +95,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Naif",
+        "title": "Karena Kamu Cuma Satu",
+        "detected_at_utc": "2026-12-07T06:49:07.557005+00:00"
+      },
       {
         "artist": "Capital Cities",
         "title": "Safe and Sound",
