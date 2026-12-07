@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-07T17:19:22.165313+00:00",
+  "updated_at_utc": "2026-12-07T17:20:25.087898+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Selena Gomez",
+        "title": "Come & Get It",
+        "detected_at_utc": "2026-12-07T17:19:32.075788+00:00"
+      },
       {
         "artist": "Incubus",
         "title": "I Miss You",
@@ -25,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Major Lazer",
+        "title": "Lean On (feat. MØ & DJ Snake)",
+        "detected_at_utc": "2026-12-07T17:19:45.684114+00:00"
+      },
       {
         "artist": "Janet Jackson & Nelly",
         "title": "Call On Me",
