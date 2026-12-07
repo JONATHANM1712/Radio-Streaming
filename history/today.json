@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T14:48:06.134508+00:00",
+  "updated_at_utc": "2026-12-07T14:49:09.666814+00:00",
   "stations": {
     "kis": [
       {
@@ -400,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kesha",
+        "title": "Die Young",
+        "detected_at_utc": "2026-12-07T14:48:30.475679+00:00"
+      },
       {
         "artist": "Sajan Yadav",
         "title": "Naihar Wala Maza",
