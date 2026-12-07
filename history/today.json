@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T14:16:41.845876+00:00",
+  "updated_at_utc": "2026-12-07T14:17:46.450252+00:00",
   "stations": {
     "kis": [
       {
@@ -717,6 +717,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Steelheart",
+        "title": "She's Gone",
+        "detected_at_utc": "2026-12-07T14:17:12.724582+00:00"
+      },
       {
         "artist": "Barry Manilow",
         "title": "Can't Smile Without You",
