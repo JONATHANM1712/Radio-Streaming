@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T02:49:53.422313+00:00",
+  "updated_at_utc": "2026-12-07T02:50:56.411946+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Melanie Martinez",
+        "title": "Play Date",
+        "detected_at_utc": "2026-12-07T02:50:50.893353+00:00"
+      },
       {
         "artist": "David Guetta",
         "title": "Without You (feat. Usher)",
