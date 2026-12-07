@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T13:43:02.121718+00:00",
+  "updated_at_utc": "2026-12-07T13:44:04.559481+00:00",
   "stations": {
     "kis": [
       {
@@ -642,6 +642,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sade",
+        "title": "Kiss of Life",
+        "detected_at_utc": "2026-12-07T13:43:08.466690+00:00"
+      },
       {
         "artist": "Sade",
         "title": "キス・オヴ・ライフ",
