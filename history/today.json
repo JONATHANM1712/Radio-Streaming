@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T12:27:28.508231+00:00",
+  "updated_at_utc": "2026-12-07T12:28:31.112938+00:00",
   "stations": {
     "kis": [
       {
@@ -246,6 +246,11 @@
     ],
     "jak": [
       {
+        "artist": "Secondhand Serenade",
+        "title": "Fall For You",
+        "detected_at_utc": "2026-12-07T12:28:29.831107+00:00"
+      },
+      {
         "artist": "The Pussycat Dolls & Busta Rhymes",
         "title": "Don't Cha",
         "detected_at_utc": "2026-12-07T12:27:28.405523+00:00"
@@ -467,6 +472,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bruce Springsteen",
+        "title": "Born In the U.S.A.",
+        "detected_at_utc": "2026-12-07T12:28:30.962513+00:00"
+      },
       {
         "artist": "Donna Summer",
         "title": "Bad Girls",
