@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:58:07.549856+00:00",
+  "updated_at_utc": "2026-12-07T15:59:10.209334+00:00",
   "stations": {
     "kis": [
       {
@@ -972,6 +972,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Elvis Costello & The Attractions",
+        "title": "Every Day I Write the Book",
+        "detected_at_utc": "2026-12-07T15:58:39.922059+00:00"
+      },
       {
         "artist": "Scorpions",
         "title": "Always Somewhere (2015 - Remaster)",
