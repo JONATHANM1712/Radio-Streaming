@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T13:04:48.003312+00:00",
+  "updated_at_utc": "2026-12-07T13:05:51.433987+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Carly Rae Jepsen",
+        "title": "Call Me Maybe",
+        "detected_at_utc": "2026-12-07T13:05:51.321096+00:00"
+      },
       {
         "artist": "Lady Gaga & Bruno Mars",
         "title": "Die With A Smile",
