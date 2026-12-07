@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T13:59:06.026348+00:00",
+  "updated_at_utc": "2026-12-07T14:00:09.580269+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-07T13:59:18.535827+00:00"
+      },
       {
         "artist": "The Click Five",
         "title": "Jenny",
