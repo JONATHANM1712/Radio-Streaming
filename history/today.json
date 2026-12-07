@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-07T17:10:25.705634+00:00",
+  "updated_at_utc": "2026-12-07T17:13:02.527839+00:00",
   "stations": {
     "kis": [
       {
@@ -42,6 +42,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Yngwie Malmsteen",
+        "title": "Save Our Love",
+        "detected_at_utc": "2026-12-07T17:13:02.437759+00:00"
+      },
       {
         "artist": "Seduction",
         "title": "Could This Be Love",
