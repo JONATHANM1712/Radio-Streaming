@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:53:29.637399+00:00",
+  "updated_at_utc": "2026-12-07T16:54:43.340223+00:00",
   "stations": {
     "kis": [
       {
@@ -540,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Trap Collection",
+        "title": "Skyfall",
+        "detected_at_utc": "2026-12-07T16:54:43.256725+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
