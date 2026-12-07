@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:08:55.155161+00:00",
+  "updated_at_utc": "2026-12-07T16:09:57.663600+00:00",
   "stations": {
     "kis": [
       {
@@ -495,6 +495,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-07T16:09:19.248433+00:00"
+      },
       {
         "artist": "Zedd & Alessia Cara",
         "title": "Stay",
