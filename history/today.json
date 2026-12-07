@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-06T17:50:11.099671+00:00",
+  "updated_at_utc": "2026-12-07T02:37:25.791269+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-07T02:37:25.722417+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
@@ -162,6 +167,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Holly Johnson",
+        "title": "Americanos",
+        "detected_at_utc": "2026-12-07T02:37:25.279893+00:00"
+      },
       {
         "artist": "Texas",
         "title": "Say What You Want",
