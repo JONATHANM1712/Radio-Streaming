@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T12:20:19.912249+00:00",
+  "updated_at_utc": "2026-12-07T12:21:22.568340+00:00",
   "stations": {
     "kis": [
       {
@@ -241,6 +241,11 @@
     ],
     "jak": [
       {
+        "artist": "ALEXA",
+        "title": "Dewi",
+        "detected_at_utc": "2026-12-07T12:21:18.490979+00:00"
+      },
+      {
         "artist": "Charli xcx",
         "title": "Boom Clap",
         "detected_at_utc": "2026-12-07T12:14:07.655378+00:00"
@@ -452,6 +457,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Donna Summer",
+        "title": "Bad Girls",
+        "detected_at_utc": "2026-12-07T12:21:17.411589+00:00"
+      },
       {
         "artist": "Mark McCafferty",
         "title": "On the Street (III) [II] [I]",
