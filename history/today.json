@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:48:53.027193+00:00",
+  "updated_at_utc": "2026-12-07T15:49:55.691392+00:00",
   "stations": {
     "kis": [
       {
@@ -476,6 +476,11 @@
     ],
     "jak": [
       {
+        "artist": "Ariana Grande",
+        "title": "One Last Time",
+        "detected_at_utc": "2026-12-07T15:49:54.327547+00:00"
+      },
+      {
         "artist": "Bernadya",
         "title": "Kita Buat Menyenangkan",
         "detected_at_utc": "2026-12-07T15:48:52.940178+00:00"
@@ -947,6 +952,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Basia",
+        "title": "Drunk on Love",
+        "detected_at_utc": "2026-12-07T15:49:27.889974+00:00"
+      },
       {
         "artist": "Atlantic Starr",
         "title": "I'll Remember You",
