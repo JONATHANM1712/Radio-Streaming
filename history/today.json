@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:04:54.119978+00:00",
+  "updated_at_utc": "2026-12-07T15:05:57.098817+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Eamon",
+        "title": "F**k It (I Don't Want You Back)",
+        "detected_at_utc": "2026-12-07T15:05:56.185919+00:00"
+      },
       {
         "artist": "Lorde",
         "title": "Team",
@@ -817,6 +822,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Air Supply",
+        "title": "All Out of Love",
+        "detected_at_utc": "2026-12-07T15:05:30.925721+00:00"
+      },
       {
         "artist": "Bill Medley & Jennifer Warnes",
         "title": "(I've Had) the Time of My Life",
