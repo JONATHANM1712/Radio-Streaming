@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T11:16:27.735830+00:00",
+  "updated_at_utc": "2026-12-07T11:17:30.717591+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sal Priadi",
+        "title": "Ada titik-titik di ujung doa",
+        "detected_at_utc": "2026-12-07T11:17:28.541798+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Hate That I Love You (feat. Ne-Yo)",
@@ -362,6 +367,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Creedence Clearwater Revival",
+        "title": "Have You Ever Seen the Rain?",
+        "detected_at_utc": "2026-12-07T11:17:26.590573+00:00"
+      },
       {
         "artist": "Paul Young",
         "title": "Come Back and Stay",
