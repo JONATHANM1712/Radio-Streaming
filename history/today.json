@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T14:00:09.580269+00:00",
+  "updated_at_utc": "2026-12-07T14:04:29.395695+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Katy Perry",
+        "title": "Dark Horse (feat. Juicy J)",
+        "detected_at_utc": "2026-12-07T14:04:29.201103+00:00"
+      },
       {
         "artist": "Fun Factory",
         "title": "I Love You",
