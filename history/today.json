@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T13:30:38.749233+00:00",
+  "updated_at_utc": "2026-12-07T13:31:44.894651+00:00",
   "stations": {
     "kis": [
       {
@@ -622,6 +622,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Van McCoy",
+        "title": "The Hustle",
+        "detected_at_utc": "2026-12-07T13:31:44.809462+00:00"
+      },
       {
         "artist": "Genesis",
         "title": "Misunderstanding",
