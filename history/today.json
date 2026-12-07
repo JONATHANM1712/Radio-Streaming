@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T07:14:12.777270+00:00",
+  "updated_at_utc": "2026-12-07T07:18:18.027041+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Peter Bjorn and John",
+        "title": "Young Folks",
+        "detected_at_utc": "2026-12-07T07:18:17.915389+00:00"
+      },
       {
         "artist": "HIVI!",
         "title": "Siapkah Kau 'Tuk Jatuh Cinta Lagi",
