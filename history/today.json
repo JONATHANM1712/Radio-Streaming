@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T12:23:27.029996+00:00",
+  "updated_at_utc": "2026-12-07T12:27:28.508231+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Pussycat Dolls & Busta Rhymes",
+        "title": "Don't Cha",
+        "detected_at_utc": "2026-12-07T12:27:28.405523+00:00"
+      },
       {
         "artist": "ALEXA",
         "title": "Dewi",
