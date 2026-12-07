@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T11:05:09.945001+00:00",
+  "updated_at_utc": "2026-12-07T11:06:12.648133+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Five for Fighting",
+        "title": "Superman (It's Not Easy)",
+        "detected_at_utc": "2026-12-07T11:06:11.338818+00:00"
+      },
       {
         "artist": "Mishari Rashid Alafasy",
         "title": "Recitation 1",
@@ -160,6 +165,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Hate That I Love You (feat. Ne-Yo)",
+        "detected_at_utc": "2026-12-07T11:06:11.834802+00:00"
+      },
       {
         "artist": "Avicii & Sandro Cavazza",
         "title": "Without You",
