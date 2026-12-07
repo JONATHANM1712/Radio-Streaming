@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:14:01.573035+00:00",
+  "updated_at_utc": "2026-12-07T16:15:04.837314+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Colbie Caillat",
+        "title": "Fallin' For You",
+        "detected_at_utc": "2026-12-07T16:14:27.388834+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Arah Labuh",
