@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:26:29.017826+00:00",
+  "updated_at_utc": "2026-12-07T15:27:31.954266+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "James Bay",
+        "title": "Let It Go (International Edit)",
+        "detected_at_utc": "2026-12-07T15:27:23.357947+00:00"
+      },
       {
         "artist": "James Bay",
         "title": "Let It Go",
