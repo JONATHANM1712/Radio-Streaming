@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:12:03.596837+00:00",
+  "updated_at_utc": "2026-12-07T15:13:41.340838+00:00",
   "stations": {
     "kis": [
       {
@@ -837,6 +837,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Alphaville",
+        "title": "Big In Japan",
+        "detected_at_utc": "2026-12-07T15:13:41.248391+00:00"
+      },
       {
         "artist": "Janet Jackson",
         "title": "That's the Way Love Goes",
