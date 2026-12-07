@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T07:10:14.282264+00:00",
+  "updated_at_utc": "2026-12-07T07:13:09.710613+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kenny G",
+        "title": "How Could an Angel Break My Heart (with Toni Braxton)",
+        "detected_at_utc": "2026-12-07T07:13:09.588715+00:00"
+      },
       {
         "artist": "Mêlée",
         "title": "Built to Last",
@@ -110,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "HIVI!",
+        "title": "Siapkah Kau 'Tuk Jatuh Cinta Lagi",
+        "detected_at_utc": "2026-12-07T07:13:09.622883+00:00"
+      },
       {
         "artist": "Dave & Tems",
         "title": "Raindance",
