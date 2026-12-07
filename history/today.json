@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:18:50.072303+00:00",
+  "updated_at_utc": "2026-12-07T15:19:53.144033+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Akon",
+        "title": "Right Now (Na Na Na)",
+        "detected_at_utc": "2026-12-07T15:19:13.009734+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
