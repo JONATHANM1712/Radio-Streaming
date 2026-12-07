@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:31:04.166229+00:00",
+  "updated_at_utc": "2026-12-07T15:32:06.805112+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Fly",
+        "title": "Terbang",
+        "detected_at_utc": "2026-12-07T15:31:30.438164+00:00"
+      },
       {
         "artist": "Jason Mraz",
         "title": "I Won't Give Up",
@@ -450,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Vierra",
+        "title": "Seandainya",
+        "detected_at_utc": "2026-12-07T15:31:29.629596+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
