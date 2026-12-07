@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:27:31.954266+00:00",
+  "updated_at_utc": "2026-12-07T15:28:34.600162+00:00",
   "stations": {
     "kis": [
       {
@@ -451,6 +451,11 @@
     ],
     "jak": [
       {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-07T15:28:24.970278+00:00"
+      },
+      {
         "artist": "James Bay",
         "title": "Let It Go (International Edit)",
         "detected_at_utc": "2026-12-07T15:27:23.357947+00:00"
@@ -887,6 +892,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stevie Wonder",
+        "title": "As",
+        "detected_at_utc": "2026-12-07T15:28:00.253105+00:00"
+      },
       {
         "artist": "Itsuwa Mayumi",
         "title": "Kokoronotomo (Toki No Nagareni Live)",
