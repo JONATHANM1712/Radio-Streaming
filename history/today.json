@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T12:34:46.577040+00:00",
+  "updated_at_utc": "2026-12-07T12:37:47.157153+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chloe x Halle",
+        "title": "Do It",
+        "detected_at_utc": "2026-12-07T12:37:47.070247+00:00"
+      },
       {
         "artist": "Secondhand Serenade",
         "title": "Fall For You",
