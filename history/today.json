@@ -1,9 +1,15 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-07T17:00:57.313922+00:00",
+  "updated_at_utc": "2026-12-07T17:02:00.574148+00:00",
   "stations": {
     "kis": [],
-    "jak": [],
+    "jak": [
+      {
+        "artist": "Adele",
+        "title": "Skyfall",
+        "detected_at_utc": "2026-12-07T17:01:00.582858+00:00"
+      }
+    ],
     "most": [
       {
         "artist": "The Police",
