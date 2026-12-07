@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:26:50.678445+00:00",
+  "updated_at_utc": "2026-12-07T16:27:53.877709+00:00",
   "stations": {
     "kis": [
       {
@@ -515,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Labrinth",
+        "title": "Jealous",
+        "detected_at_utc": "2026-12-07T16:26:53.645385+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane [From GTAVI: Original Score]",
