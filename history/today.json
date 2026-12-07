@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-07T17:40:36.730987+00:00",
+  "updated_at_utc": "2026-12-07T17:42:20.767714+00:00",
   "stations": {
     "kis": [
       {
@@ -117,6 +117,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Prince",
+        "title": "1999",
+        "detected_at_utc": "2026-12-07T17:42:20.614681+00:00"
+      },
       {
         "artist": "Sergio Mendes",
         "title": "Never Gonna Let You Go",
