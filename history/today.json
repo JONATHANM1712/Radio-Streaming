@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T13:36:55.473667+00:00",
+  "updated_at_utc": "2026-12-07T13:39:59.977297+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "This Love",
+        "detected_at_utc": "2026-12-07T13:39:59.889083+00:00"
+      },
       {
         "artist": "Lizzo",
         "title": "About Damn Time",
