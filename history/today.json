@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T10:42:38.617557+00:00",
+  "updated_at_utc": "2026-12-07T10:43:42.485300+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "The Trouble With Love Is",
+        "detected_at_utc": "2026-12-07T10:43:39.191978+00:00"
+      },
       {
         "artist": "Tompi",
         "title": "Sedari Dulu",
@@ -312,6 +317,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Frente!",
+        "title": "Labour of Love (2014 remaster)",
+        "detected_at_utc": "2026-12-07T10:43:39.706586+00:00"
+      },
       {
         "artist": "Rockwell",
         "title": "Knife",
