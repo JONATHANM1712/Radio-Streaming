@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:25:47.413925+00:00",
+  "updated_at_utc": "2026-12-07T16:26:50.678445+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Stevie B",
+        "title": "Waiting for Your Love",
+        "detected_at_utc": "2026-12-07T16:26:14.634922+00:00"
+      },
       {
         "artist": "The Pussycat Dolls",
         "title": "I Hate This Part",
@@ -510,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+        "detected_at_utc": "2026-12-07T16:25:51.894577+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "We Belong Together",
