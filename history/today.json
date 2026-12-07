@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T16:54:43.340223+00:00",
+  "updated_at_utc": "2026-12-07T16:55:46.190180+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Damage",
+        "title": "Forever",
+        "detected_at_utc": "2026-12-07T16:55:27.011495+00:00"
+      },
       {
         "artist": "Jennifer Lopez",
         "title": "All I Have",
@@ -540,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Skyfall",
+        "detected_at_utc": "2026-12-07T16:55:45.655393+00:00"
+      },
       {
         "artist": "Trap Collection",
         "title": "Skyfall",
