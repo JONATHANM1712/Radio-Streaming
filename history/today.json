@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-07T17:37:18.097974+00:00",
+  "updated_at_utc": "2026-12-07T17:38:20.609966+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jax Jones & Calum Scott",
+        "title": "Whistle",
+        "detected_at_utc": "2026-12-07T17:37:29.424386+00:00"
+      },
       {
         "artist": "5 Seconds of Summer",
         "title": "She Looks So Perfect",
