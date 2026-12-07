@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T14:08:41.687824+00:00",
+  "updated_at_utc": "2026-12-07T14:09:45.887238+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Keane",
+        "title": "Somewhere Only We Know",
+        "detected_at_utc": "2026-12-07T14:08:45.676589+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "Dark Horse (feat. Juicy J)",
@@ -355,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-07T14:08:57.962463+00:00"
+      },
       {
         "artist": "MAGIC!",
         "title": "Rude",
