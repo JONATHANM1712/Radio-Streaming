@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T12:14:03.044747+00:00",
+  "updated_at_utc": "2026-12-07T12:15:05.745639+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charli xcx",
+        "title": "Boom Clap",
+        "detected_at_utc": "2026-12-07T12:14:07.655378+00:00"
+      },
       {
         "artist": "Pasto",
         "title": "Tanya Hati",
