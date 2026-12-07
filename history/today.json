@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:50:58.460393+00:00",
+  "updated_at_utc": "2026-12-07T15:52:58.406374+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jay Sean",
+        "title": "Down (feat. Lil Wayne)",
+        "detected_at_utc": "2026-12-07T15:52:58.308642+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "One Last Time",
