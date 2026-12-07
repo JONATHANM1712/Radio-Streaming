@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-07T17:05:41.161790+00:00",
+  "updated_at_utc": "2026-12-07T17:06:43.739909+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-07T17:06:14.101511+00:00"
+      },
       {
         "artist": "Eve",
         "title": "Let Me Blow Ya Mind (feat. Gwen Stefani & Stevie J.)",
