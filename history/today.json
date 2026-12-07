@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T10:49:48.710469+00:00",
+  "updated_at_utc": "2026-12-07T10:50:51.200263+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Pretenders",
+        "title": "I'll Stand By You",
+        "detected_at_utc": "2026-12-07T10:50:49.326104+00:00"
+      },
       {
         "artist": "Audy",
         "title": "Janji Di Atas Ingkar (Mendua)",
