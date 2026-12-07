@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T11:38:00.822353+00:00",
+  "updated_at_utc": "2026-12-07T11:39:04.058647+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Annie Lennox",
+        "title": "No More \"I Love You's\"",
+        "detected_at_utc": "2026-12-07T11:38:04.852938+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Secrets",
@@ -190,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "HONNE",
+        "title": "Location Unknown ◐ (feat. Georgia)",
+        "detected_at_utc": "2026-12-07T11:38:02.382672+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Kita Buat Menyenangkan",
