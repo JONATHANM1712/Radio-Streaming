@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T13:53:40.379517+00:00",
+  "updated_at_utc": "2026-12-07T13:54:44.888397+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Fun Factory",
+        "title": "I Love You",
+        "detected_at_utc": "2026-12-07T13:54:42.767324+00:00"
+      },
       {
         "artist": "RBD, Anahí, Dulce María, Maite Perroni & Christian Chávez",
         "title": "Tu Amor (feat. Christopher von Uckermann & Alfonso Herrera)",
