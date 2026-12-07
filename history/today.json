@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-07T17:20:25.087898+00:00",
+  "updated_at_utc": "2026-12-07T17:21:27.655154+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Miss Independent",
+        "detected_at_utc": "2026-12-07T17:20:47.567357+00:00"
+      },
       {
         "artist": "Major Lazer",
         "title": "Lean On (feat. MØ & DJ Snake)",
