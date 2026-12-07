@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T13:10:03.956483+00:00",
+  "updated_at_utc": "2026-12-07T13:12:00.860745+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Brian McKnight",
+        "title": "6, 8, 12",
+        "detected_at_utc": "2026-12-07T13:12:00.767869+00:00"
+      },
       {
         "artist": "Debelah Morgan",
         "title": "I Love You",
