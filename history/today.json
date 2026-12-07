@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:35:35.313725+00:00",
+  "updated_at_utc": "2026-12-07T15:36:37.940700+00:00",
   "stations": {
     "kis": [
       {
@@ -460,6 +460,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Marco Olsenelli",
+        "title": "Shallow",
+        "detected_at_utc": "2026-12-07T15:36:36.451406+00:00"
+      },
       {
         "artist": "Lady Gaga & Bradley Cooper",
         "title": "Shallow",
