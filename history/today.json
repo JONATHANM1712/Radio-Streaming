@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T02:50:56.411946+00:00",
+  "updated_at_utc": "2026-12-07T02:53:56.674323+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Temper Trap",
+        "title": "Sweet Disposition",
+        "detected_at_utc": "2026-12-07T02:53:56.544936+00:00"
+      },
       {
         "artist": "Melanie Martinez",
         "title": "Play Date",
