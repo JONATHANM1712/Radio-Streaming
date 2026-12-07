@@ -1,8 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated_at_utc": "2026-12-07T15:45:22.638036+00:00",
+  "updated_at_utc": "2026-12-07T15:46:52.476664+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "911",
+        "title": "All I Want Is You",
+        "detected_at_utc": "2026-12-07T15:46:52.385207+00:00"
+      },
       {
         "artist": "SAMSONS",
         "title": "Akhir Rasa Ini",
