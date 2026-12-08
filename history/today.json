@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:16:13.892605+00:00",
+  "updated_at_utc": "2026-12-08T16:17:16.793950+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Emilia",
+        "title": "Big Big World",
+        "detected_at_utc": "2026-12-08T16:16:37.569453+00:00"
+      },
       {
         "artist": "Budapest",
         "title": "Is This the Best It Gets?",
@@ -705,6 +710,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-08T16:17:15.612722+00:00"
+      },
       {
         "artist": "Nico & Vinz",
         "title": "Am I Wrong (Radio Edit)",
