@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-08T17:13:20.216934+00:00",
+  "updated_at_utc": "2026-12-08T17:14:22.760452+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Salma Salsabil",
+        "title": "Boleh Juga",
+        "detected_at_utc": "2026-12-08T17:14:21.101894+00:00"
+      },
       {
         "artist": "Snoop Dogg",
         "title": "Beautiful (feat. Pharrell Williams & Uncle Charlie Wilson)",
