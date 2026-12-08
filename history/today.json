@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T14:28:03.143939+00:00",
+  "updated_at_utc": "2026-12-08T14:29:05.858768+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-08T14:28:09.126866+00:00"
+      },
       {
         "artist": "Little Mix",
         "title": "Love Me Like You",
