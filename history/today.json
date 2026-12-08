@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T07:21:49.249130+00:00",
+  "updated_at_utc": "2026-12-08T07:22:51.877359+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "John Mayer",
+        "title": "Your Body Is a Wonderland",
+        "detected_at_utc": "2026-12-08T07:21:50.772236+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Grenade",
@@ -295,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Blue",
+        "title": "All Rise",
+        "detected_at_utc": "2026-12-08T07:21:51.633436+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "hate that i made you love me",
