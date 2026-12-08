@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:46:14.176217+00:00",
+  "updated_at_utc": "2026-12-08T04:47:17.412886+00:00",
   "stations": {
     "kis": [
       {
@@ -282,6 +282,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Ahmad Dhani & Andra Ramadhan",
+        "title": "Kuldesak",
+        "detected_at_utc": "2026-12-08T04:46:21.755754+00:00"
+      },
       {
         "artist": "Marvin Gaye",
         "title": "Sexual Healing",
