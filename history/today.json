@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:24:55.035449+00:00",
+  "updated_at_utc": "2026-12-08T12:25:57.766203+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "GIGI",
+        "title": "Cinta Terakhir",
+        "detected_at_utc": "2026-12-08T12:24:58.311396+00:00"
+      },
       {
         "artist": "Alex Fregoe",
         "title": "Preview",
