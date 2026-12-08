@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:14:31.867722+00:00",
+  "updated_at_utc": "2026-12-08T15:16:31.245066+00:00",
   "stations": {
     "kis": [
       {
@@ -645,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coi Leray",
+        "title": "Players",
+        "detected_at_utc": "2026-12-08T15:16:31.160303+00:00"
+      },
       {
         "artist": "Ello",
         "title": "Pergi Untuk Kembali",
