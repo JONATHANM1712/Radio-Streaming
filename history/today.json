@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T07:05:50.204036+00:00",
+  "updated_at_utc": "2026-12-08T07:08:17.590981+00:00",
   "stations": {
     "kis": [
       {
@@ -285,6 +285,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hailee Steinfeld & Alesso",
+        "title": "Let Me Go (feat. Florida Georgia Line & watt)",
+        "detected_at_utc": "2026-12-08T07:08:17.366660+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "Señorita",
