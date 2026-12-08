@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:47:22.684795+00:00",
+  "updated_at_utc": "2026-12-08T15:48:56.192146+00:00",
   "stations": {
     "kis": [
       {
@@ -680,6 +680,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-08T15:48:56.094107+00:00"
+      },
       {
         "artist": "Timbaland",
         "title": "Apologize (feat. OneRepublic)",
