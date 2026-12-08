@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:10:16.922366+00:00",
+  "updated_at_utc": "2026-12-08T06:11:19.872455+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charlie Puth",
+        "title": "One Call Away",
+        "detected_at_utc": "2026-12-08T06:11:18.436512+00:00"
+      },
       {
         "artist": "Bakar",
         "title": "Hell N Back",
