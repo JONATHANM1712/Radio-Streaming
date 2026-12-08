@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:20:48.101116+00:00",
+  "updated_at_utc": "2026-12-08T16:21:51.584951+00:00",
   "stations": {
     "kis": [
       {
@@ -715,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bondan Prakoso & Fade2black",
+        "title": "Kita Selamanya",
+        "detected_at_utc": "2026-12-08T16:21:28.475019+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
