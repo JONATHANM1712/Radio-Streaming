@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:48:37.221388+00:00",
+  "updated_at_utc": "2026-12-08T04:50:23.360314+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Will Smith",
+        "title": "Gettin' Jiggy Wit It",
+        "detected_at_utc": "2026-12-08T04:50:23.231092+00:00"
+      },
       {
         "artist": "Sophie Ellis-Bextor",
         "title": "Murder On The Dancefloor (Radio Edit)",
