@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T05:13:18.833395+00:00",
+  "updated_at_utc": "2026-12-08T05:14:43.319781+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kahitna",
+        "title": "Aku, Dirimu, Dirinya",
+        "detected_at_utc": "2026-12-08T05:14:43.236541+00:00"
+      },
       {
         "artist": "Sabrina Carpenter",
         "title": "Please Please Please",
