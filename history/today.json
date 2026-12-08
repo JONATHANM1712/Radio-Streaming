@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T07:37:32.814934+00:00",
+  "updated_at_utc": "2026-12-08T07:38:35.274356+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Marcell",
+        "title": "Semusim",
+        "detected_at_utc": "2026-12-08T07:38:35.215389+00:00"
+      },
       {
         "artist": "Jamelia",
         "title": "Superstar",
@@ -320,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Elton John & Dua Lipa",
+        "title": "Cold Heart (PNAU Remix)",
+        "detected_at_utc": "2026-12-08T07:37:34.331911+00:00"
+      },
       {
         "artist": "Naif",
         "title": "Air & Api",
