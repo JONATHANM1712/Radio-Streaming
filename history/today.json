@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T03:59:15.361352+00:00",
+  "updated_at_utc": "2026-12-08T04:03:13.823033+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Alessia Cara",
+        "title": "Scars to Your Beautiful",
+        "detected_at_utc": "2026-12-08T04:03:13.635735+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "Say",
