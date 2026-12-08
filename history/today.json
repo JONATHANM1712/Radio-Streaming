@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T13:29:45.160675+00:00",
+  "updated_at_utc": "2026-12-08T13:31:39.945377+00:00",
   "stations": {
     "kis": [
       {
@@ -540,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "2AM Club",
+        "title": "Worry About You",
+        "detected_at_utc": "2026-12-08T13:31:39.850221+00:00"
+      },
       {
         "artist": "Zedd",
         "title": "Clarity (feat. Foxes)",
