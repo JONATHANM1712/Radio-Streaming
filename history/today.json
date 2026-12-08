@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T08:12:09.835828+00:00",
+  "updated_at_utc": "2026-12-08T08:13:12.354593+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-08T08:13:03.161175+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "On Top of the World",
