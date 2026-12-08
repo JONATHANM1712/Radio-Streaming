@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:24:57.961317+00:00",
+  "updated_at_utc": "2026-12-08T06:26:10.068788+00:00",
   "stations": {
     "kis": [
       {
@@ -240,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-08T06:26:09.932291+00:00"
+      },
       {
         "artist": "Calvin Harris",
         "title": "Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",
