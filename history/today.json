@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:29:24.958150+00:00",
+  "updated_at_utc": "2026-12-08T04:31:47.027554+00:00",
   "stations": {
     "kis": [
       {
@@ -120,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-08T04:31:46.907084+00:00"
+      },
       {
         "artist": "Nico & Vinz",
         "title": "That's How You Know (feat. Kid Ink & Bebe Rexha)",
