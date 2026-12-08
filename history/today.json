@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:25:57.766203+00:00",
+  "updated_at_utc": "2026-12-08T12:29:07.377453+00:00",
   "stations": {
     "kis": [
       {
@@ -992,6 +992,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "MC Hammer",
+        "title": "2 Legit 2 Quit (feat. Saja)",
+        "detected_at_utc": "2026-12-08T12:29:07.275694+00:00"
+      },
       {
         "artist": "The Doobie Brothers",
         "title": "Long Train Runnin' (2016 Remastered)",
