@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T11:05:57.866563+00:00",
+  "updated_at_utc": "2026-12-08T11:07:00.868090+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kings Of Convenience",
+        "title": "Cayman Islands (Radio Mix)",
+        "detected_at_utc": "2026-12-08T11:06:24.640605+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Skyfall",
@@ -897,6 +902,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kool & The Gang",
+        "title": "Fresh",
+        "detected_at_utc": "2026-12-08T11:06:11.860677+00:00"
+      },
       {
         "artist": "Bee Gees",
         "title": "How Deep Is Your Love",
