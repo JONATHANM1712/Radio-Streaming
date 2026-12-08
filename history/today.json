@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:45:16.723553+00:00",
+  "updated_at_utc": "2026-12-08T15:46:19.824782+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Timbaland",
+        "title": "Apologize (feat. OneRepublic)",
+        "detected_at_utc": "2026-12-08T15:45:46.172053+00:00"
+      },
       {
         "artist": "DJ Nicky T",
         "title": "I Miss Work",
@@ -1372,6 +1377,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Scorpions",
+        "title": "Still Loving You (2015 - Remaster)",
+        "detected_at_utc": "2026-12-08T15:45:46.831065+00:00"
+      },
       {
         "artist": "Passengers",
         "title": "Miss Sarajevo (feat. Luciano Pavarotti)",
