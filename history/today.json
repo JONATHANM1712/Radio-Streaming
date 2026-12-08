@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T08:03:49.099272+00:00",
+  "updated_at_utc": "2026-12-08T08:04:51.640557+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DEV",
+        "title": "In the Dark",
+        "detected_at_utc": "2026-12-08T08:04:48.152643+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
