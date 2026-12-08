@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:30:01.538203+00:00",
+  "updated_at_utc": "2026-12-08T15:31:18.657731+00:00",
   "stations": {
     "kis": [
       {
@@ -1347,6 +1347,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Styx",
+        "title": "Show Me the Way",
+        "detected_at_utc": "2026-12-08T15:31:18.565504+00:00"
+      },
       {
         "artist": "John Lennon",
         "title": "Woman (Remastered 2010)",
