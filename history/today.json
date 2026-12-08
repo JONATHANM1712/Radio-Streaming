@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:32:43.408483+00:00",
+  "updated_at_utc": "2026-12-08T16:35:08.697108+00:00",
   "stations": {
     "kis": [
       {
@@ -730,6 +730,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Katy Perry",
+        "title": "Firework",
+        "detected_at_utc": "2026-12-08T16:35:08.588905+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
