@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:34:46.575920+00:00",
+  "updated_at_utc": "2026-12-08T06:35:51.824711+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "Complicated",
+        "detected_at_utc": "2026-12-08T06:35:51.653641+00:00"
+      },
       {
         "artist": "Pamungkas",
         "title": "Kenangan Manis",
