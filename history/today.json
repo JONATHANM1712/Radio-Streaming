@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T03:48:28.473278+00:00",
+  "updated_at_utc": "2026-12-08T03:49:32.041263+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-08T03:48:44.995357+00:00"
+      },
       {
         "artist": "Fort Minor",
         "title": "Believe Me (feat. Bobo & Styles of Beyond)",
