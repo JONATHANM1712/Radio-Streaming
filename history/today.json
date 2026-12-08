@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T07:58:32.238255+00:00",
+  "updated_at_utc": "2026-12-08T08:00:47.741728+00:00",
   "stations": {
     "kis": [
       {
@@ -722,6 +722,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "George Kranz",
+        "title": "Din Daa Daa (U.S. Remix)",
+        "detected_at_utc": "2026-12-08T08:00:47.647723+00:00"
+      },
       {
         "artist": "The Smashing Pumpkins",
         "title": "Tonight, Tonight (Remastered 2012)",
