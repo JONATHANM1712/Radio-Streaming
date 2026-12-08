@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:13:05.604711+00:00",
+  "updated_at_utc": "2026-12-08T16:14:08.358728+00:00",
   "stations": {
     "kis": [
       {
@@ -705,6 +705,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nico & Vinz",
+        "title": "Am I Wrong",
+        "detected_at_utc": "2026-12-08T16:14:07.979872+00:00"
+      },
       {
         "artist": "Benson Boone",
         "title": "Beautiful Things",
