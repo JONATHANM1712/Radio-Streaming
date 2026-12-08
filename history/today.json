@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T10:51:22.317791+00:00",
+  "updated_at_utc": "2026-12-08T10:55:21.444697+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Seal",
+        "title": "Kiss from a Rose",
+        "detected_at_utc": "2026-12-08T10:55:21.317284+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "All I Want for Christmas Is You",
