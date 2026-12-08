@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-08T17:40:59.663479+00:00",
+  "updated_at_utc": "2026-12-08T17:42:02.188299+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-08T17:41:57.075017+00:00"
+      },
       {
         "artist": "DEV",
         "title": "In the Dark",
