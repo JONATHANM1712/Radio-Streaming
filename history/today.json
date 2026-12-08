@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T14:48:07.188510+00:00",
+  "updated_at_utc": "2026-12-08T14:49:29.269726+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kylie Minogue",
+        "title": "Love at First Sight",
+        "detected_at_utc": "2026-12-08T14:49:29.139876+00:00"
+      },
       {
         "artist": "Michael Bublé",
         "title": "Haven't Met You Yet",
