@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-08T17:38:51.468919+00:00",
+  "updated_at_utc": "2026-12-08T17:39:53.968654+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-12-08T17:38:54.698347+00:00"
+      },
       {
         "artist": "Coldiac",
         "title": "Beautiful Day",
