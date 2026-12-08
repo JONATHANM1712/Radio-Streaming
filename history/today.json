@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:56:48.358209+00:00",
+  "updated_at_utc": "2026-12-08T12:57:50.990555+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "India.Arie",
+        "title": "Chocolate High (feat. Musiq Soulchild)",
+        "detected_at_utc": "2026-12-08T12:56:52.517672+00:00"
+      },
       {
         "artist": "MIKA",
         "title": "Grace Kelly",
@@ -505,6 +510,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tyler, The Creator",
+        "title": "See You Again (feat. Kali Uchis)",
+        "detected_at_utc": "2026-12-08T12:57:41.203754+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "Break My Heart",
