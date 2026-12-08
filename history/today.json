@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:19:39.431134+00:00",
+  "updated_at_utc": "2026-12-08T12:20:42.348449+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Alex Fregoe",
+        "title": "Preview",
+        "detected_at_utc": "2026-12-08T12:20:41.413130+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Moves Like Jagger (feat. Christina Aguilera & Mac Miller) [Remix]",
