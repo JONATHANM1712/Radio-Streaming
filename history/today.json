@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T08:45:45.596120+00:00",
+  "updated_at_utc": "2026-12-08T08:46:48.087035+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lenka",
+        "title": "Trouble Is a Friend",
+        "detected_at_utc": "2026-12-08T08:46:47.491269+00:00"
+      },
       {
         "artist": "Lalahuta",
         "title": "Tunggu Apa Lagi",
