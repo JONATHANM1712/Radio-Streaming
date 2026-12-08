@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:21:00.367246+00:00",
+  "updated_at_utc": "2026-12-08T04:22:04.782698+00:00",
   "stations": {
     "kis": [
       {
@@ -110,6 +110,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lil Wayne",
+        "title": "Mrs. Officer (feat. Bobby V & Kidd Kidd) [feat. Bobby V & Kidd Kidd]",
+        "detected_at_utc": "2026-12-08T04:21:19.948521+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
@@ -232,6 +237,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Tevin Campbell",
+        "title": "I'm Ready",
+        "detected_at_utc": "2026-12-08T04:21:05.273627+00:00"
+      },
       {
         "artist": "Miki Matsubara",
         "title": "Mayonaka No Door ~Stay with Me (2008 Remastered)",
