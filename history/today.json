@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:58:06.640672+00:00",
+  "updated_at_utc": "2026-12-08T06:59:27.030884+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-08T06:59:09.783030+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "Best Thing I Never Had",
