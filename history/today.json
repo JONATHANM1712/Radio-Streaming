@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T14:13:30.870993+00:00",
+  "updated_at_utc": "2026-12-08T14:14:34.362182+00:00",
   "stations": {
     "kis": [
       {
@@ -580,6 +580,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-08T14:14:22.752847+00:00"
+      },
       {
         "artist": "Drake",
         "title": "One Dance (feat. Wizkid & Kyla)",
