@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:07:10.639991+00:00",
+  "updated_at_utc": "2026-12-08T16:08:13.474870+00:00",
   "stations": {
     "kis": [
       {
@@ -700,6 +700,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Paparazzi",
+        "detected_at_utc": "2026-12-08T16:07:51.694747+00:00"
+      },
       {
         "artist": "John Legend",
         "title": "Save Room",
@@ -1417,6 +1422,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "R.E.M.",
+        "title": "Man On The Moon",
+        "detected_at_utc": "2026-12-08T16:07:39.259790+00:00"
+      },
       {
         "artist": "Jason Donovan",
         "title": "Sealed with a Kiss",
