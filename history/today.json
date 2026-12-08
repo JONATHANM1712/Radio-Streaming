@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T13:34:48.644684+00:00",
+  "updated_at_utc": "2026-12-08T13:35:55.123211+00:00",
   "stations": {
     "kis": [
       {
@@ -545,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Andien",
+        "title": "Gemintang",
+        "detected_at_utc": "2026-12-08T13:35:55.038329+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
