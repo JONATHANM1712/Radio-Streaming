@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:29:18.569958+00:00",
+  "updated_at_utc": "2026-12-08T06:30:22.076096+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Obsessed",
+        "detected_at_utc": "2026-12-08T06:29:24.186123+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
