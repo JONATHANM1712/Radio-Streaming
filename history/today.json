@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T14:51:22.166626+00:00",
+  "updated_at_utc": "2026-12-08T14:52:25.340433+00:00",
   "stations": {
     "kis": [
       {
@@ -620,6 +620,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lykke Li",
+        "title": "I Follow Rivers (The Magician Remix)",
+        "detected_at_utc": "2026-12-08T14:52:20.389797+00:00"
+      },
       {
         "artist": "Macklemore & Ryan Lewis",
         "title": "Can't Hold Us (feat. Ray Dalton)",
