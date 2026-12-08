@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T08:44:39.425637+00:00",
+  "updated_at_utc": "2026-12-08T08:45:45.596120+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lalahuta",
+        "title": "Tunggu Apa Lagi",
+        "detected_at_utc": "2026-12-08T08:45:45.512283+00:00"
+      },
       {
         "artist": "Eve",
         "title": "Who's That Girl?",
