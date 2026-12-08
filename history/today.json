@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-08T17:42:02.188299+00:00",
+  "updated_at_utc": "2026-12-08T17:43:04.797575+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-08T17:43:04.704669+00:00"
+      },
       {
         "artist": "Capital Cities",
         "title": "Safe and Sound",
