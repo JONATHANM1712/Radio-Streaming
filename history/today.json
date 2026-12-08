@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T08:00:47.741728+00:00",
+  "updated_at_utc": "2026-12-08T08:01:50.489907+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-08T08:01:39.223349+00:00"
+      },
       {
         "artist": "Meghan Trainor",
         "title": "Better When I'm Dancin'",
