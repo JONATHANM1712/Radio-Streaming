@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T07:11:23.748945+00:00",
+  "updated_at_utc": "2026-12-08T07:12:26.468648+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Winky Wiryawan",
+        "title": "Aura (feat. Afgan & Maxime Bouttier)",
+        "detected_at_utc": "2026-12-08T07:11:25.959692+00:00"
+      },
       {
         "artist": "Hailee Steinfeld & Alesso",
         "title": "Let Me Go (feat. Florida Georgia Line & watt)",
