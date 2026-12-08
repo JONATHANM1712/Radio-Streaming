@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T08:46:48.087035+00:00",
+  "updated_at_utc": "2026-12-08T10:25:51.640176+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Taylor Swift",
+        "title": "We Are Never Ever Getting Back Together",
+        "detected_at_utc": "2026-12-08T10:25:51.342842+00:00"
+      },
       {
         "artist": "Melly Goeslaw",
         "title": "Jika",
@@ -385,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Post Malone",
+        "title": "Circles",
+        "detected_at_utc": "2026-12-08T10:25:51.369817+00:00"
+      },
       {
         "artist": "Lenka",
         "title": "Trouble Is a Friend",
