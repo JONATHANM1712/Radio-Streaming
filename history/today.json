@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-08T17:37:48.964044+00:00",
+  "updated_at_utc": "2026-12-08T17:38:51.468919+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "DEV",
+        "title": "In the Dark",
+        "detected_at_utc": "2026-12-08T17:38:49.932012+00:00"
+      },
       {
         "artist": "Arrested Development",
         "title": "Calling All Ghetto Children",
