@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:09:24.454765+00:00",
+  "updated_at_utc": "2026-12-08T04:10:27.459783+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tiara Andini",
+        "title": "Kupu - Kupu",
+        "detected_at_utc": "2026-12-08T04:09:48.146649+00:00"
+      },
       {
         "artist": "Estelle",
         "title": "American Boy (feat. Kanye West)",
