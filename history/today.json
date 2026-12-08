@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:25:19.892451+00:00",
+  "updated_at_utc": "2026-12-08T15:28:58.978375+00:00",
   "stations": {
     "kis": [
       {
@@ -655,6 +655,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Mirrors",
+        "detected_at_utc": "2026-12-08T15:28:58.891118+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Already Gone",
