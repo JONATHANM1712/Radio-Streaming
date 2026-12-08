@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T05:20:37.299916+00:00",
+  "updated_at_utc": "2026-12-08T05:24:10.870405+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Won't Go Home Without You",
+        "detected_at_utc": "2026-12-08T05:24:10.784904+00:00"
+      },
       {
         "artist": "Cardi B, Bad Bunny & J Balvin",
         "title": "I Like It",
