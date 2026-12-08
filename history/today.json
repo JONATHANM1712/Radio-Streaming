@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:13:29.268031+00:00",
+  "updated_at_utc": "2026-12-08T15:14:31.867722+00:00",
   "stations": {
     "kis": [
       {
@@ -645,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ello",
+        "title": "Pergi Untuk Kembali",
+        "detected_at_utc": "2026-12-08T15:14:25.709183+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
