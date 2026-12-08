@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T05:25:13.578682+00:00",
+  "updated_at_utc": "2026-12-08T05:28:19.001646+00:00",
   "stations": {
     "kis": [
       {
@@ -190,6 +190,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-08T05:28:18.920544+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Won't Go Home Without You",
