@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:28:06.143135+00:00",
+  "updated_at_utc": "2026-12-08T16:29:34.209251+00:00",
   "stations": {
     "kis": [
       {
@@ -1482,6 +1482,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Eruption",
+        "title": "One Way Ticket",
+        "detected_at_utc": "2026-12-08T16:29:34.104492+00:00"
+      },
       {
         "artist": "Wham!",
         "title": "Everything She Wants",
