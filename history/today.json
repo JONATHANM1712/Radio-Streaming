@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:12:26.763625+00:00",
+  "updated_at_utc": "2026-12-08T15:13:29.268031+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Treasure",
+        "detected_at_utc": "2026-12-08T15:12:42.112814+00:00"
+      },
       {
         "artist": "Paula Cole",
         "title": "I Don't Want To Wait (Album Version)",
