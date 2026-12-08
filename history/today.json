@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T13:08:26.163576+00:00",
+  "updated_at_utc": "2026-12-08T13:09:29.217531+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-08T13:09:19.623536+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Let Me Love You (Until You Learn to Love Yourself)",
