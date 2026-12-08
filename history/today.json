@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-08T17:30:08.298396+00:00",
+  "updated_at_utc": "2026-12-08T17:32:12.042562+00:00",
   "stations": {
     "kis": [
       {
@@ -45,6 +45,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Pussycat Dolls",
+        "title": "I Hate This Part",
+        "detected_at_utc": "2026-12-08T17:32:11.952258+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Magic",
