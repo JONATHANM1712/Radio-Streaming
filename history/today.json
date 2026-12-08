@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-08T17:36:46.443713+00:00",
+  "updated_at_utc": "2026-12-08T17:37:48.964044+00:00",
   "stations": {
     "kis": [
       {
@@ -45,6 +45,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldiac",
+        "title": "Beautiful Day",
+        "detected_at_utc": "2026-12-08T17:36:50.227978+00:00"
+      },
       {
         "artist": "The Pussycat Dolls",
         "title": "I Hate This Part",
