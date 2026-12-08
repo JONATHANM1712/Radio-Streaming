@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:40:27.206872+00:00",
+  "updated_at_utc": "2026-12-08T06:42:35.496332+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "Make You Feel My Love",
+        "detected_at_utc": "2026-12-08T06:42:35.360075+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Lego House",
