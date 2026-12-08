@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:59:28.497263+00:00",
+  "updated_at_utc": "2026-12-08T16:00:31.711281+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coldplay",
+        "title": "Speed of Sound",
+        "detected_at_utc": "2026-12-08T15:59:53.620919+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Against All Odds (Take A Look at Me Now) [feat. Westlife]",
