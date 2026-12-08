@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T11:22:02.316181+00:00",
+  "updated_at_utc": "2026-12-08T11:26:37.712221+00:00",
   "stations": {
     "kis": [
       {
@@ -445,6 +445,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "My Love (feat. T.I.)",
+        "detected_at_utc": "2026-12-08T11:26:37.545035+00:00"
+      },
       {
         "artist": "Daya",
         "title": "Sit Still, Look Pretty",
