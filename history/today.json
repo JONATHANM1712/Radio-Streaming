@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:25:17.712136+00:00",
+  "updated_at_utc": "2026-12-08T04:26:21.347602+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "Set Fire to the Rain",
+        "detected_at_utc": "2026-12-08T04:26:17.627643+00:00"
+      },
       {
         "artist": "Charles & Eddie",
         "title": "24-7-365",
