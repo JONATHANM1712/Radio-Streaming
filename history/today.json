@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:21:55.203654+00:00",
+  "updated_at_utc": "2026-12-08T06:22:59.241844+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Calvin Harris",
+        "title": "Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",
+        "detected_at_utc": "2026-12-08T06:22:59.115529+00:00"
+      },
       {
         "artist": "SME Project",
         "title": "Feels (Instrumental)",
