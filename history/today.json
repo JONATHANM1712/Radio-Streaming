@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:46:19.824782+00:00",
+  "updated_at_utc": "2026-12-08T15:47:22.684795+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "When We Were Young",
+        "detected_at_utc": "2026-12-08T15:47:20.461349+00:00"
+      },
       {
         "artist": "Fool's Garden",
         "title": "Lemon Tree",
