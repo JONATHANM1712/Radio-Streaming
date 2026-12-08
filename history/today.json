@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T14:08:49.577337+00:00",
+  "updated_at_utc": "2026-12-08T14:09:52.704950+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "John Mayer",
+        "title": "No Such Thing",
+        "detected_at_utc": "2026-12-08T14:09:14.097010+00:00"
+      },
       {
         "artist": "Clean Bandit",
         "title": "Symphony (feat. Zara Larsson)",
@@ -570,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Djo",
+        "title": "End of Beginning",
+        "detected_at_utc": "2026-12-08T14:09:05.701252+00:00"
+      },
       {
         "artist": "Owl City & Carly Rae Jepsen",
         "title": "Good Time",
@@ -1157,6 +1167,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bryan Adams",
+        "title": "Can't Stop This Thing We Started",
+        "detected_at_utc": "2026-12-08T14:09:52.022051+00:00"
+      },
       {
         "artist": "Depeche Mode",
         "title": "Just Can't Get Enough",
