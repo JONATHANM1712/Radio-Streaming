@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T07:14:34.215270+00:00",
+  "updated_at_utc": "2026-12-08T07:15:36.906763+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Grenade",
+        "detected_at_utc": "2026-12-08T07:15:32.740158+00:00"
+      },
       {
         "artist": "Meredith Brooks",
         "title": "Bitch",
