@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:16:23.902746+00:00",
+  "updated_at_utc": "2026-12-08T12:17:27.100853+00:00",
   "stations": {
     "kis": [
       {
@@ -972,6 +972,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Deep Purple",
+        "title": "Smoke On the Water",
+        "detected_at_utc": "2026-12-08T12:17:25.848739+00:00"
+      },
       {
         "artist": "Deep Purple",
         "title": "Smoke on the Water (Remastered)",
