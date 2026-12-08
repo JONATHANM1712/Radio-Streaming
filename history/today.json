@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:47:17.412886+00:00",
+  "updated_at_utc": "2026-12-08T04:48:37.221388+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-08T04:48:37.091128+00:00"
+      },
       {
         "artist": "Reza Artamevia",
         "title": "Berharap Tak Berpisah",
