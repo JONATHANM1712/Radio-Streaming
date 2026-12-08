@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:59:27.030884+00:00",
+  "updated_at_utc": "2026-12-08T07:00:31.606800+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Señorita",
+        "detected_at_utc": "2026-12-08T07:00:15.944630+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
@@ -592,6 +597,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rick Springfield",
+        "title": "Love Somebody",
+        "detected_at_utc": "2026-12-08T07:00:07.302149+00:00"
+      },
       {
         "artist": "Def Leppard",
         "title": "Pour Some Sugar On Me",
