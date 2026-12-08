@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:19:45.343198+00:00",
+  "updated_at_utc": "2026-12-08T16:20:48.101116+00:00",
   "stations": {
     "kis": [
       {
@@ -1462,6 +1462,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wham!",
+        "title": "Everything She Wants",
+        "detected_at_utc": "2026-12-08T16:20:07.790555+00:00"
+      },
       {
         "artist": "White Lion",
         "title": "Broken Heart",
