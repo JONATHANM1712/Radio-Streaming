@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:00:50.207539+00:00",
+  "updated_at_utc": "2026-12-08T15:03:59.001381+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Versace On The Floor",
+        "detected_at_utc": "2026-12-08T15:03:58.881032+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
