@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:58:02.420204+00:00",
+  "updated_at_utc": "2026-12-08T04:59:05.130570+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "OneRepublic",
+        "title": "Stop and Stare",
+        "detected_at_utc": "2026-12-08T04:58:43.124844+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Alejandro (Radio Edit)",
@@ -150,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Craig David",
+        "title": "7 Days",
+        "detected_at_utc": "2026-12-08T04:58:02.974924+00:00"
+      },
       {
         "artist": "James Morrison",
         "title": "You Give Me Something (Eg Version)",
@@ -312,6 +322,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Tears for Fears",
+        "title": "Shout",
+        "detected_at_utc": "2026-12-08T04:58:56.890740+00:00"
+      },
       {
         "artist": "Tears for Fears",
         "title": "Shout (German Edit) [Single Version]",
