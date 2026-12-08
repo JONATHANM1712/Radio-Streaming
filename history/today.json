@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:20:51.331623+00:00",
+  "updated_at_utc": "2026-12-08T06:21:55.203654+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SME Project",
+        "title": "Feels (Instrumental)",
+        "detected_at_utc": "2026-12-08T06:21:55.066906+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Pilihanku",
