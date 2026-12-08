@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T13:48:40.539596+00:00",
+  "updated_at_utc": "2026-12-08T13:49:48.515217+00:00",
   "stations": {
     "kis": [
       {
@@ -550,6 +550,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ROSÉ",
+        "title": "new trick",
+        "detected_at_utc": "2026-12-08T13:49:48.426395+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Somebody to Love (Remix) [Single Version] [feat. USHER]",
