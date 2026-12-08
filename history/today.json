@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:08:13.474870+00:00",
+  "updated_at_utc": "2026-12-08T16:09:56.570998+00:00",
   "stations": {
     "kis": [
       {
@@ -700,6 +700,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Benson Boone",
+        "title": "Beautiful Things (Instrumental)",
+        "detected_at_utc": "2026-12-08T16:09:56.261022+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Paparazzi",
