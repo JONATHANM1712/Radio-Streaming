@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T05:14:43.319781+00:00",
+  "updated_at_utc": "2026-12-08T05:19:34.869959+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Daft Punk",
+        "title": "One More Time",
+        "detected_at_utc": "2026-12-08T05:19:34.782378+00:00"
+      },
       {
         "artist": "Amy Winehouse",
         "title": "Back To Black",
