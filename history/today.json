@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-08T17:17:52.136982+00:00",
+  "updated_at_utc": "2026-12-08T17:18:54.768969+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Chasing Pavements",
+        "detected_at_utc": "2026-12-08T17:18:33.058182+00:00"
+      },
       {
         "artist": "Salma Salsabil",
         "title": "Boleh Juga",
