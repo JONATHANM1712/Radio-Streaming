@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:28:58.978375+00:00",
+  "updated_at_utc": "2026-12-08T15:30:01.538203+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Tony Rich Project",
+        "title": "Nobody Knows",
+        "detected_at_utc": "2026-12-08T15:29:30.505007+00:00"
+      },
       {
         "artist": "Meghan Trainor",
         "title": "Like I'm Gonna Lose You (feat. John Legend)",
