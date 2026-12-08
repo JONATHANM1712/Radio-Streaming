@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T07:27:06.051377+00:00",
+  "updated_at_utc": "2026-12-08T07:28:08.941591+00:00",
   "stations": {
     "kis": [
       {
@@ -657,6 +657,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Hot Chocolate",
+        "title": "Every 1's a Winner",
+        "detected_at_utc": "2026-12-08T07:28:08.851857+00:00"
+      },
       {
         "artist": "R.E.M.",
         "title": "Everybody Hurts",
