@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T14:11:14.458586+00:00",
+  "updated_at_utc": "2026-12-08T14:13:30.870993+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Pretenders",
+        "title": "I'll Stand By You",
+        "detected_at_utc": "2026-12-08T14:13:30.593460+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "No Such Thing",
