@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:54:21.769254+00:00",
+  "updated_at_utc": "2026-12-08T16:55:24.513865+00:00",
   "stations": {
     "kis": [
       {
@@ -755,6 +755,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lifehouse",
+        "title": "You and Me",
+        "detected_at_utc": "2026-12-08T16:54:59.575802+00:00"
+      },
       {
         "artist": "Yura Yunita",
         "title": "Cinta Dan Rahasia (feat. Glenn Fredly)",
