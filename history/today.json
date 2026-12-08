@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:40:01.521475+00:00",
+  "updated_at_utc": "2026-12-08T04:41:10.938841+00:00",
   "stations": {
     "kis": [
       {
@@ -120,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Reza Artamevia",
+        "title": "Berharap Tak Berpisah",
+        "detected_at_utc": "2026-12-08T04:41:10.806537+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "What's My Name? (feat. Drake)",
