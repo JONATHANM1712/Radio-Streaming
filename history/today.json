@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T05:51:26.859636+00:00",
+  "updated_at_utc": "2026-12-08T05:52:29.500625+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "One Direction",
+        "title": "Perfect",
+        "detected_at_utc": "2026-12-08T05:52:05.394217+00:00"
+      },
       {
         "artist": "Adera",
         "title": "Lebih Indah",
