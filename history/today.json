@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T05:36:52.473861+00:00",
+  "updated_at_utc": "2026-12-08T05:37:54.958164+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "NIKI",
+        "title": "High School in Jakarta",
+        "detected_at_utc": "2026-12-08T05:37:43.023459+00:00"
+      },
       {
         "artist": "Vertical Horizon",
         "title": "Best I Ever Had (Grey Sky Morning)",
