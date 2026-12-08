@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T08:05:54.150828+00:00",
+  "updated_at_utc": "2026-12-08T08:06:56.566421+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tommy Richman",
+        "title": "MILLION DOLLAR BABY (VHS)",
+        "detected_at_utc": "2026-12-08T08:06:51.470833+00:00"
+      },
       {
         "artist": "DEV",
         "title": "In the Dark",
