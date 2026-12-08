@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T13:04:16.328924+00:00",
+  "updated_at_utc": "2026-12-08T13:05:19.060000+00:00",
   "stations": {
     "kis": [
       {
@@ -515,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Let Me Love You (Until You Learn to Love Yourself)",
+        "detected_at_utc": "2026-12-08T13:05:06.860012+00:00"
+      },
       {
         "artist": "Tyler, The Creator",
         "title": "See You Again (feat. Kali Uchis)",
