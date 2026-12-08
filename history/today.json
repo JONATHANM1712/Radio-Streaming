@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T08:36:14.503912+00:00",
+  "updated_at_utc": "2026-12-08T08:39:23.541703+00:00",
   "stations": {
     "kis": [
       {
@@ -817,6 +817,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kylie Minogue",
+        "title": "Automatic Love",
+        "detected_at_utc": "2026-12-08T08:39:23.448856+00:00"
+      },
       {
         "artist": "Blur",
         "title": "Beetlebum (2012 Remaster)",
