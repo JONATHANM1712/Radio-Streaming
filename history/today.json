@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:06:48.615113+00:00",
+  "updated_at_utc": "2026-12-08T12:07:51.803317+00:00",
   "stations": {
     "kis": [
       {
@@ -460,6 +460,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "Forever (Main Version)",
+        "detected_at_utc": "2026-12-08T12:07:29.846799+00:00"
+      },
       {
         "artist": "Kesha",
         "title": "Tik Tok",
