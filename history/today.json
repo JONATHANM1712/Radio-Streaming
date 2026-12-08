@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:46:56.178899+00:00",
+  "updated_at_utc": "2026-12-08T06:47:59.839489+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Estelle",
+        "title": "American Boy (feat. Kanye West)",
+        "detected_at_utc": "2026-12-08T06:47:04.214650+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Complicated",
