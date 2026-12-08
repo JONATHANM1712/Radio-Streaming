@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:32:32.911616+00:00",
+  "updated_at_utc": "2026-12-08T06:34:46.575920+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pamungkas",
+        "title": "Kenangan Manis",
+        "detected_at_utc": "2026-12-08T06:34:46.443623+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Obsessed",
