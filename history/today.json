@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:19:36.864253+00:00",
+  "updated_at_utc": "2026-12-08T06:20:51.331623+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Pilihanku",
+        "detected_at_utc": "2026-12-08T06:20:51.195773+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
