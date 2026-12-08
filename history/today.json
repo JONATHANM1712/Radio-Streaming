@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T15:56:09.006253+00:00",
+  "updated_at_utc": "2026-12-08T15:57:12.175571+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Against All Odds (Take A Look at Me Now) [feat. Westlife]",
+        "detected_at_utc": "2026-12-08T15:56:47.959722+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "Crawl",
@@ -685,6 +690,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charlie Puth",
+        "title": "Marvin Gaye (feat. Meghan Trainor)",
+        "detected_at_utc": "2026-12-08T15:56:19.794654+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
