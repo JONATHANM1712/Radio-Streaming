@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T10:55:21.444697+00:00",
+  "updated_at_utc": "2026-12-08T10:56:24.452023+00:00",
   "stations": {
     "kis": [
       {
@@ -420,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Skyfall",
+        "detected_at_utc": "2026-12-08T10:55:43.891165+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Hold My Hand (Music From The Motion Picture \"Top Gun: Maverick\")",
