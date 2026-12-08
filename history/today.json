@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T11:42:09.024167+00:00",
+  "updated_at_utc": "2026-12-08T11:44:19.304045+00:00",
   "stations": {
     "kis": [
       {
@@ -942,6 +942,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "PsychoDeathLycia",
+        "title": "PsychoDeathLycia (Hashtag Rewind)",
+        "detected_at_utc": "2026-12-08T11:44:19.181246+00:00"
+      },
       {
         "artist": "Trio Rio",
         "title": "New York-Rio-Tokyo",
