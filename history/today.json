@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T10:41:43.706983+00:00",
+  "updated_at_utc": "2026-12-08T10:42:46.691595+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Groove",
+        "title": "Sepi",
+        "detected_at_utc": "2026-12-08T10:42:44.082701+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "One Less Lonely Girl",
