@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:30:19.292962+00:00",
+  "updated_at_utc": "2026-12-08T12:32:10.901659+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Khaled, Rihanna & Bryson Tiller",
+        "title": "Wild Thoughts (Bee's Knees Dance Remix)",
+        "detected_at_utc": "2026-12-08T12:32:10.814194+00:00"
+      },
       {
         "artist": "James Arthur",
         "title": "Say You Won't Let Go",
