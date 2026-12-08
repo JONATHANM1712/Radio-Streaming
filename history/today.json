@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T05:52:29.500625+00:00",
+  "updated_at_utc": "2026-12-08T05:54:09.988777+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Paris Hilton",
+        "title": "Stars Are Blind",
+        "detected_at_utc": "2026-12-08T05:54:09.907734+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "Perfect",
