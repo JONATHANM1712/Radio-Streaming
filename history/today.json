@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T04:18:58.318370+00:00",
+  "updated_at_utc": "2026-12-08T04:21:00.367246+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Charles & Eddie",
+        "title": "24-7-365",
+        "detected_at_utc": "2026-12-08T04:21:00.068829+00:00"
+      },
       {
         "artist": "Norah Jones",
         "title": "Sunrise",
