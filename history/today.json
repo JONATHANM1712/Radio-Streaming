@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T14:17:44.145679+00:00",
+  "updated_at_utc": "2026-12-08T14:18:47.141689+00:00",
   "stations": {
     "kis": [
       {
@@ -585,6 +585,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Adams",
+        "title": "Konservatif",
+        "detected_at_utc": "2026-12-08T14:18:36.223979+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
