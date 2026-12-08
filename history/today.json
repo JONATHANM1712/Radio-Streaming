@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T16:40:40.620042+00:00",
+  "updated_at_utc": "2026-12-08T16:41:43.649514+00:00",
   "stations": {
     "kis": [
       {
@@ -740,6 +740,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "Beautiful",
+        "detected_at_utc": "2026-12-08T16:41:19.968956+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Out of Time",
