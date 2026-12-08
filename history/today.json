@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T13:38:08.925434+00:00",
+  "updated_at_utc": "2026-12-08T13:45:32.036789+00:00",
   "stations": {
     "kis": [
       {
@@ -545,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Somebody to Love (Remix) [Single Version] [feat. USHER]",
+        "detected_at_utc": "2026-12-08T13:45:31.946980+00:00"
+      },
       {
         "artist": "Andien",
         "title": "Gemintang",
