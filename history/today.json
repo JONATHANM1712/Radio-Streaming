@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T11:33:41.672068+00:00",
+  "updated_at_utc": "2026-12-08T11:35:06.029661+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAUV & Troye Sivan",
+        "title": "I'm So Tired...",
+        "detected_at_utc": "2026-12-08T11:35:05.865034+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "My Love (feat. T.I.)",
