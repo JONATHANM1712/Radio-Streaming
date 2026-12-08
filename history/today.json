@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T14:32:19.118773+00:00",
+  "updated_at_utc": "2026-12-08T14:33:21.897561+00:00",
   "stations": {
     "kis": [
       {
@@ -600,6 +600,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Touch My Body",
+        "detected_at_utc": "2026-12-08T14:33:20.709307+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
