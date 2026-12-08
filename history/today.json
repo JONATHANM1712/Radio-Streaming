@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-07T17:51:46.880340+00:00",
+  "updated_at_utc": "2026-12-08T03:38:33.557945+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mary J. Blige",
+        "title": "Be Without You (Kendu Mix)",
+        "detected_at_utc": "2026-12-08T03:37:51.585116+00:00"
+      },
       {
         "artist": "BrainStorm",
         "title": "Maybe",
@@ -142,6 +147,16 @@
       }
     ],
     "most": [
+      {
+        "artist": "DJ Vibe & Max Barbaria",
+        "title": "Young Mooglys",
+        "detected_at_utc": "2026-12-08T03:37:42.579308+00:00"
+      },
+      {
+        "artist": "Rod Stewart",
+        "title": "Young Turks",
+        "detected_at_utc": "2026-12-08T03:37:35.521698+00:00"
+      },
       {
         "artist": "Eric B. & Rakim",
         "title": "Don't Sweat the Technique",
