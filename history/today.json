@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T14:47:04.500468+00:00",
+  "updated_at_utc": "2026-12-08T14:48:07.188510+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Michael Bublé",
+        "title": "Haven't Met You Yet",
+        "detected_at_utc": "2026-12-08T14:47:23.468346+00:00"
+      },
       {
         "artist": "Iwa K",
         "title": "Kuingin Kembali",
@@ -610,6 +615,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Macklemore & Ryan Lewis",
+        "title": "Can't Hold Us (feat. Ray Dalton)",
+        "detected_at_utc": "2026-12-08T14:48:07.016291+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
@@ -1247,6 +1257,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sophie B. Hawkins",
+        "title": "As I Lay Me Down",
+        "detected_at_utc": "2026-12-08T14:47:08.928970+00:00"
+      },
       {
         "artist": "Christopher Cross",
         "title": "All Right",
