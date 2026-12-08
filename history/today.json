@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:37:41.420424+00:00",
+  "updated_at_utc": "2026-12-08T12:40:54.127660+00:00",
   "stations": {
     "kis": [
       {
@@ -1007,6 +1007,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Whitesnake",
+        "title": "Here I Go Again (1987 Version / 2017 Remaster)",
+        "detected_at_utc": "2026-12-08T12:40:54.041401+00:00"
+      },
       {
         "artist": "Grace Jones",
         "title": "I'm Not Perfect (But I'm Perfect for You)",
