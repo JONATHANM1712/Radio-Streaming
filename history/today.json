@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T13:13:55.896176+00:00",
+  "updated_at_utc": "2026-12-08T13:15:43.918249+00:00",
   "stations": {
     "kis": [
       {
@@ -525,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rema",
+        "title": "Calm Down",
+        "detected_at_utc": "2026-12-08T13:15:43.826799+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
