@@ -1,8 +1,13 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T06:51:22.762453+00:00",
+  "updated_at_utc": "2026-12-08T06:52:27.385363+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Anggun",
+        "title": "Snow On the Sahara",
+        "detected_at_utc": "2026-12-08T06:51:37.428847+00:00"
+      },
       {
         "artist": "*NSYNC",
         "title": "This I Promise You",
@@ -260,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "zøtboi",
+        "title": "Sum 1 I Use 2 Fuck",
+        "detected_at_utc": "2026-12-08T06:51:24.732120+00:00"
+      },
       {
         "artist": "Gotye",
         "title": "Somebody That I Used to Know (feat. Kimbra)",
