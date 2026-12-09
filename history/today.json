@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:50:06.292096+00:00",
+  "updated_at_utc": "2026-12-09T17:51:09.207265+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "DJ Hitman",
+        "title": "Bonnie and Clyde",
+        "detected_at_utc": "2026-12-09T17:50:27.068004+00:00"
+      },
       {
         "artist": "Leona Lewis",
         "title": "Better In Time",
@@ -70,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jesse McCartney",
+        "title": "Beautiful Soul",
+        "detected_at_utc": "2026-12-09T17:51:07.640727+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
