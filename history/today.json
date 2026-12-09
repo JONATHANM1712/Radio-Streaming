@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T06:48:06.594719+00:00",
+  "updated_at_utc": "2026-12-09T06:49:15.642813+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-09T06:49:15.485827+00:00"
+      },
       {
         "artist": "Jessie J",
         "title": "Price Tag (feat. B.o.B)",
