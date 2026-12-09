@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T03:47:42.218120+00:00",
+  "updated_at_utc": "2026-12-09T03:49:41.106777+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dewa 19",
+        "title": "Risalah Hati",
+        "detected_at_utc": "2026-12-09T03:49:40.951200+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "We Found Love (feat. Calvin Harris)",
