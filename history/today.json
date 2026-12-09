@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T12:33:00.407264+00:00",
+  "updated_at_utc": "2026-12-09T12:34:13.257087+00:00",
   "stations": {
     "kis": [
       {
@@ -550,6 +550,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-12-09T12:34:13.125109+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
