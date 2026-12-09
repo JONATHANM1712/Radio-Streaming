@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:36:50.458500+00:00",
+  "updated_at_utc": "2026-12-09T17:37:52.991565+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charli xcx & Sam Smith",
+        "title": "In The City",
+        "detected_at_utc": "2026-12-09T17:37:50.162108+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Work (feat. Drake) [Lost Kings Remix]",
