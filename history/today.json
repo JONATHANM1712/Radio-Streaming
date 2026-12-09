@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:04:05.965192+00:00",
+  "updated_at_utc": "2026-12-09T08:05:09.325298+00:00",
   "stations": {
     "kis": [
       {
@@ -365,6 +365,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "James Arthur & Anne-Marie",
+        "title": "Rewrite the Stars",
+        "detected_at_utc": "2026-12-09T08:05:09.234252+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
