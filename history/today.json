@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:06:11.939350+00:00",
+  "updated_at_utc": "2026-12-09T08:08:13.192353+00:00",
   "stations": {
     "kis": [
       {
@@ -365,6 +365,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-09T08:08:13.092916+00:00"
+      },
       {
         "artist": "James Arthur & Anne-Marie",
         "title": "Rewrite the Stars",
