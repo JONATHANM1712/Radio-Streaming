@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T10:09:35.263442+00:00",
+  "updated_at_utc": "2026-12-09T10:10:39.435015+00:00",
   "stations": {
     "kis": [
       {
@@ -877,6 +877,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Anthrax",
+        "title": "Antisocial",
+        "detected_at_utc": "2026-12-09T10:10:36.593387+00:00"
+      },
       {
         "artist": "Jon Bon Jovi",
         "title": "Blaze of Glory",
