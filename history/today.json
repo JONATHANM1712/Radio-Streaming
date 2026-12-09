@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:52:37.696579+00:00",
+  "updated_at_utc": "2026-12-09T07:55:39.341300+00:00",
   "stations": {
     "kis": [
       {
@@ -737,6 +737,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "U2",
+        "title": "New Year's Day",
+        "detected_at_utc": "2026-12-09T07:55:39.196894+00:00"
+      },
       {
         "artist": "Sophie B. Hawkins",
         "title": "Damn I Wish I Was Your Lover",
