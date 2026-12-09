@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T16:26:38.418177+00:00",
+  "updated_at_utc": "2026-12-09T16:27:41.006434+00:00",
   "stations": {
     "kis": [
       {
@@ -740,6 +740,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-09T16:27:17.418801+00:00"
+      },
       {
         "artist": "Passion Pit",
         "title": "Where the Sky Hangs",
