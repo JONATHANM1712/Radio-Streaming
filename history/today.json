@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T16:44:02.241098+00:00",
+  "updated_at_utc": "2026-12-09T16:45:42.526975+00:00",
   "stations": {
     "kis": [
       {
@@ -755,6 +755,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kahitna",
+        "title": "Soulmate",
+        "detected_at_utc": "2026-12-09T16:45:42.432846+00:00"
+      },
       {
         "artist": "JENNIE",
         "title": "Less than a Lover",
