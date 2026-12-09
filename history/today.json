@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T05:26:45.835821+00:00",
+  "updated_at_utc": "2026-12-09T05:27:48.954038+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Toni Braxton",
+        "title": "Un-Break My Heart",
+        "detected_at_utc": "2026-12-09T05:26:48.058834+00:00"
+      },
       {
         "artist": "John Legend",
         "title": "Someday (From the August Rush Soundtrack)",
@@ -190,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "thank u, next",
+        "detected_at_utc": "2026-12-09T05:27:40.244604+00:00"
+      },
       {
         "artist": "The Script",
         "title": "Breakeven",
