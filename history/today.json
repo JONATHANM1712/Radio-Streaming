@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T03:56:01.024540+00:00",
+  "updated_at_utc": "2026-12-09T03:59:02.898273+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ROSÉ",
+        "title": "new trick",
+        "detected_at_utc": "2026-12-09T03:59:02.768315+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Risalah Hati",
