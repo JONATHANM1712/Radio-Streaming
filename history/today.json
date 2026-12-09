@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:54:33.615911+00:00",
+  "updated_at_utc": "2026-12-09T17:55:36.129946+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "My Chemical Romance",
+        "title": "Teenagers (Radio Edit)",
+        "detected_at_utc": "2026-12-09T17:55:12.759933+00:00"
+      },
       {
         "artist": "Jesse McCartney",
         "title": "Beautiful Soul",
