@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T12:43:50.485369+00:00",
+  "updated_at_utc": "2026-12-09T12:45:53.703256+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Boyz II Men",
+        "title": "It's So Hard to Say Goodbye to Yesterday",
+        "detected_at_utc": "2026-12-09T12:45:53.576365+00:00"
+      },
       {
         "artist": "Isyana Sarasvati",
         "title": "Kau Adalah (feat. Rayi Putra)",
