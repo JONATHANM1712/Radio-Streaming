@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:09:15.359310+00:00",
+  "updated_at_utc": "2026-12-09T13:10:18.929080+00:00",
   "stations": {
     "kis": [
       {
@@ -605,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Baddmixx",
+        "title": "Peggy's 8Min WarmUp 130Bpm",
+        "detected_at_utc": "2026-12-09T13:09:15.509442+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
