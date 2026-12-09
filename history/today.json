@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:25:56.214506+00:00",
+  "updated_at_utc": "2026-12-09T17:26:58.775740+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "USHER",
+        "title": "Confessions, Pt. II",
+        "detected_at_utc": "2026-12-09T17:26:35.842131+00:00"
+      },
       {
         "artist": "Fall Out Boy",
         "title": "Thnks fr th Mmrs",
