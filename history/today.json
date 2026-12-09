@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:29:11.811301+00:00",
+  "updated_at_utc": "2026-12-09T07:30:15.066788+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-09T07:30:14.435054+00:00"
+      },
       {
         "artist": "Zara Larsson & MNEK",
         "title": "Never Forget You",
