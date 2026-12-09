@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:45:02.037132+00:00",
+  "updated_at_utc": "2026-12-09T17:46:04.906735+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Barbra Streisand",
+        "title": "I Finally Found Someone (Duet with Bryan Adams)",
+        "detected_at_utc": "2026-12-09T17:45:20.392943+00:00"
+      },
       {
         "artist": "Anggun",
         "title": "A Rose In the Wind",
