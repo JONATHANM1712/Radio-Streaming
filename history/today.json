@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T05:11:23.567309+00:00",
+  "updated_at_utc": "2026-12-09T05:14:20.536085+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pitbull & Ne-Yo",
+        "title": "Time of Our Lives",
+        "detected_at_utc": "2026-12-09T05:14:20.428958+00:00"
+      },
       {
         "artist": "Barasuara",
         "title": "Terbuang Dalam Waktu",
