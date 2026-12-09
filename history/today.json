@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:32:17.260345+00:00",
+  "updated_at_utc": "2026-12-09T04:33:20.323619+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-09T04:33:15.826162+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "What the Hell",
