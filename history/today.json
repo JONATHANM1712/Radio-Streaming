@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T12:13:19.496385+00:00",
+  "updated_at_utc": "2026-12-09T12:14:22.103623+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Cher",
+        "title": "Believe",
+        "detected_at_utc": "2026-12-09T12:14:18.418549+00:00"
+      },
       {
         "artist": "The Fly",
         "title": "Terbang",
@@ -530,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Suit & Tie (feat. JAŸ-Z)",
+        "detected_at_utc": "2026-12-09T12:13:26.167917+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "Let's Get It Started",
