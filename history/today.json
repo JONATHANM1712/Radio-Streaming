@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T05:58:43.925316+00:00",
+  "updated_at_utc": "2026-12-09T06:00:37.805566+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Taylor Swift",
+        "title": "22",
+        "detected_at_utc": "2026-12-09T06:00:37.719118+00:00"
+      },
       {
         "artist": "Sean Kingston",
         "title": "Beautiful Girls",
