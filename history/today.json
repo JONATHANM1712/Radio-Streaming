@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:04:26.336062+00:00",
+  "updated_at_utc": "2026-12-09T04:05:30.332570+00:00",
   "stations": {
     "kis": [
       {
@@ -101,6 +101,11 @@
     ],
     "jak": [
       {
+        "artist": "mgk & Camila Cabello",
+        "title": "Bad Things",
+        "detected_at_utc": "2026-12-09T04:05:17.988585+00:00"
+      },
+      {
         "artist": "ROSÉ",
         "title": "new trick",
         "detected_at_utc": "2026-12-09T03:59:02.768315+00:00"
@@ -192,6 +197,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Starship",
+        "title": "We Built This City",
+        "detected_at_utc": "2026-12-09T04:05:27.990361+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Free To Decide",
