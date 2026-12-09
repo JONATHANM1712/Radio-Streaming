@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T10:15:46.389146+00:00",
+  "updated_at_utc": "2026-12-09T10:19:50.480346+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "What the Hell",
+        "detected_at_utc": "2026-12-09T10:19:50.352987+00:00"
+      },
       {
         "artist": "Sheila On 7",
         "title": "Dan...",
