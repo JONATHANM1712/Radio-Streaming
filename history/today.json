@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:44:45.348065+00:00",
+  "updated_at_utc": "2026-12-09T08:46:01.271668+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Señorita",
+        "detected_at_utc": "2026-12-09T08:46:01.183526+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "The One",
