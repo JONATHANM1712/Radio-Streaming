@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:40:38.078012+00:00",
+  "updated_at_utc": "2026-12-09T04:41:41.351340+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JVKE",
+        "title": "this is what falling in love feels like",
+        "detected_at_utc": "2026-12-09T04:41:30.540072+00:00"
+      },
       {
         "artist": "JVKE & Ryan.B",
         "title": "this is what falling in love feels like (Mandarin Version)",
