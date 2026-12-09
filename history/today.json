@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:42:44.453069+00:00",
+  "updated_at_utc": "2026-12-09T04:45:43.723541+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "I Turn to You",
+        "detected_at_utc": "2026-12-09T04:45:43.565618+00:00"
+      },
       {
         "artist": "Caffeine",
         "title": "Hidupku Kan Damaikan Hatimu",
