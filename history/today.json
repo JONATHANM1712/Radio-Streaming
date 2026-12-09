@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T06:09:57.235778+00:00",
+  "updated_at_utc": "2026-12-09T06:11:00.025274+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Never Gonna Leave This Bed",
+        "detected_at_utc": "2026-12-09T06:10:42.912269+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
@@ -497,6 +502,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Gucci Girls",
+        "title": "Gucci You’re Thru (Vinyl Pimp Mix)",
+        "detected_at_utc": "2026-12-09T06:10:58.427226+00:00"
+      },
       {
         "artist": "Gucci Girls",
         "title": "Gucci You're Thru (Acapella)",
