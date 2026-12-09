@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:07:14.166100+00:00",
+  "updated_at_utc": "2026-12-09T17:08:16.989187+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-09T17:08:12.532862+00:00"
+      },
       {
         "artist": "*NSYNC & Blaque",
         "title": "Pop",
