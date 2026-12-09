@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:00:04.339948+00:00",
+  "updated_at_utc": "2026-12-09T08:01:08.236654+00:00",
   "stations": {
     "kis": [
       {
@@ -757,6 +757,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Prince",
+        "title": "Hot Thing",
+        "detected_at_utc": "2026-12-09T08:00:47.142261+00:00"
+      },
       {
         "artist": "U2",
         "title": "New Year's Day",
