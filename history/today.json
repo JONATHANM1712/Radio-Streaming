@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T10:23:58.530909+00:00",
+  "updated_at_utc": "2026-12-09T10:25:02.680540+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Blue",
+        "title": "Ballad Medley",
+        "detected_at_utc": "2026-12-09T10:24:57.740961+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "What the Hell",
