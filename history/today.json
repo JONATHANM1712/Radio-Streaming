@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T03:46:34.351391+00:00",
+  "updated_at_utc": "2026-12-09T03:47:42.218120+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Miss Independent",
+        "detected_at_utc": "2026-12-09T03:47:42.087853+00:00"
+      },
       {
         "artist": "David Guetta",
         "title": "When Love Takes Over (feat. Kelly Rowland)",
