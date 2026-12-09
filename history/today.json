@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:16:47.768376+00:00",
+  "updated_at_utc": "2026-12-09T04:17:51.078569+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nidji",
+        "title": "Laskar Pelangi",
+        "detected_at_utc": "2026-12-09T04:16:48.111989+00:00"
+      },
       {
         "artist": "Shiran Saliya",
         "title": "Mage Diwiyata",
