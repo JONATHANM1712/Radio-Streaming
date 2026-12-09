@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T14:11:31.144109+00:00",
+  "updated_at_utc": "2026-12-09T14:12:34.779101+00:00",
   "stations": {
     "kis": [
       {
@@ -690,6 +690,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kerispatih",
+        "title": "Mengenangmu",
+        "detected_at_utc": "2026-12-09T14:12:34.505939+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
