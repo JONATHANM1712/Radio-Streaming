@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:27:02.261122+00:00",
+  "updated_at_utc": "2026-12-09T04:28:14.696774+00:00",
   "stations": {
     "kis": [
       {
@@ -242,6 +242,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Chic",
+        "title": "Le Freak (2018 Remaster)",
+        "detected_at_utc": "2026-12-09T04:28:14.566709+00:00"
+      },
       {
         "artist": "Rick Astley",
         "title": "It Would Take a Strong Strong Man",
