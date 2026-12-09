@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:38:33.924324+00:00",
+  "updated_at_utc": "2026-12-09T13:39:36.994623+00:00",
   "stations": {
     "kis": [
       {
@@ -635,6 +635,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Peaches (feat. Daniel Caesar & GIVĒON)",
+        "detected_at_utc": "2026-12-09T13:39:05.333190+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Just Dance (feat. Colby O'Donis)",
