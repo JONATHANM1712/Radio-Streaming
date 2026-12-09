@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T12:09:07.328044+00:00",
+  "updated_at_utc": "2026-12-09T12:10:10.027348+00:00",
   "stations": {
     "kis": [
       {
@@ -530,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started",
+        "detected_at_utc": "2026-12-09T12:09:16.496787+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
