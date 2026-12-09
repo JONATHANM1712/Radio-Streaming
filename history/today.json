@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T12:49:15.140430+00:00",
+  "updated_at_utc": "2026-12-09T12:50:18.911891+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "P!nk",
+        "title": "Raise Your Glass",
+        "detected_at_utc": "2026-12-09T12:50:09.188618+00:00"
+      },
       {
         "artist": "Boyz II Men",
         "title": "Motownphilly",
