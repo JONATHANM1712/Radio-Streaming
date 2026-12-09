@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:10:40.200673+00:00",
+  "updated_at_utc": "2026-12-09T04:11:43.411041+00:00",
   "stations": {
     "kis": [
       {
@@ -207,6 +207,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Cyndi Lauper",
+        "title": "Girls Just Wanna Have Fun",
+        "detected_at_utc": "2026-12-09T04:11:38.910960+00:00"
+      },
       {
         "artist": "Frans Bauer",
         "title": "Heb Je Even Voor Mij",
