@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:21:56.536224+00:00",
+  "updated_at_utc": "2026-12-09T17:23:32.003165+00:00",
   "stations": {
     "kis": [
       {
@@ -35,6 +35,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fall Out Boy",
+        "title": "Thnks fr th Mmrs",
+        "detected_at_utc": "2026-12-09T17:23:31.914625+00:00"
+      },
       {
         "artist": "Meghan Trainor",
         "title": "NO",
