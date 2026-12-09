@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:34:46.939964+00:00",
+  "updated_at_utc": "2026-12-09T08:35:50.401397+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "USHER",
+        "title": "Yeah! (feat. Lil Jon & Ludacris)",
+        "detected_at_utc": "2026-12-09T08:34:48.652835+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane [From GTAVI: Original Score]",
