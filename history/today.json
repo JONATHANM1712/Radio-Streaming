@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T14:34:49.783863+00:00",
+  "updated_at_utc": "2026-12-09T14:35:52.858176+00:00",
   "stations": {
     "kis": [
       {
@@ -716,6 +716,11 @@
     ],
     "jak": [
       {
+        "artist": "Cokelat",
+        "title": "Luka Lama",
+        "detected_at_utc": "2026-12-09T14:35:37.669302+00:00"
+      },
+      {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
         "detected_at_utc": "2026-12-09T14:31:28.444722+00:00"
@@ -1402,6 +1407,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Paula Abdul",
+        "title": "Forever Your Girl",
+        "detected_at_utc": "2026-12-09T14:34:55.133673+00:00"
+      },
       {
         "artist": "Zapp & Roger",
         "title": "I Want to Be Your Man",
