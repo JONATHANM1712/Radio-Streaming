@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:16:24.411920+00:00",
+  "updated_at_utc": "2026-12-09T17:17:45.466132+00:00",
   "stations": {
     "kis": [
       {
@@ -57,6 +57,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "T-Connection",
+        "title": "Disco Magic",
+        "detected_at_utc": "2026-12-09T17:17:45.376914+00:00"
+      },
       {
         "artist": "B.J. Thomas",
         "title": "As Long as We Got Each Other (with Dusty Springfield) [Theme from 'Growing Pains']",
