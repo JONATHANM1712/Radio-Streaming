@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T18:16:01.953910+00:00",
+  "updated_at_utc": "2026-12-09T18:17:04.812580+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kahitna",
+        "title": "Cinta Sudah Lewat",
+        "detected_at_utc": "2026-12-09T18:17:01.550308+00:00"
+      },
       {
         "artist": "Richard Marx",
         "title": "Hazard",
@@ -100,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Corrs",
+        "title": "Summer Sunshine",
+        "detected_at_utc": "2026-12-09T18:16:40.315119+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
