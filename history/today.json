@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:28:14.696774+00:00",
+  "updated_at_utc": "2026-12-09T04:30:10.775969+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "What the Hell",
+        "detected_at_utc": "2026-12-09T04:30:10.628253+00:00"
+      },
       {
         "artist": "Jonas Blue & William Singe",
         "title": "Mama",
