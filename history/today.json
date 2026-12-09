@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T06:57:56.464899+00:00",
+  "updated_at_utc": "2026-12-09T06:58:59.986414+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lukas Graham",
+        "title": "Love Someone",
+        "detected_at_utc": "2026-12-09T06:58:46.272242+00:00"
+      },
       {
         "artist": "Leona Lewis",
         "title": "Better In Time",
