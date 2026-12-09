@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T10:29:06.703703+00:00",
+  "updated_at_utc": "2026-12-09T10:30:11.359279+00:00",
   "stations": {
     "kis": [
       {
@@ -445,6 +445,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "WILLOW",
+        "title": "Wait a Minute!",
+        "detected_at_utc": "2026-12-09T10:30:10.780800+00:00"
+      },
       {
         "artist": "The Pussycat Dolls & Busta Rhymes",
         "title": "Don't Cha",
@@ -917,6 +922,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stryper",
+        "title": "Honestly",
+        "detected_at_utc": "2026-12-09T10:30:11.158326+00:00"
+      },
       {
         "artist": "Spandau Ballet",
         "title": "Gold",
