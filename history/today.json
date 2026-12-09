@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T18:11:54.732414+00:00",
+  "updated_at_utc": "2026-12-09T18:12:57.594563+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-09T18:12:35.102478+00:00"
+      },
       {
         "artist": "Carly Rae Jepsen",
         "title": "I Really Like You",
@@ -207,6 +212,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Depeche Mode",
+        "title": "Rush",
+        "detected_at_utc": "2026-12-09T18:11:56.057931+00:00"
+      },
       {
         "artist": "John Lennon",
         "title": "Stand By Me",
