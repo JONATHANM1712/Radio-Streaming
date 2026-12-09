@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:57:57.127784+00:00",
+  "updated_at_utc": "2026-12-09T07:59:00.383679+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-09T07:58:59.842831+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "The One That Got Away",
