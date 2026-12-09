@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T18:02:44.901319+00:00",
+  "updated_at_utc": "2026-12-09T18:05:25.667420+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Sexy Love",
+        "detected_at_utc": "2026-12-09T18:05:25.569056+00:00"
+      },
       {
         "artist": "Snoop Dogg",
         "title": "Sensual Seduction",
