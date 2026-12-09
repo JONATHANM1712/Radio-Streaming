@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:39:53.262790+00:00",
+  "updated_at_utc": "2026-12-09T08:40:55.919524+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "BENEE",
+        "title": "Supalonely (feat. Gus Dapperton)",
+        "detected_at_utc": "2026-12-09T08:39:55.342728+00:00"
+      },
       {
         "artist": "USHER",
         "title": "Yeah! (feat. Lil Jon & Ludacris)",
