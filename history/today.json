@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T10:10:39.435015+00:00",
+  "updated_at_utc": "2026-12-09T10:11:42.028867+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nelly Furtado",
+        "title": "Powerless (Say What You Want)",
+        "detected_at_utc": "2026-12-09T10:11:37.754040+00:00"
+      },
       {
         "artist": "Rialto",
         "title": "Untouchable",
@@ -415,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Creed",
+        "title": "One Last Breath",
+        "detected_at_utc": "2026-12-09T10:11:37.549982+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
