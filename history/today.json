@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:51:34.735813+00:00",
+  "updated_at_utc": "2026-12-09T07:52:37.696579+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "JoJo",
+        "title": "Leave (Get Out)",
+        "detected_at_utc": "2026-12-09T07:51:48.072079+00:00"
+      },
       {
         "artist": "Five for Fighting",
         "title": "100 Years",
