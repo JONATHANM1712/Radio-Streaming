@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:18:48.239245+00:00",
+  "updated_at_utc": "2026-12-09T17:19:50.887667+00:00",
   "stations": {
     "kis": [
       {
@@ -31,6 +31,11 @@
     ],
     "jak": [
       {
+        "artist": "Meghan Trainor",
+        "title": "NO",
+        "detected_at_utc": "2026-12-09T17:19:26.859733+00:00"
+      },
+      {
         "artist": "Duncan Sheik",
         "title": "On a High",
         "detected_at_utc": "2026-12-09T17:15:21.731904+00:00"
@@ -57,6 +62,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "T-Connection",
+        "title": "Disco Magic",
+        "detected_at_utc": "2026-12-09T17:19:47.894897+00:00"
+      },
       {
         "artist": "Alex H.",
         "title": "Auf Wiedersehen",
