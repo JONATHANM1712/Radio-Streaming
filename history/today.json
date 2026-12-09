@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T05:02:09.414576+00:00",
+  "updated_at_utc": "2026-12-09T05:05:08.119452+00:00",
   "stations": {
     "kis": [
       {
@@ -165,6 +165,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Mraz",
+        "title": "I Won't Give Up",
+        "detected_at_utc": "2026-12-09T05:05:08.011675+00:00"
+      },
       {
         "artist": "Drake",
         "title": "Hotline Bling",
