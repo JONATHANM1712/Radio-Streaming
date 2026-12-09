@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:48:53.516343+00:00",
+  "updated_at_utc": "2026-12-09T13:51:04.913344+00:00",
   "stations": {
     "kis": [
       {
@@ -1282,6 +1282,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Def Leppard",
+        "title": "Hysteria",
+        "detected_at_utc": "2026-12-09T13:51:04.799568+00:00"
+      },
       {
         "artist": "Björk",
         "title": "It's Oh so Quiet",
