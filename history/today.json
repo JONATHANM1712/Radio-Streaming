@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:11:35.775239+00:00",
+  "updated_at_utc": "2026-12-09T17:12:38.297402+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gym Class Heroes",
+        "title": "Stereo Hearts (feat. Adam Levine)",
+        "detected_at_utc": "2026-12-09T17:12:17.778642+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
