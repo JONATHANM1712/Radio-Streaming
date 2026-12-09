@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:10:18.704502+00:00",
+  "updated_at_utc": "2026-12-09T08:11:21.346033+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adera",
+        "title": "Lebih Indah",
+        "detected_at_utc": "2026-12-09T08:11:17.023722+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
