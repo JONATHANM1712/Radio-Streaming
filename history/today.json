@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T18:08:52.213692+00:00",
+  "updated_at_utc": "2026-12-09T18:09:54.953731+00:00",
   "stations": {
     "kis": [
       {
@@ -95,6 +95,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Carly Rae Jepsen",
+        "title": "I Really Like You",
+        "detected_at_utc": "2026-12-09T18:09:30.753645+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Sexy Love",
