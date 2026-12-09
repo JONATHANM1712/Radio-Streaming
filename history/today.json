@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:24:37.267105+00:00",
+  "updated_at_utc": "2026-12-09T13:25:41.155216+00:00",
   "stations": {
     "kis": [
       {
@@ -620,6 +620,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Once Mekel",
+        "title": "Kucinta Kau Apa Adanya",
+        "detected_at_utc": "2026-12-09T13:25:05.049711+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
