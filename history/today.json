@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T16:17:24.496089+00:00",
+  "updated_at_utc": "2026-12-09T16:19:07.178279+00:00",
   "stations": {
     "kis": [
       {
@@ -725,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "If I Were a Boy",
+        "detected_at_utc": "2026-12-09T16:19:07.080468+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Pupus",
