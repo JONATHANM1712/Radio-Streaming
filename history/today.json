@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:14:43.749004+00:00",
+  "updated_at_utc": "2026-12-09T13:15:51.194761+00:00",
   "stations": {
     "kis": [
       {
@@ -610,6 +610,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sam Smith",
+        "title": "Like I Can",
+        "detected_at_utc": "2026-12-09T13:15:51.053659+00:00"
+      },
       {
         "artist": "Tyla",
         "title": "Truth or Dare",
