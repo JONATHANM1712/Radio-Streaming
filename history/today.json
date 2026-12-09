@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:25:05.742262+00:00",
+  "updated_at_utc": "2026-12-09T07:26:08.941361+00:00",
   "stations": {
     "kis": [
       {
@@ -320,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Zara Larsson & MNEK",
+        "title": "Never Forget You",
+        "detected_at_utc": "2026-12-09T07:26:07.981261+00:00"
+      },
       {
         "artist": "Phillip Phillips",
         "title": "Home",
