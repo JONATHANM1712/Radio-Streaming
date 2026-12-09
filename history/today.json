@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T10:30:11.359279+00:00",
+  "updated_at_utc": "2026-12-09T10:33:14.930691+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Good Charlotte",
+        "title": "I Just Wanna Live",
+        "detected_at_utc": "2026-12-09T10:33:14.714456+00:00"
+      },
       {
         "artist": "Sixpence None the Richer",
         "title": "There She Goes",
