@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T18:05:25.667420+00:00",
+  "updated_at_utc": "2026-12-09T18:06:28.274483+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Shut Up",
+        "detected_at_utc": "2026-12-09T18:05:46.893045+00:00"
+      },
       {
         "artist": "Fun.",
         "title": "We Are Young (feat. Janelle Monáe)",
