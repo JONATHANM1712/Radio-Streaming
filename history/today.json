@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:14:44.614603+00:00",
+  "updated_at_utc": "2026-12-09T04:16:47.768376+00:00",
   "stations": {
     "kis": [
       {
@@ -110,6 +110,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Weeknd & Madonna",
+        "title": "Popular (feat. Playboi Carti) [Music from the HBO Original Series The Idol]",
+        "detected_at_utc": "2026-12-09T04:16:40.357833+00:00"
+      },
       {
         "artist": "Fun.",
         "title": "Some Nights",
