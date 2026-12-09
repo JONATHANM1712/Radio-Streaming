@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T05:38:03.741638+00:00",
+  "updated_at_utc": "2026-12-09T05:39:06.406213+00:00",
   "stations": {
     "kis": [
       {
@@ -211,6 +211,11 @@
     ],
     "jak": [
       {
+        "artist": "Afgan",
+        "title": "Lenggang Puspita",
+        "detected_at_utc": "2026-12-09T05:38:57.413188+00:00"
+      },
+      {
         "artist": "Britney Spears",
         "title": "Womanizer",
         "detected_at_utc": "2026-12-09T05:35:53.150981+00:00"
@@ -417,6 +422,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Def Leppard",
+        "title": "When Love and Hate Collide",
+        "detected_at_utc": "2026-12-09T05:39:04.879565+00:00"
+      },
       {
         "artist": "Tina Charles",
         "title": "I Love to Love",
