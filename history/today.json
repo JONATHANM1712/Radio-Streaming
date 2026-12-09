@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T05:56:38.683237+00:00",
+  "updated_at_utc": "2026-12-09T05:57:41.229481+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-09T05:57:23.140635+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "Training Season",
@@ -462,6 +467,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Siouxsie & The Banshees",
+        "title": "The Passenger",
+        "detected_at_utc": "2026-12-09T05:57:39.839987+00:00"
+      },
       {
         "artist": "West Street Mob",
         "title": "Break Dance - Electric Boogie",
