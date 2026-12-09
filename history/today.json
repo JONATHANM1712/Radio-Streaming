@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:46:04.906735+00:00",
+  "updated_at_utc": "2026-12-09T17:47:07.568597+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Leona Lewis",
+        "title": "Better In Time",
+        "detected_at_utc": "2026-12-09T17:46:21.718753+00:00"
+      },
       {
         "artist": "Barbra Streisand",
         "title": "I Finally Found Someone (Duet with Bryan Adams)",
@@ -65,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-09T17:47:02.119928+00:00"
+      },
       {
         "artist": "MGMT",
         "title": "Time to Pretend",
