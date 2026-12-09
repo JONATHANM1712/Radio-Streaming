@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T06:32:30.422535+00:00",
+  "updated_at_utc": "2026-12-09T06:33:32.980842+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Daft Punk",
+        "title": "Something About Us",
+        "detected_at_utc": "2026-12-09T06:33:24.224460+00:00"
+      },
       {
         "artist": "M2M",
         "title": "The Day You Went Away",
@@ -270,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Saosin",
+        "title": "You're Not Alone",
+        "detected_at_utc": "2026-12-09T06:33:13.253125+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
