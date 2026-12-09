@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:10:18.929080+00:00",
+  "updated_at_utc": "2026-12-09T13:11:24.697635+00:00",
   "stations": {
     "kis": [
       {
@@ -605,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "Yeah 3X",
+        "detected_at_utc": "2026-12-09T13:10:26.394218+00:00"
+      },
       {
         "artist": "DJ Baddmixx",
         "title": "Peggy's 8Min WarmUp 130Bpm",
