@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T06:29:27.865143+00:00",
+  "updated_at_utc": "2026-12-09T06:30:31.567838+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-09T06:30:09.416515+00:00"
+      },
       {
         "artist": "Taio Cruz",
         "title": "Break Your Heart (feat. Ludacris)",
