@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:25:07.704361+00:00",
+  "updated_at_utc": "2026-12-09T04:27:02.261122+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jonas Blue & William Singe",
+        "title": "Mama",
+        "detected_at_utc": "2026-12-09T04:27:02.106844+00:00"
+      },
       {
         "artist": "The Weeknd & Madonna",
         "title": "Popular (feat. Playboi Carti) [Music from the HBO Original Series The Idol]",
