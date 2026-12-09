@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:00:24.000139+00:00",
+  "updated_at_utc": "2026-12-09T17:01:27.211572+00:00",
   "stations": {
     "kis": [
       {
@@ -9,7 +9,13 @@
         "detected_at_utc": "2026-12-09T17:00:21.502201+00:00"
       }
     ],
-    "jak": [],
+    "jak": [
+      {
+        "artist": "Omi",
+        "title": "Hula Hoop",
+        "detected_at_utc": "2026-12-09T17:01:03.422582+00:00"
+      }
+    ],
     "most": [
       {
         "artist": "Phil Collins",
