@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:28:58.429084+00:00",
+  "updated_at_utc": "2026-12-09T17:30:41.227210+00:00",
   "stations": {
     "kis": [
       {
@@ -45,6 +45,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dua Lipa",
+        "title": "Dance The Night (From Barbie The Album)",
+        "detected_at_utc": "2026-12-09T17:30:41.133590+00:00"
+      },
       {
         "artist": "USHER",
         "title": "Confessions, Pt. II",
