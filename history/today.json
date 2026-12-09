@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:00:03.562175+00:00",
+  "updated_at_utc": "2026-12-09T07:04:08.874623+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "papi drumz",
+        "title": "nothing beats a jet2 holiday TIK TOK SONG",
+        "detected_at_utc": "2026-12-09T07:04:08.742718+00:00"
+      },
       {
         "artist": "Lukas Graham",
         "title": "Love Someone",
