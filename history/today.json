@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T11:03:08.006750+00:00",
+  "updated_at_utc": "2026-12-09T11:06:18.741558+00:00",
   "stations": {
     "kis": [
       {
@@ -485,6 +485,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lily Allen",
+        "title": "Smile",
+        "detected_at_utc": "2026-12-09T11:06:18.604422+00:00"
+      },
       {
         "artist": "Muni Long",
         "title": "Made For Me",
