@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T14:27:30.842934+00:00",
+  "updated_at_utc": "2026-12-09T14:28:33.661730+00:00",
   "stations": {
     "kis": [
       {
@@ -710,6 +710,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lorde",
+        "title": "Royals",
+        "detected_at_utc": "2026-12-09T14:28:22.049921+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Makes Me Wonder",
