@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T11:24:51.150825+00:00",
+  "updated_at_utc": "2026-12-09T11:28:57.941782+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Hati-Hati di Jalan",
+        "detected_at_utc": "2026-12-09T11:28:57.810707+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Love on the Brain",
