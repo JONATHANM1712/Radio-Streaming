@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T05:52:15.944319+00:00",
+  "updated_at_utc": "2026-12-09T05:53:18.645737+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Quick & Snow",
+        "title": "Quick & Snow Show 05-28-2003",
+        "detected_at_utc": "2026-12-09T05:52:24.818819+00:00"
+      },
       {
         "artist": "Michael Bublé",
         "title": "Home",
@@ -220,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Colbie Caillat",
+        "title": "Bubbly",
+        "detected_at_utc": "2026-12-09T05:53:17.508473+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
@@ -442,6 +452,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Incredible Bongo Band",
+        "title": "Apache",
+        "detected_at_utc": "2026-12-09T05:52:28.957300+00:00"
+      },
       {
         "artist": "The Blow Monkeys",
         "title": "It Doesn't Have to Be This Way",
