@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:51:56.909708+00:00",
+  "updated_at_utc": "2026-12-09T04:53:00.816803+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-09T04:52:49.109704+00:00"
+      },
       {
         "artist": "The Ting Tings",
         "title": "That's Not My Name",
