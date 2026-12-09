@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:20:59.482813+00:00",
+  "updated_at_utc": "2026-12-09T04:23:02.858890+00:00",
   "stations": {
     "kis": [
       {
@@ -232,6 +232,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rick Astley",
+        "title": "It Would Take a Strong Strong Man",
+        "detected_at_utc": "2026-12-09T04:23:02.719699+00:00"
+      },
       {
         "artist": "Blessid Union of Souls",
         "title": "I Believe",
