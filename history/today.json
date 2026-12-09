@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T12:54:34.250340+00:00",
+  "updated_at_utc": "2026-12-09T12:55:38.631794+00:00",
   "stations": {
     "kis": [
       {
@@ -585,6 +585,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Travis",
+        "title": "Closer",
+        "detected_at_utc": "2026-12-09T12:54:38.766650+00:00"
+      },
       {
         "artist": "Neida",
         "title": "Tenang Saja (feat. Laleilmanino)",
