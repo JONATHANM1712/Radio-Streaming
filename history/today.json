@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:46:55.602029+00:00",
+  "updated_at_utc": "2026-12-09T13:48:53.516343+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Quick & Snow",
+        "title": "Quick & Snow Show 03-10-1999",
+        "detected_at_utc": "2026-12-09T13:48:53.422475+00:00"
+      },
       {
         "artist": "Moloko",
         "title": "Sing It Back (Boris Dlugosch Musical Mix)",
