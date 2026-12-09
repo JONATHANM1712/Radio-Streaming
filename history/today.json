@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:45:43.723541+00:00",
+  "updated_at_utc": "2026-12-09T04:46:46.945987+00:00",
   "stations": {
     "kis": [
       {
@@ -146,6 +146,11 @@
     ],
     "jak": [
       {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-09T04:46:39.078381+00:00"
+      },
+      {
         "artist": "JVKE",
         "title": "this is what falling in love feels like",
         "detected_at_utc": "2026-12-09T04:41:30.540072+00:00"
@@ -287,6 +292,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Quincy Jones",
+        "title": "Tomorrow (A Better You, Better Me) [feat. Tevin Campbell]",
+        "detected_at_utc": "2026-12-09T04:46:44.819554+00:00"
+      },
       {
         "artist": "In Jingga",
         "title": "Tentang Aku",
