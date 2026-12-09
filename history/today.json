@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:04:08.874623+00:00",
+  "updated_at_utc": "2026-12-09T07:05:12.166492+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mike Posner",
+        "title": "I Took a Pill in Ibiza (Seeb Remix)",
+        "detected_at_utc": "2026-12-09T07:05:02.093275+00:00"
+      },
       {
         "artist": "Warna",
         "title": "Kisah Terindah",
@@ -300,6 +305,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Brooklyn Brawler",
+        "title": "No One",
+        "detected_at_utc": "2026-12-09T07:05:11.047270+00:00"
+      },
       {
         "artist": "papi drumz",
         "title": "nothing beats a jet2 holiday TIK TOK SONG",
