@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T06:36:36.870692+00:00",
+  "updated_at_utc": "2026-12-09T06:37:39.274758+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Dua",
+        "title": "Kau",
+        "detected_at_utc": "2026-12-09T06:37:29.725961+00:00"
+      },
       {
         "artist": "Daft Punk",
         "title": "Something About Us",
@@ -275,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Easy On Me",
+        "detected_at_utc": "2026-12-09T06:37:18.606321+00:00"
+      },
       {
         "artist": "Saosin",
         "title": "You're Not Alone",
