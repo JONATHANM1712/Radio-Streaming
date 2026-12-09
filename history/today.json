@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T10:45:44.328669+00:00",
+  "updated_at_utc": "2026-12-09T10:47:41.286286+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Save Ferris",
+        "title": "The World Is New 1",
+        "detected_at_utc": "2026-12-09T10:47:41.150984+00:00"
+      },
       {
         "artist": "Collective Soul",
         "title": "Run",
