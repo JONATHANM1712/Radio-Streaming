@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:18:10.099097+00:00",
+  "updated_at_utc": "2026-12-09T08:19:12.850928+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Craig David",
+        "title": "Don't Love You No More (I'm Sorry)",
+        "detected_at_utc": "2026-12-09T08:18:27.883317+00:00"
+      },
       {
         "artist": "Doechii",
         "title": "What It Is (Block Boy) [feat. Kodak Black]",
