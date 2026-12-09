@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T03:35:19.366760+00:00",
+  "updated_at_utc": "2026-12-09T03:36:29.998163+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Joe",
+        "title": "I Wanna Know",
+        "detected_at_utc": "2026-12-09T03:36:22.001985+00:00"
+      },
       {
         "artist": "Big Mountain",
         "title": "Caribbean Blue",
@@ -60,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ava Max",
+        "title": "Sweet but Psycho",
+        "detected_at_utc": "2026-12-09T03:36:18.477368+00:00"
+      },
       {
         "artist": "Ricchi & Poveri",
         "title": "Sarà perchè ti amo",
@@ -122,6 +132,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Pearl Jam",
+        "title": "Last Kiss",
+        "detected_at_utc": "2026-12-09T03:35:25.089771+00:00"
+      },
       {
         "artist": "Pulp",
         "title": "Monday Morning",
