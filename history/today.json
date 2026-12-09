@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T06:28:25.184273+00:00",
+  "updated_at_utc": "2026-12-09T06:29:27.865143+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "M2M",
+        "title": "The Day You Went Away",
+        "detected_at_utc": "2026-12-09T06:29:18.576731+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "We Belong Together",
