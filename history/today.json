@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T04:53:00.816803+00:00",
+  "updated_at_utc": "2026-12-09T04:55:00.654782+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lafayette",
+        "title": "Love the Way You Lie (feat. Rihanna)",
+        "detected_at_utc": "2026-12-09T04:55:00.422015+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "Not a Bad Thing",
