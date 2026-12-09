@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T14:19:07.810330+00:00",
+  "updated_at_utc": "2026-12-09T14:20:10.379675+00:00",
   "stations": {
     "kis": [
       {
@@ -700,6 +700,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gareth Gates",
+        "title": "Anyone of Us (Stupid Mistake)",
+        "detected_at_utc": "2026-12-09T14:19:58.028143+00:00"
+      },
       {
         "artist": "Sabrina Carpenter",
         "title": "Nonsense",
