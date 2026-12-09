@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:17:52.388878+00:00",
+  "updated_at_utc": "2026-12-09T13:19:08.571298+00:00",
   "stations": {
     "kis": [
       {
@@ -615,6 +615,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-09T13:19:08.431601+00:00"
+      },
       {
         "artist": "Sam Smith",
         "title": "Like I Can",
