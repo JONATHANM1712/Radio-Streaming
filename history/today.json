@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:03:25.508165+00:00",
+  "updated_at_utc": "2026-12-09T17:05:08.796185+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "*NSYNC & Blaque",
+        "title": "Pop",
+        "detected_at_utc": "2026-12-09T17:05:08.710012+00:00"
+      },
       {
         "artist": "Omi",
         "title": "Hula Hoop",
