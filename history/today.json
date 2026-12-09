@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T10:49:51.177838+00:00",
+  "updated_at_utc": "2026-12-09T10:52:58.704493+00:00",
   "stations": {
     "kis": [
       {
@@ -952,6 +952,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "KLa Project",
+        "title": "Tentang Kita",
+        "detected_at_utc": "2026-12-09T10:52:58.391207+00:00"
+      },
       {
         "artist": "Chicago",
         "title": "You're the Inspiration",
