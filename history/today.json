@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:31:47.399155+00:00",
+  "updated_at_utc": "2026-12-09T13:34:54.285277+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Just Dance (feat. Colby O'Donis)",
+        "detected_at_utc": "2026-12-09T13:34:54.186263+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane [From GTAVI: Original Score]",
