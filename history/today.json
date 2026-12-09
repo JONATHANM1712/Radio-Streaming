@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T05:27:48.954038+00:00",
+  "updated_at_utc": "2026-12-09T05:30:45.736422+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-09T05:30:45.619748+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "thank u, next",
