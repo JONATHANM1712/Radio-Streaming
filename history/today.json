@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:29:25.657255+00:00",
+  "updated_at_utc": "2026-12-09T08:31:45.118723+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+        "detected_at_utc": "2026-12-09T08:31:44.901768+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "One Less Lonely Girl",
