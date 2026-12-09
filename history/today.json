@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:45:39.715947+00:00",
+  "updated_at_utc": "2026-12-09T07:46:43.118829+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kodaline",
+        "title": "All I Want",
+        "detected_at_utc": "2026-12-09T07:46:41.167788+00:00"
+      },
       {
         "artist": "RAN",
         "title": "Mencuri Hati",
