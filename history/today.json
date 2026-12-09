@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T12:16:23.299445+00:00",
+  "updated_at_utc": "2026-12-09T12:19:31.257541+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kesha",
+        "title": "Your Love Is My Drug",
+        "detected_at_utc": "2026-12-09T12:19:31.164679+00:00"
+      },
       {
         "artist": "Cher",
         "title": "Believe",
