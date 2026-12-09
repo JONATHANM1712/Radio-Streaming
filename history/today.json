@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T17:32:46.739368+00:00",
+  "updated_at_utc": "2026-12-09T17:35:47.715438+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Work (feat. Drake) [Lost Kings Remix]",
+        "detected_at_utc": "2026-12-09T17:35:47.635423+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "Dance The Night (From Barbie The Album)",
