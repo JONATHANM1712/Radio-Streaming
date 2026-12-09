@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T08:14:06.124127+00:00",
+  "updated_at_utc": "2026-12-09T08:15:23.275294+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Doechii",
+        "title": "What It Is (Block Boy) [feat. Kodak Black]",
+        "detected_at_utc": "2026-12-09T08:15:23.193325+00:00"
+      },
       {
         "artist": "Adera",
         "title": "Lebih Indah",
