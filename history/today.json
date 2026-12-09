@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T14:01:27.619859+00:00",
+  "updated_at_utc": "2026-12-09T14:05:16.111826+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "G-Eazy & Kehlani",
+        "title": "Good Life",
+        "detected_at_utc": "2026-12-09T14:05:16.021526+00:00"
+      },
       {
         "artist": "Kerispatih",
         "title": "Mengenangmu",
