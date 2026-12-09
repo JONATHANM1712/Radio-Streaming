@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:12:41.905360+00:00",
+  "updated_at_utc": "2026-12-09T07:16:42.538710+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bryan Adams",
+        "title": "Please Forgive Me",
+        "detected_at_utc": "2026-12-09T07:16:42.387959+00:00"
+      },
       {
         "artist": "Céline Dion",
         "title": "It's All Coming Back to Me Now",
