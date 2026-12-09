@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:16:42.538710+00:00",
+  "updated_at_utc": "2026-12-09T07:17:45.805922+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-09T07:16:46.196732+00:00"
+      },
       {
         "artist": "Jess Glynne",
         "title": "Hold My Hand",
@@ -657,6 +662,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mr. Big",
+        "title": "Anything For You (2023 Remastered)",
+        "detected_at_utc": "2026-12-09T07:16:58.340762+00:00"
+      },
       {
         "artist": "Lisa Stansfield",
         "title": "Live Together",
