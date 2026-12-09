@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T07:32:03.360391+00:00",
+  "updated_at_utc": "2026-12-09T07:33:19.422429+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ten2Five",
+        "title": "Hanya Untuk Mu",
+        "detected_at_utc": "2026-12-09T07:33:19.293258+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
