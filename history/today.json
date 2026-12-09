@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:54:07.626716+00:00",
+  "updated_at_utc": "2026-12-09T13:55:10.329961+00:00",
   "stations": {
     "kis": [
       {
@@ -655,6 +655,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sean Kingston",
+        "title": "Beautiful Girls",
+        "detected_at_utc": "2026-12-09T13:54:47.509414+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
