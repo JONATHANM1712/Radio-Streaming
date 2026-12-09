@@ -1,8 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T05:55:35.467917+00:00",
+  "updated_at_utc": "2026-12-09T05:56:38.683237+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sean Kingston",
+        "title": "Beautiful Girls",
+        "detected_at_utc": "2026-12-09T05:56:32.459526+00:00"
+      },
       {
         "artist": "Quick & Snow",
         "title": "Quick & Snow Show 05-28-2003",
@@ -225,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dua Lipa",
+        "title": "Training Season",
+        "detected_at_utc": "2026-12-09T05:56:21.699228+00:00"
+      },
       {
         "artist": "Colbie Caillat",
         "title": "Bubbly",
@@ -452,6 +462,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "West Street Mob",
+        "title": "Break Dance - Electric Boogie",
+        "detected_at_utc": "2026-12-09T05:56:36.793312+00:00"
+      },
       {
         "artist": "West Street Mob",
         "title": "Break Dance Electric Boogie",
