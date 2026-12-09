@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T06:51:29.664922+00:00",
+  "updated_at_utc": "2026-12-09T06:54:32.207290+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Leona Lewis",
+        "title": "Better In Time",
+        "detected_at_utc": "2026-12-09T06:54:32.077980+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
