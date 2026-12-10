@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:17:28.117171+00:00",
+  "updated_at_utc": "2026-12-10T06:19:33.118772+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Andra And The Backbone",
+        "title": "Main Hati",
+        "detected_at_utc": "2026-12-10T06:19:33.021053+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
