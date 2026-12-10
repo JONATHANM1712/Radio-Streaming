@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T04:35:57.555325+00:00",
+  "updated_at_utc": "2026-12-10T04:37:00.801445+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ray J",
+        "title": "One Wish",
+        "detected_at_utc": "2026-12-10T04:36:57.552231+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Blank Space",
@@ -215,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Aditya",
+        "title": "Be Mine",
+        "detected_at_utc": "2026-12-10T04:35:58.705431+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane [From GTAVI: Original Score]",
