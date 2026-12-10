@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T04:06:01.837874+00:00",
+  "updated_at_utc": "2026-12-10T04:07:05.587623+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sara Bareilles",
+        "title": "Love Song",
+        "detected_at_utc": "2026-12-10T04:06:03.941352+00:00"
+      },
       {
         "artist": "Tove Lo",
         "title": "Talking Body",
@@ -382,6 +387,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "J.J. Fad",
+        "title": "Supersonic",
+        "detected_at_utc": "2026-12-10T04:07:04.124484+00:00"
+      },
       {
         "artist": "Matt Bianco",
         "title": "Dancing in the Street",
