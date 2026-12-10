@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:37:03.723972+00:00",
+  "updated_at_utc": "2026-12-10T15:39:05.972909+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Emir Hermono",
+        "title": "Autumn",
+        "detected_at_utc": "2026-12-10T15:39:05.887627+00:00"
+      },
       {
         "artist": "The Goo Goo Dolls",
         "title": "Iris",
