@@ -1,8 +1,14 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-10T17:00:55.312361+00:00",
+  "updated_at_utc": "2026-12-10T17:01:58.047855+00:00",
   "stations": {
-    "kis": [],
+    "kis": [
+      {
+        "artist": "John Legend",
+        "title": "Someday (From the August Rush Soundtrack)",
+        "detected_at_utc": "2026-12-10T17:01:53.962027+00:00"
+      }
+    ],
     "jak": [
       {
         "artist": "Adrian Khalif",
