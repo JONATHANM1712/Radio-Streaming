@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T11:07:40.361317+00:00",
+  "updated_at_utc": "2026-12-10T11:08:45.119886+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coldplay",
+        "title": "In My Place",
+        "detected_at_utc": "2026-12-10T11:08:39.689836+00:00"
+      },
       {
         "artist": "Mishari Rashid Alafasy",
         "title": "Recitation 1",
