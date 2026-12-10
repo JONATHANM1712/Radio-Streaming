@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T05:44:39.696531+00:00",
+  "updated_at_utc": "2026-12-10T05:46:39.189950+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "James Arthur",
+        "title": "Say You Won't Let Go",
+        "detected_at_utc": "2026-12-10T05:46:39.068395+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "I'll Remember (Theme from the Motion Picture \"With Honors\")",
