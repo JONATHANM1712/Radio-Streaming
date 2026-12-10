@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:48:23.239192+00:00",
+  "updated_at_utc": "2026-12-10T14:49:26.623119+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Super Furry Animals",
+        "title": "Juxtapozed with U",
+        "detected_at_utc": "2026-12-10T14:49:23.441421+00:00"
+      },
       {
         "artist": "BOYS LIKE GIRLS",
         "title": "Two Is Better Than One (feat. Taylor Swift)",
@@ -641,6 +646,11 @@
     ],
     "jak": [
       {
+        "artist": "Post Malone & Swae Lee",
+        "title": "Sunflower (Spider-Man: Into the Spider-Verse)",
+        "detected_at_utc": "2026-12-10T14:49:25.195456+00:00"
+      },
+      {
         "artist": "Kelly Clarkson",
         "title": "Since U Been Gone",
         "detected_at_utc": "2026-12-10T14:48:23.063828+00:00"
@@ -1267,6 +1277,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "Fantasy",
+        "detected_at_utc": "2026-12-10T14:49:20.523195+00:00"
+      },
       {
         "artist": "Steve Miller Band",
         "title": "Fly Like an Eagle",
