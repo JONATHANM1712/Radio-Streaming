@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:18:02.220428+00:00",
+  "updated_at_utc": "2026-12-10T14:20:12.593068+00:00",
   "stations": {
     "kis": [
       {
@@ -610,6 +610,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Yovie & Nuno",
+        "title": "Dia Milikku",
+        "detected_at_utc": "2026-12-10T14:20:12.433580+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
