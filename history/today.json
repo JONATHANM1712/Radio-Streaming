@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T07:24:23.689913+00:00",
+  "updated_at_utc": "2026-12-10T07:25:28.006036+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mandy Moore & Jonathan Foreman",
+        "title": "Someday We'll Know",
+        "detected_at_utc": "2026-12-10T07:24:59.706676+00:00"
+      },
       {
         "artist": "Reza Artamevia",
         "title": "Satu Yang Tak Bisa Lepas",
@@ -867,6 +872,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cranberries",
+        "title": "Linger",
+        "detected_at_utc": "2026-12-10T07:24:24.589104+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Linger (Remastered 2026)",
