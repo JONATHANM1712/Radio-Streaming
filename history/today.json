@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:22:30.042739+00:00",
+  "updated_at_utc": "2026-12-10T15:24:37.073447+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "*NSYNC",
+        "title": "Gone",
+        "detected_at_utc": "2026-12-10T15:24:36.954897+00:00"
+      },
       {
         "artist": "Reza Artamevia",
         "title": "Cintakan Membawamu Kembali",
@@ -680,6 +685,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-10T15:24:37.000410+00:00"
+      },
       {
         "artist": "Nelly",
         "title": "My Place (feat. Jaheim)",
