@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:12:39.840950+00:00",
+  "updated_at_utc": "2026-12-10T06:13:42.462837+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "twenty one pilots",
+        "title": "Stressed Out",
+        "detected_at_utc": "2026-12-10T06:13:18.702270+00:00"
+      },
       {
         "artist": "LAY & LAUV",
         "title": "Run Back To You",
