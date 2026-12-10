@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T03:30:10.358237+00:00",
+  "updated_at_utc": "2026-12-10T03:32:05.996403+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-10T03:32:05.801479+00:00"
+      },
       {
         "artist": "Kesha",
         "title": "Your Love Is My Drug",
