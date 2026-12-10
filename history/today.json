@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:14:16.839180+00:00",
+  "updated_at_utc": "2026-12-10T15:15:19.377169+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Espresso",
+        "detected_at_utc": "2026-12-10T15:15:19.125453+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Count on Me",
