@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T04:16:28.549263+00:00",
+  "updated_at_utc": "2026-12-10T04:17:31.971785+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-10T04:17:24.813276+00:00"
+      },
       {
         "artist": "Ellie Goulding",
         "title": "Love Me Like You Do (From \"Fifty Shades Of Grey\")",
@@ -412,6 +417,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Hootie & The Blowfish",
+        "title": "Let Her Cry",
+        "detected_at_utc": "2026-12-10T04:17:22.970622+00:00"
+      },
       {
         "artist": "Mark McCafferty",
         "title": "On the Street (III) [II] [I]",
