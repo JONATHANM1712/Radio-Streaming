@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T05:10:51.797965+00:00",
+  "updated_at_utc": "2026-12-10T05:11:54.426311+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Travis",
+        "title": "Closer",
+        "detected_at_utc": "2026-12-10T05:11:50.103704+00:00"
+      },
       {
         "artist": "Boyzone",
         "title": "Picture of You",
