@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T16:20:33.136735+00:00",
+  "updated_at_utc": "2026-12-10T16:21:36.888405+00:00",
   "stations": {
     "kis": [
       {
@@ -745,6 +745,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "D’MASIV",
+        "title": "Cinta Ini Membunuhku",
+        "detected_at_utc": "2026-12-10T16:21:33.588752+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
