@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T16:48:30.021292+00:00",
+  "updated_at_utc": "2026-12-10T16:49:32.789687+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "311",
+        "title": "Amber",
+        "detected_at_utc": "2026-12-10T16:49:29.685337+00:00"
+      },
       {
         "artist": "The Pussycat Dolls",
         "title": "I Hate This Part",
@@ -770,6 +775,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sam Smith",
+        "title": "I'm Not the Only One",
+        "detected_at_utc": "2026-12-10T16:49:31.897544+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Kita Buat Menyenangkan",
@@ -1562,6 +1572,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Air Supply",
+        "title": "Just as I Am",
+        "detected_at_utc": "2026-12-10T16:49:26.272009+00:00"
+      },
       {
         "artist": "Aerosmith",
         "title": "Livin' On The Edge",
