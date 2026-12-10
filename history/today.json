@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:50:28.746801+00:00",
+  "updated_at_utc": "2026-12-10T15:51:32.202650+00:00",
   "stations": {
     "kis": [
       {
@@ -720,6 +720,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-10T15:51:32.044570+00:00"
+      },
       {
         "artist": "Jesse McCartney",
         "title": "Leavin'",
