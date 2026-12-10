@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T16:45:20.927532+00:00",
+  "updated_at_utc": "2026-12-10T16:46:25.791019+00:00",
   "stations": {
     "kis": [
       {
@@ -770,6 +770,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mark McCafferty",
+        "title": "On the Street (III) [II] [I]",
+        "detected_at_utc": "2026-12-10T16:46:25.700849+00:00"
+      },
       {
         "artist": "USHER & Alicia Keys",
         "title": "My Boo",
