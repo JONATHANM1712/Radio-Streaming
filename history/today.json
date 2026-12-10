@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T08:08:24.672863+00:00",
+  "updated_at_utc": "2026-12-10T08:09:34.527679+00:00",
   "stations": {
     "kis": [
       {
@@ -967,6 +967,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Eurythmics",
+        "title": "Sweet Dreams (Are Made of This)",
+        "detected_at_utc": "2026-12-10T08:09:34.446934+00:00"
+      },
       {
         "artist": "Billy Joel",
         "title": "Uptown Girl",
