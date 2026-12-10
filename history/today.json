@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T05:36:31.944393+00:00",
+  "updated_at_utc": "2026-12-10T05:37:34.372159+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "No Doubt",
+        "title": "Underneath It All (feat. Lady Saw)",
+        "detected_at_utc": "2026-12-10T05:37:30.931928+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
@@ -597,6 +602,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "DJ Jazzy Jeff & The Fresh Prince",
+        "title": "Summertime",
+        "detected_at_utc": "2026-12-10T05:37:29.929061+00:00"
+      },
       {
         "artist": "DJ Jazzy Jeff & The Fresh Prince",
         "title": "Summertime (Single Edit)",
