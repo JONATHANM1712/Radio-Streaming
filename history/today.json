@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T07:10:27.167216+00:00",
+  "updated_at_utc": "2026-12-10T07:13:36.372562+00:00",
   "stations": {
     "kis": [
       {
@@ -842,6 +842,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Europe",
+        "title": "Prisoners In Paradise",
+        "detected_at_utc": "2026-12-10T07:13:36.096750+00:00"
+      },
       {
         "artist": "Blondie",
         "title": "Atomic",
