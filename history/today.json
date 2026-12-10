@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T05:46:39.189950+00:00",
+  "updated_at_utc": "2026-12-10T05:47:45.180753+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DRIZZZ",
+        "title": "VENTIN",
+        "detected_at_utc": "2026-12-10T05:47:45.096134+00:00"
+      },
       {
         "artist": "Marshmello & Jonas Brothers",
         "title": "Leave Before You Love Me",
