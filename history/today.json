@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T16:54:40.912632+00:00",
+  "updated_at_utc": "2026-12-10T16:56:46.870333+00:00",
   "stations": {
     "kis": [
       {
@@ -780,6 +780,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-10T16:56:46.774604+00:00"
+      },
       {
         "artist": "BOYS LIKE GIRLS",
         "title": "Two Is Better Than One (feat. Taylor Swift)",
