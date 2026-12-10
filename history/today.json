@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-10T17:01:58.047855+00:00",
+  "updated_at_utc": "2026-12-10T17:04:01.094827+00:00",
   "stations": {
     "kis": [
       {
@@ -10,6 +10,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jennifer Hudson",
+        "title": "Spotlight",
+        "detected_at_utc": "2026-12-10T17:04:01.008427+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
