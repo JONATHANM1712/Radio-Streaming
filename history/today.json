@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:24:18.860709+00:00",
+  "updated_at_utc": "2026-12-10T06:25:21.452889+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "K-Ci & JoJo",
+        "title": "Tell Me It's Real",
+        "detected_at_utc": "2026-12-10T06:24:19.341811+00:00"
+      },
       {
         "artist": "Agnes Monica",
         "title": "Indah",
