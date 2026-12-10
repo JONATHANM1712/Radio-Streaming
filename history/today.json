@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T04:07:05.587623+00:00",
+  "updated_at_utc": "2026-12-10T04:10:11.857710+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jung Kook & Latto",
+        "title": "Seven (Explicit Ver.)",
+        "detected_at_utc": "2026-12-10T04:10:11.656156+00:00"
+      },
       {
         "artist": "Sara Bareilles",
         "title": "Love Song",
