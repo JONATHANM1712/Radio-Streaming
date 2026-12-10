@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T03:34:13.304565+00:00",
+  "updated_at_utc": "2026-12-10T03:35:16.770272+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Cokelat",
+        "title": "Segitiga",
+        "detected_at_utc": "2026-12-10T03:35:10.976008+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
