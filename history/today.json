@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T05:42:33.232058+00:00",
+  "updated_at_utc": "2026-12-10T05:43:35.743475+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Marshmello & Jonas Brothers",
+        "title": "Leave Before You Love Me",
+        "detected_at_utc": "2026-12-10T05:42:38.157897+00:00"
+      },
       {
         "artist": "No Doubt",
         "title": "Underneath It All (feat. Lady Saw)",
