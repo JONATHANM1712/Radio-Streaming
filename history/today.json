@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T05:28:18.338258+00:00",
+  "updated_at_utc": "2026-12-10T05:30:19.391713+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "CAN'T STOP THE FEELING! (Original Song From DreamWorks Animation's \"TROLLS\")",
+        "detected_at_utc": "2026-12-10T05:30:19.305283+00:00"
+      },
       {
         "artist": "Corinne Bailey Rae",
         "title": "Put Your Records On",
