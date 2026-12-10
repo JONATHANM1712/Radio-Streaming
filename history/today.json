@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T10:57:13.374090+00:00",
+  "updated_at_utc": "2026-12-10T10:58:17.270946+00:00",
   "stations": {
     "kis": [
       {
@@ -530,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dua Lipa",
+        "title": "Dance The Night (From Barbie The Album)",
+        "detected_at_utc": "2026-12-10T10:58:17.141127+00:00"
+      },
       {
         "artist": "Vinayak",
         "title": "Cartoon network",
