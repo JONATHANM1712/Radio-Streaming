@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T03:19:52.307661+00:00",
+  "updated_at_utc": "2026-12-10T03:22:51.164285+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ashanti",
+        "title": "Foolish",
+        "detected_at_utc": "2026-12-10T03:22:50.983113+00:00"
+      },
       {
         "artist": "Halmahera",
         "title": "Khayalanku",
