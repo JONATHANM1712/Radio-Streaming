@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:00:05.058051+00:00",
+  "updated_at_utc": "2026-12-10T06:04:07.443635+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Miss Independent",
+        "detected_at_utc": "2026-12-10T06:04:07.342578+00:00"
+      },
       {
         "artist": "Ari Lasso",
         "title": "Cinta Terakhir",
