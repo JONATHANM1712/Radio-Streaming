@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T03:18:47.918386+00:00",
+  "updated_at_utc": "2026-12-10T03:19:52.307661+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mario",
+        "title": "Let Me Love You",
+        "detected_at_utc": "2026-12-10T03:19:45.267210+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "Training Season",
@@ -277,6 +282,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "U2",
+        "title": "One",
+        "detected_at_utc": "2026-12-10T03:19:44.846670+00:00"
+      },
       {
         "artist": "The Honeydrippers",
         "title": "Sea of Love",
