@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T10:29:10.971548+00:00",
+  "updated_at_utc": "2026-12-10T10:30:16.276355+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Zedd",
+        "title": "Stay the Night (feat. Hayley Williams)",
+        "detected_at_utc": "2026-12-10T10:29:11.039316+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Stronger (What Doesn't Kill You)",
