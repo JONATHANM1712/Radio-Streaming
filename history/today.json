@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T11:21:07.893919+00:00",
+  "updated_at_utc": "2026-12-10T11:23:16.075143+00:00",
   "stations": {
     "kis": [
       {
@@ -560,6 +560,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers",
+        "title": "Roses (feat. ROZES)",
+        "detected_at_utc": "2026-12-10T11:23:15.937401+00:00"
+      },
       {
         "artist": "Blue",
         "title": "If You Come Back",
