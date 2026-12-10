@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:34:07.831123+00:00",
+  "updated_at_utc": "2026-12-10T06:35:13.014406+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "HONNE",
+        "title": "Day 1 ◑",
+        "detected_at_utc": "2026-12-10T06:35:12.916608+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "Try Sleeping With a Broken Heart",
