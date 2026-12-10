@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:16:58.327832+00:00",
+  "updated_at_utc": "2026-12-10T14:18:02.220428+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "D’MASIV",
+        "title": "Merindukanmu",
+        "detected_at_utc": "2026-12-10T14:17:59.853133+00:00"
+      },
       {
         "artist": "Marc Anthony & Tina Arena",
         "title": "I Want to Spend My Lifetime Loving You (Duet With Marc Anthony)",
@@ -605,6 +610,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-10T14:17:03.839812+00:00"
+      },
       {
         "artist": "R. City",
         "title": "Locked Away (feat. Adam Levine)",
