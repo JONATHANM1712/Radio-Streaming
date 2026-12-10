@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T03:49:34.996017+00:00",
+  "updated_at_utc": "2026-12-10T03:50:38.631508+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-10T03:50:36.871231+00:00"
+      },
       {
         "artist": "Gorillaz",
         "title": "On Melancholy Hill",
