@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:10:11.629291+00:00",
+  "updated_at_utc": "2026-12-10T15:11:14.221164+00:00",
   "stations": {
     "kis": [
       {
@@ -670,6 +670,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Count on Me",
+        "detected_at_utc": "2026-12-10T15:11:11.380820+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
