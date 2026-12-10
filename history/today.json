@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T10:34:22.594235+00:00",
+  "updated_at_utc": "2026-12-10T10:35:25.978850+00:00",
   "stations": {
     "kis": [
       {
@@ -521,6 +521,11 @@
     ],
     "jak": [
       {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-10T10:35:24.157233+00:00"
+      },
+      {
         "artist": "STROKEMANENT",
         "title": "My City",
         "detected_at_utc": "2026-12-10T10:33:19.986270+00:00"
@@ -1032,6 +1037,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "B.G. The Prince of Rap",
+        "title": "This Beat Is Hot",
+        "detected_at_utc": "2026-12-10T10:35:23.443105+00:00"
+      },
       {
         "artist": "B.G. The Prince of Rap",
         "title": "This Beat Is Hot (Club Mix)",
