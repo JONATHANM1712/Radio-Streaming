@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:40:09.319675+00:00",
+  "updated_at_utc": "2026-12-10T15:42:12.411145+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sheila On 7",
+        "title": "Sebuah Kisah Klasik",
+        "detected_at_utc": "2026-12-10T15:42:12.318652+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "We Belong Together",
