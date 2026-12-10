@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:04:07.443635+00:00",
+  "updated_at_utc": "2026-12-10T06:05:29.492986+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Katy Perry",
+        "title": "Hot N Cold",
+        "detected_at_utc": "2026-12-10T06:05:29.399768+00:00"
+      },
       {
         "artist": "Andra And The Backbone",
         "title": "Main Hati",
