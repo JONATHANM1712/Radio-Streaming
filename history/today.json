@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-10T17:15:24.633458+00:00",
+  "updated_at_utc": "2026-12-10T17:16:28.382979+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Cardigans",
+        "title": "Lovefool",
+        "detected_at_utc": "2026-12-10T17:16:25.537120+00:00"
+      },
       {
         "artist": "Jamie Lawson",
         "title": "Wasn't Expecting That",
@@ -57,6 +62,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Level 42",
+        "title": "It's Over",
+        "detected_at_utc": "2026-12-10T17:16:20.253451+00:00"
+      },
       {
         "artist": "Al Jarreau",
         "title": "Breakin' Away",
