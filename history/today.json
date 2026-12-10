@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:07:43.273312+00:00",
+  "updated_at_utc": "2026-12-10T06:08:45.831922+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Let's Get It Started (Spike Mix)",
+        "detected_at_utc": "2026-12-10T06:08:44.767188+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "Let's Get It Started",
@@ -345,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAY & LAUV",
+        "title": "Run Back To You",
+        "detected_at_utc": "2026-12-10T06:08:39.590795+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "Hot N Cold",
