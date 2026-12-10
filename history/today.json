@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T05:49:47.396103+00:00",
+  "updated_at_utc": "2026-12-10T05:50:49.889477+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kesha",
+        "title": "Tik Tok",
+        "detected_at_utc": "2026-12-10T05:50:44.806252+00:00"
+      },
       {
         "artist": "James Arthur",
         "title": "Say You Won't Let Go",
@@ -300,6 +305,16 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rita Ora",
+        "title": "How We Do (Party)",
+        "detected_at_utc": "2026-12-10T05:50:49.102815+00:00"
+      },
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-10T05:49:47.669382+00:00"
+      },
       {
         "artist": "DRIZZZ",
         "title": "VENTIN",
