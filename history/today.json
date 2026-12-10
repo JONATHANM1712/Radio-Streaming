@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:34:54.003557+00:00",
+  "updated_at_utc": "2026-12-10T14:36:02.058090+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Fray",
+        "title": "How to Save a Life (Single Mix)",
+        "detected_at_utc": "2026-12-10T14:35:54.977588+00:00"
+      },
       {
         "artist": "5 Seconds of Summer",
         "title": "Easier",
