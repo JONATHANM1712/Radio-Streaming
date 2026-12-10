@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T04:22:35.792798+00:00",
+  "updated_at_utc": "2026-12-10T04:26:39.477259+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lighthouse Family",
+        "title": "Lost In Space",
+        "detected_at_utc": "2026-12-10T04:26:39.333003+00:00"
+      },
       {
         "artist": "Fergie",
         "title": "London Bridge (Radio Edit) [Oh Snap]",
