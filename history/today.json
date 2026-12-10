@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:46:18.401190+00:00",
+  "updated_at_utc": "2026-12-10T14:48:23.239192+00:00",
   "stations": {
     "kis": [
       {
@@ -640,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-10T14:48:23.063828+00:00"
+      },
       {
         "artist": "Luke Knowles",
         "title": "Disney Medley Instrumental (Instrumental)",
