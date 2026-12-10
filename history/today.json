@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-10T17:05:03.878882+00:00",
+  "updated_at_utc": "2026-12-10T17:08:09.368904+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "Side To Side (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-10T17:08:09.277636+00:00"
+      },
       {
         "artist": "Jennifer Hudson",
         "title": "Spotlight",
