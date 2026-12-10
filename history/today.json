@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T08:28:36.114306+00:00",
+  "updated_at_utc": "2026-12-10T08:30:14.924670+00:00",
   "stations": {
     "kis": [
       {
@@ -510,6 +510,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Stronger (What Doesn't Kill You)",
+        "detected_at_utc": "2026-12-10T08:30:14.825004+00:00"
+      },
       {
         "artist": "JP Saxe",
         "title": "If the World Was Ending (feat. Julia Michaels)",
