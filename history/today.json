@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T16:52:35.534454+00:00",
+  "updated_at_utc": "2026-12-10T16:53:38.241214+00:00",
   "stations": {
     "kis": [
       {
@@ -780,6 +780,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "BOYS LIKE GIRLS",
+        "title": "Two Is Better Than One (feat. Taylor Swift)",
+        "detected_at_utc": "2026-12-10T16:52:38.239831+00:00"
+      },
       {
         "artist": "Sam Smith",
         "title": "I'm Not the Only One",
