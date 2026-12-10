@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:56:39.097401+00:00",
+  "updated_at_utc": "2026-12-10T14:57:42.330557+00:00",
   "stations": {
     "kis": [
       {
@@ -655,6 +655,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Not a Bad Thing",
+        "detected_at_utc": "2026-12-10T14:56:41.174962+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "Listen (From the Motion Picture \"Dreamgirls\")",
