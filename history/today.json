@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:45:14.835212+00:00",
+  "updated_at_utc": "2026-12-10T14:46:18.401190+00:00",
   "stations": {
     "kis": [
       {
@@ -640,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Luke Knowles",
+        "title": "Disney Medley Instrumental (Instrumental)",
+        "detected_at_utc": "2026-12-10T14:45:16.187243+00:00"
+      },
       {
         "artist": "Parkdrive",
         "title": "Biarkan",
