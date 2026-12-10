@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T07:02:54.677483+00:00",
+  "updated_at_utc": "2026-12-10T07:03:58.179411+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rixton",
+        "title": "Me and My Broken Heart",
+        "detected_at_utc": "2026-12-10T07:03:47.862419+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
