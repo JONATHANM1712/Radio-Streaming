@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T16:26:41.405534+00:00",
+  "updated_at_utc": "2026-12-10T16:27:45.555183+00:00",
   "stations": {
     "kis": [
       {
@@ -750,6 +750,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-10T16:26:44.970562+00:00"
+      },
       {
         "artist": "D’MASIV",
         "title": "Cinta Ini Membunuhku",
