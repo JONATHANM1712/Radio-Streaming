@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-09T18:33:06.830381+00:00",
+  "updated_at_utc": "2026-12-10T03:16:38.992716+00:00",
   "stations": {
     "kis": [
       {
@@ -120,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dua Lipa",
+        "title": "Training Season",
+        "detected_at_utc": "2026-12-10T03:16:38.907194+00:00"
+      },
       {
         "artist": "Hailee Steinfeld",
         "title": "Love Myself",
@@ -262,6 +267,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Honeydrippers",
+        "title": "Sea of Love",
+        "detected_at_utc": "2026-12-10T03:16:38.517573+00:00"
+      },
       {
         "artist": "Level 42",
         "title": "Turn It On (Edit)",
