@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:32:02.889968+00:00",
+  "updated_at_utc": "2026-12-10T06:33:05.343658+00:00",
   "stations": {
     "kis": [
       {
@@ -757,6 +757,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "Shining Star",
+        "detected_at_utc": "2026-12-10T06:33:00.259080+00:00"
+      },
       {
         "artist": "East 17",
         "title": "If You Ever (feat. Gabrielle) [Smoove Mix 7\"]",
