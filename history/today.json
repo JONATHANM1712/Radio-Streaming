@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T07:31:01.581852+00:00",
+  "updated_at_utc": "2026-12-10T07:33:24.375068+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Chicago",
+        "title": "You Come to My Senses",
+        "detected_at_utc": "2026-12-10T07:33:24.054393+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Perfect",
