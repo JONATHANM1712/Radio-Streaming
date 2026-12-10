@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T04:28:46.184587+00:00",
+  "updated_at_utc": "2026-12-10T04:31:51.403527+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+        "detected_at_utc": "2026-12-10T04:31:51.246542+00:00"
+      },
       {
         "artist": "Passenger",
         "title": "Let Her Go",
