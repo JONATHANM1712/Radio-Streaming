@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T05:58:00.107781+00:00",
+  "updated_at_utc": "2026-12-10T05:59:02.622024+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ari Lasso",
+        "title": "Cinta Terakhir",
+        "detected_at_utc": "2026-12-10T05:58:57.533847+00:00"
+      },
       {
         "artist": "Eric Benét",
         "title": "Georgy Porgy (feat. Faith Evans)",
@@ -330,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Andra And The Backbone",
+        "title": "Main Hati",
+        "detected_at_utc": "2026-12-10T05:58:00.405569+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
