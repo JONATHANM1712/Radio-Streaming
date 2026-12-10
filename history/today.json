@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T13:57:03.482274+00:00",
+  "updated_at_utc": "2026-12-10T13:59:10.082417+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Brian McKnight",
+        "title": "6, 8, 12",
+        "detected_at_utc": "2026-12-10T13:59:09.946016+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Keep Holding On",
