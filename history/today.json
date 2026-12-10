@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T08:05:16.462037+00:00",
+  "updated_at_utc": "2026-12-10T08:08:24.672863+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Maroon 5",
+        "title": "Nothing Lasts Forever",
+        "detected_at_utc": "2026-12-10T08:08:24.584906+00:00"
+      },
       {
         "artist": "Paramore",
         "title": "Still Into You",
