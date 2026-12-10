@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T07:18:32.298225+00:00",
+  "updated_at_utc": "2026-12-10T07:19:36.155961+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "I'm with You",
+        "detected_at_utc": "2026-12-10T07:18:47.103371+00:00"
+      },
       {
         "artist": "Teddy Swims",
         "title": "Mr. Know It All",
