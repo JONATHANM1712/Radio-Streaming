@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T04:37:00.801445+00:00",
+  "updated_at_utc": "2026-12-10T04:40:06.412240+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "imagine",
+        "detected_at_utc": "2026-12-10T04:40:06.266492+00:00"
+      },
       {
         "artist": "Aditya",
         "title": "Be Mine",
