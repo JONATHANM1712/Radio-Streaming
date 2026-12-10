@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T10:30:16.276355+00:00",
+  "updated_at_utc": "2026-12-10T10:33:19.135347+00:00",
   "stations": {
     "kis": [
       {
@@ -1027,6 +1027,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "B.G. The Prince of Rap",
+        "title": "This Beat Is Hot (Club Mix)",
+        "detected_at_utc": "2026-12-10T10:33:19.011866+00:00"
+      },
       {
         "artist": "Toto",
         "title": "Stranger In Town",
