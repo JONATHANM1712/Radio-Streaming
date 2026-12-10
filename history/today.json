@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T03:53:42.263197+00:00",
+  "updated_at_utc": "2026-12-10T03:55:45.401195+00:00",
   "stations": {
     "kis": [
       {
@@ -165,6 +165,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Train",
+        "title": "Hey, Soul Sister",
+        "detected_at_utc": "2026-12-10T03:55:45.253784+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
