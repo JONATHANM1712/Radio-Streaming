@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:58:48.521878+00:00",
+  "updated_at_utc": "2026-12-10T15:59:51.310950+00:00",
   "stations": {
     "kis": [
       {
@@ -730,6 +730,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ed Sheeran",
+        "title": "Thinking Out Loud",
+        "detected_at_utc": "2026-12-10T15:59:48.476494+00:00"
+      },
       {
         "artist": "D-Money",
         "title": "Love The Way You Lie",
