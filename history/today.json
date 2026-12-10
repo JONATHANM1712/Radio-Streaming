@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:23:16.197542+00:00",
+  "updated_at_utc": "2026-12-10T06:24:18.860709+00:00",
   "stations": {
     "kis": [
       {
@@ -365,6 +365,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fifth Harmony",
+        "title": "All In My Head (Flex) [feat. Fetty Wap]",
+        "detected_at_utc": "2026-12-10T06:23:45.268387+00:00"
+      },
       {
         "artist": "Andra And The Backbone",
         "title": "Main Hati",
