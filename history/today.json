@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T13:51:57.046639+00:00",
+  "updated_at_utc": "2026-12-10T13:54:01.543947+00:00",
   "stations": {
     "kis": [
       {
@@ -580,6 +580,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-10T13:54:01.419080+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Paradise",
