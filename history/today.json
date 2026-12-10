@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T03:28:03.570455+00:00",
+  "updated_at_utc": "2026-12-10T03:29:06.906193+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kesha",
+        "title": "Your Love Is My Drug",
+        "detected_at_utc": "2026-12-10T03:29:00.893512+00:00"
+      },
       {
         "artist": "Mike Posner",
         "title": "I Took a Pill in Ibiza (Seeb Remix)",
