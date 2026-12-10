@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:33:55.659948+00:00",
+  "updated_at_utc": "2026-12-10T15:34:58.400831+00:00",
   "stations": {
     "kis": [
       {
@@ -696,6 +696,11 @@
     ],
     "jak": [
       {
+        "artist": "Kris Dayanti",
+        "title": "Cobalah Untuk Setia",
+        "detected_at_utc": "2026-12-10T15:34:57.675256+00:00"
+      },
+      {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
         "detected_at_utc": "2026-12-10T15:31:51.347666+00:00"
@@ -1382,6 +1387,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bill Withers & Grover Washington, Jr.",
+        "title": "Just the Two of Us",
+        "detected_at_utc": "2026-12-10T15:34:53.436462+00:00"
+      },
       {
         "artist": "Grover Washington, Jr.",
         "title": "Just the Two of Us (feat. Bill Withers)",
