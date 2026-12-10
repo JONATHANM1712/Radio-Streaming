@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T05:40:34.219616+00:00",
+  "updated_at_utc": "2026-12-10T05:42:33.232058+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Madonna",
+        "title": "I'll Remember (Theme from the Motion Picture \"With Honors\")",
+        "detected_at_utc": "2026-12-10T05:42:33.135191+00:00"
+      },
       {
         "artist": "RAN",
         "title": "Mencuri Hati",
