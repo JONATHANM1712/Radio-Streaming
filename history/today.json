@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T10:36:29.344952+00:00",
+  "updated_at_utc": "2026-12-10T10:39:33.286985+00:00",
   "stations": {
     "kis": [
       {
@@ -1047,6 +1047,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Nocera",
+        "title": "Summertime, Summertime",
+        "detected_at_utc": "2026-12-10T10:39:33.077939+00:00"
+      },
       {
         "artist": "B.G. The Prince of Rap",
         "title": "This Beat Is Hot (Club Mix)",
