@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:55:39.730626+00:00",
+  "updated_at_utc": "2026-12-10T15:56:42.430696+00:00",
   "stations": {
     "kis": [
       {
@@ -725,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Eminem",
+        "title": "Love the Way You Lie (feat. Rihanna)",
+        "detected_at_utc": "2026-12-10T15:55:40.568305+00:00"
+      },
       {
         "artist": "D-Money",
         "title": "Love The Way You Lie",
