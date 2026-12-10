@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:05:29.492986+00:00",
+  "updated_at_utc": "2026-12-10T06:06:32.115862+00:00",
   "stations": {
     "kis": [
       {
@@ -687,6 +687,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Paula Abdul",
+        "title": "Opposites Attract",
+        "detected_at_utc": "2026-12-10T06:06:23.014902+00:00"
+      },
       {
         "artist": "Heatwave",
         "title": "Boogie Nights",
