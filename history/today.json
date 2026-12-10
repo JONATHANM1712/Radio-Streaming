@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:37:59.356305+00:00",
+  "updated_at_utc": "2026-12-10T14:39:03.422379+00:00",
   "stations": {
     "kis": [
       {
@@ -635,6 +635,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Fray",
+        "title": "How to Save a Life (New Version)",
+        "detected_at_utc": "2026-12-10T14:37:59.535992+00:00"
+      },
       {
         "artist": "The Fray",
         "title": "How to Save a Life (Single Mix)",
