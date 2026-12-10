@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:16:25.017261+00:00",
+  "updated_at_utc": "2026-12-10T06:17:28.117171+00:00",
   "stations": {
     "kis": [
       {
@@ -722,6 +722,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cure",
+        "title": "Trust (Remastered 2022)",
+        "detected_at_utc": "2026-12-10T06:16:47.396744+00:00"
+      },
       {
         "artist": "Talking Heads",
         "title": "Once In a Lifetime",
