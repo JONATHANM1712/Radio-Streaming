@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T16:15:21.105981+00:00",
+  "updated_at_utc": "2026-12-10T16:18:26.794006+00:00",
   "stations": {
     "kis": [
       {
@@ -740,6 +740,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-10T16:18:26.681580+00:00"
+      },
       {
         "artist": "Snakehips",
         "title": "All My Friends (feat. Tinashe & Chance The Rapper)",
