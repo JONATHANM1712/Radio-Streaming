@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:46:20.808341+00:00",
+  "updated_at_utc": "2026-12-10T15:47:23.570658+00:00",
   "stations": {
     "kis": [
       {
@@ -715,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jesse McCartney",
+        "title": "Leavin'",
+        "detected_at_utc": "2026-12-10T15:47:23.409393+00:00"
+      },
       {
         "artist": "GIVĒON",
         "title": "HEARTBREAK ANNIVERSARY",
