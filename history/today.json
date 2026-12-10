@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T15:16:22.082905+00:00",
+  "updated_at_utc": "2026-12-10T15:17:24.831977+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Cash The Prophet",
+        "title": "Espresso (Remix)",
+        "detected_at_utc": "2026-12-10T15:17:23.226138+00:00"
+      },
       {
         "artist": "Sabrina Carpenter",
         "title": "Espresso",
