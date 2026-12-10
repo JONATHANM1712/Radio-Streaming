@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T03:39:17.180700+00:00",
+  "updated_at_utc": "2026-12-10T03:40:20.879682+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dan + Shay & Justin Bieber",
+        "title": "10,000 Hours",
+        "detected_at_utc": "2026-12-10T03:39:17.378201+00:00"
+      },
       {
         "artist": "Cokelat",
         "title": "Segitiga",
