@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T07:33:24.375068+00:00",
+  "updated_at_utc": "2026-12-10T07:35:14.065472+00:00",
   "stations": {
     "kis": [
       {
@@ -445,6 +445,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Sunday Morning",
+        "detected_at_utc": "2026-12-10T07:35:13.917205+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
