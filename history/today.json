@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:28:37.491478+00:00",
+  "updated_at_utc": "2026-12-10T14:29:40.900101+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "Rolling In the Deep",
+        "detected_at_utc": "2026-12-10T14:29:39.544223+00:00"
+      },
       {
         "artist": "Morrissey",
         "title": "The More You Ignore Me, The Closer I Get (2014 - Remaster)",
