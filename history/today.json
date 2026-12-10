@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T06:48:48.195218+00:00",
+  "updated_at_utc": "2026-12-10T06:49:52.042277+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-10T06:49:30.822387+00:00"
+      },
       {
         "artist": "Andien",
         "title": "Milikmu Selalu",
