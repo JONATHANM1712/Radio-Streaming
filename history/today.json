@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-10T17:36:04.683987+00:00",
+  "updated_at_utc": "2026-12-10T17:37:07.226325+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Robin Thicke",
+        "title": "Magic",
+        "detected_at_utc": "2026-12-10T17:36:10.623028+00:00"
+      },
       {
         "artist": "Marshmello & Bastille",
         "title": "Happier",
