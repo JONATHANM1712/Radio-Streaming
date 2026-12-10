@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T10:33:19.135347+00:00",
+  "updated_at_utc": "2026-12-10T10:34:22.594235+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "STROKEMANENT",
+        "title": "My City",
+        "detected_at_utc": "2026-12-10T10:33:19.986270+00:00"
+      },
       {
         "artist": "Zedd",
         "title": "Stay the Night (feat. Hayley Williams)",
