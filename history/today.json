@@ -1,8 +1,13 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T14:12:43.932537+00:00",
+  "updated_at_utc": "2026-12-10T14:13:47.792709+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Marc Anthony & Tina Arena",
+        "title": "I Want to Spend My Lifetime Loving You (Duet With Marc Anthony)",
+        "detected_at_utc": "2026-12-10T14:13:46.871125+00:00"
+      },
       {
         "artist": "Santana",
         "title": "Maria Maria (feat. The Product G&B) [Radio Mix]",
@@ -600,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "R. City",
+        "title": "Locked Away (feat. Adam Levine)",
+        "detected_at_utc": "2026-12-10T14:12:51.584573+00:00"
+      },
       {
         "artist": "Diskoria, Laleilmanino & Bunga Citra Lestari",
         "title": "Badai Telah Berlalu",
