@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:10:48.240894+00:00",
+  "updated_at_utc": "2026-12-11T07:12:03.192124+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Perunggu",
+        "title": "33x",
+        "detected_at_utc": "2026-12-11T07:12:03.077306+00:00"
+      },
       {
         "artist": "Amy Winehouse",
         "title": "Rehab",
