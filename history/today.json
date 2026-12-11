@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T11:11:57.075691+00:00",
+  "updated_at_utc": "2026-12-11T11:13:56.150400+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mark McCafferty",
+        "title": "On the Street (III) [II] [I]",
+        "detected_at_utc": "2026-12-11T11:13:56.007013+00:00"
+      },
       {
         "artist": "Olivia Dean",
         "title": "So Easy (To Fall In Love)",
