@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T14:08:15.482521+00:00",
+  "updated_at_utc": "2026-12-11T14:09:18.493288+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-11T14:08:25.121733+00:00"
+      },
       {
         "artist": "Dawin",
         "title": "Dessert (feat. Silentó) [Remix]",
@@ -642,6 +647,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dido",
+        "title": "Hunter",
+        "detected_at_utc": "2026-12-11T14:08:17.754374+00:00"
+      },
       {
         "artist": "Kajagoogoo",
         "title": "Too Shy",
