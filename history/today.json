@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:40:59.494700+00:00",
+  "updated_at_utc": "2026-12-11T07:42:02.881522+00:00",
   "stations": {
     "kis": [
       {
@@ -155,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Destiny's Child",
+        "title": "Independent Women, Pt. 1",
+        "detected_at_utc": "2026-12-11T07:41:28.292706+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "New Light",
