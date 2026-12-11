@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T08:21:14.929982+00:00",
+  "updated_at_utc": "2026-12-11T08:22:29.092356+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Love Yourself",
+        "detected_at_utc": "2026-12-11T08:22:28.835630+00:00"
+      },
       {
         "artist": "Ciara",
         "title": "1, 2 Step (feat. Missy Elliott)",
