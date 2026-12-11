@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T14:16:41.279490+00:00",
+  "updated_at_utc": "2026-12-11T14:17:45.071598+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Myles Smith",
+        "title": "Stargazing",
+        "detected_at_utc": "2026-12-11T14:16:51.961072+00:00"
+      },
       {
         "artist": "Nicole Scherzinger",
         "title": "Baby Love (féat. will.i.am)",
@@ -667,6 +672,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Europe",
+        "title": "Carrie",
+        "detected_at_utc": "2026-12-11T14:16:48.474423+00:00"
+      },
       {
         "artist": "Wham!",
         "title": "Last Christmas (Single Version)",
