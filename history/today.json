@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:33:49.268380+00:00",
+  "updated_at_utc": "2026-12-11T07:37:21.683635+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "New Light",
+        "detected_at_utc": "2026-12-11T07:37:21.517578+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
