@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:24:42.640858+00:00",
+  "updated_at_utc": "2026-12-11T07:27:51.394735+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coldplay",
+        "title": "Trouble",
+        "detected_at_utc": "2026-12-11T07:27:51.266960+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Love on the Brain",
