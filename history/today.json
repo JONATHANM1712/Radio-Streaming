@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T08:14:03.448405+00:00",
+  "updated_at_utc": "2026-12-11T08:16:20.888437+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Diamonds",
+        "detected_at_utc": "2026-12-11T08:16:20.730094+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Diamonds (Remix) [feat. Kanye West]",
