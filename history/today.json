@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T08:36:35.094630+00:00",
+  "updated_at_utc": "2026-12-11T08:37:48.806882+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Melanie Martinez",
+        "title": "Play Date",
+        "detected_at_utc": "2026-12-11T08:37:48.719434+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
