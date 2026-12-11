@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T08:43:26.397637+00:00",
+  "updated_at_utc": "2026-12-11T08:45:58.961063+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-11T08:45:58.870042+00:00"
+      },
       {
         "artist": "Melanie Martinez",
         "title": "Play Date",
