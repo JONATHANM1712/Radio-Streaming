@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:19:28.421905+00:00",
+  "updated_at_utc": "2026-12-11T07:20:39.986915+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-11T07:20:39.855300+00:00"
+      },
       {
         "artist": "Charlie Puth",
         "title": "We Don't Talk Anymore (feat. Selena Gomez)",
