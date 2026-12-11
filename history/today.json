@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T10:25:36.279362+00:00",
+  "updated_at_utc": "2026-12-11T10:27:40.770622+00:00",
   "stations": {
     "kis": [
       {
@@ -482,6 +482,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Spandau Ballet",
+        "title": "Gold",
+        "detected_at_utc": "2026-12-11T10:27:40.626471+00:00"
+      },
       {
         "artist": "Guns N' Roses",
         "title": "You Could Be Mine",
