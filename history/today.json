@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-11T17:23:12.453826+00:00",
+  "updated_at_utc": "2026-12-11T17:26:07.422871+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Paramore",
+        "title": "Ain't It Fun",
+        "detected_at_utc": "2026-12-11T17:26:07.334406+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "Say",
