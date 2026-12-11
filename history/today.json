@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T10:53:25.232973+00:00",
+  "updated_at_utc": "2026-12-11T10:55:24.423225+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "twenty one pilots",
+        "title": "Ride",
+        "detected_at_utc": "2026-12-11T10:55:24.290353+00:00"
+      },
       {
         "artist": "Stacey Ryan",
         "title": "Fall In Love Alone",
