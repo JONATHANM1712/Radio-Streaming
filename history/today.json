@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:46:50.037517+00:00",
+  "updated_at_utc": "2026-12-11T15:49:53.087086+00:00",
   "stations": {
     "kis": [
       {
@@ -425,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lionel Richie",
+        "title": "I Call It Love",
+        "detected_at_utc": "2026-12-11T15:49:53.000045+00:00"
+      },
       {
         "artist": "Icona Pop",
         "title": "All Night",
