@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T16:40:00.620041+00:00",
+  "updated_at_utc": "2026-12-11T16:42:06.643766+00:00",
   "stations": {
     "kis": [
       {
@@ -1002,6 +1002,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Itsuwa Mayumi",
+        "title": "Amayadori",
+        "detected_at_utc": "2026-12-11T16:42:06.552398+00:00"
+      },
       {
         "artist": "Seal",
         "title": "Crazy",
