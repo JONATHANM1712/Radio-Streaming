@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T14:46:40.127049+00:00",
+  "updated_at_utc": "2026-12-11T14:47:43.392228+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-11T14:46:49.922333+00:00"
+      },
       {
         "artist": "Glass Animals",
         "title": "Heat Waves",
