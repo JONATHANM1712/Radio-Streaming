@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T13:56:51.076512+00:00",
+  "updated_at_utc": "2026-12-11T13:57:54.925827+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jennifer Lopez",
+        "title": "All I Have",
+        "detected_at_utc": "2026-12-11T13:57:52.883212+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
