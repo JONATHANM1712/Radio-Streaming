@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T10:21:33.274432+00:00",
+  "updated_at_utc": "2026-12-11T10:25:36.279362+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-11T10:25:36.121488+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "My Love (feat. T.I.)",
