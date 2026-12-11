@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-10T17:41:15.612066+00:00",
+  "updated_at_utc": "2026-12-11T06:15:22.691394+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mike Posner",
+        "title": "Cooler Than Me (Single Mix)",
+        "detected_at_utc": "2026-12-11T06:14:39.880262+00:00"
+      },
       {
         "artist": "Metro Boomin, The Weeknd & Diddy",
         "title": "Creepin' (Remix) [feat. 21 Savage]",
