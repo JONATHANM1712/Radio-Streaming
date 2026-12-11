@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T08:16:20.888437+00:00",
+  "updated_at_utc": "2026-12-11T08:17:24.372070+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Yovie Widianto & Rio Febrian",
+        "title": "Salahi Aku (Ku Jatuh Cinta Lagi)",
+        "detected_at_utc": "2026-12-11T08:17:09.675752+00:00"
+      },
       {
         "artist": "Jordan Hill",
         "title": "Remember Me This Way",
@@ -200,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ciara",
+        "title": "1, 2 Step (feat. Missy Elliott)",
+        "detected_at_utc": "2026-12-11T08:17:22.114262+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Diamonds",
@@ -412,6 +422,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Marvin Gaye",
+        "title": "Mercy Mercy Me (The Ecology)",
+        "detected_at_utc": "2026-12-11T08:16:50.967646+00:00"
+      },
       {
         "artist": "2Pac",
         "title": "California Love (feat. Dr. Dre & Roger Troutman) [Remix]",
