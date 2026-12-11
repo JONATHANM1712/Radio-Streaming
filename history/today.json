@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:17:09.498170+00:00",
+  "updated_at_utc": "2026-12-11T07:18:13.323202+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charlie Puth",
+        "title": "We Don't Talk Anymore (feat. Selena Gomez)",
+        "detected_at_utc": "2026-12-11T07:17:30.332035+00:00"
+      },
       {
         "artist": "Perunggu",
         "title": "33x",
