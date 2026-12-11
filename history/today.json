@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-11T17:02:36.499761+00:00",
+  "updated_at_utc": "2026-12-11T17:03:39.038731+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Don't You Remember",
+        "detected_at_utc": "2026-12-11T17:03:32.075385+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "Un-thinkable (I'm Ready)",
