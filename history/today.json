@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-11T17:49:40.940840+00:00",
+  "updated_at_utc": "2026-12-11T17:50:43.353779+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "*NSYNC",
+        "title": "It's Gonna Be Me",
+        "detected_at_utc": "2026-12-11T17:50:39.517950+00:00"
+      },
       {
         "artist": "Tyla",
         "title": "PUSH 2 START",
