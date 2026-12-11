@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:03:00.732146+00:00",
+  "updated_at_utc": "2026-12-11T07:04:05.210260+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Tiffany",
+        "title": "If Love Is Blind",
+        "detected_at_utc": "2026-12-11T07:04:02.632544+00:00"
+      },
       {
         "artist": "St. Paul",
         "title": "Only Reminds Me of You",
