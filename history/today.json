@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T08:13:00.547385+00:00",
+  "updated_at_utc": "2026-12-11T08:14:03.448405+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Diamonds (Remix) [feat. Kanye West]",
+        "detected_at_utc": "2026-12-11T08:13:14.621460+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Arah Labuh",
