@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:20:45.121182+00:00",
+  "updated_at_utc": "2026-12-11T15:21:51.941338+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-11T15:21:51.751669+00:00"
+      },
       {
         "artist": "Selena Gomez & The Scene",
         "title": "Who Says",
