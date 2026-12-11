@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T16:16:32.676610+00:00",
+  "updated_at_utc": "2026-12-11T16:17:35.570369+00:00",
   "stations": {
     "kis": [
       {
@@ -455,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Padi",
+        "title": "Mahadewi",
+        "detected_at_utc": "2026-12-11T16:17:31.051186+00:00"
+      },
       {
         "artist": "Madison Beer",
         "title": "Reckless",
