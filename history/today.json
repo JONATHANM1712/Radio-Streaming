@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:20:39.986915+00:00",
+  "updated_at_utc": "2026-12-11T07:22:27.193175+00:00",
   "stations": {
     "kis": [
       {
@@ -277,6 +277,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "EXTREME",
+        "title": "Cupid's Dead",
+        "detected_at_utc": "2026-12-11T07:22:27.065987+00:00"
+      },
       {
         "artist": "Tears for Fears",
         "title": "Change",
