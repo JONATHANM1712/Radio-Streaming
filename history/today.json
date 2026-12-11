@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T11:19:08.515968+00:00",
+  "updated_at_utc": "2026-12-11T11:22:09.661122+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Camila Cabello",
+        "title": "Havana (feat. Young Thug)",
+        "detected_at_utc": "2026-12-11T11:22:09.474678+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
