@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-11T17:21:07.235560+00:00",
+  "updated_at_utc": "2026-12-11T17:22:09.860981+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "The Time (Dirty Bit)",
+        "detected_at_utc": "2026-12-11T17:22:08.508770+00:00"
+      },
       {
         "artist": "Duncan James & Keedie",
         "title": "I Believe My Heart",
@@ -35,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "Say",
+        "detected_at_utc": "2026-12-11T17:22:00.271710+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
