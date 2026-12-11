@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:27:51.394735+00:00",
+  "updated_at_utc": "2026-12-11T07:29:08.654335+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Little Mix",
+        "title": "Shout Out to My Ex",
+        "detected_at_utc": "2026-12-11T07:29:08.496095+00:00"
+      },
       {
         "artist": "Kanye West",
         "title": "Stronger",
