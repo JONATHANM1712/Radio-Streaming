@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T06:29:31.433598+00:00",
+  "updated_at_utc": "2026-12-11T06:30:34.553274+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Duffy",
+        "title": "Mercy",
+        "detected_at_utc": "2026-12-11T06:30:29.019844+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Die For You",
