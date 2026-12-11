@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T08:31:11.010188+00:00",
+  "updated_at_utc": "2026-12-11T08:32:29.875672+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "New Kids On the Block",
+        "title": "I'll Be Loving You (Forever)",
+        "detected_at_utc": "2026-12-11T08:32:29.789769+00:00"
+      },
       {
         "artist": "Christian Bautista",
         "title": "Since I Found You",
