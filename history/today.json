@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:07:41.528903+00:00",
+  "updated_at_utc": "2026-12-11T15:08:45.219387+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "greedy",
+        "detected_at_utc": "2026-12-11T15:07:46.212774+00:00"
+      },
       {
         "artist": "Taio Cruz",
         "title": "Higher (feat. Kylie Minogue)",
