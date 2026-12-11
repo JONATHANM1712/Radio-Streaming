@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-11T17:06:41.296855+00:00",
+  "updated_at_utc": "2026-12-11T17:08:39.452297+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Derulo",
+        "title": "It Girl",
+        "detected_at_utc": "2026-12-11T17:08:39.370872+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Don't You Remember",
