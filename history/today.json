@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T06:25:07.708637+00:00",
+  "updated_at_utc": "2026-12-11T06:26:22.414858+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Weeknd",
+        "title": "Die For You",
+        "detected_at_utc": "2026-12-11T06:26:22.287406+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Because of You",
