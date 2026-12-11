@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T16:47:12.036727+00:00",
+  "updated_at_utc": "2026-12-11T16:48:16.807021+00:00",
   "stations": {
     "kis": [
       {
@@ -1022,6 +1022,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "K.I.X",
+        "title": "Don't Close Your Eyes",
+        "detected_at_utc": "2026-12-11T16:48:16.717094+00:00"
+      },
       {
         "artist": "Itsuwa Mayumi",
         "title": "Amayadori",
