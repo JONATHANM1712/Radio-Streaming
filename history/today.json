@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T14:17:45.071598+00:00",
+  "updated_at_utc": "2026-12-11T14:20:18.410044+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jewel",
+        "title": "Intuition",
+        "detected_at_utc": "2026-12-11T14:20:18.279251+00:00"
+      },
       {
         "artist": "Myles Smith",
         "title": "Stargazing",
