@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:26:05.876008+00:00",
+  "updated_at_utc": "2026-12-11T15:27:09.591076+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-11T15:26:08.666148+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "Night Changes",
