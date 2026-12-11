@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:06:08.020671+00:00",
+  "updated_at_utc": "2026-12-11T07:07:11.732076+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Perunggu",
+        "title": "33x",
+        "detected_at_utc": "2026-12-11T07:06:21.058532+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Perfect",
