@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T06:40:41.020283+00:00",
+  "updated_at_utc": "2026-12-11T06:41:44.136515+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gery Gany",
+        "title": "Sesaat Kau Hadir",
+        "detected_at_utc": "2026-12-11T06:40:51.171193+00:00"
+      },
       {
         "artist": "Gabrielle",
         "title": "Out Of Reach",
