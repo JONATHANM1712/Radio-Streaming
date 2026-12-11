@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:50:55.835240+00:00",
+  "updated_at_utc": "2026-12-11T15:53:58.040779+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-11T15:53:57.954512+00:00"
+      },
       {
         "artist": "Lionel Richie",
         "title": "I Call It Love",
