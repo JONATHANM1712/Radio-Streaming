@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T16:35:55.041254+00:00",
+  "updated_at_utc": "2026-12-11T16:36:57.590323+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kahitna",
+        "title": "Andai Dia Tahu",
+        "detected_at_utc": "2026-12-11T16:36:00.142978+00:00"
+      },
       {
         "artist": "Fastball",
         "title": "Out of My Head",
