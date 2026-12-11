@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T14:56:21.973156+00:00",
+  "updated_at_utc": "2026-12-11T14:58:12.443092+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Loren Allred",
+        "title": "Never Enough",
+        "detected_at_utc": "2026-12-11T14:58:12.322062+00:00"
+      },
       {
         "artist": "LAUV",
         "title": "Paris in the Rain",
