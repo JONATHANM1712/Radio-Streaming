@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T06:19:56.578401+00:00",
+  "updated_at_utc": "2026-12-11T06:21:11.572337+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Because of You",
+        "detected_at_utc": "2026-12-11T06:21:11.453767+00:00"
+      },
       {
         "artist": "Hindia",
         "title": "Kita Ke Sana",
