@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:32:30.471799+00:00",
+  "updated_at_utc": "2026-12-11T15:33:33.056312+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lyodra & Andi Rianto",
+        "title": "Sang Dewi",
+        "detected_at_utc": "2026-12-11T15:33:30.363059+00:00"
+      },
       {
         "artist": "My Chemical Romance",
         "title": "Helena",
