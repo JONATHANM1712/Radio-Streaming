@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:59:27.578261+00:00",
+  "updated_at_utc": "2026-12-11T08:02:59.911513+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-11T08:02:59.797749+00:00"
+      },
       {
         "artist": "JoJo",
         "title": "Leave (Get Out)",
