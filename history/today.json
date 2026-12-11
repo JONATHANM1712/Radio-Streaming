@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T14:22:27.585189+00:00",
+  "updated_at_utc": "2026-12-11T14:25:59.068962+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Legend",
+        "title": "All of Me",
+        "detected_at_utc": "2026-12-11T14:25:58.945946+00:00"
+      },
       {
         "artist": "Jewel",
         "title": "Intuition",
