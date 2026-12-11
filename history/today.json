@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T06:57:30.140879+00:00",
+  "updated_at_utc": "2026-12-11T06:58:35.096994+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "St. Paul",
+        "title": "Only Reminds Me of You",
+        "detected_at_utc": "2026-12-11T06:58:34.928370+00:00"
+      },
       {
         "artist": "Nada Surf",
         "title": "Inside of Love",
