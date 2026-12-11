@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T16:09:22.716384+00:00",
+  "updated_at_utc": "2026-12-11T16:10:25.244879+00:00",
   "stations": {
     "kis": [
       {
@@ -445,6 +445,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Grenade",
+        "detected_at_utc": "2026-12-11T16:10:21.631377+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
@@ -927,6 +932,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cranberries",
+        "title": "Bosnia",
+        "detected_at_utc": "2026-12-11T16:10:20.955829+00:00"
+      },
       {
         "artist": "Frankie Valli",
         "title": "Grease",
