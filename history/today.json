@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T14:53:10.754885+00:00",
+  "updated_at_utc": "2026-12-11T14:54:14.266419+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAUV",
+        "title": "Paris in the Rain",
+        "detected_at_utc": "2026-12-11T14:54:03.692579+00:00"
+      },
       {
         "artist": "The Script",
         "title": "The Man Who Can't Be Moved",
@@ -747,6 +752,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Joe Z \"Retro Man\"",
+        "title": "Every Breath You Take",
+        "detected_at_utc": "2026-12-11T14:53:55.781171+00:00"
+      },
       {
         "artist": "The Police",
         "title": "Every Breath You Take (Remastered 2003)",
