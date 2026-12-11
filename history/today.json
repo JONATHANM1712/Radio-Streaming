@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T16:31:53.321818+00:00",
+  "updated_at_utc": "2026-12-11T16:32:55.831775+00:00",
   "stations": {
     "kis": [
       {
@@ -470,6 +470,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-11T16:32:50.700148+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "Thinking of You",
