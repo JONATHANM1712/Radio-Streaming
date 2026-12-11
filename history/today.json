@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T06:21:11.572337+00:00",
+  "updated_at_utc": "2026-12-11T06:24:03.967260+00:00",
   "stations": {
     "kis": [
       {
@@ -142,6 +142,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Del Amitri",
+        "title": "Roll to Me",
+        "detected_at_utc": "2026-12-11T06:24:03.823335+00:00"
+      },
       {
         "artist": "Poison",
         "title": "Nothin' But a Good Time",
