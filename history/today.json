@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:38:39.576737+00:00",
+  "updated_at_utc": "2026-12-11T15:39:42.380382+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "The Scientist",
+        "detected_at_utc": "2026-12-11T15:39:39.789263+00:00"
+      },
       {
         "artist": "Dr Suess Johnny",
         "title": "Who",
