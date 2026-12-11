@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:45:47.426553+00:00",
+  "updated_at_utc": "2026-12-11T15:46:50.037517+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Alanis Morissette",
+        "title": "Uninvited",
+        "detected_at_utc": "2026-12-11T15:45:49.909664+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Lagu Cinta",
@@ -420,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Icona Pop",
+        "title": "All Night",
+        "detected_at_utc": "2026-12-11T15:46:49.256071+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "The Scientist",
