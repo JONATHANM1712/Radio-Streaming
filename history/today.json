@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:55:00.509255+00:00",
+  "updated_at_utc": "2026-12-11T15:56:03.431567+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mandy Moore",
+        "title": "I Wanna Be With You",
+        "detected_at_utc": "2026-12-11T15:56:03.021459+00:00"
+      },
       {
         "artist": "Jodeci",
         "title": "Lately (Live from Uptown MTV Unplugged Edit, 1993)",
