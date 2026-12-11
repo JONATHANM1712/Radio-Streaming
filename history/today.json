@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T11:28:22.831625+00:00",
+  "updated_at_utc": "2026-12-11T11:32:28.878547+00:00",
   "stations": {
     "kis": [
       {
@@ -582,6 +582,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "VST & Company",
+        "title": "Disco Fever",
+        "detected_at_utc": "2026-12-11T11:32:28.774882+00:00"
+      },
       {
         "artist": "Elton John",
         "title": "Sorry Seems to Be the Hardest Word",
