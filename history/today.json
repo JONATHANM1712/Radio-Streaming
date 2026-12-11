@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T14:41:26.973042+00:00",
+  "updated_at_utc": "2026-12-11T14:42:30.234045+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Base Jam",
+        "title": "Bukan Pujangga",
+        "detected_at_utc": "2026-12-11T14:41:48.658319+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "Unconditionally",
