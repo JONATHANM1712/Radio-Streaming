@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T07:12:03.192124+00:00",
+  "updated_at_utc": "2026-12-11T07:15:04.806067+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bonnie Raitt",
+        "title": "I Can't Make You Love Me",
+        "detected_at_utc": "2026-12-11T07:15:04.664539+00:00"
+      },
       {
         "artist": "Tommy Page",
         "title": "A Shoulder to Cry On",
