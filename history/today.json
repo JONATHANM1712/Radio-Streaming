@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T14:12:29.356823+00:00",
+  "updated_at_utc": "2026-12-11T14:13:32.742146+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nicole Scherzinger",
+        "title": "Baby Love (féat. will.i.am)",
+        "detected_at_utc": "2026-12-11T14:12:41.962392+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Arah Labuh",
@@ -657,6 +662,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wham!",
+        "title": "Last Christmas (Single Version)",
+        "detected_at_utc": "2026-12-11T14:12:32.699974+00:00"
+      },
       {
         "artist": "Dido",
         "title": "Hunter",
