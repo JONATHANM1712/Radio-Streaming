@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T06:41:44.136515+00:00",
+  "updated_at_utc": "2026-12-11T06:43:48.951514+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Colbie Caillat",
+        "title": "Bubbly",
+        "detected_at_utc": "2026-12-11T06:43:48.816064+00:00"
+      },
       {
         "artist": "Robin Thicke",
         "title": "The Sweetest Love",
