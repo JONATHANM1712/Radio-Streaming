@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:09:48.853863+00:00",
+  "updated_at_utc": "2026-12-11T15:10:52.706151+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAUV",
+        "title": "Paris in the Rain",
+        "detected_at_utc": "2026-12-11T15:09:56.597297+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "greedy",
