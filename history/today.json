@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:27:09.591076+00:00",
+  "updated_at_utc": "2026-12-11T15:30:23.760719+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "My Chemical Romance",
+        "title": "Helena",
+        "detected_at_utc": "2026-12-11T15:30:23.661383+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
