@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T13:45:52.500958+00:00",
+  "updated_at_utc": "2026-12-11T13:46:56.443554+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "What the Hell",
+        "detected_at_utc": "2026-12-11T13:46:01.756680+00:00"
+      },
       {
         "artist": "Camila Cabello",
         "title": "Havana (feat. Young Thug)",
@@ -592,6 +597,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Frida",
+        "title": "Here We'll Stay (feat. Phil Collins)",
+        "detected_at_utc": "2026-12-11T13:45:54.029972+00:00"
+      },
       {
         "artist": "VST & Company",
         "title": "Disco Fever",
