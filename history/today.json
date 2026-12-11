@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:36:34.135716+00:00",
+  "updated_at_utc": "2026-12-11T15:37:36.938142+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Babyface & Gwyneth Paltrow",
+        "title": "Just My Imagination (Running Away With Me)",
+        "detected_at_utc": "2026-12-11T15:36:36.831847+00:00"
+      },
       {
         "artist": "Aerosmith",
         "title": "I Don't Want To Miss A Thing (From \"Armageddon\" Soundtrack)",
@@ -410,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "The Scientist",
+        "detected_at_utc": "2026-12-11T15:37:36.731836+00:00"
+      },
       {
         "artist": "Lyodra & Andi Rianto",
         "title": "Sang Dewi",
