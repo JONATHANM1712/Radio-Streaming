@@ -1,8 +1,13 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T16:08:20.177048+00:00",
+  "updated_at_utc": "2026-12-11T16:09:22.716384+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Robbie Williams & Nicole Kidman",
+        "title": "Somethin' Stupid",
+        "detected_at_utc": "2026-12-11T16:08:20.896620+00:00"
+      },
       {
         "artist": "98°",
         "title": "Was It Something I Didn't Say",
