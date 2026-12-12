@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T06:53:55.083572+00:00",
+  "updated_at_utc": "2026-12-12T06:54:57.614160+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-12T06:54:26.534228+00:00"
+      },
       {
         "artist": "P!nk",
         "title": "What About Us",
