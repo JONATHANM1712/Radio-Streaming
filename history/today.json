@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T06:59:32.838023+00:00",
+  "updated_at_utc": "2026-12-12T07:00:35.410438+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Wonders",
+        "title": "That Thing You Do!",
+        "detected_at_utc": "2026-12-12T07:00:21.372388+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "You da One",
@@ -477,6 +482,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "L.A. Guns",
+        "title": "Rip and Tear",
+        "detected_at_utc": "2026-12-12T07:00:01.638878+00:00"
+      },
       {
         "artist": "Stone Temple Pilots",
         "title": "Vasoline",
