@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T07:21:50.025750+00:00",
+  "updated_at_utc": "2026-12-12T07:22:54.535020+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Zedd",
+        "title": "I Want You To Know (feat. Selena Gomez)",
+        "detected_at_utc": "2026-12-12T07:22:23.651708+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Telephone (feat. Beyoncé)",
