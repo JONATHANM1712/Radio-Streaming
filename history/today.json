@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T08:10:08.676789+00:00",
+  "updated_at_utc": "2026-12-12T08:11:11.538026+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "Hurt (Jake Ridley Chillout Mix)",
+        "detected_at_utc": "2026-12-12T08:10:40.828723+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
