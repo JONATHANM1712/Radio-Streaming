@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T05:22:48.426493+00:00",
+  "updated_at_utc": "2026-12-12T05:23:53.158204+00:00",
   "stations": {
     "kis": [
       {
@@ -110,6 +110,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Chasing Pavements",
+        "detected_at_utc": "2026-12-12T05:22:51.869681+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
@@ -227,6 +232,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Tesla",
+        "title": "Love Song",
+        "detected_at_utc": "2026-12-12T05:23:30.642993+00:00"
+      },
       {
         "artist": "Genesis",
         "title": "Duchess",
