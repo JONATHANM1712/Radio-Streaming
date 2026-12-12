@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T08:21:56.172383+00:00",
+  "updated_at_utc": "2026-12-12T08:24:27.404062+00:00",
   "stations": {
     "kis": [
       {
@@ -737,6 +737,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "A Flock of Seagulls",
+        "title": "Modern Love Is Automatic",
+        "detected_at_utc": "2026-12-12T08:24:27.282133+00:00"
+      },
       {
         "artist": "Soundgarden",
         "title": "Black Hole Sun",
