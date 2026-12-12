@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-12T17:04:04.755802+00:00",
+  "updated_at_utc": "2026-12-12T17:05:36.938037+00:00",
   "stations": {
     "kis": [
       {
@@ -27,6 +27,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "Electric Barbarella",
+        "detected_at_utc": "2026-12-12T17:05:36.619680+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "In the Closet (Single Version)",
