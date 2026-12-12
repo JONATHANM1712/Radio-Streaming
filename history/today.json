@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T13:59:53.240055+00:00",
+  "updated_at_utc": "2026-12-12T14:00:57.915617+00:00",
   "stations": {
     "kis": [
       {
@@ -645,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Magnificent",
+        "title": "This One Thing",
+        "detected_at_utc": "2026-12-12T13:59:58.131193+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
