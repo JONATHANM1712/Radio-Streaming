@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-12T17:05:36.938037+00:00",
+  "updated_at_utc": "2026-12-12T17:07:08.770615+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jesse McCartney",
+        "title": "Beautiful Soul",
+        "detected_at_utc": "2026-12-12T17:07:08.457602+00:00"
+      },
       {
         "artist": "P!nk",
         "title": "Raise Your Glass",
