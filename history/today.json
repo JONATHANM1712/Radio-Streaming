@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T15:30:46.199247+00:00",
+  "updated_at_utc": "2026-12-12T15:32:18.630174+00:00",
   "stations": {
     "kis": [
       {
@@ -755,6 +755,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Normani",
+        "title": "Motivation",
+        "detected_at_utc": "2026-12-12T15:32:18.515033+00:00"
+      },
       {
         "artist": "John Legend",
         "title": "Save Room",
