@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T11:03:16.694339+00:00",
+  "updated_at_utc": "2026-12-12T11:04:21.103689+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gwen Stefani",
+        "title": "Cool (Remastered 2019)",
+        "detected_at_utc": "2026-12-12T11:04:15.626075+00:00"
+      },
       {
         "artist": "Incubus",
         "title": "Drive",
