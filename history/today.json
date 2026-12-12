@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T16:55:29.616758+00:00",
+  "updated_at_utc": "2026-12-12T16:56:34.036547+00:00",
   "stations": {
     "kis": [
       {
@@ -865,6 +865,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-12T16:55:48.679534+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "On Top of the World",
