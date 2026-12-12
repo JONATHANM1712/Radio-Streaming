@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T16:18:09.097549+00:00",
+  "updated_at_utc": "2026-12-12T16:19:42.535927+00:00",
   "stations": {
     "kis": [
       {
@@ -815,6 +815,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Corey Justin Burke",
+        "title": "somebody that used too know",
+        "detected_at_utc": "2026-12-12T16:19:42.211091+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "This Love",
