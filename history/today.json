@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T07:26:16.182742+00:00",
+  "updated_at_utc": "2026-12-12T07:27:20.751389+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-12T07:26:33.602786+00:00"
+      },
       {
         "artist": "Zedd",
         "title": "I Want You To Know (feat. Selena Gomez)",
