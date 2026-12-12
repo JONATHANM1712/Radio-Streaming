@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T15:20:05.862567+00:00",
+  "updated_at_utc": "2026-12-12T15:21:08.476676+00:00",
   "stations": {
     "kis": [
       {
@@ -745,6 +745,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "Break Free (feat. Zedd)",
+        "detected_at_utc": "2026-12-12T15:21:00.714847+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "Run the World (Girls)",
