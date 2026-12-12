@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-12T17:03:00.326657+00:00",
+  "updated_at_utc": "2026-12-12T17:04:04.755802+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "P!nk",
+        "title": "Raise Your Glass",
+        "detected_at_utc": "2026-12-12T17:04:03.348533+00:00"
+      },
       {
         "artist": "Catatonia",
         "title": "Mulder and Scully",
