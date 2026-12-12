@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-12T17:38:29.764532+00:00",
+  "updated_at_utc": "2026-12-12T17:39:32.400410+00:00",
   "stations": {
     "kis": [
       {
@@ -60,6 +60,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Akon",
+        "title": "Right Now (Na Na Na)",
+        "detected_at_utc": "2026-12-12T17:38:57.025864+00:00"
+      },
       {
         "artist": "Shawn Mendes",
         "title": "Treat You Better",
