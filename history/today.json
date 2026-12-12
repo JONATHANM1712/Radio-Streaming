@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T16:12:34.871943+00:00",
+  "updated_at_utc": "2026-12-12T16:13:39.353612+00:00",
   "stations": {
     "kis": [
       {
@@ -810,6 +810,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Tears",
+        "detected_at_utc": "2026-12-12T16:13:30.914769+00:00"
+      },
       {
         "artist": "David Guetta",
         "title": "When Love Takes Over (feat. Kelly Rowland)",
