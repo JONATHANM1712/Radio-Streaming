@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T15:08:14.004867+00:00",
+  "updated_at_utc": "2026-12-12T15:09:43.928433+00:00",
   "stations": {
     "kis": [
       {
@@ -730,6 +730,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jonas Blue",
+        "title": "Fast Car (feat. Dakota) [Radio Edit]",
+        "detected_at_utc": "2026-12-12T15:09:43.824135+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Holy (feat. Chance the Rapper)",
