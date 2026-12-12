@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T11:30:05.695918+00:00",
+  "updated_at_utc": "2026-12-12T11:31:09.967144+00:00",
   "stations": {
     "kis": [
       {
@@ -465,6 +465,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hindia",
+        "title": "Evaluasi",
+        "detected_at_utc": "2026-12-12T11:31:02.540062+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "Girl On Fire",
