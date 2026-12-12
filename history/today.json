@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T11:19:50.644395+00:00",
+  "updated_at_utc": "2026-12-12T11:21:44.690760+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jessie J, Ariana Grande & Nicki Minaj",
+        "title": "Bang Bang",
+        "detected_at_utc": "2026-12-12T11:21:44.353288+00:00"
+      },
       {
         "artist": "Saosin",
         "title": "You're Not Alone",
