@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T13:14:05.213674+00:00",
+  "updated_at_utc": "2026-12-12T13:15:07.918668+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sia",
+        "title": "Chandelier",
+        "detected_at_utc": "2026-12-12T13:14:22.353420+00:00"
+      },
       {
         "artist": "Juicy Luicy",
         "title": "Malapetaka",
