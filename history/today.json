@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:05:17.426630+00:00",
+  "updated_at_utc": "2026-12-12T14:06:22.564187+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Antonio George",
+        "title": "Back to Galway",
+        "detected_at_utc": "2026-12-12T14:05:22.326327+00:00"
+      },
       {
         "artist": "Louis Tomlinson",
         "title": "Back to You (feat. Bebe Rexha & Digital Farm Animals)",
@@ -1382,6 +1387,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Joy Division",
+        "title": "Love Will Tear Us Apart (2020 Remaster)",
+        "detected_at_utc": "2026-12-12T14:05:27.640712+00:00"
+      },
       {
         "artist": "Genesis",
         "title": "Dodo / Lurker",
