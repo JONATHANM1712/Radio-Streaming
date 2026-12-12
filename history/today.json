@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T12:02:10.332381+00:00",
+  "updated_at_utc": "2026-12-12T12:05:06.686159+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lemar",
+        "title": "I Believe In a Thing Called Love",
+        "detected_at_utc": "2026-12-12T12:05:06.484934+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Sing",
