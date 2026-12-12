@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T07:50:14.698771+00:00",
+  "updated_at_utc": "2026-12-12T07:51:43.434359+00:00",
   "stations": {
     "kis": [
       {
@@ -632,6 +632,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mötley Crüe",
+        "title": "Fight for Your Rights",
+        "detected_at_utc": "2026-12-12T07:51:43.320731+00:00"
+      },
       {
         "artist": "U2",
         "title": "Numb",
