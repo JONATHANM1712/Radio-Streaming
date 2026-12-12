@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T07:02:23.952877+00:00",
+  "updated_at_utc": "2026-12-12T07:04:07.572519+00:00",
   "stations": {
     "kis": [
       {
@@ -487,6 +487,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sex Pistols",
+        "title": "Holidays In the Sun",
+        "detected_at_utc": "2026-12-12T07:04:07.360696+00:00"
+      },
       {
         "artist": "L.A. Guns",
         "title": "Rip and Tear",
