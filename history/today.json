@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T08:24:27.404062+00:00",
+  "updated_at_utc": "2026-12-12T08:25:30.023669+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Far East Movement, The Cataracs & DEV",
+        "title": "Like a G6",
+        "detected_at_utc": "2026-12-12T08:24:58.521856+00:00"
+      },
       {
         "artist": "MAGIC!",
         "title": "Rude",
