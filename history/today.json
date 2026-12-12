@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T05:52:59.440086+00:00",
+  "updated_at_utc": "2026-12-12T05:54:25.412932+00:00",
   "stations": {
     "kis": [
       {
@@ -302,6 +302,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Psychedelic Furs",
+        "title": "Pretty In Pink",
+        "detected_at_utc": "2026-12-12T05:54:25.300958+00:00"
+      },
       {
         "artist": "GTR",
         "title": "When the Heart Rules the Mind",
