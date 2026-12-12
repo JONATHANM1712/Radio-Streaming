@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T13:55:33.984350+00:00",
+  "updated_at_utc": "2026-12-12T13:56:39.006252+00:00",
   "stations": {
     "kis": [
       {
@@ -640,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-12T13:55:40.130985+00:00"
+      },
       {
         "artist": "Lenka",
         "title": "Trouble Is a Friend",
