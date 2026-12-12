@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T16:51:12.168379+00:00",
+  "updated_at_utc": "2026-12-12T16:52:16.620261+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Ting Tings",
+        "title": "Great DJ",
+        "detected_at_utc": "2026-12-12T16:51:42.438369+00:00"
+      },
       {
         "artist": "Babybird",
         "title": "You're Gorgeous",
