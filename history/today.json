@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:31:42.477998+00:00",
+  "updated_at_utc": "2026-12-12T14:33:39.854310+00:00",
   "stations": {
     "kis": [
       {
@@ -685,6 +685,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sum 41",
+        "title": "In Too Deep",
+        "detected_at_utc": "2026-12-12T14:33:39.543319+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
