@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T05:43:34.908816+00:00",
+  "updated_at_utc": "2026-12-12T05:44:42.626656+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-12T05:44:42.545807+00:00"
+      },
       {
         "artist": "Jesse McCartney",
         "title": "Leavin'",
