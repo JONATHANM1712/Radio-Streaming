@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T12:13:21.871793+00:00",
+  "updated_at_utc": "2026-12-12T12:14:24.540664+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Tompi",
+        "title": "Salahkah",
+        "detected_at_utc": "2026-12-12T12:13:22.627444+00:00"
+      },
       {
         "artist": "The Corrs",
         "title": "I Never Loved You Anyway",
@@ -520,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Estelle",
+        "title": "American Boy (feat. Kanye West)",
+        "detected_at_utc": "2026-12-12T12:13:27.746513+00:00"
+      },
       {
         "artist": "Jennifer Lopez",
         "title": "On the Floor (feat. Pitbull)",
