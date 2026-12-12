@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T16:22:55.505361+00:00",
+  "updated_at_utc": "2026-12-12T16:24:53.265947+00:00",
   "stations": {
     "kis": [
       {
@@ -820,6 +820,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alicia Keys",
+        "title": "Teenage Love Affair",
+        "detected_at_utc": "2026-12-12T16:24:52.950747+00:00"
+      },
       {
         "artist": "Corey Justin Burke",
         "title": "somebody that used too know",
