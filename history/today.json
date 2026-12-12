@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T11:05:25.286038+00:00",
+  "updated_at_utc": "2026-12-12T11:08:23.600623+00:00",
   "stations": {
     "kis": [
       {
@@ -435,6 +435,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ellie Goulding",
+        "title": "Burn",
+        "detected_at_utc": "2026-12-12T11:08:23.277466+00:00"
+      },
       {
         "artist": "Gwen Stefani",
         "title": "Cool (Remastered 2019)",
@@ -907,6 +912,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Nirvana",
+        "title": "Dumb",
+        "detected_at_utc": "2026-12-12T11:08:23.489343+00:00"
+      },
       {
         "artist": "Red Hot Chili Peppers",
         "title": "I Could Have Lied",
