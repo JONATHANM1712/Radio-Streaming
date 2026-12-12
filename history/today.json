@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T06:24:36.198312+00:00",
+  "updated_at_utc": "2026-12-12T06:27:48.919382+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lenny Kravitz",
+        "title": "Again",
+        "detected_at_utc": "2026-12-12T06:27:48.721945+00:00"
+      },
       {
         "artist": "Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
