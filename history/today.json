@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T04:49:26.900768+00:00",
+  "updated_at_utc": "2026-12-12T04:50:31.764416+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Flo Rida",
+        "title": "Club Can't Handle Me (feat. David Guetta)",
+        "detected_at_utc": "2026-12-12T04:49:36.264079+00:00"
+      },
       {
         "artist": "Kanye West",
         "title": "Heartless",
@@ -76,6 +81,11 @@
     ],
     "jak": [
       {
+        "artist": "Bruno Mars",
+        "title": "Marry You",
+        "detected_at_utc": "2026-12-12T04:50:29.714465+00:00"
+      },
+      {
         "artist": "*NSYNC",
         "title": "It's Gonna Be Me",
         "detected_at_utc": "2026-12-11T17:50:39.517950+00:00"
@@ -147,6 +157,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Doors",
+        "title": "People Are Strange",
+        "detected_at_utc": "2026-12-12T04:49:29.740895+00:00"
+      },
       {
         "artist": "Manic Street Preachers",
         "title": "The Everlasting",
