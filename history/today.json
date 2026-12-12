@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T12:47:20.094652+00:00",
+  "updated_at_utc": "2026-12-12T12:48:30.146371+00:00",
   "stations": {
     "kis": [
       {
@@ -565,6 +565,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "The Time (Dirty Bit)",
+        "detected_at_utc": "2026-12-12T12:48:29.987599+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
