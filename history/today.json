@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T12:09:13.792571+00:00",
+  "updated_at_utc": "2026-12-12T12:10:16.484364+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jennifer Lopez",
+        "title": "On the Floor (feat. Pitbull)",
+        "detected_at_utc": "2026-12-12T12:09:19.196525+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
