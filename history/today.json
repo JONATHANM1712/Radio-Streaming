@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:35:48.152096+00:00",
+  "updated_at_utc": "2026-12-12T14:38:50.049521+00:00",
   "stations": {
     "kis": [
       {
@@ -690,6 +690,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Snake",
+        "title": "Taki Taki (feat. Selena Gomez, Ozuna & Cardi B)",
+        "detected_at_utc": "2026-12-12T14:38:49.683191+00:00"
+      },
       {
         "artist": "Sum 41",
         "title": "In Too Deep",
