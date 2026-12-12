@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T06:52:52.552823+00:00",
+  "updated_at_utc": "2026-12-12T06:53:55.083572+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Simple Plan",
+        "title": "Jet Lag (feat. Natasha Bedingfield)",
+        "detected_at_utc": "2026-12-12T06:53:12.356469+00:00"
+      },
       {
         "artist": "Sheryl Crow",
         "title": "D'yer Mak'er",
