@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-12T17:34:23.742466+00:00",
+  "updated_at_utc": "2026-12-12T17:35:26.300263+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gorillaz",
+        "title": "On Melancholy Hill",
+        "detected_at_utc": "2026-12-12T17:34:52.471479+00:00"
+      },
       {
         "artist": "Gorillaz",
         "title": "On Melancholy Hill (Radio Edit)",
@@ -50,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shawn Mendes",
+        "title": "Treat You Better",
+        "detected_at_utc": "2026-12-12T17:34:50.824899+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "American Town",
