@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:59:32.318067+00:00",
+  "updated_at_utc": "2026-12-12T15:00:34.853693+00:00",
   "stations": {
     "kis": [
       {
@@ -720,6 +720,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Pussycat Dolls & Busta Rhymes",
+        "title": "Don't Cha",
+        "detected_at_utc": "2026-12-12T15:00:30.710192+00:00"
+      },
       {
         "artist": "Rachel Platten",
         "title": "Fight Song",
@@ -1527,6 +1532,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lynyrd Skynyrd",
+        "title": "Free Bird",
+        "detected_at_utc": "2026-12-12T14:59:59.149321+00:00"
+      },
       {
         "artist": "Judas Priest",
         "title": "Breaking the Law",
