@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T11:39:15.210462+00:00",
+  "updated_at_utc": "2026-12-12T11:40:19.736556+00:00",
   "stations": {
     "kis": [
       {
@@ -475,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Katy Perry",
+        "title": "Chained to the Rhythm (feat. Skip Marley)",
+        "detected_at_utc": "2026-12-12T11:40:18.320973+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Hidden Agenda",
@@ -992,6 +997,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sex Pistols",
+        "title": "The Great Rock 'N' Roll Swindle (feat. Edward Tenpole)",
+        "detected_at_utc": "2026-12-12T11:39:15.499598+00:00"
+      },
       {
         "artist": "Rush",
         "title": "Red Barchetta",
