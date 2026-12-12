@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:28:36.858684+00:00",
+  "updated_at_utc": "2026-12-12T14:30:33.736847+00:00",
   "stations": {
     "kis": [
       {
@@ -680,6 +680,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-12T14:30:33.432640+00:00"
+      },
       {
         "artist": "2AM Club",
         "title": "Worry About You",
