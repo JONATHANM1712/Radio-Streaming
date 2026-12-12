@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T16:52:16.620261+00:00",
+  "updated_at_utc": "2026-12-12T16:53:20.836743+00:00",
   "stations": {
     "kis": [
       {
@@ -860,6 +860,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Imagine Dragons",
+        "title": "On Top of the World",
+        "detected_at_utc": "2026-12-12T16:52:43.493040+00:00"
+      },
       {
         "artist": "Black Eyed Peas",
         "title": "I Gotta Feeling",
