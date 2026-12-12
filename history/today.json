@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T16:43:26.571403+00:00",
+  "updated_at_utc": "2026-12-12T16:44:30.818116+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "James Blunt",
+        "title": "Goodbye My Lover",
+        "detected_at_utc": "2026-12-12T16:43:28.114795+00:00"
+      },
       {
         "artist": "Mario",
         "title": "How Do I Breathe",
