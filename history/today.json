@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T08:28:46.274787+00:00",
+  "updated_at_utc": "2026-12-12T08:29:49.356546+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-12T08:29:04.243440+00:00"
+      },
       {
         "artist": "Far East Movement, The Cataracs & DEV",
         "title": "Like a G6",
