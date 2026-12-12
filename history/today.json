@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T05:26:58.606257+00:00",
+  "updated_at_utc": "2026-12-12T05:28:04.032478+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "OneRepublic",
+        "title": "I Ain't Worried",
+        "detected_at_utc": "2026-12-12T05:26:59.617593+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Chasing Pavements",
