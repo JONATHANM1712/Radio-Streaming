@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T16:08:24.306233+00:00",
+  "updated_at_utc": "2026-12-12T16:10:25.769504+00:00",
   "stations": {
     "kis": [
       {
@@ -805,6 +805,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "David Guetta",
+        "title": "When Love Takes Over (feat. Kelly Rowland)",
+        "detected_at_utc": "2026-12-12T16:10:25.452756+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
