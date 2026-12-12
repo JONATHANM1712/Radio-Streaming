@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T08:14:19.693562+00:00",
+  "updated_at_utc": "2026-12-12T08:15:23.222825+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Duo Bahlul",
+        "title": "Apapun Bisa (feat. Reva Janice)",
+        "detected_at_utc": "2026-12-12T08:14:46.028356+00:00"
+      },
       {
         "artist": "Estelle",
         "title": "American Boy (feat. Kanye West)",
