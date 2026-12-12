@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T08:15:23.222825+00:00",
+  "updated_at_utc": "2026-12-12T08:16:25.758231+00:00",
   "stations": {
     "kis": [
       {
@@ -717,6 +717,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Nhyin o Gnomo",
+        "title": "Trail of Light",
+        "detected_at_utc": "2026-12-12T08:16:16.894357+00:00"
+      },
       {
         "artist": "The Cure",
         "title": "Cut Here (Acoustic Version)",
