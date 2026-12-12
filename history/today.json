@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T13:25:26.980438+00:00",
+  "updated_at_utc": "2026-12-12T13:26:29.545547+00:00",
   "stations": {
     "kis": [
       {
@@ -610,6 +610,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ruth B.",
+        "title": "Lost Boy",
+        "detected_at_utc": "2026-12-12T13:25:43.818818+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Obsessed",
