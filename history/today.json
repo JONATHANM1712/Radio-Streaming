@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T15:15:00.573496+00:00",
+  "updated_at_utc": "2026-12-12T15:16:55.026232+00:00",
   "stations": {
     "kis": [
       {
@@ -740,6 +740,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "Run the World (Girls)",
+        "detected_at_utc": "2026-12-12T15:16:54.914536+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
