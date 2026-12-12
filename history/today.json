@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T05:55:53.447209+00:00",
+  "updated_at_utc": "2026-12-12T05:58:09.335010+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "Still Feel Like Your Man",
+        "detected_at_utc": "2026-12-12T05:58:09.224866+00:00"
+      },
       {
         "artist": "RAN",
         "title": "Nothing Lasts Forever",
