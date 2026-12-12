@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-11T17:50:43.353779+00:00",
+  "updated_at_utc": "2026-12-12T04:49:26.900768+00:00",
   "stations": {
     "kis": [
       {
@@ -147,6 +147,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Manic Street Preachers",
+        "title": "The Everlasting",
+        "detected_at_utc": "2026-12-11T17:50:49.806365+00:00"
+      },
       {
         "artist": "Phil Collins",
         "title": "If Leaving Me Is Easy",
