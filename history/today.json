@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T13:43:36.329953+00:00",
+  "updated_at_utc": "2026-12-12T13:44:41.139475+00:00",
   "stations": {
     "kis": [
       {
@@ -625,6 +625,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "Your Body Is a Wonderland",
+        "detected_at_utc": "2026-12-12T13:43:54.020338+00:00"
+      },
       {
         "artist": "Steve Lacy",
         "title": "Bad Habit",
