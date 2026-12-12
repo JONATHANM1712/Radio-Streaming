@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T12:15:27.015488+00:00",
+  "updated_at_utc": "2026-12-12T12:16:32.213049+00:00",
   "stations": {
     "kis": [
       {
@@ -525,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bow Wow",
+        "title": "Like You (feat. Ciara)",
+        "detected_at_utc": "2026-12-12T12:16:32.104351+00:00"
+      },
       {
         "artist": "Paul Russell",
         "title": "Lil Boo Thang",
