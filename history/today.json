@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T07:56:56.641620+00:00",
+  "updated_at_utc": "2026-12-12T07:57:59.297119+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-12T07:57:23.470360+00:00"
+      },
       {
         "artist": "Imogen Heap",
         "title": "Goodnight and Go",
