@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:54:31.372635+00:00",
+  "updated_at_utc": "2026-12-12T14:57:26.634052+00:00",
   "stations": {
     "kis": [
       {
@@ -715,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rachel Platten",
+        "title": "Fight Song",
+        "detected_at_utc": "2026-12-12T14:57:26.457494+00:00"
+      },
       {
         "artist": "Lykke Li",
         "title": "I Follow Rivers (The Magician Remix)",
