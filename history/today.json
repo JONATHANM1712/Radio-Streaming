@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T06:57:02.625697+00:00",
+  "updated_at_utc": "2026-12-12T06:59:32.838023+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Don't Stop the Music",
+        "detected_at_utc": "2026-12-12T06:59:32.732154+00:00"
+      },
       {
         "artist": "Frankie J",
         "title": "Obsession (No Es Amor) [feat. Baby Bash]",
