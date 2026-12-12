@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:44:02.202118+00:00",
+  "updated_at_utc": "2026-12-12T14:45:06.565492+00:00",
   "stations": {
     "kis": [
       {
@@ -1487,6 +1487,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Green Day",
+        "title": "Good Riddance (Time of Your Life)",
+        "detected_at_utc": "2026-12-12T14:44:27.320556+00:00"
+      },
       {
         "artist": "Karawanensegler",
         "title": "Good Riddance (Time of Your Life)",
