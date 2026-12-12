@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-12T17:11:18.994248+00:00",
+  "updated_at_utc": "2026-12-12T17:12:23.445066+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Derulo",
+        "title": "The Other Side",
+        "detected_at_utc": "2026-12-12T17:12:14.932191+00:00"
+      },
       {
         "artist": "Enrique Iglesias",
         "title": "Hero",
