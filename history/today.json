@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T06:56:00.099327+00:00",
+  "updated_at_utc": "2026-12-12T06:57:02.625697+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rihanna",
+        "title": "You da One",
+        "detected_at_utc": "2026-12-12T06:56:16.271083+00:00"
+      },
       {
         "artist": "Simple Plan",
         "title": "Jet Lag (feat. Natasha Bedingfield)",
@@ -467,6 +472,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stone Temple Pilots",
+        "title": "Vasoline",
+        "detected_at_utc": "2026-12-12T06:56:57.725830+00:00"
+      },
       {
         "artist": "The Offspring",
         "title": "Self Esteem",
