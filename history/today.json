@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T13:35:04.451129+00:00",
+  "updated_at_utc": "2026-12-12T13:36:08.865895+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "A Moment Like This",
+        "detected_at_utc": "2026-12-12T13:35:07.148326+00:00"
+      },
       {
         "artist": "Collective Soul",
         "title": "Run",
@@ -615,6 +620,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DEV",
+        "title": "In the Dark",
+        "detected_at_utc": "2026-12-12T13:35:15.736746+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
