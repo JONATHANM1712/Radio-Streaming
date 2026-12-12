@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T04:54:06.800054+00:00",
+  "updated_at_utc": "2026-12-12T04:55:11.267419+00:00",
   "stations": {
     "kis": [
       {
@@ -162,6 +162,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mr. Big",
+        "title": "Colorado Bulldog",
+        "detected_at_utc": "2026-12-12T04:54:07.708076+00:00"
+      },
       {
         "artist": "Blind Melon",
         "title": "Car Seat (God's Presents)",
