@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:52:22.672903+00:00",
+  "updated_at_utc": "2026-12-12T14:53:27.155185+00:00",
   "stations": {
     "kis": [
       {
@@ -710,6 +710,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lykke Li",
+        "title": "I Follow Rivers (The Magician Remix)",
+        "detected_at_utc": "2026-12-12T14:53:19.596179+00:00"
+      },
       {
         "artist": "Oace of Spades",
         "title": "Intro John Singleton",
@@ -1507,6 +1512,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Faith No More",
+        "title": "Falling to Pieces",
+        "detected_at_utc": "2026-12-12T14:52:44.954528+00:00"
+      },
       {
         "artist": "Oasis",
         "title": "Whatever (Remastered)",
