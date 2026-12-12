@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T15:51:14.356899+00:00",
+  "updated_at_utc": "2026-12-12T15:52:17.048372+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jaci Velasquez",
+        "title": "Flower In the Rain",
+        "detected_at_utc": "2026-12-12T15:51:54.503576+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Nothing Lasts Forever",
