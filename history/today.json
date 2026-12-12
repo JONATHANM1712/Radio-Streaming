@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-12T17:07:08.770615+00:00",
+  "updated_at_utc": "2026-12-12T17:09:10.346586+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Enrique Iglesias",
+        "title": "Hero",
+        "detected_at_utc": "2026-12-12T17:09:09.996935+00:00"
+      },
       {
         "artist": "Daughtry",
         "title": "Home",
