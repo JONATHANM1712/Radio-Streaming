@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T07:27:20.751389+00:00",
+  "updated_at_utc": "2026-12-12T07:29:20.716315+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Michael Learns to Rock",
+        "title": "The Actor",
+        "detected_at_utc": "2026-12-12T07:29:20.414938+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "Yeah 3X",
