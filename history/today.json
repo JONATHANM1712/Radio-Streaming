@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T08:18:30.810585+00:00",
+  "updated_at_utc": "2026-12-12T08:20:53.612363+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MAGIC!",
+        "title": "Rude",
+        "detected_at_utc": "2026-12-12T08:20:53.505965+00:00"
+      },
       {
         "artist": "Jack Johnson",
         "title": "Upside Down",
