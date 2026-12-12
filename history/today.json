@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T11:10:32.716440+00:00",
+  "updated_at_utc": "2026-12-12T11:12:30.611003+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-12T11:12:30.263038+00:00"
+      },
       {
         "artist": "Ellie Goulding",
         "title": "Burn",
