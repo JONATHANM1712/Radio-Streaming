@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T13:36:08.865895+00:00",
+  "updated_at_utc": "2026-12-12T13:38:27.789659+00:00",
   "stations": {
     "kis": [
       {
@@ -620,6 +620,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Steve Lacy",
+        "title": "Bad Habit",
+        "detected_at_utc": "2026-12-12T13:38:27.423843+00:00"
+      },
       {
         "artist": "DEV",
         "title": "In the Dark",
