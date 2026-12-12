@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-12T17:41:02.225305+00:00",
+  "updated_at_utc": "2026-12-12T17:43:04.088480+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Barasuara",
+        "title": "Guna Manusia",
+        "detected_at_utc": "2026-12-12T17:43:03.972647+00:00"
+      },
       {
         "artist": "Akon",
         "title": "Right Now (Na Na Na)",
