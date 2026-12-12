@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T12:05:06.686159+00:00",
+  "updated_at_utc": "2026-12-12T12:06:10.667646+00:00",
   "stations": {
     "kis": [
       {
@@ -515,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Patient Zero",
+        "detected_at_utc": "2026-12-12T12:05:10.301165+00:00"
+      },
       {
         "artist": "LINKIN PARK",
         "title": "Heavy (feat. Kiiara)",
@@ -1067,6 +1072,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Siouxsie & The Banshees",
+        "title": "Hong Kong Garden",
+        "detected_at_utc": "2026-12-12T12:06:07.956347+00:00"
+      },
       {
         "artist": "The Cure",
         "title": "The Hanging Garden",
