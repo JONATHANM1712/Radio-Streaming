@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:03:06.986405+00:00",
+  "updated_at_utc": "2026-12-12T14:04:12.237994+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "ZAYN",
+        "title": "Dusk Till Dawn (feat. Sia)",
+        "detected_at_utc": "2026-12-12T14:04:11.937748+00:00"
+      },
       {
         "artist": "BrainStorm",
         "title": "Maybe",
