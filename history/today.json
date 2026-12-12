@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T16:02:10.457810+00:00",
+  "updated_at_utc": "2026-12-12T16:03:42.174777+00:00",
   "stations": {
     "kis": [
       {
@@ -1692,6 +1692,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Metallica",
+        "title": "Wherever I May Roam",
+        "detected_at_utc": "2026-12-12T16:03:41.829204+00:00"
+      },
       {
         "artist": "AC/DC",
         "title": "You Shook Me All Night Long",
