@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T07:35:48.005439+00:00",
+  "updated_at_utc": "2026-12-12T07:37:40.819546+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Glenn Fredly",
+        "title": "Terserah",
+        "detected_at_utc": "2026-12-12T07:37:40.507431+00:00"
+      },
       {
         "artist": "Panic! At the Disco",
         "title": "I Write Sins Not Tragedies (91X Acoustic Version)",
