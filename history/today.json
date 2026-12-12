@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:00:57.915617+00:00",
+  "updated_at_utc": "2026-12-12T14:02:02.519447+00:00",
   "stations": {
     "kis": [
       {
@@ -645,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Amerie",
+        "title": "1 Thing",
+        "detected_at_utc": "2026-12-12T14:01:01.006065+00:00"
+      },
       {
         "artist": "Magnificent",
         "title": "This One Thing",
