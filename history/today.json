@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T06:08:10.119592+00:00",
+  "updated_at_utc": "2026-12-12T06:09:12.899080+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-12T06:08:24.018037+00:00"
+      },
       {
         "artist": "Natasha Bedingfield",
         "title": "Pocketful of Sunshine",
