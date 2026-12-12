@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T11:21:44.690760+00:00",
+  "updated_at_utc": "2026-12-12T11:23:49.941337+00:00",
   "stations": {
     "kis": [
       {
@@ -455,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-12T11:23:49.597203+00:00"
+      },
       {
         "artist": "Zedd & Alessia Cara",
         "title": "Stay",
