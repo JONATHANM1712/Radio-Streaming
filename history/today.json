@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-12T17:27:14.386905+00:00",
+  "updated_at_utc": "2026-12-12T17:28:18.714202+00:00",
   "stations": {
     "kis": [
       {
@@ -41,6 +41,11 @@
     ],
     "jak": [
       {
+        "artist": "Pitbull",
+        "title": "I Know You Want Me (Calle Ocho)",
+        "detected_at_utc": "2026-12-12T17:27:40.793757+00:00"
+      },
+      {
         "artist": "Daniel Caesar",
         "title": "Always",
         "detected_at_utc": "2026-12-12T17:23:33.656568+00:00"
@@ -72,6 +77,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Richard Marx",
+        "title": "Right Here Waiting",
+        "detected_at_utc": "2026-12-12T17:28:15.534664+00:00"
+      },
       {
         "artist": "The Original Hit Makers",
         "title": "Right Here Waiting (Made Famous by Richard Marx [Karaoke Version])",
