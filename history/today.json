@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T05:40:30.359159+00:00",
+  "updated_at_utc": "2026-12-12T05:41:32.995133+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jesse McCartney",
+        "title": "Leavin'",
+        "detected_at_utc": "2026-12-12T05:40:34.904690+00:00"
+      },
       {
         "artist": "Yura Yunita",
         "title": "Cinta Dan Rahasia (feat. Glenn Fredly)",
