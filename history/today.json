@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:06:22.564187+00:00",
+  "updated_at_utc": "2026-12-12T14:07:28.667332+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-12T14:07:28.354151+00:00"
+      },
       {
         "artist": "Antonio George",
         "title": "Back to Galway",
