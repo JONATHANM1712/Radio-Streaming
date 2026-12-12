@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T04:59:27.422973+00:00",
+  "updated_at_utc": "2026-12-12T05:00:31.519178+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Miley Cyrus",
+        "title": "Party In the U.S.A.",
+        "detected_at_utc": "2026-12-12T04:59:32.011484+00:00"
+      },
       {
         "artist": "HONNE",
         "title": "Crying Over You ◐ (feat. BEKA)",
