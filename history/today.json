@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T05:49:19.528725+00:00",
+  "updated_at_utc": "2026-12-12T05:50:22.090577+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sean Paul & Keyshia Cole",
+        "title": "(When You Gonna) Give It Up to Me [Radio Version] [feat. Keyshia Cole]",
+        "detected_at_utc": "2026-12-12T05:49:53.450986+00:00"
+      },
       {
         "artist": "Shawn Pual & Keysha Cole",
         "title": "Give to Me",
