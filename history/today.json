@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T13:10:16.247729+00:00",
+  "updated_at_utc": "2026-12-12T13:13:02.469520+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "David Cook",
+        "title": "Always Be My Baby (American Idol Studio Version)",
+        "detected_at_utc": "2026-12-12T13:13:02.328081+00:00"
+      },
       {
         "artist": "Bon Jovi",
         "title": "Always",
