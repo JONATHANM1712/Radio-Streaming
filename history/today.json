@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T14:16:13.863681+00:00",
+  "updated_at_utc": "2026-12-12T14:17:19.196544+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Java Jive",
+        "title": "Kau Yang Terindah",
+        "detected_at_utc": "2026-12-12T14:17:04.966812+00:00"
+      },
       {
         "artist": "Simply Red",
         "title": "Never Never Love",
@@ -660,6 +665,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-12T14:17:04.032478+00:00"
+      },
       {
         "artist": "Duo Bahlul",
         "title": "Apapun Bisa (feat. Reva Janice)",
