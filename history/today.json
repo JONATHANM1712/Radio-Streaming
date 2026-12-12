@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T06:54:57.614160+00:00",
+  "updated_at_utc": "2026-12-12T06:56:00.099327+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Frankie J",
+        "title": "Obsession (No Es Amor) [feat. Baby Bash]",
+        "detected_at_utc": "2026-12-12T06:55:27.675725+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
