@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T07:44:34.535951+00:00",
+  "updated_at_utc": "2026-12-12T07:45:37.110905+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Click Five",
+        "title": "Empty",
+        "detected_at_utc": "2026-12-12T07:45:08.060958+00:00"
+      },
       {
         "artist": "Bebe Rexha & Florida Georgia Line",
         "title": "Meant to Be",
