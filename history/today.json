@@ -1,8 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T08:17:28.380431+00:00",
+  "updated_at_utc": "2026-12-12T08:18:30.810585+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kahitna",
+        "title": "Katakan Saja",
+        "detected_at_utc": "2026-12-12T08:17:31.167200+00:00"
+      },
       {
         "artist": "3T",
         "title": "Didn't Mean to Hurt You",
@@ -335,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jack Johnson",
+        "title": "Upside Down",
+        "detected_at_utc": "2026-12-12T08:17:49.745280+00:00"
+      },
       {
         "artist": "Duo Bahlul",
         "title": "Apapun Bisa (feat. Reva Janice)",
@@ -717,6 +727,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Soundgarden",
+        "title": "Black Hole Sun",
+        "detected_at_utc": "2026-12-12T08:18:19.650893+00:00"
+      },
       {
         "artist": "The Cure",
         "title": "Cut Here (Acoustic Version)",
