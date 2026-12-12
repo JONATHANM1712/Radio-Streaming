@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T07:39:28.274063+00:00",
+  "updated_at_utc": "2026-12-12T07:40:30.927995+00:00",
   "stations": {
     "kis": [
       {
@@ -285,6 +285,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LINKIN PARK",
+        "title": "Numb",
+        "detected_at_utc": "2026-12-12T07:40:01.318334+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Take My Breath",
