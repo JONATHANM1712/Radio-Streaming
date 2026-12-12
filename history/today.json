@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T08:42:04.705454+00:00",
+  "updated_at_utc": "2026-12-12T08:43:24.957737+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Go On Girl",
+        "detected_at_utc": "2026-12-12T08:43:24.828255+00:00"
+      },
       {
         "artist": "Sezairi",
         "title": "It's You",
