@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T11:51:42.445837+00:00",
+  "updated_at_utc": "2026-12-12T11:53:42.814251+00:00",
   "stations": {
     "kis": [
       {
@@ -1027,6 +1027,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mötley Crüe",
+        "title": "Louder Than Hell",
+        "detected_at_utc": "2026-12-12T11:53:42.510921+00:00"
+      },
       {
         "artist": "Iron Maiden",
         "title": "Phantom of the Opera",
