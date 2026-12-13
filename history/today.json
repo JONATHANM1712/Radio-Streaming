@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:46:53.079588+00:00",
+  "updated_at_utc": "2026-12-13T16:47:57.520323+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Colbie Caillat",
+        "title": "I Do",
+        "detected_at_utc": "2026-12-13T16:47:54.465461+00:00"
+      },
       {
         "artist": "Small Club",
         "title": "At the Beginning",
@@ -400,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-13T16:47:51.851895+00:00"
+      },
       {
         "artist": "Mêlée",
         "title": "Built to Last",
