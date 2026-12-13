@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:55:27.901538+00:00",
+  "updated_at_utc": "2026-12-13T15:56:31.413565+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-12-13T15:56:23.426464+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Too Good To Say Goodbye",
