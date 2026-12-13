@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:04:38.126657+00:00",
+  "updated_at_utc": "2026-12-13T16:05:42.367176+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Afgan",
+        "title": "Kacamata",
+        "detected_at_utc": "2026-12-13T16:05:37.706336+00:00"
+      },
       {
         "artist": "Jordin Sparks",
         "title": "One Step At a Time",
@@ -722,6 +727,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "George Michael",
+        "title": "Kissing a Fool",
+        "detected_at_utc": "2026-12-13T16:05:41.031161+00:00"
+      },
       {
         "artist": "Elton John",
         "title": "The One",
