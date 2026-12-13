@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:22:45.988904+00:00",
+  "updated_at_utc": "2026-12-13T17:23:48.959435+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Maroon 5",
+        "title": "Animals (feat. J. Cole) [Remix]",
+        "detected_at_utc": "2026-12-13T17:23:46.672052+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Animals",
@@ -40,6 +45,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Satu Bulan",
+        "detected_at_utc": "2026-12-13T17:23:41.776738+00:00"
+      },
       {
         "artist": "Shaggy",
         "title": "Angel (feat. Rayvon)",
