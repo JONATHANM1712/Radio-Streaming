@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:15:55.795799+00:00",
+  "updated_at_utc": "2026-12-13T14:17:55.994018+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Payphone (feat. Wiz Khalifa)",
+        "detected_at_utc": "2026-12-13T14:17:55.877478+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
