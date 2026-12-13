@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:40:42.431495+00:00",
+  "updated_at_utc": "2026-12-13T16:43:44.558211+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mêlée",
+        "title": "Built to Last",
+        "detected_at_utc": "2026-12-13T16:43:44.201639+00:00"
+      },
       {
         "artist": "Clean Bandit",
         "title": "Solo (feat. Demi Lovato)",
