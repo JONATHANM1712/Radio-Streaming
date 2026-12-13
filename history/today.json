@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T12:46:44.711819+00:00",
+  "updated_at_utc": "2026-12-13T12:47:49.571348+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Amy Winehouse",
+        "title": "Back To Black",
+        "detected_at_utc": "2026-12-13T12:47:47.472056+00:00"
+      },
       {
         "artist": "Kodaline",
         "title": "All I Want",
