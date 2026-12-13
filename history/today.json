@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:25:05.190381+00:00",
+  "updated_at_utc": "2026-12-13T14:26:07.824262+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-13T14:25:05.715346+00:00"
+      },
       {
         "artist": "Keala Settle & The Greatest Showman Ensemble",
         "title": "This Is Me",
@@ -457,6 +462,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "KSB",
+        "title": "The Herds of the Sun (Liquid Version)",
+        "detected_at_utc": "2026-12-13T14:26:06.401245+00:00"
+      },
       {
         "artist": "Genesis",
         "title": "Man of Our Times (2007 Remaster)",
