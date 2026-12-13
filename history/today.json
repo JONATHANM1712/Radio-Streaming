@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:24:37.822985+00:00",
+  "updated_at_utc": "2026-12-13T15:27:40.914776+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-13T15:27:40.651217+00:00"
+      },
       {
         "artist": "Gwen Stefani",
         "title": "4 In the Morning",
