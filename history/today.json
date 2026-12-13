@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:50:54.045011+00:00",
+  "updated_at_utc": "2026-12-13T14:52:54.331745+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gabrielle",
+        "title": "Sunshine",
+        "detected_at_utc": "2026-12-13T14:52:54.167689+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "I Will Be",
