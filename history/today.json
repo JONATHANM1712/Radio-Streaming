@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:13:50.506455+00:00",
+  "updated_at_utc": "2026-12-13T14:14:53.248223+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-13T14:14:51.685493+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
