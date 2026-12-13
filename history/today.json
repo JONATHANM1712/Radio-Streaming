@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:36:29.330865+00:00",
+  "updated_at_utc": "2026-12-13T14:37:31.888304+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Snoop Dogg",
+        "title": "Beautiful (feat. Pharrell Williams & Uncle Charlie Wilson)",
+        "detected_at_utc": "2026-12-13T14:37:29.971994+00:00"
+      },
       {
         "artist": "Lizzo",
         "title": "Good As Hell",
