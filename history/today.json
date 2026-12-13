@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T13:13:57.202159+00:00",
+  "updated_at_utc": "2026-12-13T13:15:01.948818+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady Gaga & Doechii",
+        "title": "RUNWAY",
+        "detected_at_utc": "2026-12-13T13:14:58.159551+00:00"
+      },
       {
         "artist": "Fergie",
         "title": "Clumsy",
