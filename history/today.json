@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T02:55:39.684806+00:00",
+  "updated_at_utc": "2026-12-13T02:56:44.464801+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "With You",
+        "detected_at_utc": "2026-12-13T02:55:52.482141+00:00"
+      },
       {
         "artist": "Missy Elliott",
         "title": "Work It",
