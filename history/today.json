@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T13:27:04.787327+00:00",
+  "updated_at_utc": "2026-12-13T13:28:22.613620+00:00",
   "stations": {
     "kis": [
       {
@@ -307,6 +307,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Poison",
+        "title": "Every Rose Has Its Thorn",
+        "detected_at_utc": "2026-12-13T13:28:22.495683+00:00"
+      },
       {
         "artist": "David Lee Roth",
         "title": "That's Life",
