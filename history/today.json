@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:09:53.018761+00:00",
+  "updated_at_utc": "2026-12-13T16:10:58.882509+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "Loyal (feat. Lil Wayne & Tyga)",
+        "detected_at_utc": "2026-12-13T16:10:46.837295+00:00"
+      },
       {
         "artist": "Lil Wayne",
         "title": "Loyal",
@@ -742,6 +747,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Nazareth",
+        "title": "Love Hurts (Single Edit)",
+        "detected_at_utc": "2026-12-13T16:10:49.270607+00:00"
+      },
       {
         "artist": "George Michael",
         "title": "Kissing a Fool",
