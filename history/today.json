@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:50:19.918839+00:00",
+  "updated_at_utc": "2026-12-13T15:52:17.605213+00:00",
   "stations": {
     "kis": [
       {
@@ -320,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Too Good To Say Goodbye",
+        "detected_at_utc": "2026-12-13T15:52:17.480168+00:00"
+      },
       {
         "artist": "Plain White T's",
         "title": "1, 2, 3, 4",
