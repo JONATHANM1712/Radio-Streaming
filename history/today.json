@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:33:00.123206+00:00",
+  "updated_at_utc": "2026-12-13T17:34:58.183170+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Miley Cyrus",
+        "title": "We Can't Stop",
+        "detected_at_utc": "2026-12-13T17:34:58.054041+00:00"
+      },
       {
         "artist": "Calvin Harris, Justin Timberlake, Halsey & Pharrell Williams",
         "title": "Stay With Me",
