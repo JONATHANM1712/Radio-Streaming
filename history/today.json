@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T02:51:43.967558+00:00",
+  "updated_at_utc": "2026-12-13T02:52:48.537371+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Missy Elliott",
+        "title": "Work It",
+        "detected_at_utc": "2026-12-13T02:51:45.025461+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
