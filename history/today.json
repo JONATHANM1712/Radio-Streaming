@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:07:39.995149+00:00",
+  "updated_at_utc": "2026-12-13T14:09:43.915421+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The 1975",
+        "title": "The Sound",
+        "detected_at_utc": "2026-12-13T14:09:43.651094+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "yes, and?",
