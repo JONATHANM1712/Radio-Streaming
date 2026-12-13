@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T02:43:31.279938+00:00",
+  "updated_at_utc": "2026-12-13T02:44:36.651652+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,16 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Duo Bahlul",
+        "title": "Apapun Bisa (feat. Reva Janice)",
+        "detected_at_utc": "2026-12-13T02:44:33.119498+00:00"
+      },
+      {
+        "artist": "Coldplay",
+        "title": "Adventure of a Lifetime",
+        "detected_at_utc": "2026-12-13T02:43:31.583288+00:00"
+      },
       {
         "artist": "Barasuara",
         "title": "Guna Manusia",
