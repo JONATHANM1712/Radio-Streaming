@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:55:07.608443+00:00",
+  "updated_at_utc": "2026-12-13T16:56:10.340042+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kesha",
+        "title": "Your Love Is My Drug",
+        "detected_at_utc": "2026-12-13T16:56:03.902620+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
@@ -882,6 +887,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sade",
+        "title": "Your Love Is King",
+        "detected_at_utc": "2026-12-13T16:56:07.303651+00:00"
+      },
       {
         "artist": "Mike + The Mechanics",
         "title": "The Living Years",
