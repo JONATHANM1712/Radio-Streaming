@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:07:17.314634+00:00",
+  "updated_at_utc": "2026-12-13T15:08:19.941444+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "USHER",
+        "title": "Love In This Club (feat. Young Jeezy)",
+        "detected_at_utc": "2026-12-13T15:08:14.825792+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
@@ -572,6 +577,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Daniel Sahuleka",
+        "title": "You Make My World So Colourful",
+        "detected_at_utc": "2026-12-13T15:07:20.422655+00:00"
+      },
       {
         "artist": "REO Speedwagon",
         "title": "Can't Fight This Feeling",
