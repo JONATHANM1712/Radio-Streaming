@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:14:53.248223+00:00",
+  "updated_at_utc": "2026-12-13T14:15:55.795799+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jikustik",
+        "title": "Pandangi Langit Malam Ini",
+        "detected_at_utc": "2026-12-13T14:15:52.289691+00:00"
+      },
       {
         "artist": "David Guetta",
         "title": "When Love Takes Over (feat. Kelly Rowland)",
@@ -432,6 +437,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Gazebo",
+        "title": "I Like Chopin",
+        "detected_at_utc": "2026-12-13T14:15:48.614535+00:00"
+      },
       {
         "artist": "Michael W. Smith",
         "title": "I Will Be Here For You",
