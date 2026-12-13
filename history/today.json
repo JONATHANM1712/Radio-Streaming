@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:35:01.576005+00:00",
+  "updated_at_utc": "2026-12-13T15:36:57.532933+00:00",
   "stations": {
     "kis": [
       {
@@ -305,6 +305,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAUV",
+        "title": "f**k, i’m lonely (feat. Anne-Marie)",
+        "detected_at_utc": "2026-12-13T15:36:57.356142+00:00"
+      },
       {
         "artist": "Jennifer Love Hewitt",
         "title": "BareNaked (Video Version)",
