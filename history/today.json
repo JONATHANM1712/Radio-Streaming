@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T13:22:13.302470+00:00",
+  "updated_at_utc": "2026-12-13T13:23:15.960768+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sean Paul",
+        "title": "No Lie (feat. Dua Lipa)",
+        "detected_at_utc": "2026-12-13T13:22:17.365109+00:00"
+      },
       {
         "artist": "Christina Aguilera",
         "title": "Beautiful",
