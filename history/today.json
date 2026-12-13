@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:11:31.720569+00:00",
+  "updated_at_utc": "2026-12-13T17:12:34.291233+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Michael Bublé",
+        "title": "It's a Beautiful Day",
+        "detected_at_utc": "2026-12-13T17:12:26.120559+00:00"
+      },
       {
         "artist": "Eve",
         "title": "Who's That Girl?",
