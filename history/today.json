@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:29:30.974343+00:00",
+  "updated_at_utc": "2026-12-13T16:30:35.305331+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Yura Yunita",
+        "title": "Duhai Sayang",
+        "detected_at_utc": "2026-12-13T16:30:19.718446+00:00"
+      },
       {
         "artist": "Selena Gomez & The Scene",
         "title": "Love You Like A Love Song",
