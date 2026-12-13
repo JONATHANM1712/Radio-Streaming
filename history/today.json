@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:54:00.464347+00:00",
+  "updated_at_utc": "2026-12-13T17:55:06.179736+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "Yellow",
+        "detected_at_utc": "2026-12-13T17:54:29.955320+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
