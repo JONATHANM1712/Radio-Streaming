@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:06:26.511478+00:00",
+  "updated_at_utc": "2026-12-13T17:07:29.209711+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Protonema",
+        "title": "Kiranya",
+        "detected_at_utc": "2026-12-13T17:07:23.959669+00:00"
+      },
       {
         "artist": "Céline Dion",
         "title": "Immortality (feat. Bee Gees)",
@@ -15,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Eve",
+        "title": "Who's That Girl?",
+        "detected_at_utc": "2026-12-13T17:07:19.609106+00:00"
+      },
       {
         "artist": "The Ting Tings",
         "title": "We Walk",
