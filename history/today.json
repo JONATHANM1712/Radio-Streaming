@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:44:18.777083+00:00",
+  "updated_at_utc": "2026-12-13T17:46:26.890491+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "James Arthur",
+        "title": "Impossible",
+        "detected_at_utc": "2026-12-13T17:46:26.645106+00:00"
+      },
       {
         "artist": "bbno$",
         "title": "edamame (feat. Rich Brian)",
