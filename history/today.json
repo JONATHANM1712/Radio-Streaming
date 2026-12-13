@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:02:15.873136+00:00",
+  "updated_at_utc": "2026-12-13T17:03:18.418539+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Céline Dion",
+        "title": "Immortality (feat. Bee Gees)",
+        "detected_at_utc": "2026-12-13T17:02:17.369252+00:00"
+      },
       {
         "artist": "*NSYNC",
         "title": "It's Gonna Be Me",
@@ -10,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mr. Brooks",
+        "title": "Higher",
+        "detected_at_utc": "2026-12-13T17:03:13.594163+00:00"
+      },
       {
         "artist": "Omi",
         "title": "Hula Hoop",
