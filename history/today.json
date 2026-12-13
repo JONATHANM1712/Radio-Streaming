@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:10:47.795489+00:00",
+  "updated_at_utc": "2026-12-13T14:11:50.622357+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "David Guetta",
+        "title": "When Love Takes Over (feat. Kelly Rowland)",
+        "detected_at_utc": "2026-12-13T14:11:45.984863+00:00"
+      },
       {
         "artist": "Spice Girls",
         "title": "Too Much",
