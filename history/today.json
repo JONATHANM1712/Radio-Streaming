@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:01:07.458938+00:00",
+  "updated_at_utc": "2026-12-13T15:02:09.947610+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shawn Mendes",
+        "title": "There's Nothing Holdin' Me Back",
+        "detected_at_utc": "2026-12-13T15:02:04.865088+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Wish You Were Here",
