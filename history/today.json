@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:17:35.555586+00:00",
+  "updated_at_utc": "2026-12-13T17:19:35.787100+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shaggy",
+        "title": "Angel (feat. Rayvon)",
+        "detected_at_utc": "2026-12-13T17:19:35.678449+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
