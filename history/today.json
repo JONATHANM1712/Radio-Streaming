@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:36:35.684840+00:00",
+  "updated_at_utc": "2026-12-13T16:39:37.945426+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Clean Bandit",
+        "title": "Solo (feat. Demi Lovato)",
+        "detected_at_utc": "2026-12-13T16:39:37.576603+00:00"
+      },
       {
         "artist": "Green Day",
         "title": "Wake Me Up When September Ends",
