@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T03:00:48.040958+00:00",
+  "updated_at_utc": "2026-12-13T12:38:19.838849+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Derulo",
+        "title": "Want to Want Me",
+        "detected_at_utc": "2026-12-13T03:01:00.941940+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "With You",
