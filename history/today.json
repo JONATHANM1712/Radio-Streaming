@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:47:15.827380+00:00",
+  "updated_at_utc": "2026-12-13T15:48:18.379098+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "3T",
+        "title": "Anything",
+        "detected_at_utc": "2026-12-13T15:48:15.230360+00:00"
+      },
       {
         "artist": "Madison Avenue",
         "title": "Don't Call Me Baby (12\" Mix)",
@@ -315,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Plain White T's",
+        "title": "1, 2, 3, 4",
+        "detected_at_utc": "2026-12-13T15:48:12.609098+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
