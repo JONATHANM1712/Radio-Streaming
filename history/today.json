@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T13:33:37.239838+00:00",
+  "updated_at_utc": "2026-12-13T13:34:39.924393+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lifehouse",
+        "title": "You and Me",
+        "detected_at_utc": "2026-12-13T13:34:38.333807+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
