@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:25:54.160154+00:00",
+  "updated_at_utc": "2026-12-13T17:26:56.894325+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Script",
+        "title": "Breakeven",
+        "detected_at_utc": "2026-12-13T17:26:46.922189+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Satu Bulan",
