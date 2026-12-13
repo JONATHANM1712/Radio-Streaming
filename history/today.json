@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:13:22.315613+00:00",
+  "updated_at_utc": "2026-12-13T15:14:25.029213+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Cruel Summer",
+        "detected_at_utc": "2026-12-13T15:14:23.462582+00:00"
+      },
       {
         "artist": "RAN",
         "title": "Mencuri Hati",
