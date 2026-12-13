@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:31:47.256450+00:00",
+  "updated_at_utc": "2026-12-13T15:32:51.192469+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Corrs",
+        "title": "Irresistible",
+        "detected_at_utc": "2026-12-13T15:31:51.687440+00:00"
+      },
       {
         "artist": "P!nk",
         "title": "Just Give Me a Reason (feat. Nate Ruess)",
