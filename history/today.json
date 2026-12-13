@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:49:50.841389+00:00",
+  "updated_at_utc": "2026-12-13T14:50:54.045011+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-13T14:50:49.713863+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "One Less Lonely Girl",
