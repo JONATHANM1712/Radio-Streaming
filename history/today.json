@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:11:50.622357+00:00",
+  "updated_at_utc": "2026-12-13T14:13:50.506455+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-13T14:13:50.382321+00:00"
+      },
       {
         "artist": "The 1975",
         "title": "The Sound",
