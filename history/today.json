@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:43:10.525738+00:00",
+  "updated_at_utc": "2026-12-13T15:44:13.078796+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Madison Avenue",
+        "title": "Don't Call Me Baby (12\" Mix)",
+        "detected_at_utc": "2026-12-13T15:44:10.011958+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Grenade",
@@ -310,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-13T15:44:06.655263+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "SexyBack (feat. Timbaland)",
