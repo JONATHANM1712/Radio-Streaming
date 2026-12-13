@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:15:29.509907+00:00",
+  "updated_at_utc": "2026-12-13T15:16:32.339032+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "Crazy in Love (feat. JAŸ-Z)",
+        "detected_at_utc": "2026-12-13T15:16:26.208554+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Cruel Summer",
@@ -597,6 +602,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "John Paul Jones",
+        "title": "Christie (feat. Jon Anderson, Colin Green & Graham Ward)",
+        "detected_at_utc": "2026-12-13T15:15:32.292996+00:00"
+      },
       {
         "artist": "Janet Jackson",
         "title": "That's the Way Love Goes",
