@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:21:01.399660+00:00",
+  "updated_at_utc": "2026-12-13T14:22:04.201774+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Keala Settle & The Greatest Showman Ensemble",
+        "title": "This Is Me",
+        "detected_at_utc": "2026-12-13T14:22:01.622411+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Payphone (feat. Wiz Khalifa)",
