@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:11:27.773939+00:00",
+  "updated_at_utc": "2026-12-13T15:13:22.315613+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Mencuri Hati",
+        "detected_at_utc": "2026-12-13T15:13:22.191785+00:00"
+      },
       {
         "artist": "USHER",
         "title": "Love In This Club (feat. Young Jeezy)",
