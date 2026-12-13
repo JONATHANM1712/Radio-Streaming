@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T02:44:36.651652+00:00",
+  "updated_at_utc": "2026-12-13T02:46:35.836418+00:00",
   "stations": {
     "kis": [
       {
@@ -132,6 +132,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Jeremy Jordan",
+        "title": "The Right Kind of Love",
+        "detected_at_utc": "2026-12-13T02:46:35.506087+00:00"
+      },
       {
         "artist": "Joey Scarbury",
         "title": "Believe It or Not (From \"Greatest American Hero\")",
