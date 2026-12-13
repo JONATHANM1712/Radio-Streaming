@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:39:35.853739+00:00",
+  "updated_at_utc": "2026-12-13T14:40:38.387934+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "LFO",
+        "title": "Girl On TV",
+        "detected_at_utc": "2026-12-13T14:40:34.218304+00:00"
+      },
       {
         "artist": "Afgan",
         "title": "Bukan Cinta Biasa",
