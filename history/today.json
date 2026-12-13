@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T13:18:04.601758+00:00",
+  "updated_at_utc": "2026-12-13T13:19:07.386727+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "Beautiful",
+        "detected_at_utc": "2026-12-13T13:18:06.553114+00:00"
+      },
       {
         "artist": "Lady Gaga & Doechii",
         "title": "RUNWAY",
@@ -282,6 +287,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kylie Minogue",
+        "title": "Automatic Love",
+        "detected_at_utc": "2026-12-13T13:18:05.150122+00:00"
+      },
       {
         "artist": "Whistle",
         "title": "Right Next To Me",
