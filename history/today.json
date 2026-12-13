@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:12:50.756219+00:00",
+  "updated_at_utc": "2026-12-13T16:13:55.133221+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Plain White T's",
+        "title": "Hey There Delilah",
+        "detected_at_utc": "2026-12-13T16:12:52.695520+00:00"
+      },
       {
         "artist": "R.E.M.",
         "title": "Everybody Hurts",
@@ -345,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-13T16:13:52.202153+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
