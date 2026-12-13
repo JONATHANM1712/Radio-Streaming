@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T13:55:19.684598+00:00",
+  "updated_at_utc": "2026-12-13T13:57:24.409680+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "mgk & Camila Cabello",
+        "title": "Bad Things",
+        "detected_at_utc": "2026-12-13T13:57:24.281825+00:00"
+      },
       {
         "artist": "Nelly",
         "title": "Just a Dream",
