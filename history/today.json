@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:51:52.472721+00:00",
+  "updated_at_utc": "2026-12-13T17:52:56.127098+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-13T17:52:24.358303+00:00"
+      },
       {
         "artist": "James Arthur",
         "title": "Impossible",
