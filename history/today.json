@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:00:32.591542+00:00",
+  "updated_at_utc": "2026-12-13T16:01:35.335827+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jordin Sparks",
+        "title": "One Step At a Time",
+        "detected_at_utc": "2026-12-13T16:01:30.313271+00:00"
+      },
       {
         "artist": "Frankie J",
         "title": "Don't Wanna Try (Spanglish)",
