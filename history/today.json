@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:31:22.452933+00:00",
+  "updated_at_utc": "2026-12-13T14:32:25.073418+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lizzo",
+        "title": "Good As Hell",
+        "detected_at_utc": "2026-12-13T14:32:22.192505+00:00"
+      },
       {
         "artist": "LINKIN PARK",
         "title": "What I've Done",
