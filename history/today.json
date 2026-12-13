@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T13:46:58.655265+00:00",
+  "updated_at_utc": "2026-12-13T13:49:05.580298+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shania Twain",
+        "title": "You've Got a Way (International Mix)",
+        "detected_at_utc": "2026-12-13T13:49:05.459928+00:00"
+      },
       {
         "artist": "Milky",
         "title": "Just the Way You Are",
