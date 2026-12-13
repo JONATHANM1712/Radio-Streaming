@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:21:09.111094+00:00",
+  "updated_at_utc": "2026-12-13T16:24:09.708378+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-13T16:24:09.354067+00:00"
+      },
       {
         "artist": "Charlie Puth",
         "title": "Attention",
