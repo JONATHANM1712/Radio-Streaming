@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T12:52:07.273901+00:00",
+  "updated_at_utc": "2026-12-13T12:53:11.856112+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coolio",
+        "title": "Gangsta's Paradise (feat. L.V.)",
+        "detected_at_utc": "2026-12-13T12:52:55.597180+00:00"
+      },
       {
         "artist": "Akon",
         "title": "Right Now (Na Na Na)",
@@ -100,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-13T12:52:57.295921+00:00"
+      },
       {
         "artist": "Amy Winehouse",
         "title": "Back to Black (Radio Edit)",
@@ -207,6 +217,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "John Lennon",
+        "title": "Love",
+        "detected_at_utc": "2026-12-13T12:52:58.869114+00:00"
+      },
       {
         "artist": "John Lennon",
         "title": "Love (Take 37 / Raw Studio Mix)",
