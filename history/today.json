@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:29:47.685519+00:00",
+  "updated_at_utc": "2026-12-13T15:31:47.256450+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jennifer Love Hewitt",
+        "title": "BareNaked (Video Version)",
+        "detected_at_utc": "2026-12-13T15:31:47.028081+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
