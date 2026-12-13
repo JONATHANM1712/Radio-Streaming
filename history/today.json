@@ -1,8 +1,13 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T12:38:19.838849+00:00",
+  "updated_at_utc": "2026-12-13T12:39:33.182656+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kerispatih",
+        "title": "Kejujuran Hati",
+        "detected_at_utc": "2026-12-13T12:39:25.687713+00:00"
+      },
       {
         "artist": "Sheila On 7",
         "title": "Buat Aku Tersenyum",
@@ -75,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Phoenix",
+        "title": "If I Ever Feel Better",
+        "detected_at_utc": "2026-12-13T12:39:29.792760+00:00"
+      },
       {
         "artist": "Jason Derulo",
         "title": "Want to Want Me",
@@ -162,6 +172,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Skid Row",
+        "title": "Wasted Time",
+        "detected_at_utc": "2026-12-13T12:38:26.457499+00:00"
+      },
       {
         "artist": "Wham!",
         "title": "Young Guns (Go for It!)",
