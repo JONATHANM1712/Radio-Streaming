@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:04:21.276670+00:00",
+  "updated_at_utc": "2026-12-13T17:05:23.883890+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Ting Tings",
+        "title": "We Walk",
+        "detected_at_utc": "2026-12-13T17:05:16.822522+00:00"
+      },
       {
         "artist": "Thulane Da Producer",
         "title": "TGIS (Da Producer's Mix)",
