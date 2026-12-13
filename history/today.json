@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:26:07.824262+00:00",
+  "updated_at_utc": "2026-12-13T14:27:10.312012+00:00",
   "stations": {
     "kis": [
       {
@@ -462,6 +462,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Genesis",
+        "title": "Man of Our Times (2007 Remaster)",
+        "detected_at_utc": "2026-12-13T14:27:07.792203+00:00"
+      },
       {
         "artist": "KSB",
         "title": "The Herds of the Sun (Liquid Version)",
