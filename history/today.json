@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T14:52:54.331745+00:00",
+  "updated_at_utc": "2026-12-13T14:53:57.755995+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "P!nk",
+        "title": "Get the Party Started",
+        "detected_at_utc": "2026-12-13T14:53:53.586087+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
@@ -527,6 +532,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Culture Club",
+        "title": "Time (Clock of the Heart)",
+        "detected_at_utc": "2026-12-13T14:52:59.052286+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "Live to Tell",
