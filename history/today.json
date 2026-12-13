@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T13:49:05.580298+00:00",
+  "updated_at_utc": "2026-12-13T13:50:08.526744+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-13T13:49:07.755952+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Because of You",
