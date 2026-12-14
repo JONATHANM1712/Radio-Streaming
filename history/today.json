@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:37:59.304187+00:00",
+  "updated_at_utc": "2026-12-14T04:39:02.753867+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Tulus",
+        "title": "Monokrom",
+        "detected_at_utc": "2026-12-14T04:38:54.451566+00:00"
+      },
       {
         "artist": "Natalie Imbruglia",
         "title": "Wrong Impression",
@@ -190,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Anggun",
+        "title": "In Your Mind",
+        "detected_at_utc": "2026-12-14T04:38:52.838496+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
