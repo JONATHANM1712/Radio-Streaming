@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:17:11.228325+00:00",
+  "updated_at_utc": "2026-12-14T03:18:15.951448+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gwen Stefani",
+        "title": "The Sweet Escape (feat. Akon)",
+        "detected_at_utc": "2026-12-14T03:18:08.279443+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
@@ -207,6 +212,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bill Withers",
+        "title": "Lovely Day",
+        "detected_at_utc": "2026-12-14T03:18:09.296252+00:00"
+      },
       {
         "artist": "Copycat",
         "title": "Lovely Day",
