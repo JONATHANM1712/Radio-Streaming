@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:16:06.254207+00:00",
+  "updated_at_utc": "2026-12-14T03:17:11.228325+00:00",
   "stations": {
     "kis": [
       {
@@ -207,6 +207,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Copycat",
+        "title": "Lovely Day",
+        "detected_at_utc": "2026-12-14T03:17:07.022805+00:00"
+      },
       {
         "artist": "Bill Withers",
         "title": "Lovely Day",
