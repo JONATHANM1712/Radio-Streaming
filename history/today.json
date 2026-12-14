@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:50:08.459800+00:00",
+  "updated_at_utc": "2026-12-14T04:51:11.283144+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sam Smith",
+        "title": "I'm Not the Only One",
+        "detected_at_utc": "2026-12-14T04:50:09.446673+00:00"
+      },
       {
         "artist": "Roxette",
         "title": "Spending My Time",
@@ -200,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-14T04:51:09.650303+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Since U Been Gone",
