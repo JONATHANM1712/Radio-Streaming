@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:33:55.444817+00:00",
+  "updated_at_utc": "2026-12-14T03:34:59.781357+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "USHER",
+        "title": "Confessions, Pt. II",
+        "detected_at_utc": "2026-12-14T03:34:49.064608+00:00"
+      },
       {
         "artist": "DJ Baddmixx",
         "title": "Buffie's Treasure 8Min WarmUp 130Bpm",
@@ -267,6 +272,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Smashing Pumpkins",
+        "title": "Bullet With Butterfly Wings (Remastered 2012)",
+        "detected_at_utc": "2026-12-14T03:34:55.796419+00:00"
+      },
       {
         "artist": "New Order",
         "title": "Blue Monday",
