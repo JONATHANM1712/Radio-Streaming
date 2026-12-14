@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:28:31.248469+00:00",
+  "updated_at_utc": "2026-12-14T03:29:35.700117+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Disclosure",
+        "title": "Latch (feat. Sam Smith) [CHS6 Edit]",
+        "detected_at_utc": "2026-12-14T03:28:34.012145+00:00"
+      },
       {
         "artist": "Disclosure & Sam Smith",
         "title": "Latch",
