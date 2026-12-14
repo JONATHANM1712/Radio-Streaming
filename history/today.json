@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T15:45:06.081688+00:00",
+  "updated_at_utc": "2026-12-14T15:47:08.795676+00:00",
   "stations": {
     "kis": [
       {
@@ -570,6 +570,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Pussycat Dolls & Busta Rhymes",
+        "title": "Don't Cha",
+        "detected_at_utc": "2026-12-14T15:47:08.658834+00:00"
+      },
       {
         "artist": "Nelly",
         "title": "Dilemma (feat. Kelly Rowland)",
