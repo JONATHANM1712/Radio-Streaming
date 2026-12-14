@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:01:54.290328+00:00",
+  "updated_at_utc": "2026-12-14T17:02:57.063249+00:00",
   "stations": {
     "kis": [
       {
@@ -10,6 +10,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Hitman",
+        "title": "Bonnie and Clyde",
+        "detected_at_utc": "2026-12-14T17:02:03.446096+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Secrets",
