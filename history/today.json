@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T07:11:14.146027+00:00",
+  "updated_at_utc": "2026-12-14T07:12:18.848419+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Iggy Azalea",
+        "title": "Fancy (feat. Charli XCX)",
+        "detected_at_utc": "2026-12-14T07:12:15.878376+00:00"
+      },
       {
         "artist": "Benson Boone",
         "title": "Beautiful Things",
