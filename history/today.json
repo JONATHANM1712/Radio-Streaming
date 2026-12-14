@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:56:19.551394+00:00",
+  "updated_at_utc": "2026-12-14T17:57:22.133702+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hindia",
+        "title": "Rumah Ke Rumah",
+        "detected_at_utc": "2026-12-14T17:57:15.316809+00:00"
+      },
       {
         "artist": "Clean Bandit",
         "title": "Rather Be (feat. Jess Glynne)",
