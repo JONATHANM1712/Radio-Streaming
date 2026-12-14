@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:21:31.252390+00:00",
+  "updated_at_utc": "2026-12-14T17:23:30.703585+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "Clocks",
+        "detected_at_utc": "2026-12-14T17:23:30.543987+00:00"
+      },
       {
         "artist": "Lenka",
         "title": "The Show",
