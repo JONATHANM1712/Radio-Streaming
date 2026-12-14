@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T12:52:12.916464+00:00",
+  "updated_at_utc": "2026-12-14T12:57:33.574945+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Madison Beer",
+        "title": "bittersweet",
+        "detected_at_utc": "2026-12-14T12:57:33.458864+00:00"
+      },
       {
         "artist": "Indah Dewi Pertiwi",
         "title": "Gejolak Cinta (feat. Sandhy Sondoro)",
