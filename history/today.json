@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:45:29.353017+00:00",
+  "updated_at_utc": "2026-12-14T03:47:32.864464+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-14T03:47:32.487030+00:00"
+      },
       {
         "artist": "Saosin",
         "title": "You're Not Alone",
