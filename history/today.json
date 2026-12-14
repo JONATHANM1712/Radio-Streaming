@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:41:57.255065+00:00",
+  "updated_at_utc": "2026-12-14T13:43:00.451809+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "When You're Gone",
+        "detected_at_utc": "2026-12-14T13:42:57.364717+00:00"
+      },
       {
         "artist": "Project Pop",
         "title": "Ingatlah Hari Ini",
