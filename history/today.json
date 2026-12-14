@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:09:53.003169+00:00",
+  "updated_at_utc": "2026-12-14T03:10:58.624975+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Adams",
+        "title": "Timur",
+        "detected_at_utc": "2026-12-14T03:10:53.828458+00:00"
+      },
       {
         "artist": "SZA",
         "title": "Kill Bill (feat. Doja Cat)",
