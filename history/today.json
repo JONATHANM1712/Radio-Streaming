@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T15:35:53.852560+00:00",
+  "updated_at_utc": "2026-12-14T15:36:56.805799+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "USHER",
+        "title": "Burn",
+        "detected_at_utc": "2026-12-14T15:36:54.123981+00:00"
+      },
       {
         "artist": "Olly Murs",
         "title": "Up (feat. Demi Lovato)",
