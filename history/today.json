@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:59:52.592429+00:00",
+  "updated_at_utc": "2026-12-14T15:00:57.193747+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Padi",
+        "title": "Sesuatu Yang Indah",
+        "detected_at_utc": "2026-12-14T14:59:54.275353+00:00"
+      },
       {
         "artist": "Aaliyah",
         "title": "Miss You",
@@ -1122,6 +1127,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Jody Watley",
+        "title": "Don't You Want Me",
+        "detected_at_utc": "2026-12-14T14:59:55.596265+00:00"
+      },
       {
         "artist": "Manic Street Preachers",
         "title": "If You Tolerate This Your Children Will Be Next",
