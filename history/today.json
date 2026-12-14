@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:00:27.810115+00:00",
+  "updated_at_utc": "2026-12-14T13:03:47.540521+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Landon Pigg",
+        "title": "Falling In Love At a Coffee Shop",
+        "detected_at_utc": "2026-12-14T13:03:47.412529+00:00"
+      },
       {
         "artist": "Madison Beer",
         "title": "bittersweet",
