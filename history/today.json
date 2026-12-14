@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:21:07.113654+00:00",
+  "updated_at_utc": "2026-12-14T13:23:23.582410+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-14T13:23:23.463029+00:00"
+      },
       {
         "artist": "Pasto",
         "title": "Tanya Hati",
