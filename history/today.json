@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:24:40.183402+00:00",
+  "updated_at_utc": "2026-12-14T04:25:42.929263+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Bieber",
+        "title": "As Long As You Love Me (feat. Big Sean)",
+        "detected_at_utc": "2026-12-14T04:25:33.369257+00:00"
+      },
       {
         "artist": "Layla Kaylif",
         "title": "Shakespeare In Love",
@@ -175,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "HIVI!",
+        "title": "Orang Ke 3",
+        "detected_at_utc": "2026-12-14T04:25:34.472087+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
