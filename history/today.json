@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:29:35.700117+00:00",
+  "updated_at_utc": "2026-12-14T03:30:41.143940+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-14T03:29:37.790323+00:00"
+      },
       {
         "artist": "Disclosure",
         "title": "Latch (feat. Sam Smith) [CHS6 Edit]",
