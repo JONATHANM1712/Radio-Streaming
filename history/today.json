@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T16:27:06.090157+00:00",
+  "updated_at_utc": "2026-12-14T16:28:10.425175+00:00",
   "stations": {
     "kis": [
       {
@@ -615,6 +615,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Imagine Dragons",
+        "title": "Demons",
+        "detected_at_utc": "2026-12-14T16:28:09.678318+00:00"
+      },
       {
         "artist": "Imogen Heap",
         "title": "Goodnight and Go",
