@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:03:52.972829+00:00",
+  "updated_at_utc": "2026-12-14T14:04:57.902948+00:00",
   "stations": {
     "kis": [
       {
@@ -455,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "5 Seconds of Summer",
+        "title": "She Looks So Perfect",
+        "detected_at_utc": "2026-12-14T14:03:53.263365+00:00"
+      },
       {
         "artist": "Phoenix",
         "title": "Lisztomania",
@@ -977,6 +982,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Carl Carlton",
+        "title": "She's A Bad Mama Jama (She's Built, She's Stacked) [Single Version]",
+        "detected_at_utc": "2026-12-14T14:03:53.323280+00:00"
+      },
       {
         "artist": "Four Tops",
         "title": "It's All In the Game",
