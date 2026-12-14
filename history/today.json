@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:39:02.753867+00:00",
+  "updated_at_utc": "2026-12-14T04:42:58.793356+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Weeknd",
+        "title": "Save Your Tears",
+        "detected_at_utc": "2026-12-14T04:42:58.651687+00:00"
+      },
       {
         "artist": "Anggun",
         "title": "In Your Mind",
