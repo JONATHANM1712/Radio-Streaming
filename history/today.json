@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:23:23.582410+00:00",
+  "updated_at_utc": "2026-12-14T13:24:26.377091+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mr. Big",
+        "title": "To Be with You",
+        "detected_at_utc": "2026-12-14T13:24:17.906003+00:00"
+      },
       {
         "artist": "Corinne Bailey Rae",
         "title": "Put Your Records On",
@@ -405,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alesso",
+        "title": "Heroes (We Could Be) [feat. Tove Lo]",
+        "detected_at_utc": "2026-12-14T13:24:25.607197+00:00"
+      },
       {
         "artist": "Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
@@ -892,6 +902,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Shalamar",
+        "title": "A Night to Remember",
+        "detected_at_utc": "2026-12-14T13:24:13.413583+00:00"
+      },
       {
         "artist": "A Flock of Seagulls",
         "title": "The More You Live, the More You Love",
