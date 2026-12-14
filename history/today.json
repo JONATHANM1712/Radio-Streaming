@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T15:20:32.831257+00:00",
+  "updated_at_utc": "2026-12-14T15:21:37.168696+00:00",
   "stations": {
     "kis": [
       {
@@ -545,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Iur Jetto",
+        "title": "Outro",
+        "detected_at_utc": "2026-12-14T15:21:30.183808+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Arah Labuh",
