@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T05:06:37.165984+00:00",
+  "updated_at_utc": "2026-12-14T05:07:40.177354+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Westlife",
+        "title": "When You Tell Me That You Love Me (with Diana Ross)",
+        "detected_at_utc": "2026-12-14T05:07:32.047678+00:00"
+      },
       {
         "artist": "Little Mix",
         "title": "Black Magic",
@@ -220,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tommy Richman",
+        "title": "MILLION DOLLAR BABY (VHS)",
+        "detected_at_utc": "2026-12-14T05:07:31.539577+00:00"
+      },
       {
         "artist": "Selena Gomez & The Scene",
         "title": "Who Says",
