@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:30:49.486245+00:00",
+  "updated_at_utc": "2026-12-14T04:31:52.314451+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Moony",
+        "title": "I Don't Know Why (Viale, Dj Ross New Radio Mix)",
+        "detected_at_utc": "2026-12-14T04:31:42.808701+00:00"
+      },
       {
         "artist": "Emir Hermono",
         "title": "Summer",
