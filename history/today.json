@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T05:09:34.985365+00:00",
+  "updated_at_utc": "2026-12-14T05:10:37.925327+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lorde",
+        "title": "Team",
+        "detected_at_utc": "2026-12-14T05:10:36.267156+00:00"
+      },
       {
         "artist": "South Side Gee",
         "title": "Million Dollar Baby Freestyle",
