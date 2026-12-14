@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:24:26.377091+00:00",
+  "updated_at_utc": "2026-12-14T13:27:31.484815+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-14T13:27:31.362810+00:00"
+      },
       {
         "artist": "Alesso",
         "title": "Heroes (We Could Be) [feat. Tove Lo]",
