@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:48:37.495524+00:00",
+  "updated_at_utc": "2026-12-14T03:51:42.459545+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Treasure",
+        "detected_at_utc": "2026-12-14T03:51:42.066053+00:00"
+      },
       {
         "artist": "Calvin Harris & Disciples",
         "title": "How Deep Is Your Love",
