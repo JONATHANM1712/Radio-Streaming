@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T05:47:05.919418+00:00",
+  "updated_at_utc": "2026-12-14T05:49:02.341843+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Capital Cities",
+        "title": "Safe and Sound",
+        "detected_at_utc": "2026-12-14T05:49:01.968213+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Sunday Morning",
