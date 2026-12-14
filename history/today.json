@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T16:33:20.918841+00:00",
+  "updated_at_utc": "2026-12-14T16:34:25.179740+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-14T16:34:19.451519+00:00"
+      },
       {
         "artist": "Iyaz",
         "title": "Solo",
