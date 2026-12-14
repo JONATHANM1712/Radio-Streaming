@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:28:43.843104+00:00",
+  "updated_at_utc": "2026-12-14T04:29:46.710629+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "HIVI!",
+        "title": "Orang Ke 3",
+        "detected_at_utc": "2026-12-14T04:29:40.219862+00:00"
+      },
       {
         "artist": "Emir Hermono",
         "title": "Summer",
