@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:51:42.373040+00:00",
+  "updated_at_utc": "2026-12-14T14:52:46.964476+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Boyzone",
+        "title": "Baby Can I Hold You (Edit)",
+        "detected_at_utc": "2026-12-14T14:52:39.586645+00:00"
+      },
       {
         "artist": "Nicole Scherzinger",
         "title": "Baby Love (féat. will.i.am)",
@@ -510,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-14T14:52:39.554706+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
