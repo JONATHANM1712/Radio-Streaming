@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T15:32:51.998512+00:00",
+  "updated_at_utc": "2026-12-14T15:34:50.520984+00:00",
   "stations": {
     "kis": [
       {
@@ -560,6 +560,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Marshmello & Jonas Brothers",
+        "title": "Leave Before You Love Me",
+        "detected_at_utc": "2026-12-14T15:34:50.293084+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
