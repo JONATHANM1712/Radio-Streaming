@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T05:59:52.189938+00:00",
+  "updated_at_utc": "2026-12-14T06:00:59.561355+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-14T06:00:47.913057+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "Heartbreak Warfare",
