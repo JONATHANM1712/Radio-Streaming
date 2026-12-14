@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T16:47:45.074503+00:00",
+  "updated_at_utc": "2026-12-14T16:48:47.621152+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bonu",
+        "title": "Qora Tun",
+        "detected_at_utc": "2026-12-14T16:47:47.762446+00:00"
+      },
       {
         "artist": "PJ & Duncan",
         "title": "Eternal Love",
@@ -640,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Plain White T's",
+        "title": "Hey There Delilah",
+        "detected_at_utc": "2026-12-14T16:48:46.184264+00:00"
+      },
       {
         "artist": "RAN",
         "title": "Mencuri Hati",
@@ -1372,6 +1382,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Taylor Dayne",
+        "title": "Love Will Lead You Back",
+        "detected_at_utc": "2026-12-14T16:48:40.279575+00:00"
+      },
       {
         "artist": "Jose Mari Chan",
         "title": "Beautiful Girl",
