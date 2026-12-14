@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:26:21.651639+00:00",
+  "updated_at_utc": "2026-12-14T03:27:26.179021+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Disclosure",
+        "title": "Latch (feat. Sam Smith) [CHS6 Edit]",
+        "detected_at_utc": "2026-12-14T03:26:26.157801+00:00"
+      },
       {
         "artist": "Disclosure & Sam Smith",
         "title": "Latch",
@@ -232,6 +237,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bruce Springsteen",
+        "title": "Secret Garden",
+        "detected_at_utc": "2026-12-14T03:26:27.478909+00:00"
+      },
       {
         "artist": "Sade",
         "title": "Paradise",
