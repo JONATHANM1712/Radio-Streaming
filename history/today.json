@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:51:42.459545+00:00",
+  "updated_at_utc": "2026-12-14T03:53:43.071650+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jesse McCartney",
+        "title": "Beautiful Soul",
+        "detected_at_utc": "2026-12-14T03:53:42.773295+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "Love On Top",
