@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T16:39:36.216653+00:00",
+  "updated_at_utc": "2026-12-14T16:42:34.572226+00:00",
   "stations": {
     "kis": [
       {
@@ -635,6 +635,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kunto Aji",
+        "title": "Rehat",
+        "detected_at_utc": "2026-12-14T16:42:34.266063+00:00"
+      },
       {
         "artist": "Jet",
         "title": "Look What You've Done",
