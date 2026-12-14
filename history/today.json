@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:34:59.781357+00:00",
+  "updated_at_utc": "2026-12-14T03:36:05.635051+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Larissa Lambert",
+        "title": "Weak",
+        "detected_at_utc": "2026-12-14T03:35:56.727637+00:00"
+      },
       {
         "artist": "Afgan",
         "title": "Wajahmu Mengalihkan Duniaku",
