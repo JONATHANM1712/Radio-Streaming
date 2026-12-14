@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:48:12.862287+00:00",
+  "updated_at_utc": "2026-12-14T17:49:15.485135+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Amy Winehouse",
+        "title": "Rehab",
+        "detected_at_utc": "2026-12-14T17:49:05.497372+00:00"
+      },
       {
         "artist": "311",
         "title": "Love Song",
