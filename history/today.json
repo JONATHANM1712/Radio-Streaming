@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:18:34.517498+00:00",
+  "updated_at_utc": "2026-12-14T14:19:39.000038+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kings of Convenience",
+        "title": "I'd Rather Dance With You",
+        "detected_at_utc": "2026-12-14T14:19:24.935655+00:00"
+      },
       {
         "artist": "The Groove",
         "title": "Dahulu",
