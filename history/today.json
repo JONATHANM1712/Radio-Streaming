@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:51:20.459179+00:00",
+  "updated_at_utc": "2026-12-14T13:52:23.684121+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers",
+        "title": "Don't Let Me Down (feat. Daya)",
+        "detected_at_utc": "2026-12-14T13:52:23.368850+00:00"
+      },
       {
         "artist": "Five for Fighting",
         "title": "100 Years",
