@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:16:22.234473+00:00",
+  "updated_at_utc": "2026-12-14T04:17:25.107714+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Naif",
+        "title": "Benci Untuk Mencinta",
+        "detected_at_utc": "2026-12-14T04:17:21.701470+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "With You",
@@ -165,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tyla",
+        "title": "CHANEL",
+        "detected_at_utc": "2026-12-14T04:17:23.361260+00:00"
+      },
       {
         "artist": "Cheb Rami",
         "title": "خسارة فيك عشقي",
