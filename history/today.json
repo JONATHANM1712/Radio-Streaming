@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T06:00:59.561355+00:00",
+  "updated_at_utc": "2026-12-14T07:07:06.079901+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "will.i.am",
+        "title": "Scream & Shout (feat. Britney Spears)",
+        "detected_at_utc": "2026-12-14T07:07:05.967859+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
@@ -632,6 +637,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Men At Work",
+        "title": "Down Under",
+        "detected_at_utc": "2026-12-14T07:07:06.028838+00:00"
+      },
       {
         "artist": "Rialto",
         "title": "Untouchable",
