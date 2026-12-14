@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:10:58.624975+00:00",
+  "updated_at_utc": "2026-12-14T03:12:01.473768+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Frankie J",
+        "title": "Don't Wanna Try (Spanglish)",
+        "detected_at_utc": "2026-12-14T03:11:52.348666+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "The Way (feat. Mac Miller)",
