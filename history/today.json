@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T05:52:22.497986+00:00",
+  "updated_at_utc": "2026-12-14T05:53:27.627890+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "New Radicals",
+        "title": "You Get What You Give",
+        "detected_at_utc": "2026-12-14T05:53:22.300875+00:00"
+      },
       {
         "artist": "Atomic Kitten",
         "title": "Eternal Flame",
@@ -270,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "Heartbreak Warfare",
+        "detected_at_utc": "2026-12-14T05:53:13.780790+00:00"
+      },
       {
         "artist": "Pia Mia",
         "title": "Do It Again (feat. Chris Brown & Tyga)",
@@ -612,6 +622,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Paula Abdul",
+        "title": "Straight Up",
+        "detected_at_utc": "2026-12-14T05:52:24.119017+00:00"
+      },
       {
         "artist": "The Police",
         "title": "Canary in a Coalmine (Remastered 2003)",
