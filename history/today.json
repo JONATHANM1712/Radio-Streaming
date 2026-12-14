@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T05:26:48.812990+00:00",
+  "updated_at_utc": "2026-12-14T05:28:50.843938+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-14T05:28:50.507713+00:00"
+      },
       {
         "artist": "Ella Mai",
         "title": "Trip",
