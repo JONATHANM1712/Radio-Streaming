@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:17:26.515445+00:00",
+  "updated_at_utc": "2026-12-14T17:19:25.816649+00:00",
   "stations": {
     "kis": [
       {
@@ -35,6 +35,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lenka",
+        "title": "The Show",
+        "detected_at_utc": "2026-12-14T17:19:25.686565+00:00"
+      },
       {
         "artist": "Pharrell Williams",
         "title": "Happy (From \"Despicable Me 2\")",
