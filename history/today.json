@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T11:04:05.507281+00:00",
+  "updated_at_utc": "2026-12-14T11:05:08.179234+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lionel Richie",
+        "title": "I Call It Love",
+        "detected_at_utc": "2026-12-14T11:04:07.262900+00:00"
+      },
       {
         "artist": "Wham!",
         "title": "Last Christmas (Single Version)",
