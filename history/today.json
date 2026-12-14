@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:15:21.005660+00:00",
+  "updated_at_utc": "2026-12-14T17:16:23.844855+00:00",
   "stations": {
     "kis": [
       {
@@ -62,6 +62,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "George Michael",
+        "title": "Killer / Papa Was a Rollin' Stone",
+        "detected_at_utc": "2026-12-14T17:16:16.945487+00:00"
+      },
       {
         "artist": "Prince",
         "title": "Batdance",
