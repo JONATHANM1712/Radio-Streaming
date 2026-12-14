@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:13:58.228061+00:00",
+  "updated_at_utc": "2026-12-14T13:15:01.193605+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Patient Zero",
+        "detected_at_utc": "2026-12-14T13:14:05.957483+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "That’s What I Like",
