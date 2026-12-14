@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T12:34:31.825158+00:00",
+  "updated_at_utc": "2026-12-14T12:35:34.392682+00:00",
   "stations": {
     "kis": [
       {
@@ -365,6 +365,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Take a Bow (Main)",
+        "detected_at_utc": "2026-12-14T12:34:44.169565+00:00"
+      },
       {
         "artist": "Sam Smith",
         "title": "How Do You Sleep? (Bonus Track)",
