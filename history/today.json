@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T15:59:27.809715+00:00",
+  "updated_at_utc": "2026-12-14T16:00:30.446628+00:00",
   "stations": {
     "kis": [
       {
@@ -585,6 +585,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-14T16:00:27.697764+00:00"
+      },
       {
         "artist": "Imogen Heap",
         "title": "Goodnight and Go",
