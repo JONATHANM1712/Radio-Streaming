@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T12:48:00.148822+00:00",
+  "updated_at_utc": "2026-12-14T12:49:15.994536+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Indah Dewi Pertiwi",
+        "title": "Gejolak Cinta (feat. Sandhy Sondoro)",
+        "detected_at_utc": "2026-12-14T12:49:15.873054+00:00"
+      },
       {
         "artist": "Tyla",
         "title": "Water",
