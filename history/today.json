@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:40:53.009737+00:00",
+  "updated_at_utc": "2026-12-14T13:41:57.255065+00:00",
   "stations": {
     "kis": [
       {
@@ -425,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Five for Fighting",
+        "title": "100 Years",
+        "detected_at_utc": "2026-12-14T13:40:56.937574+00:00"
+      },
       {
         "artist": "Nadin Amizah",
         "title": "Bertaut",
