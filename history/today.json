@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:44:29.245800+00:00",
+  "updated_at_utc": "2026-12-14T14:45:33.894118+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shawn Mendes",
+        "title": "Treat You Better",
+        "detected_at_utc": "2026-12-14T14:45:25.384758+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "Secret",
@@ -500,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Baddmixx",
+        "title": "Global Warming Vol 16 Warm-Up 7 (10 Mins 128 Bpm Warm-Up)",
+        "detected_at_utc": "2026-12-14T14:45:25.048012+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
