@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:21:15.921778+00:00",
+  "updated_at_utc": "2026-12-14T03:23:14.275976+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lionel Richie",
+        "title": "I Call It Love",
+        "detected_at_utc": "2026-12-14T03:23:13.928995+00:00"
+      },
       {
         "artist": "Payung Teduh",
         "title": "Akad",
