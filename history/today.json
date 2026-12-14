@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:23:14.275976+00:00",
+  "updated_at_utc": "2026-12-14T03:24:22.267368+00:00",
   "stations": {
     "kis": [
       {
@@ -110,6 +110,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Disclosure & Sam Smith",
+        "title": "Latch",
+        "detected_at_utc": "2026-12-14T03:24:21.888546+00:00"
+      },
       {
         "artist": "Gwen Stefani",
         "title": "The Sweet Escape (feat. Akon)",
