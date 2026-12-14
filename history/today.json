@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T16:30:19.719696+00:00",
+  "updated_at_utc": "2026-12-14T16:31:24.052368+00:00",
   "stations": {
     "kis": [
       {
@@ -625,6 +625,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Iyaz",
+        "title": "Solo",
+        "detected_at_utc": "2026-12-14T16:31:14.408035+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "Demons",
@@ -1332,6 +1337,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mono",
+        "title": "Life in Mono",
+        "detected_at_utc": "2026-12-14T16:31:13.260829+00:00"
+      },
       {
         "artist": "Julian Lennon",
         "title": "Because (From the Musical \"Time) [Remastered]",
