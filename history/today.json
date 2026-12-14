@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T16:45:44.968957+00:00",
+  "updated_at_utc": "2026-12-14T16:47:45.074503+00:00",
   "stations": {
     "kis": [
       {
@@ -640,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Mencuri Hati",
+        "detected_at_utc": "2026-12-14T16:47:44.960795+00:00"
+      },
       {
         "artist": "Kunto Aji",
         "title": "Rehat",
