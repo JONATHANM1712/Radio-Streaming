@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:58:19.742426+00:00",
+  "updated_at_utc": "2026-12-14T04:59:22.153485+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shiran Saliya",
+        "title": "Mage Diwiyata",
+        "detected_at_utc": "2026-12-14T04:59:20.216734+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
