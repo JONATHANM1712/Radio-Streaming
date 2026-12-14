@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:13:56.044838+00:00",
+  "updated_at_utc": "2026-12-14T03:15:01.734335+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-14T03:15:01.375731+00:00"
+      },
       {
         "artist": "The Adams",
         "title": "Timur",
