@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:59:22.153485+00:00",
+  "updated_at_utc": "2026-12-14T05:03:26.620297+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-14T05:03:26.481311+00:00"
+      },
       {
         "artist": "Shiran Saliya",
         "title": "Mage Diwiyata",
