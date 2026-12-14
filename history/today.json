@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T07:12:18.848419+00:00",
+  "updated_at_utc": "2026-12-14T10:51:47.438973+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Wham!",
+        "title": "Last Christmas (Single Version)",
+        "detected_at_utc": "2026-12-14T10:51:47.324326+00:00"
+      },
       {
         "artist": "Iggy Azalea",
         "title": "Fancy (feat. Charli XCX)",
