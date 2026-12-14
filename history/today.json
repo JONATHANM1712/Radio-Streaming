@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:15:01.734335+00:00",
+  "updated_at_utc": "2026-12-14T03:16:06.254207+00:00",
   "stations": {
     "kis": [
       {
@@ -207,6 +207,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bill Withers",
+        "title": "Lovely Day",
+        "detected_at_utc": "2026-12-14T03:15:02.403672+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "The Way You Make Me Feel (2012 Remaster)",
