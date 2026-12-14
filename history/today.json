@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:04:08.182498+00:00",
+  "updated_at_utc": "2026-12-14T17:05:10.951585+00:00",
   "stations": {
     "kis": [
       {
@@ -16,6 +16,11 @@
     ],
     "jak": [
       {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-14T17:05:07.184006+00:00"
+      },
+      {
         "artist": "DJ Hitman",
         "title": "Bonnie and Clyde",
         "detected_at_utc": "2026-12-14T17:02:03.446096+00:00"
@@ -27,6 +32,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Jennifer Rush",
+        "title": "The Power of Love",
+        "detected_at_utc": "2026-12-14T17:05:02.466882+00:00"
+      },
       {
         "artist": "Danny Wilson",
         "title": "Mary's Prayer",
