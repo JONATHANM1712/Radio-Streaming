@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:10:50.016798+00:00",
+  "updated_at_utc": "2026-12-14T13:11:52.895456+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Triple Exe",
+        "title": "Bruno Mars &Amp; Gucci Mane That S What I Like (Remix)",
+        "detected_at_utc": "2026-12-14T13:11:00.462996+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "That’s What I Like",
@@ -852,6 +857,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sixpence None the Richer",
+        "title": "Kiss Me",
+        "detected_at_utc": "2026-12-14T13:11:46.736914+00:00"
+      },
       {
         "artist": "Hot Streak",
         "title": "Body Work (Edit)",
