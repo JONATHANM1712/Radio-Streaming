@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:11:52.895456+00:00",
+  "updated_at_utc": "2026-12-14T13:12:55.558771+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "That’s What I Like",
+        "detected_at_utc": "2026-12-14T13:12:02.052542+00:00"
+      },
       {
         "artist": "DJ Triple Exe",
         "title": "Bruno Mars &Amp; Gucci Mane That S What I Like (Remix)",
