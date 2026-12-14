@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:42:59.632645+00:00",
+  "updated_at_utc": "2026-12-14T17:44:02.301863+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dominic Fike",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-14T17:43:59.072393+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Mr. Know It All",
