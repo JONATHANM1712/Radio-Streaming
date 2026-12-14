@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T04:17:25.107714+00:00",
+  "updated_at_utc": "2026-12-14T04:18:27.941414+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Creve",
+        "title": "Put Her In Chanel",
+        "detected_at_utc": "2026-12-14T04:18:24.805046+00:00"
+      },
       {
         "artist": "Tyla",
         "title": "CHANEL",
