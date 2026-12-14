@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T05:15:55.971200+00:00",
+  "updated_at_utc": "2026-12-14T05:17:00.818510+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sheila On 7",
+        "title": "Seberapa Pantas",
+        "detected_at_utc": "2026-12-14T05:16:53.289061+00:00"
+      },
       {
         "artist": "Steps",
         "title": "One for Sorrow",
@@ -532,6 +537,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Daryl Hall & John Oates",
+        "title": "Maneater",
+        "detected_at_utc": "2026-12-14T05:16:59.038511+00:00"
+      },
       {
         "artist": "Frente!",
         "title": "Bizarre Love Triangle (2014 remaster)",
