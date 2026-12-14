@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T05:25:39.407792+00:00",
+  "updated_at_utc": "2026-12-14T05:26:48.812990+00:00",
   "stations": {
     "kis": [
       {
@@ -557,6 +557,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Joan Jett & The Blackhearts",
+        "title": "I Hate Myself for Loving You",
+        "detected_at_utc": "2026-12-14T05:26:48.438655+00:00"
+      },
       {
         "artist": "Culture Club",
         "title": "It's a Miracle",
