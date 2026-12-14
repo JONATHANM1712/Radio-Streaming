@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T15:11:15.803874+00:00",
+  "updated_at_utc": "2026-12-14T15:12:20.333100+00:00",
   "stations": {
     "kis": [
       {
@@ -535,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Snake",
+        "title": "Let Me Love You (feat. Justin Bieber)",
+        "detected_at_utc": "2026-12-14T15:12:14.545433+00:00"
+      },
       {
         "artist": "Nicky Youre & hey daisy",
         "title": "Sunroof (Manuel Turizo Remix)",
