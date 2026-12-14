@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:56:50.572591+00:00",
+  "updated_at_utc": "2026-12-14T03:57:55.587696+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-14T03:57:55.243209+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Treasure",
