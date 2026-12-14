@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:43:24.983903+00:00",
+  "updated_at_utc": "2026-12-14T14:44:29.245800+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-14T14:44:22.869318+00:00"
+      },
       {
         "artist": "NIKI",
         "title": "lowkey",
