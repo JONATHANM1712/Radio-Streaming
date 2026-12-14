@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T16:49:50.274997+00:00",
+  "updated_at_utc": "2026-12-14T16:52:51.876705+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-14T16:52:51.766406+00:00"
+      },
       {
         "artist": "Plain White T's",
         "title": "Hey There Delilah",
