@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:28:39.906479+00:00",
+  "updated_at_utc": "2026-12-14T17:29:42.752309+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ROSÉ & Bruno Mars",
+        "title": "APT.",
+        "detected_at_utc": "2026-12-14T17:29:37.980631+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Clocks",
