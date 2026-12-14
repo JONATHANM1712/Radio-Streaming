@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T15:06:10.168933+00:00",
+  "updated_at_utc": "2026-12-14T15:10:11.409420+00:00",
   "stations": {
     "kis": [
       {
@@ -530,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nicky Youre & hey daisy",
+        "title": "Sunroof (Manuel Turizo Remix)",
+        "detected_at_utc": "2026-12-14T15:10:11.132574+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Bad Romance",
