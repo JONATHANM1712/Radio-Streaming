@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T13:34:37.515240+00:00",
+  "updated_at_utc": "2026-12-14T13:35:45.845253+00:00",
   "stations": {
     "kis": [
       {
@@ -420,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nadin Amizah",
+        "title": "Bertaut",
+        "detected_at_utc": "2026-12-14T13:35:45.576422+00:00"
+      },
       {
         "artist": "The Script",
         "title": "For the First Time",
