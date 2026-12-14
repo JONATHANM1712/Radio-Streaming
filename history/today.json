@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T05:07:40.177354+00:00",
+  "updated_at_utc": "2026-12-14T05:09:34.985365+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "South Side Gee",
+        "title": "Million Dollar Baby Freestyle",
+        "detected_at_utc": "2026-12-14T05:09:34.862109+00:00"
+      },
       {
         "artist": "Tommy Richman",
         "title": "MILLION DOLLAR BABY (VHS)",
