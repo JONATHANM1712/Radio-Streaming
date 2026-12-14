@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T12:44:52.037526+00:00",
+  "updated_at_utc": "2026-12-14T12:45:54.730202+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tyla",
+        "title": "Water",
+        "detected_at_utc": "2026-12-14T12:45:07.795381+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Take a Bow (Main)",
