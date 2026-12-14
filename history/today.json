@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:23:34.565845+00:00",
+  "updated_at_utc": "2026-12-14T14:24:39.116152+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charlie Puth",
+        "title": "How Long",
+        "detected_at_utc": "2026-12-14T14:23:37.153873+00:00"
+      },
       {
         "artist": "Vanessa Carlton",
         "title": "A Thousand Miles",
