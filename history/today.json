@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:05:10.951585+00:00",
+  "updated_at_utc": "2026-12-14T17:06:13.744848+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-14T17:06:08.465851+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
