@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T16:03:34.571953+00:00",
+  "updated_at_utc": "2026-12-14T16:06:35.362378+00:00",
   "stations": {
     "kis": [
       {
@@ -590,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ella Mai",
+        "title": "Boo'd Up",
+        "detected_at_utc": "2026-12-14T16:06:35.252047+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
