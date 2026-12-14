@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T16:08:40.789979+00:00",
+  "updated_at_utc": "2026-12-14T16:09:43.491654+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Winky Wiryawan",
+        "title": "Aura (feat. Afgan & Maxime Bouttier)",
+        "detected_at_utc": "2026-12-14T16:09:38.991690+00:00"
+      },
       {
         "artist": "Ella Mai",
         "title": "Boo'd Up",
