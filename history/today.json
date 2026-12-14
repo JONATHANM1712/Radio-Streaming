@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-13T17:56:09.289208+00:00",
+  "updated_at_utc": "2026-12-14T03:09:53.003169+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SZA",
+        "title": "Kill Bill (feat. Doja Cat)",
+        "detected_at_utc": "2026-12-14T03:09:52.466309+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Yellow",
@@ -182,6 +187,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Michael Jackson",
+        "title": "The Way You Make Me Feel (2012 Remaster)",
+        "detected_at_utc": "2026-12-14T03:09:52.466219+00:00"
+      },
       {
         "artist": "U2",
         "title": "Running to Stand Still",
