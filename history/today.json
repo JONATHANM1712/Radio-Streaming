@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T15:05:05.258865+00:00",
+  "updated_at_utc": "2026-12-14T15:06:10.168933+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Keala Settle & The Greatest Showman Ensemble",
+        "title": "This Is Me",
+        "detected_at_utc": "2026-12-14T15:06:05.799663+00:00"
+      },
       {
         "artist": "Padi",
         "title": "Sesuatu Yang Indah",
@@ -525,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Bad Romance",
+        "detected_at_utc": "2026-12-14T15:06:04.094672+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "thank u, next",
