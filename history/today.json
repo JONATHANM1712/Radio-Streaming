@@ -1,8 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T03:47:32.864464+00:00",
+  "updated_at_utc": "2026-12-14T03:48:37.495524+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Beyoncé",
+        "title": "Love On Top",
+        "detected_at_utc": "2026-12-14T03:48:32.686011+00:00"
+      },
       {
         "artist": "Audy",
         "title": "Janji Di Atas Ingkar (Mendua)",
@@ -135,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Calvin Harris & Disciples",
+        "title": "How Deep Is Your Love",
+        "detected_at_utc": "2026-12-14T03:48:34.749107+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
@@ -292,6 +302,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Tears for Fears",
+        "title": "Sowing The Seeds Of Love",
+        "detected_at_utc": "2026-12-14T03:48:36.711068+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Will You Remember?",
