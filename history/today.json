@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-14T17:24:33.736453+00:00",
+  "updated_at_utc": "2026-12-14T17:25:36.285386+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Maroon 5",
+        "title": "Nothing Lasts Forever",
+        "detected_at_utc": "2026-12-14T17:25:36.080216+00:00"
+      },
       {
         "artist": "Paloma Faith",
         "title": "Only Love Can Hurt Like This",
