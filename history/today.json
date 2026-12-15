@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:19:02.864594+00:00",
+  "updated_at_utc": "2026-12-15T14:21:08.399500+00:00",
   "stations": {
     "kis": [
       {
@@ -515,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "OneRepublic",
+        "title": "Stop and Stare",
+        "detected_at_utc": "2026-12-15T14:21:07.944149+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
