@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T16:54:37.301860+00:00",
+  "updated_at_utc": "2026-12-15T16:56:01.110056+00:00",
   "stations": {
     "kis": [
       {
@@ -700,6 +700,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Blue",
+        "title": "Best In Me",
+        "detected_at_utc": "2026-12-15T16:56:00.996041+00:00"
+      },
       {
         "artist": "Akon",
         "title": "Lonely",
