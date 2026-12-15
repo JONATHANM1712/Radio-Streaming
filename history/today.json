@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:19:06.621969+00:00",
+  "updated_at_utc": "2026-12-15T06:21:09.912193+00:00",
   "stations": {
     "kis": [
       {
@@ -547,6 +547,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lenny Kravitz",
+        "title": "Sugar",
+        "detected_at_utc": "2026-12-15T06:21:09.792994+00:00"
+      },
       {
         "artist": "FireHouse",
         "title": "Her for You",
