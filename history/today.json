@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-15T17:03:49.166510+00:00",
+  "updated_at_utc": "2026-12-15T17:04:51.775076+00:00",
   "stations": {
     "kis": [
       {
@@ -27,6 +27,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Prince",
+        "title": "Little Red Corvette (2019 Remaster)",
+        "detected_at_utc": "2026-12-15T17:04:50.108596+00:00"
+      },
       {
         "artist": "Genesis",
         "title": "Alone Tonight (2007 Remaster)",
