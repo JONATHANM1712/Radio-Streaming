@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T04:33:39.143651+00:00",
+  "updated_at_utc": "2026-12-15T04:34:41.918651+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Weeknd",
+        "title": "Out of Time",
+        "detected_at_utc": "2026-12-15T04:33:45.937874+00:00"
+      },
       {
         "artist": "Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
