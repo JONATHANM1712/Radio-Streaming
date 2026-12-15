@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T16:51:39.382707+00:00",
+  "updated_at_utc": "2026-12-15T16:53:34.553522+00:00",
   "stations": {
     "kis": [
       {
@@ -1402,6 +1402,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madonna",
+        "title": "Take a Bow",
+        "detected_at_utc": "2026-12-15T16:53:34.436483+00:00"
+      },
       {
         "artist": "Kris Kross",
         "title": "Da Streets Ain't Right (LP Version)",
