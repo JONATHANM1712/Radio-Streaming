@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T13:57:02.944557+00:00",
+  "updated_at_utc": "2026-12-15T13:58:07.500778+00:00",
   "stations": {
     "kis": [
       {
@@ -491,6 +491,11 @@
     ],
     "jak": [
       {
+        "artist": "Fifth Harmony",
+        "title": "I'm In Love With a Monster",
+        "detected_at_utc": "2026-12-15T13:57:12.532391+00:00"
+      },
+      {
         "artist": "Kelly Clarkson",
         "title": "My Life Would Suck Without You",
         "detected_at_utc": "2026-12-15T13:56:09.481797+00:00"
@@ -962,6 +967,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Modern Talking",
+        "title": "Cheri Cheri Lady",
+        "detected_at_utc": "2026-12-15T13:58:05.519393+00:00"
+      },
       {
         "artist": "Amy Grant",
         "title": "Big Yellow Taxi",
