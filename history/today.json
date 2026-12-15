@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:30:31.248824+00:00",
+  "updated_at_utc": "2026-12-15T14:31:36.019133+00:00",
   "stations": {
     "kis": [
       {
@@ -530,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-15T14:30:38.202029+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Die For You",
