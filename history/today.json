@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-15T17:16:07.947683+00:00",
+  "updated_at_utc": "2026-12-15T17:17:10.673715+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gracie Abrams",
+        "title": "Hit the Wall",
+        "detected_at_utc": "2026-12-15T17:16:27.964410+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Survivor",
