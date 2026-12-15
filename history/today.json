@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T03:58:15.263522+00:00",
+  "updated_at_utc": "2026-12-15T03:59:19.622691+00:00",
   "stations": {
     "kis": [
       {
@@ -116,6 +116,11 @@
     ],
     "jak": [
       {
+        "artist": "Camila Cabello",
+        "title": "Havana (feat. Young Thug)",
+        "detected_at_utc": "2026-12-15T03:59:16.144805+00:00"
+      },
+      {
         "artist": "Robin Thicke",
         "title": "The Sweetest Love",
         "detected_at_utc": "2026-12-15T03:55:07.442812+00:00"
@@ -217,6 +222,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Roxette",
+        "title": "Fading Like A Flower (Every Time You Leave)",
+        "detected_at_utc": "2026-12-15T03:58:59.927676+00:00"
+      },
       {
         "artist": "Tears for Fears",
         "title": "Everybody Wants to Rule the World",
