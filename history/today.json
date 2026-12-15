@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T10:57:51.775468+00:00",
+  "updated_at_utc": "2026-12-15T10:59:57.520030+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fifth Harmony",
+        "title": "Work from Home (feat. Ty Dolla $ign)",
+        "detected_at_utc": "2026-12-15T10:59:57.159821+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Watermelon Sugar",
