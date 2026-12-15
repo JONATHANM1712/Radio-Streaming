@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:13:00.395101+00:00",
+  "updated_at_utc": "2026-12-15T06:16:02.853688+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "XO",
+        "detected_at_utc": "2026-12-15T06:16:02.723328+00:00"
+      },
       {
         "artist": "NIKI",
         "title": "Take A Chance With Me",
