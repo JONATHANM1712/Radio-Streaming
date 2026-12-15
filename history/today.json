@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T13:44:44.670257+00:00",
+  "updated_at_utc": "2026-12-15T13:45:47.410109+00:00",
   "stations": {
     "kis": [
       {
@@ -476,6 +476,11 @@
     ],
     "jak": [
       {
+        "artist": "David Cook",
+        "title": "Always Be My Baby (American Idol Studio Version)",
+        "detected_at_utc": "2026-12-15T13:45:46.490797+00:00"
+      },
+      {
         "artist": "The Killers",
         "title": "Mr. Brightside",
         "detected_at_utc": "2026-12-15T13:44:44.533387+00:00"
@@ -927,6 +932,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Helloween",
+        "title": "Windmill (2024 Remaster)",
+        "detected_at_utc": "2026-12-15T13:45:34.896085+00:00"
+      },
       {
         "artist": "Queen",
         "title": "Cool Cat",
