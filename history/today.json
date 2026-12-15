@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T07:51:50.901670+00:00",
+  "updated_at_utc": "2026-12-15T07:52:53.723587+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "MAGIC!",
+        "title": "Rude",
+        "detected_at_utc": "2026-12-15T07:52:50.039654+00:00"
+      },
       {
         "artist": "Natasha Bedingfield",
         "title": "Pocketful of Sunshine",
