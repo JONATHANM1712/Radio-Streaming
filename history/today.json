@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T07:40:39.495803+00:00",
+  "updated_at_utc": "2026-12-15T07:42:52.456255+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Post Malone",
+        "title": "Circles",
+        "detected_at_utc": "2026-12-15T07:42:52.292665+00:00"
+      },
       {
         "artist": "Element",
         "title": "Rahasia Hati",
