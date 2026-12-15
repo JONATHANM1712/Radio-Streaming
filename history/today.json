@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-15T17:12:05.128318+00:00",
+  "updated_at_utc": "2026-12-15T17:13:07.778039+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Destiny's Child",
+        "title": "Survivor",
+        "detected_at_utc": "2026-12-15T17:12:23.084053+00:00"
+      },
       {
         "artist": "ROSÉ",
         "title": "new trick",
