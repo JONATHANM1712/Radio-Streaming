@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:10:30.520392+00:00",
+  "updated_at_utc": "2026-12-15T05:11:33.272525+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Patient Zero",
+        "detected_at_utc": "2026-12-15T05:10:34.734384+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Castle on the Hill",
