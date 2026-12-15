@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-15T17:04:51.775076+00:00",
+  "updated_at_utc": "2026-12-15T17:05:54.438972+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Phillip Phillips",
+        "title": "Gone, Gone, Gone",
+        "detected_at_utc": "2026-12-15T17:05:13.096673+00:00"
+      },
       {
         "artist": "Flo Rida",
         "title": "Wild Ones (feat. Sia)",
