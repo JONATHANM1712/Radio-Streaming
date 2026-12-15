@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T11:04:06.561043+00:00",
+  "updated_at_utc": "2026-12-15T11:05:10.861245+00:00",
   "stations": {
     "kis": [
       {
@@ -435,6 +435,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jennifer Lopez",
+        "title": "All I Have",
+        "detected_at_utc": "2026-12-15T11:05:07.950126+00:00"
+      },
       {
         "artist": "Fifth Harmony",
         "title": "Work from Home (feat. Ty Dolla $ign)",
