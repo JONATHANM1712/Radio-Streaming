@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T13:56:00.025350+00:00",
+  "updated_at_utc": "2026-12-15T13:57:02.944557+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "My Life Would Suck Without You",
+        "detected_at_utc": "2026-12-15T13:56:09.481797+00:00"
+      },
       {
         "artist": "Olivia Dean",
         "title": "A Couple Minutes",
