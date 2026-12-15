@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:31:31.111670+00:00",
+  "updated_at_utc": "2026-12-15T06:32:38.710920+00:00",
   "stations": {
     "kis": [
       {
@@ -296,6 +296,11 @@
     ],
     "jak": [
       {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-15T06:31:38.805690+00:00"
+      },
+      {
         "artist": "Tove Lo",
         "title": "Habits (Stay High)",
         "detected_at_utc": "2026-12-15T06:28:19.899434+00:00"
@@ -582,6 +587,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "When In Rome",
+        "title": "The Promise",
+        "detected_at_utc": "2026-12-15T06:31:35.236725+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "Papa Don't Preach",
