@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-15T17:22:39.921479+00:00",
+  "updated_at_utc": "2026-12-15T17:23:42.492360+00:00",
   "stations": {
     "kis": [
       {
@@ -41,6 +41,11 @@
     ],
     "jak": [
       {
+        "artist": "Camila Cabello, Anna Kendrick, Justin Timberlake, Eric Andre, Daveed Diggs & Kid Cudi",
+        "title": "It Takes Two",
+        "detected_at_utc": "2026-12-15T17:23:36.891977+00:00"
+      },
+      {
         "artist": "Incubus",
         "title": "Love Hurts",
         "detected_at_utc": "2026-12-15T17:19:31.762977+00:00"
@@ -77,6 +82,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "Tiger Tiger (Ian Little Remix)",
+        "detected_at_utc": "2026-12-15T17:23:16.661331+00:00"
+      },
       {
         "artist": "Incognito",
         "title": "Talkin' Loud",
