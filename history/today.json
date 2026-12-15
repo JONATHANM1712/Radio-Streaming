@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T10:37:11.464803+00:00",
+  "updated_at_utc": "2026-12-15T10:38:15.903291+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Locked Out of Heaven",
+        "detected_at_utc": "2026-12-15T10:38:12.987952+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
