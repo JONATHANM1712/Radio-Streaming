@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-15T17:17:10.673715+00:00",
+  "updated_at_utc": "2026-12-15T17:19:31.868228+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Incubus",
+        "title": "Love Hurts",
+        "detected_at_utc": "2026-12-15T17:19:31.762977+00:00"
+      },
       {
         "artist": "Gracie Abrams",
         "title": "Hit the Wall",
