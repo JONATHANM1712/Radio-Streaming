@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:21:09.912193+00:00",
+  "updated_at_utc": "2026-12-15T06:22:12.564560+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Alejandro",
+        "detected_at_utc": "2026-12-15T06:21:38.559045+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Satu",
