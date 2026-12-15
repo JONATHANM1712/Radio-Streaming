@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:51:43.149784+00:00",
+  "updated_at_utc": "2026-12-15T06:52:47.951890+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kent Lang",
+        "title": "Every Single Mile",
+        "detected_at_utc": "2026-12-15T06:51:54.329251+00:00"
+      },
       {
         "artist": "Missy Elliott",
         "title": "Get Ur Freak On",
