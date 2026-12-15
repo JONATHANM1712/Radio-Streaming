@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T16:39:18.378786+00:00",
+  "updated_at_utc": "2026-12-15T16:40:21.288344+00:00",
   "stations": {
     "kis": [
       {
@@ -685,6 +685,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JoJo",
+        "title": "Leave (Get Out)",
+        "detected_at_utc": "2026-12-15T16:39:39.478099+00:00"
+      },
       {
         "artist": "Coldplay & BTS",
         "title": "My Universe",
