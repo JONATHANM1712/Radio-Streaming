@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T07:16:57.381926+00:00",
+  "updated_at_utc": "2026-12-15T07:18:16.258669+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Keniasbs",
+        "title": "Antônia (Princesa do Amor)",
+        "detected_at_utc": "2026-12-15T07:18:15.938681+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
