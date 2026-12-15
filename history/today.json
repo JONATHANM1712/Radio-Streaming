@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T15:59:14.867174+00:00",
+  "updated_at_utc": "2026-12-15T16:00:17.831169+00:00",
   "stations": {
     "kis": [
       {
@@ -640,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Steve Aoki & Louis Tomlinson",
+        "title": "Just Hold On",
+        "detected_at_utc": "2026-12-15T15:59:34.401335+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Bye Bye",
