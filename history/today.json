@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:26:24.782081+00:00",
+  "updated_at_utc": "2026-12-15T06:28:20.052851+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tove Lo",
+        "title": "Habits (Stay High)",
+        "detected_at_utc": "2026-12-15T06:28:19.899434+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "Girl On Fire",
