@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:36:51.305957+00:00",
+  "updated_at_utc": "2026-12-15T14:37:56.037050+00:00",
   "stations": {
     "kis": [
       {
@@ -536,6 +536,11 @@
     ],
     "jak": [
       {
+        "artist": "Tulus",
+        "title": "Hati-Hati di Jalan",
+        "detected_at_utc": "2026-12-15T14:37:53.948791+00:00"
+      },
+      {
         "artist": "Madonna",
         "title": "4 Minutes (feat. Justin Timberlake & Timbaland)",
         "detected_at_utc": "2026-12-15T14:34:46.324321+00:00"
@@ -1067,6 +1072,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Def Leppard",
+        "title": "Rocket",
+        "detected_at_utc": "2026-12-15T14:37:48.323445+00:00"
+      },
       {
         "artist": "Lionel Richie",
         "title": "All Night Long (All Night)",
