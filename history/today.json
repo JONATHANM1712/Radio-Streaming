@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:42:46.853601+00:00",
+  "updated_at_utc": "2026-12-15T05:43:49.530332+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Borgia",
+        "title": "Roxanne (feat. Arizona Zervas) [Remix]",
+        "detected_at_utc": "2026-12-15T05:43:18.375085+00:00"
+      },
       {
         "artist": "Arizona Zervas",
         "title": "ROXANNE",
