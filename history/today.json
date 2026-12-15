@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T16:58:04.910593+00:00",
+  "updated_at_utc": "2026-12-15T16:59:07.707673+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Paramore",
+        "title": "The Only Exception",
+        "detected_at_utc": "2026-12-15T16:58:42.572156+00:00"
+      },
       {
         "artist": "Michael Learns to Rock",
         "title": "I'm Gonna Be Around (Remastered)",
