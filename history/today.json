@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:09:54.871114+00:00",
+  "updated_at_utc": "2026-12-15T06:11:57.773293+00:00",
   "stations": {
     "kis": [
       {
@@ -527,6 +527,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stevie Wonder",
+        "title": "Sir Duke",
+        "detected_at_utc": "2026-12-15T06:11:57.659451+00:00"
+      },
       {
         "artist": "Chaka Khan",
         "title": "I Feel for You",
