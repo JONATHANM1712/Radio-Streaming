@@ -1,15 +1,32 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-15T17:00:10.588754+00:00",
+  "updated_at_utc": "2026-12-15T17:01:13.209869+00:00",
   "stations": {
-    "kis": [],
+    "kis": [
+      {
+        "artist": "Paramore",
+        "title": "The Only Exception",
+        "detected_at_utc": "2026-12-15T17:00:45.274059+00:00"
+      }
+    ],
     "jak": [
+      {
+        "artist": "Flo Rida",
+        "title": "Wild Ones (feat. Sia)",
+        "detected_at_utc": "2026-12-15T17:01:08.297160+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
         "detected_at_utc": "2026-12-15T17:00:07.042411+00:00"
       }
     ],
-    "most": []
+    "most": [
+      {
+        "artist": "Genesis",
+        "title": "Alone Tonight (2007 Remaster)",
+        "detected_at_utc": "2026-12-15T17:00:43.805924+00:00"
+      }
+    ]
   }
 }
