@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:10:17.399071+00:00",
+  "updated_at_utc": "2026-12-15T14:11:28.619029+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Dean",
+        "title": "A Couple Minutes",
+        "detected_at_utc": "2026-12-15T14:11:28.285717+00:00"
+      },
       {
         "artist": "Snow Patrol",
         "title": "Chasing Cars",
