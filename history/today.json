@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T15:31:14.680897+00:00",
+  "updated_at_utc": "2026-12-15T15:33:39.114165+00:00",
   "stations": {
     "kis": [
       {
@@ -600,6 +600,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Michelle Branch",
+        "title": "All You Wanted",
+        "detected_at_utc": "2026-12-15T15:33:38.811652+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
