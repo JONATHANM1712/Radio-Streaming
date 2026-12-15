@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:59:07.511471+00:00",
+  "updated_at_utc": "2026-12-15T06:00:10.090549+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Grenade",
+        "detected_at_utc": "2026-12-15T05:59:40.360346+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "XO",
@@ -502,6 +507,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Milli Vanilli",
+        "title": "Girl You Know It's True (Maxi Version) [Super Club Mix]",
+        "detected_at_utc": "2026-12-15T05:59:39.643586+00:00"
+      },
       {
         "artist": "The Cure",
         "title": "Just Like Heaven",
