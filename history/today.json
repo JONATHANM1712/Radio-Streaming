@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T07:31:17.781760+00:00",
+  "updated_at_utc": "2026-12-15T07:32:37.989447+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fort Minor",
+        "title": "Believe Me (feat. Bobo & Styles of Beyond)",
+        "detected_at_utc": "2026-12-15T07:32:37.819494+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "IDGAF",
