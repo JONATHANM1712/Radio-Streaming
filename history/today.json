@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T15:35:48.137548+00:00",
+  "updated_at_utc": "2026-12-15T15:37:50.597335+00:00",
   "stations": {
     "kis": [
       {
@@ -610,6 +610,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chillos",
+        "title": "Angel Baby (TikTok Mashup)",
+        "detected_at_utc": "2026-12-15T15:37:50.295572+00:00"
+      },
       {
         "artist": "Michelle Branch",
         "title": "All You Wanted",
