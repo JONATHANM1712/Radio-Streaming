@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:41:44.188493+00:00",
+  "updated_at_utc": "2026-12-15T05:42:46.853601+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Arizona Zervas",
+        "title": "ROXANNE",
+        "detected_at_utc": "2026-12-15T05:42:17.206200+00:00"
+      },
       {
         "artist": "No Doubt",
         "title": "Hey Baby",
