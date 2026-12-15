@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:15:38.863788+00:00",
+  "updated_at_utc": "2026-12-15T05:17:08.422621+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Base Jam",
+        "title": "Bermimpi",
+        "detected_at_utc": "2026-12-15T05:17:08.292578+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Shut Up and Drive",
