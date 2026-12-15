@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:59:18.617927+00:00",
+  "updated_at_utc": "2026-12-15T07:00:23.344160+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nick Jonas",
+        "title": "Jealous",
+        "detected_at_utc": "2026-12-15T07:00:02.959945+00:00"
+      },
       {
         "artist": "Selena",
         "title": "I Could Fall In Love",
@@ -637,6 +642,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madness",
+        "title": "Our House",
+        "detected_at_utc": "2026-12-15T07:00:09.254472+00:00"
+      },
       {
         "artist": "Hole",
         "title": "Malibu",
