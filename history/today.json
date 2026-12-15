@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T07:26:09.943412+00:00",
+  "updated_at_utc": "2026-12-15T07:28:32.544358+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dua Lipa",
+        "title": "IDGAF",
+        "detected_at_utc": "2026-12-15T07:28:32.403493+00:00"
+      },
       {
         "artist": "Hoobastank",
         "title": "The Reason",
