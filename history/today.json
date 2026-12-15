@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T07:56:58.631346+00:00",
+  "updated_at_utc": "2026-12-15T07:58:15.284297+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAUV",
+        "title": "Paris in the Rain",
+        "detected_at_utc": "2026-12-15T07:58:15.118215+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
