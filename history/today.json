@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:35:46.185219+00:00",
+  "updated_at_utc": "2026-12-15T14:36:51.305957+00:00",
   "stations": {
     "kis": [
       {
@@ -1067,6 +1067,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lionel Richie",
+        "title": "All Night Long (All Night)",
+        "detected_at_utc": "2026-12-15T14:36:46.618594+00:00"
+      },
       {
         "artist": "Various Artists",
         "title": "Ultimate 80s Workout (Warm Up Workout Soundtrack 114BPM-118BPM)",
