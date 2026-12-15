@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T07:06:39.444547+00:00",
+  "updated_at_utc": "2026-12-15T07:07:44.400255+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "Up&Up",
+        "detected_at_utc": "2026-12-15T07:07:42.559790+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
