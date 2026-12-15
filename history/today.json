@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:34:41.499401+00:00",
+  "updated_at_utc": "2026-12-15T14:35:46.185219+00:00",
   "stations": {
     "kis": [
       {
@@ -535,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Madonna",
+        "title": "4 Minutes (feat. Justin Timberlake & Timbaland)",
+        "detected_at_utc": "2026-12-15T14:34:46.324321+00:00"
+      },
       {
         "artist": "Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
