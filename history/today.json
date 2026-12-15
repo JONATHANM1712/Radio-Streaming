@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T16:31:06.429513+00:00",
+  "updated_at_utc": "2026-12-15T16:32:30.301919+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Audy",
+        "title": "Dibalas Dengan Dusta (Remastered)",
+        "detected_at_utc": "2026-12-15T16:32:30.194921+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
