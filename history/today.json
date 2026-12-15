@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T04:36:41.096167+00:00",
+  "updated_at_utc": "2026-12-15T04:37:43.953233+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Busta Rhymes & Mariah Carey",
+        "title": "I Know What You Want (feat. Flipmode Squad)",
+        "detected_at_utc": "2026-12-15T04:36:49.960922+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Out of Time",
