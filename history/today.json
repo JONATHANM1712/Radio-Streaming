@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:56:28.960751+00:00",
+  "updated_at_utc": "2026-12-15T14:57:33.889877+00:00",
   "stations": {
     "kis": [
       {
@@ -566,6 +566,11 @@
     ],
     "jak": [
       {
+        "artist": "P!nk",
+        "title": "F**kin' Perfect",
+        "detected_at_utc": "2026-12-15T14:56:43.763756+00:00"
+      },
+      {
         "artist": "Bruno Mars",
         "title": "Versace On The Floor",
         "detected_at_utc": "2026-12-15T14:52:33.317171+00:00"
@@ -1117,6 +1122,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Californication",
+        "detected_at_utc": "2026-12-15T14:56:31.853190+00:00"
+      },
       {
         "artist": "Red Hot Chili Peppers",
         "title": "Fire (Live)",
