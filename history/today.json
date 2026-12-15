@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T07:39:36.614071+00:00",
+  "updated_at_utc": "2026-12-15T07:40:39.495803+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Element",
+        "title": "Rahasia Hati",
+        "detected_at_utc": "2026-12-15T07:39:47.943404+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
