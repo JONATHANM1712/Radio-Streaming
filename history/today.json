@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T15:43:41.686604+00:00",
+  "updated_at_utc": "2026-12-15T15:44:44.603130+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Chantal Kreviazuk",
+        "title": "Leaving On a Jet Plane",
+        "detected_at_utc": "2026-12-15T15:43:42.588662+00:00"
+      },
       {
         "artist": "Melly Goeslaw",
         "title": "Bimbang",
@@ -615,6 +620,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Mencuri Hati",
+        "detected_at_utc": "2026-12-15T15:44:06.729080+00:00"
+      },
       {
         "artist": "Troye Sivan",
         "title": "Angel Baby",
