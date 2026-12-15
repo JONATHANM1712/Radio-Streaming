@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T07:35:23.897688+00:00",
+  "updated_at_utc": "2026-12-15T07:36:26.894648+00:00",
   "stations": {
     "kis": [
       {
@@ -366,6 +366,11 @@
     ],
     "jak": [
       {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-15T07:35:42.036270+00:00"
+      },
+      {
         "artist": "Fort Minor",
         "title": "Believe Me (feat. Bobo & Styles of Beyond)",
         "detected_at_utc": "2026-12-15T07:32:37.819494+00:00"
@@ -722,6 +727,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mr. Big",
+        "title": "Green-Tinted Sixties Mind",
+        "detected_at_utc": "2026-12-15T07:35:29.531576+00:00"
+      },
       {
         "artist": "Eurythmics",
         "title": "There Must Be an Angel (Playing With My Heart)",
