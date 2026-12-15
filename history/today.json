@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:13:02.169127+00:00",
+  "updated_at_utc": "2026-12-15T05:14:04.958347+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Favorite Girl",
+        "detected_at_utc": "2026-12-15T05:13:38.877686+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
