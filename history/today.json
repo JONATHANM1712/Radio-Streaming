@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:37:55.186947+00:00",
+  "updated_at_utc": "2026-12-15T06:38:59.980738+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Protonema",
+        "title": "Rinduku Adinda",
+        "detected_at_utc": "2026-12-15T06:38:55.191075+00:00"
+      },
       {
         "artist": "Relish",
         "title": "You I'm Thinking Of",
@@ -592,6 +597,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "ABBA",
+        "title": "The Winner Takes It All",
+        "detected_at_utc": "2026-12-15T06:37:56.357925+00:00"
+      },
       {
         "artist": "Pink Floyd",
         "title": "Another Brick In The Wall (Part 2)",
