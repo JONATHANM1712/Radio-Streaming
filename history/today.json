@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:16:02.853688+00:00",
+  "updated_at_utc": "2026-12-15T06:17:05.495997+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Dewa 19",
+        "title": "Satu",
+        "detected_at_utc": "2026-12-15T06:16:31.953420+00:00"
+      },
       {
         "artist": "Ott",
         "title": "Let Me In",
@@ -537,6 +542,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "FireHouse",
+        "title": "Her for You",
+        "detected_at_utc": "2026-12-15T06:16:03.065739+00:00"
+      },
       {
         "artist": "Stevie Wonder",
         "title": "Sir Duke",
