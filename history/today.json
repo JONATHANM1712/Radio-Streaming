@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T16:38:15.579278+00:00",
+  "updated_at_utc": "2026-12-15T16:39:18.378786+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ahmad Band",
+        "title": "Sudah",
+        "detected_at_utc": "2026-12-15T16:39:17.017096+00:00"
+      },
       {
         "artist": "Evan & Jaron",
         "title": "The Distance (LP Version)",
