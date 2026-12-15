@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T15:06:14.735722+00:00",
+  "updated_at_utc": "2026-12-15T15:07:23.357147+00:00",
   "stations": {
     "kis": [
       {
@@ -570,6 +570,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-15T15:07:23.035439+00:00"
+      },
       {
         "artist": "Nico & Vinz",
         "title": "That's How You Know (feat. Kid Ink & Bebe Rexha)",
