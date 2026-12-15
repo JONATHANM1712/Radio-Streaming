@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T13:48:48.841633+00:00",
+  "updated_at_utc": "2026-12-15T13:49:56.390149+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-15T13:49:56.274362+00:00"
+      },
       {
         "artist": "David Cook",
         "title": "Always Be My Baby (American Idol Studio Version)",
