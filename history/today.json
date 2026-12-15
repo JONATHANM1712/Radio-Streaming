@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T04:46:03.136260+00:00",
+  "updated_at_utc": "2026-12-15T04:47:06.027953+00:00",
   "stations": {
     "kis": [
       {
@@ -165,6 +165,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Clean Bandit",
+        "title": "Rockabye (feat. Sean Paul & Anne-Marie)",
+        "detected_at_utc": "2026-12-15T04:47:04.573791+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
