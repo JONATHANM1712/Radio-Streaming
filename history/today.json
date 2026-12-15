@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T08:04:07.636412+00:00",
+  "updated_at_utc": "2026-12-15T08:05:10.407414+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Zedd",
+        "title": "I Want You To Know (feat. Selena Gomez)",
+        "detected_at_utc": "2026-12-15T08:05:07.946504+00:00"
+      },
       {
         "artist": "Layla Kaylif",
         "title": "Shakespeare In Love",
@@ -395,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fun.",
+        "title": "We Are Young (feat. Janelle Monáe)",
+        "detected_at_utc": "2026-12-15T08:04:23.789086+00:00"
+      },
       {
         "artist": "LAUV",
         "title": "Paris in the Rain",
