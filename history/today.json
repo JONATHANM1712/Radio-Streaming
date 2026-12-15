@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T15:44:44.603130+00:00",
+  "updated_at_utc": "2026-12-15T15:45:47.854441+00:00",
   "stations": {
     "kis": [
       {
@@ -620,6 +620,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Timbaland",
+        "title": "Give It To Me (feat. Justin Timberlake & Nelly Furtado)",
+        "detected_at_utc": "2026-12-15T15:45:08.075801+00:00"
+      },
       {
         "artist": "RAN",
         "title": "Mencuri Hati",
