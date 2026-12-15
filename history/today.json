@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T04:14:01.152381+00:00",
+  "updated_at_utc": "2026-12-15T04:16:00.697812+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-15T04:16:00.392022+00:00"
+      },
       {
         "artist": "Sam Smith",
         "title": "I'm Not the Only One",
