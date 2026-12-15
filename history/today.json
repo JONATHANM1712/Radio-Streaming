@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:33:36.704523+00:00",
+  "updated_at_utc": "2026-12-15T14:34:41.499401+00:00",
   "stations": {
     "kis": [
       {
@@ -1062,6 +1062,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Various Artists",
+        "title": "Ultimate 80s Workout (Warm Up Workout Soundtrack 114BPM-118BPM)",
+        "detected_at_utc": "2026-12-15T14:33:38.643316+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Electric Blue",
