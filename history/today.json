@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T15:09:32.666484+00:00",
+  "updated_at_utc": "2026-12-15T15:11:35.648875+00:00",
   "stations": {
     "kis": [
       {
@@ -575,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "David Guetta",
+        "title": "Without You (feat. Usher)",
+        "detected_at_utc": "2026-12-15T15:11:35.333181+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
