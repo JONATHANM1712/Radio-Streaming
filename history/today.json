@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:06:02.674416+00:00",
+  "updated_at_utc": "2026-12-15T14:07:07.089668+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Frankie J",
+        "title": "Obsession (No Es Amor) [feat. Baby Bash]",
+        "detected_at_utc": "2026-12-15T14:06:57.496796+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "Problem (feat. Iggy Azalea)",
@@ -987,6 +992,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Chic",
+        "title": "Everybody Dance",
+        "detected_at_utc": "2026-12-15T14:06:57.496725+00:00"
+      },
       {
         "artist": "Aswad",
         "title": "Next To You",
