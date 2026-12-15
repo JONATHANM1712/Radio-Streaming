@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:46:19.980603+00:00",
+  "updated_at_utc": "2026-12-15T05:47:22.906579+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lenny Kravitz",
+        "title": "If You Can't Say No",
+        "detected_at_utc": "2026-12-15T05:46:50.949635+00:00"
+      },
       {
         "artist": "Tangga",
         "title": "Cinta Tak Mungkin Berhenti",
