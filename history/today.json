@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:51:26.581054+00:00",
+  "updated_at_utc": "2026-12-15T05:52:29.219276+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "Send My Love (To Your New Lover)",
+        "detected_at_utc": "2026-12-15T05:51:57.608556+00:00"
+      },
       {
         "artist": "Lenny Kravitz",
         "title": "If You Can't Say No",
@@ -477,6 +482,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dido",
+        "title": "Thank You",
+        "detected_at_utc": "2026-12-15T05:52:27.622294+00:00"
+      },
       {
         "artist": "冰块先生",
         "title": "封存室",
