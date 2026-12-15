@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T16:05:25.233627+00:00",
+  "updated_at_utc": "2026-12-15T16:06:47.222938+00:00",
   "stations": {
     "kis": [
       {
@@ -645,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Elliott Yamin",
+        "title": "Wait for You",
+        "detected_at_utc": "2026-12-15T16:06:46.938089+00:00"
+      },
       {
         "artist": "Steve Aoki & Louis Tomlinson",
         "title": "Just Hold On",
