@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:57:06.934681+00:00",
+  "updated_at_utc": "2026-12-15T05:59:07.511471+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bravo All Stars",
+        "title": "Let the Music Heal Your Soul",
+        "detected_at_utc": "2026-12-15T05:59:07.415161+00:00"
+      },
       {
         "artist": "Mamas Gun",
         "title": "Pots of Gold",
