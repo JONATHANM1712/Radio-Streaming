@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T15:51:59.263992+00:00",
+  "updated_at_utc": "2026-12-15T15:53:02.263657+00:00",
   "stations": {
     "kis": [
       {
@@ -631,6 +631,11 @@
     ],
     "jak": [
       {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-15T15:52:22.404216+00:00"
+      },
+      {
         "artist": "Adrian Khalif",
         "title": "2001x",
         "detected_at_utc": "2026-12-15T15:48:15.031142+00:00"
@@ -1257,6 +1262,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Faith No More",
+        "title": "A Small Victory",
+        "detected_at_utc": "2026-12-15T15:53:00.476373+00:00"
+      },
       {
         "artist": "Elton John",
         "title": "Nikita",
