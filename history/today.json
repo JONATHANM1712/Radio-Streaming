@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:54:57.296572+00:00",
+  "updated_at_utc": "2026-12-15T06:59:18.617927+00:00",
   "stations": {
     "kis": [
       {
@@ -320,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-15T06:59:18.277253+00:00"
+      },
       {
         "artist": "James Arthur",
         "title": "Say You Won't Let Go",
