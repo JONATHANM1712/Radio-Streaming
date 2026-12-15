@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T04:05:25.218889+00:00",
+  "updated_at_utc": "2026-12-15T04:06:30.233756+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "DJ Snake",
+        "title": "Let Me Love You (feat. Justin Bieber)",
+        "detected_at_utc": "2026-12-15T04:05:37.390823+00:00"
+      },
       {
         "artist": "Emilia",
         "title": "Big Big World",
@@ -120,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Click Five",
+        "title": "Jenny",
+        "detected_at_utc": "2026-12-15T04:05:37.065953+00:00"
+      },
       {
         "artist": "Camila Cabello",
         "title": "Havana (feat. Young Thug)",
