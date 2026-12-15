@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T16:56:01.110056+00:00",
+  "updated_at_utc": "2026-12-15T16:58:04.910593+00:00",
   "stations": {
     "kis": [
       {
@@ -700,6 +700,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-15T16:58:04.752160+00:00"
+      },
       {
         "artist": "Blue",
         "title": "Best In Me",
