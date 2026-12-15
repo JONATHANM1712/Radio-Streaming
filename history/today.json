@@ -1,8 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T14:51:29.942541+00:00",
+  "updated_at_utc": "2026-12-15T14:52:34.761262+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Whigfield",
+        "title": "Junto A Ti",
+        "detected_at_utc": "2026-12-15T14:52:18.100725+00:00"
+      },
       {
         "artist": "Whigfield",
         "title": "Close to You",
@@ -551,6 +556,11 @@
     ],
     "jak": [
       {
+        "artist": "Bruno Mars",
+        "title": "Versace On The Floor",
+        "detected_at_utc": "2026-12-15T14:52:33.317171+00:00"
+      },
+      {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
         "detected_at_utc": "2026-12-15T14:51:29.606350+00:00"
@@ -1097,6 +1107,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Californication",
+        "detected_at_utc": "2026-12-15T14:52:21.486888+00:00"
+      },
       {
         "artist": "Bon Jovi",
         "title": "Always",
