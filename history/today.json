@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T16:35:13.495502+00:00",
+  "updated_at_utc": "2026-12-15T16:36:35.833146+00:00",
   "stations": {
     "kis": [
       {
@@ -680,6 +680,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay & BTS",
+        "title": "My Universe",
+        "detected_at_utc": "2026-12-15T16:36:35.721351+00:00"
+      },
       {
         "artist": "Audy",
         "title": "Dibalas Dengan Dusta (Remastered)",
