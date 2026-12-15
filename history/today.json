@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T05:27:54.985356+00:00",
+  "updated_at_utc": "2026-12-15T05:28:58.346424+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Niall Horan",
+        "title": "Too Much to Ask",
+        "detected_at_utc": "2026-12-15T05:27:57.241586+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "I'm with You",
