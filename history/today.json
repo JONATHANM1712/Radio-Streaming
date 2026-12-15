@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T13:59:14.127901+00:00",
+  "updated_at_utc": "2026-12-15T14:00:36.945716+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Deorro & Chris Brown",
+        "title": "Five More Hours",
+        "detected_at_utc": "2026-12-15T14:00:36.629879+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "My Life Would Suck Without You",
