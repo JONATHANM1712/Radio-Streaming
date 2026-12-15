@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T06:52:47.951890+00:00",
+  "updated_at_utc": "2026-12-15T06:53:52.533347+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "James Arthur",
+        "title": "Say You Won't Let Go",
+        "detected_at_utc": "2026-12-15T06:52:57.317840+00:00"
+      },
       {
         "artist": "Kent Lang",
         "title": "Every Single Mile",
