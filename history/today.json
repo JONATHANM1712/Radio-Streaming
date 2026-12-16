@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:39:37.999653+00:00",
+  "updated_at_utc": "2026-12-16T15:40:40.727613+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "VIDI",
+        "title": "Status Palsu",
+        "detected_at_utc": "2026-12-16T15:40:22.213685+00:00"
+      },
       {
         "artist": "Alejandro Sanz",
         "title": "The Hardest Day (con the Corrs)",
