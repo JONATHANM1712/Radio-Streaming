@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T14:24:06.420876+00:00",
+  "updated_at_utc": "2026-12-16T14:25:09.249323+00:00",
   "stations": {
     "kis": [
       {
@@ -425,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Major Lazer",
+        "title": "Lean On (feat. MØ & DJ Snake)",
+        "detected_at_utc": "2026-12-16T14:24:45.920613+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
