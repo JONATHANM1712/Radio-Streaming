@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T12:16:51.141889+00:00",
+  "updated_at_utc": "2026-12-16T12:17:53.990982+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Just the Way You Are",
+        "detected_at_utc": "2026-12-16T12:16:59.938577+00:00"
+      },
       {
         "artist": "Glenn Fredly",
         "title": "Kasih Putih",
