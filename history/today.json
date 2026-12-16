@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:22:59.982820+00:00",
+  "updated_at_utc": "2026-12-16T17:24:03.285973+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Arrested Development",
+        "title": "Calling All Ghetto Children",
+        "detected_at_utc": "2026-12-16T17:23:47.448852+00:00"
+      },
       {
         "artist": "Flo Rida",
         "title": "Club Can't Handle Me (feat. David Guetta)",
