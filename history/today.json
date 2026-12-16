@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T14:49:05.020591+00:00",
+  "updated_at_utc": "2026-12-16T14:50:07.874402+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dominic Fike",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-16T14:49:34.791715+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "Gravity",
