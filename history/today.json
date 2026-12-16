@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:18:04.080669+00:00",
+  "updated_at_utc": "2026-12-16T15:20:39.732880+00:00",
   "stations": {
     "kis": [
       {
@@ -485,6 +485,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tompi",
+        "title": "Tak Pernah Setengah Hati",
+        "detected_at_utc": "2026-12-16T15:20:39.616565+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
