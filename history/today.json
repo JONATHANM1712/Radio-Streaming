@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T08:40:05.389316+00:00",
+  "updated_at_utc": "2026-12-16T08:41:08.076608+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-16T08:40:18.343345+00:00"
+      },
       {
         "artist": "Lewis Capaldi",
         "title": "Before You Go",
