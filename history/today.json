@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T16:36:49.239087+00:00",
+  "updated_at_utc": "2026-12-16T16:37:53.693334+00:00",
   "stations": {
     "kis": [
       {
@@ -576,6 +576,11 @@
     ],
     "jak": [
       {
+        "artist": "Chrisye",
+        "title": "Andai Aku Bisa",
+        "detected_at_utc": "2026-12-16T16:37:38.256300+00:00"
+      },
+      {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
         "detected_at_utc": "2026-12-16T16:33:30.982348+00:00"
@@ -1077,6 +1082,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Level 42",
+        "title": "The Sun Goes Down (Living It Up) [7\" Version / Remastered]",
+        "detected_at_utc": "2026-12-16T16:37:04.768323+00:00"
+      },
       {
         "artist": "Basia",
         "title": "Cruising for Bruising",
