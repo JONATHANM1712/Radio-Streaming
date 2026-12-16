@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T16:08:04.985670+00:00",
+  "updated_at_utc": "2026-12-16T16:10:55.126661+00:00",
   "stations": {
     "kis": [
       {
@@ -540,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Patient Zero",
+        "detected_at_utc": "2026-12-16T16:10:54.799116+00:00"
+      },
       {
         "artist": "Olly Murs",
         "title": "Up (feat. Demi Lovato)",
