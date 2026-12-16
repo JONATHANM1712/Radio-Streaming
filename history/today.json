@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T08:06:30.509704+00:00",
+  "updated_at_utc": "2026-12-16T08:08:32.565191+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Winky Wiryawan",
+        "title": "Aura (feat. Afgan & Maxime Bouttier)",
+        "detected_at_utc": "2026-12-16T08:08:32.444978+00:00"
+      },
       {
         "artist": "Daya",
         "title": "Hide Away",
