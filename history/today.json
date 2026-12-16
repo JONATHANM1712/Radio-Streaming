@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T00:58:35.850953+00:00",
+  "updated_at_utc": "2026-12-16T01:00:40.233533+00:00",
   "stations": {
     "kis": [
       {
@@ -97,6 +97,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dewa 19",
+        "title": "Kamulah Satu - Satunya",
+        "detected_at_utc": "2026-12-16T01:00:39.894627+00:00"
+      },
       {
         "artist": "Level 42",
         "title": "The Chinese Way",
