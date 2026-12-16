@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T13:13:06.504212+00:00",
+  "updated_at_utc": "2026-12-16T13:14:09.168987+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "GIGI",
+        "title": "Ku Ingin",
+        "detected_at_utc": "2026-12-16T13:14:04.996738+00:00"
+      },
       {
         "artist": "Tal Bachman",
         "title": "She's So High",
