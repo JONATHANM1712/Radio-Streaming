@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T12:22:22.348319+00:00",
+  "updated_at_utc": "2026-12-16T12:23:25.042116+00:00",
   "stations": {
     "kis": [
       {
@@ -285,6 +285,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-16T12:23:00.234190+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Blank Space",
