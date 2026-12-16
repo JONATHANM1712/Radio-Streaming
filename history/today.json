@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T16:29:40.553922+00:00",
+  "updated_at_utc": "2026-12-16T16:30:45.121278+00:00",
   "stations": {
     "kis": [
       {
@@ -565,6 +565,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nicki Minaj",
+        "title": "Your Love",
+        "detected_at_utc": "2026-12-16T16:30:25.967881+00:00"
+      },
       {
         "artist": "Sia",
         "title": "Snowman",
