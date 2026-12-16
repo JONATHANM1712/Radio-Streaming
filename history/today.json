@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T13:57:03.187560+00:00",
+  "updated_at_utc": "2026-12-16T13:58:43.336793+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Through the Rain",
+        "detected_at_utc": "2026-12-16T13:58:43.008775+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
