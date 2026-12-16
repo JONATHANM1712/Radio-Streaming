@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:09:46.091240+00:00",
+  "updated_at_utc": "2026-12-16T15:10:48.833443+00:00",
   "stations": {
     "kis": [
       {
@@ -475,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gtrazy83",
+        "title": "FOLDED",
+        "detected_at_utc": "2026-12-16T15:10:22.272660+00:00"
+      },
       {
         "artist": "Kehlani",
         "title": "Folded",
