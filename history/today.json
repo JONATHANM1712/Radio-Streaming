@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T11:09:45.777711+00:00",
+  "updated_at_utc": "2026-12-16T11:10:48.684780+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Dean",
+        "title": "A Couple Minutes",
+        "detected_at_utc": "2026-12-16T11:10:48.000265+00:00"
+      },
       {
         "artist": "John Legend",
         "title": "Save Room",
