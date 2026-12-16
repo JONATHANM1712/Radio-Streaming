@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:38:35.249143+00:00",
+  "updated_at_utc": "2026-12-16T15:39:37.999653+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ray J",
+        "title": "One Wish",
+        "detected_at_utc": "2026-12-16T15:39:09.427141+00:00"
+      },
       {
         "artist": "Fun.",
         "title": "Some Nights",
