@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T07:33:10.969384+00:00",
+  "updated_at_utc": "2026-12-16T07:35:14.557753+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "When I Was Your Man",
+        "detected_at_utc": "2026-12-16T07:35:14.187475+00:00"
+      },
       {
         "artist": "Shiran Saliya",
         "title": "Mage Diwiyata",
