@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:33:14.011197+00:00",
+  "updated_at_utc": "2026-12-16T15:34:16.705833+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fun.",
+        "title": "Some Nights",
+        "detected_at_utc": "2026-12-16T15:34:03.170168+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
