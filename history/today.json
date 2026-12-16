@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T13:25:34.899939+00:00",
+  "updated_at_utc": "2026-12-16T13:26:37.547402+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-16T13:26:21.365848+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "Story Of My Life",
