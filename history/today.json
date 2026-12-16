@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T01:06:02.401838+00:00",
+  "updated_at_utc": "2026-12-16T01:07:18.964155+00:00",
   "stations": {
     "kis": [
       {
@@ -107,6 +107,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Arcadia",
+        "title": "Election Day (Single Version) [2010 Remastered Version]",
+        "detected_at_utc": "2026-12-16T01:06:26.049249+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Kamulah Satu - Satunya",
