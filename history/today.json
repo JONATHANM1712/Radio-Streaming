@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T11:25:12.890208+00:00",
+  "updated_at_utc": "2026-12-16T11:26:18.041391+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MAGIC!",
+        "title": "Rude",
+        "detected_at_utc": "2026-12-16T11:26:17.827371+00:00"
+      },
       {
         "artist": "Olivia Dean",
         "title": "A Couple Minutes",
