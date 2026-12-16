@@ -1,8 +1,14 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:01:18.903905+00:00",
+  "updated_at_utc": "2026-12-16T17:02:22.006877+00:00",
   "stations": {
-    "kis": [],
+    "kis": [
+      {
+        "artist": "Frankie J",
+        "title": "Don't Wanna Try (Spanglish)",
+        "detected_at_utc": "2026-12-16T17:01:27.818600+00:00"
+      }
+    ],
     "jak": [
       {
         "artist": "OneRepublic",
