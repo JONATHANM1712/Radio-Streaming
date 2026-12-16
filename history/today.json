@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T14:27:15.053508+00:00",
+  "updated_at_utc": "2026-12-16T14:28:18.100294+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Travis",
+        "title": "Closer",
+        "detected_at_utc": "2026-12-16T14:27:52.685966+00:00"
+      },
       {
         "artist": "Major Lazer",
         "title": "Lean On (feat. MØ & DJ Snake)",
