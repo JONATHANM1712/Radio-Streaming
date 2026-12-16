@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T12:50:19.568734+00:00",
+  "updated_at_utc": "2026-12-16T12:53:06.792756+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taio Cruz",
+        "title": "Hangover (feat. Flo Rida)",
+        "detected_at_utc": "2026-12-16T12:53:06.683271+00:00"
+      },
       {
         "artist": "HIVI!",
         "title": "Satu-Satunya",
