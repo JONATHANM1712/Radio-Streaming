@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T07:46:44.613034+00:00",
+  "updated_at_utc": "2026-12-16T07:47:52.360062+00:00",
   "stations": {
     "kis": [
       {
@@ -222,6 +222,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bebi Romeo",
+        "title": "Bunga Terakhir",
+        "detected_at_utc": "2026-12-16T07:47:39.814615+00:00"
+      },
       {
         "artist": "Suzanne Vega",
         "title": "Caramel",
