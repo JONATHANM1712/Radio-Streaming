@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T13:48:32.444109+00:00",
+  "updated_at_utc": "2026-12-16T13:50:16.216962+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Travie McCoy",
+        "title": "Billionaire (feat. Bruno Mars)",
+        "detected_at_utc": "2026-12-16T13:50:15.909673+00:00"
+      },
       {
         "artist": "P!nk",
         "title": "What About Us",
