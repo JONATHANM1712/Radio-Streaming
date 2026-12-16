@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T16:41:14.953130+00:00",
+  "updated_at_utc": "2026-12-16T16:42:19.450179+00:00",
   "stations": {
     "kis": [
       {
@@ -575,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shawn Mendes & Camila Cabello",
+        "title": "Señorita",
+        "detected_at_utc": "2026-12-16T16:41:44.637651+00:00"
+      },
       {
         "artist": "Shawn Mendes & Camilia Cabello",
         "title": "Señorita (Crisologo Remix)",
