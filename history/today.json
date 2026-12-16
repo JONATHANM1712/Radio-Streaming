@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T10:57:24.636398+00:00",
+  "updated_at_utc": "2026-12-16T10:58:27.301268+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Luke Knowles",
+        "title": "Disney Medley Instrumental (Instrumental)",
+        "detected_at_utc": "2026-12-16T10:58:22.863686+00:00"
+      },
       {
         "artist": "Fun.",
         "title": "Carry On",
