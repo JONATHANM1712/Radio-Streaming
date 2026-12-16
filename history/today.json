@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T13:55:58.234970+00:00",
+  "updated_at_utc": "2026-12-16T13:57:03.187560+00:00",
   "stations": {
     "kis": [
       {
@@ -682,6 +682,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duke",
+        "title": "So in Love With You (Remastered 2021)",
+        "detected_at_utc": "2026-12-16T13:57:02.655649+00:00"
+      },
       {
         "artist": "Duke",
         "title": "So in Love With You (Full Intention 7\"Remix)",
