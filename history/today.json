@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T14:52:44.245327+00:00",
+  "updated_at_utc": "2026-12-16T14:53:47.031796+00:00",
   "stations": {
     "kis": [
       {
@@ -455,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Chasing Pavements",
+        "detected_at_utc": "2026-12-16T14:53:45.845387+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "Believer",
