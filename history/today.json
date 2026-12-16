@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:08:43.275001+00:00",
+  "updated_at_utc": "2026-12-16T15:09:46.091240+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sioen",
+        "title": "Cruisin'",
+        "detected_at_utc": "2026-12-16T15:09:28.817870+00:00"
+      },
       {
         "artist": "Sia",
         "title": "Chandelier",
@@ -470,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kehlani",
+        "title": "Folded",
+        "detected_at_utc": "2026-12-16T15:09:18.978757+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Nothing Lasts Forever",
