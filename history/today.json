@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T16:16:06.505484+00:00",
+  "updated_at_utc": "2026-12-16T16:18:06.415286+00:00",
   "stations": {
     "kis": [
       {
@@ -550,6 +550,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Please Please Please",
+        "detected_at_utc": "2026-12-16T16:18:06.094735+00:00"
+      },
       {
         "artist": "Train",
         "title": "Marry Me",
