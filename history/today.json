@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T14:23:03.265560+00:00",
+  "updated_at_utc": "2026-12-16T14:24:06.420876+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gym Class Heroes",
+        "title": "Stereo Hearts (feat. Adam Levine)",
+        "detected_at_utc": "2026-12-16T14:23:56.656593+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Breakaway",
@@ -420,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-16T14:23:43.044848+00:00"
+      },
       {
         "artist": "Sheila On 7",
         "title": "Bila Kau Tak Disampingku",
