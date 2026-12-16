@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:16:39.949571+00:00",
+  "updated_at_utc": "2026-12-16T17:18:53.495976+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Fray",
+        "title": "You Found Me (Acoustic Version)",
+        "detected_at_utc": "2026-12-16T17:18:53.308698+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teman Hidup",
