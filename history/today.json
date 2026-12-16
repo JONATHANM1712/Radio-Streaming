@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T14:41:48.123281+00:00",
+  "updated_at_utc": "2026-12-16T14:44:27.277304+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-16T14:44:27.097724+00:00"
+      },
       {
         "artist": "Diskoria",
         "title": "Balada Insan Muda",
