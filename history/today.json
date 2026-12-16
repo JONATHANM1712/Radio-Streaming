@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:55:43.454119+00:00",
+  "updated_at_utc": "2026-12-16T17:56:46.148694+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-16T17:56:27.868580+00:00"
+      },
       {
         "artist": "Pitbull",
         "title": "I Know You Want Me",
