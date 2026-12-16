@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T13:23:15.799590+00:00",
+  "updated_at_utc": "2026-12-16T13:24:18.556457+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bryan Adams",
+        "title": "Have You Ever Really Loved A Woman? (From \"Don Juan DeMarco\" Soundtrack)",
+        "detected_at_utc": "2026-12-16T13:23:23.425344+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Don't You Remember",
