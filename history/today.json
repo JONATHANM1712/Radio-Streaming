@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T01:01:44.918719+00:00",
+  "updated_at_utc": "2026-12-16T01:06:02.401838+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Meghan Trainor",
+        "title": "Lips Are Movin",
+        "detected_at_utc": "2026-12-16T01:06:02.068950+00:00"
+      },
       {
         "artist": "The Wannadies",
         "title": "You And Me Song",
