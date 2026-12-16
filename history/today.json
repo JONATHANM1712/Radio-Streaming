@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:06:24.037085+00:00",
+  "updated_at_utc": "2026-12-16T15:07:26.849681+00:00",
   "stations": {
     "kis": [
       {
@@ -470,6 +470,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Nothing Lasts Forever",
+        "detected_at_utc": "2026-12-16T15:07:16.087953+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "Believer",
