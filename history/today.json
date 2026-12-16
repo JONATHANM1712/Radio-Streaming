@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T07:31:01.839972+00:00",
+  "updated_at_utc": "2026-12-16T07:32:06.595445+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dua",
+        "title": "Kau",
+        "detected_at_utc": "2026-12-16T07:32:02.971835+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
