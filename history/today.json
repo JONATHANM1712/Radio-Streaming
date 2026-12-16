@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:31:22.377059+00:00",
+  "updated_at_utc": "2026-12-16T17:32:25.287161+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Akon",
+        "title": "Right Now (Na Na Na)",
+        "detected_at_utc": "2026-12-16T17:31:58.498852+00:00"
+      },
       {
         "artist": "Zara Larsson",
         "title": "Ain't My Fault",
