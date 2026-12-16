@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:39:30.435479+00:00",
+  "updated_at_utc": "2026-12-16T17:40:33.179680+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Groove Bandit",
+        "title": "Gelora Asmara",
+        "detected_at_utc": "2026-12-16T17:40:22.123059+00:00"
+      },
       {
         "artist": "Jennifer Lopez",
         "title": "I'm Real (feat. Ja Rule) [Murder Remix]",
@@ -60,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Intentions (feat. Quavo)",
+        "detected_at_utc": "2026-12-16T17:40:08.470745+00:00"
+      },
       {
         "artist": "Mario",
         "title": "Just a Friend 2002 (Radio Edit)",
