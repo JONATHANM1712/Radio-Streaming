@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T14:50:07.874402+00:00",
+  "updated_at_utc": "2026-12-16T14:51:41.355133+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Imagine Dragons",
+        "title": "Believer",
+        "detected_at_utc": "2026-12-16T14:51:41.240594+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
