@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:23:58.412888+00:00",
+  "updated_at_utc": "2026-12-16T15:26:49.984282+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ellie Goulding",
+        "title": "Burn",
+        "detected_at_utc": "2026-12-16T15:26:49.857748+00:00"
+      },
       {
         "artist": "Tompi",
         "title": "Tak Pernah Setengah Hati",
