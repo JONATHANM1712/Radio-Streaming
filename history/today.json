@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:35:25.551352+00:00",
+  "updated_at_utc": "2026-12-16T17:36:28.096568+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jennifer Lopez",
+        "title": "I'm Real (feat. Ja Rule) [Murder Remix]",
+        "detected_at_utc": "2026-12-16T17:36:17.239040+00:00"
+      },
       {
         "artist": "Jennifer Hudson",
         "title": "And I Am Telling You I'm Not Going (Dreamgirls - Motion Picture Soundtrack) [Highlights Version]",
@@ -55,6 +60,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mario",
+        "title": "Just a Friend 2002 (Radio Edit)",
+        "detected_at_utc": "2026-12-16T17:36:03.444169+00:00"
+      },
       {
         "artist": "Akon",
         "title": "Right Now (Na Na Na)",
