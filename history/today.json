@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T10:53:13.886648+00:00",
+  "updated_at_utc": "2026-12-16T10:54:16.625063+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Simple Plan",
+        "title": "Welcome to My Life",
+        "detected_at_utc": "2026-12-16T10:53:14.559028+00:00"
+      },
       {
         "artist": "A Great Big World & Christina Aguilera",
         "title": "Say Something",
@@ -196,6 +201,11 @@
     ],
     "jak": [
       {
+        "artist": "Fun.",
+        "title": "Carry On",
+        "detected_at_utc": "2026-12-16T10:54:15.037026+00:00"
+      },
+      {
         "artist": "Neida",
         "title": "Tenang Saja (feat. Laleilmanino)",
         "detected_at_utc": "2026-12-16T10:53:13.783928+00:00"
@@ -357,6 +367,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stryper",
+        "title": "Honestly",
+        "detected_at_utc": "2026-12-16T10:53:16.566109+00:00"
+      },
       {
         "artist": "Alan Sorrenti",
         "title": "Non So Che Darei",
