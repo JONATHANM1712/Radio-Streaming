@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:22:10.091656+00:00",
+  "updated_at_utc": "2026-12-16T15:23:58.412888+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "Wish You Were Here",
+        "detected_at_utc": "2026-12-16T15:23:58.292687+00:00"
+      },
       {
         "artist": "Ruth Sahanaya",
         "title": "Bawa Daku Pergi",
