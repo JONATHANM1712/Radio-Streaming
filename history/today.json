@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T14:44:27.277304+00:00",
+  "updated_at_utc": "2026-12-16T14:45:30.579519+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Prince",
+        "title": "The Most Beautiful Girl In The World",
+        "detected_at_utc": "2026-12-16T14:44:37.823368+00:00"
+      },
       {
         "artist": "Glenn Fredly",
         "title": "Akhir Cerita Cinta",
@@ -440,6 +445,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "Gravity",
+        "detected_at_utc": "2026-12-16T14:45:28.645815+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Beauty and a Beat (feat. Nicki Minaj)",
