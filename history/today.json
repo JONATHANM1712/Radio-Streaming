@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:54:40.771787+00:00",
+  "updated_at_utc": "2026-12-16T17:55:43.454119+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pitbull",
+        "title": "I Know You Want Me",
+        "detected_at_utc": "2026-12-16T17:55:26.653000+00:00"
+      },
       {
         "artist": "Pitbull",
         "title": "I Know You Want Me (Calle Ocho)",
