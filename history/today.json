@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T08:32:07.590456+00:00",
+  "updated_at_utc": "2026-12-16T08:33:10.406102+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Taylor Swift",
+        "title": "We Are Never Ever Getting Back Together",
+        "detected_at_utc": "2026-12-16T08:32:55.934684+00:00"
+      },
       {
         "artist": "GIGI",
         "title": "Terbang",
@@ -307,6 +312,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Enigma",
+        "title": "Return To Innocence",
+        "detected_at_utc": "2026-12-16T08:32:56.745742+00:00"
+      },
       {
         "artist": "Mark McCafferty",
         "title": "On the Street (III) [II] [I]",
