@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:13:57.798829+00:00",
+  "updated_at_utc": "2026-12-16T15:15:00.495768+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gotye",
+        "title": "Somebody That I Used to Know (feat. Kimbra)",
+        "detected_at_utc": "2026-12-16T15:14:28.489587+00:00"
+      },
       {
         "artist": "Ables",
         "title": "Sombody That I Used to Know",
