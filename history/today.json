@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:27:52.838458+00:00",
+  "updated_at_utc": "2026-12-16T15:30:58.597243+00:00",
   "stations": {
     "kis": [
       {
@@ -495,6 +495,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-16T15:30:58.486589+00:00"
+      },
       {
         "artist": "Ellie Goulding",
         "title": "Burn",
