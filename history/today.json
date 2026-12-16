@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:03:25.140242+00:00",
+  "updated_at_utc": "2026-12-16T17:04:28.430516+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nathan Sykes",
+        "title": "Over and over Again",
+        "detected_at_utc": "2026-12-16T17:03:30.546009+00:00"
+      },
       {
         "artist": "Frankie J",
         "title": "Don't Wanna Try (Spanglish)",
@@ -10,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Meghan Trainor",
+        "title": "Me Too",
+        "detected_at_utc": "2026-12-16T17:04:21.197951+00:00"
+      },
       {
         "artist": "Vinayak",
         "title": "Cartoon network",
