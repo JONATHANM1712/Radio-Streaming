@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T10:58:27.301268+00:00",
+  "updated_at_utc": "2026-12-16T10:59:29.994389+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rich Brian",
+        "title": "100 Degrees",
+        "detected_at_utc": "2026-12-16T10:59:24.728390+00:00"
+      },
       {
         "artist": "Luke Knowles",
         "title": "Disney Medley Instrumental (Instrumental)",
