@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T16:51:30.614743+00:00",
+  "updated_at_utc": "2026-12-16T16:53:02.926327+00:00",
   "stations": {
     "kis": [
       {
@@ -590,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-16T16:53:02.798410+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Never Knew I Needed",
