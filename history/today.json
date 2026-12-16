@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T07:48:57.060557+00:00",
+  "updated_at_utc": "2026-12-16T07:50:01.544174+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ROSÉ",
+        "title": "new trick",
+        "detected_at_utc": "2026-12-16T07:49:46.959533+00:00"
+      },
       {
         "artist": "Gnarls Barkley",
         "title": "Crazy",
