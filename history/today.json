@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T16:44:02.297453+00:00",
+  "updated_at_utc": "2026-12-16T16:45:52.573954+00:00",
   "stations": {
     "kis": [
       {
@@ -580,6 +580,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Yon World",
+        "title": "Gotta Girl",
+        "detected_at_utc": "2026-12-16T16:45:52.260837+00:00"
+      },
       {
         "artist": "Shawn Mendes & Camila Cabello",
         "title": "Señorita",
