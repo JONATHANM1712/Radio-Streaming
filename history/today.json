@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T14:31:23.124172+00:00",
+  "updated_at_utc": "2026-12-16T14:35:05.875779+00:00",
   "stations": {
     "kis": [
       {
@@ -435,6 +435,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Diskoria",
+        "title": "Balada Insan Muda",
+        "detected_at_utc": "2026-12-16T14:35:05.760898+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
