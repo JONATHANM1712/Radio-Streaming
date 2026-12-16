@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:02:22.006877+00:00",
+  "updated_at_utc": "2026-12-16T17:03:25.140242+00:00",
   "stations": {
     "kis": [
       {
@@ -10,6 +10,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Vinayak",
+        "title": "Cartoon network",
+        "detected_at_utc": "2026-12-16T17:03:17.877959+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Say (All I Need)",
