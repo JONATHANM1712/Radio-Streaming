@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T08:05:27.698604+00:00",
+  "updated_at_utc": "2026-12-16T08:06:30.509704+00:00",
   "stations": {
     "kis": [
       {
@@ -252,6 +252,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "P. Diamond, Jay B. Digital & ABBA",
+        "title": "Give Me Pop",
+        "detected_at_utc": "2026-12-16T08:06:18.654769+00:00"
+      },
       {
         "artist": "ABBA",
         "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
