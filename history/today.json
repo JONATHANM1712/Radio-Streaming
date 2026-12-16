@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T08:14:48.650031+00:00",
+  "updated_at_utc": "2026-12-16T08:15:52.060010+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Taste",
+        "detected_at_utc": "2026-12-16T08:15:43.653480+00:00"
+      },
       {
         "artist": "James Morrison",
         "title": "You Give Me Something (Eg Version)",
