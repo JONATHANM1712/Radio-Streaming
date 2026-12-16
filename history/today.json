@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T08:37:04.069439+00:00",
+  "updated_at_utc": "2026-12-16T08:40:05.389316+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bening",
+        "title": "Ada Cinta",
+        "detected_at_utc": "2026-12-16T08:40:05.280264+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "We Are Never Ever Getting Back Together",
