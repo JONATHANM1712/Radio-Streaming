@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:15:00.495768+00:00",
+  "updated_at_utc": "2026-12-16T15:17:01.291945+00:00",
   "stations": {
     "kis": [
       {
@@ -892,6 +892,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kid Rock",
+        "title": "Only God Knows Why",
+        "detected_at_utc": "2026-12-16T15:17:01.183790+00:00"
+      },
       {
         "artist": "George Michael",
         "title": "Hard Day",
