@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T16:07:00.429479+00:00",
+  "updated_at_utc": "2026-12-16T16:08:04.985670+00:00",
   "stations": {
     "kis": [
       {
@@ -540,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olly Murs",
+        "title": "Up (feat. Demi Lovato)",
+        "detected_at_utc": "2026-12-16T16:07:49.976076+00:00"
+      },
       {
         "artist": "JENNIE",
         "title": "Less than a Lover",
