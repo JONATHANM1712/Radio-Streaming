@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T13:28:37.475692+00:00",
+  "updated_at_utc": "2026-12-16T13:30:29.621000+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "D’MASIV",
+        "title": "Diam Tanpa Kata",
+        "detected_at_utc": "2026-12-16T13:30:29.509169+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
