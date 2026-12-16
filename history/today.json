@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T10:50:12.594380+00:00",
+  "updated_at_utc": "2026-12-16T10:53:13.886648+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Neida",
+        "title": "Tenang Saja (feat. Laleilmanino)",
+        "detected_at_utc": "2026-12-16T10:53:13.783928+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Already Gone",
