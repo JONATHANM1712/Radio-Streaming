@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T15:59:05.788602+00:00",
+  "updated_at_utc": "2026-12-16T16:00:38.994587+00:00",
   "stations": {
     "kis": [
       {
@@ -530,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-16T16:00:38.878269+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "Best Thing I Never Had",
