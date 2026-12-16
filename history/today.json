@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:04:28.430516+00:00",
+  "updated_at_utc": "2026-12-16T17:07:26.086955+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dua Lipa",
+        "title": "Break My Heart",
+        "detected_at_utc": "2026-12-16T17:07:25.950395+00:00"
+      },
       {
         "artist": "Meghan Trainor",
         "title": "Me Too",
