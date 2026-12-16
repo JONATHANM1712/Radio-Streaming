@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-16T17:21:08.860447+00:00",
+  "updated_at_utc": "2026-12-16T17:22:59.982820+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ace of Base",
+        "title": "All That She Wants (Remastered)",
+        "detected_at_utc": "2026-12-16T17:22:59.844590+00:00"
+      },
       {
         "artist": "The Fray",
         "title": "You Found Me (Acoustic Version)",
