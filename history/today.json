@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T08:23:45.404852+00:00",
+  "updated_at_utc": "2026-12-16T08:24:58.278010+00:00",
   "stations": {
     "kis": [
       {
@@ -155,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kesha",
+        "title": "TiK ToK",
+        "detected_at_utc": "2026-12-16T08:24:58.170004+00:00"
+      },
       {
         "artist": "Audioslave",
         "title": "Like a Stone",
