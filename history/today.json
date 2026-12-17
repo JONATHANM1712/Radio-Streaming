@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:38:06.874314+00:00",
+  "updated_at_utc": "2026-12-17T13:40:00.290486+00:00",
   "stations": {
     "kis": [
       {
@@ -530,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAUV & Troye Sivan",
+        "title": "I'm So Tired...",
+        "detected_at_utc": "2026-12-17T13:40:00.189276+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
