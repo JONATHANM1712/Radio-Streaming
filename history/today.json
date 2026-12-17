@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:10:15.883354+00:00",
+  "updated_at_utc": "2026-12-17T15:11:22.955211+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Patient Zero",
+        "detected_at_utc": "2026-12-17T15:10:47.652843+00:00"
+      },
       {
         "artist": "Jonas Blue & William Singe",
         "title": "Mama",
