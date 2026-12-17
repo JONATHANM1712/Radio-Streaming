@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:48:23.058804+00:00",
+  "updated_at_utc": "2026-12-17T08:49:25.952569+00:00",
   "stations": {
     "kis": [
       {
@@ -617,6 +617,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Guns N' Roses",
+        "title": "So Fine",
+        "detected_at_utc": "2026-12-17T08:49:21.677244+00:00"
+      },
       {
         "artist": "Frente!",
         "title": "Labour of Love (2014 remaster)",
