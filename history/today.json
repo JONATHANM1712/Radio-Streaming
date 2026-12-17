@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:40:40.125346+00:00",
+  "updated_at_utc": "2026-12-17T16:43:53.089663+00:00",
   "stations": {
     "kis": [
       {
@@ -745,6 +745,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-17T16:43:52.810479+00:00"
+      },
       {
         "artist": "Daniel Bedingfield",
         "title": "If You're Not the One",
