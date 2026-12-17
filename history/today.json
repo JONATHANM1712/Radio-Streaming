@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T03:56:52.791341+00:00",
+  "updated_at_utc": "2026-12-17T03:57:57.197184+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adam Ant",
+        "title": "Wonderful",
+        "detected_at_utc": "2026-12-17T03:57:37.814787+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Chasing Pavements",
