@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T03:29:12.752006+00:00",
+  "updated_at_utc": "2026-12-17T03:30:18.492601+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Yoü And I",
+        "detected_at_utc": "2026-12-17T03:29:17.381595+00:00"
+      },
       {
         "artist": "DNCE",
         "title": "Toothbrush",
@@ -282,6 +287,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Savage Garden",
+        "title": "Truly Madly Deeply",
+        "detected_at_utc": "2026-12-17T03:29:14.664120+00:00"
+      },
       {
         "artist": "The Boomtown Rats",
         "title": "I Don't Like Mondays",
