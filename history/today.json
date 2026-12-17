@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:06:06.650415+00:00",
+  "updated_at_utc": "2026-12-17T16:07:11.337884+00:00",
   "stations": {
     "kis": [
       {
@@ -705,6 +705,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Mad",
+        "detected_at_utc": "2026-12-17T16:06:42.496430+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "Try Sleeping With a Broken Heart",
