@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:25:09.166216+00:00",
+  "updated_at_utc": "2026-12-17T16:26:14.547620+00:00",
   "stations": {
     "kis": [
       {
@@ -730,6 +730,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-17T16:25:21.810166+00:00"
+      },
       {
         "artist": "Avicii",
         "title": "The Nights",
