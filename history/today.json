@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T02:53:00.982794+00:00",
+  "updated_at_utc": "2026-12-17T02:54:05.993664+00:00",
   "stations": {
     "kis": [
       {
@@ -95,6 +95,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Destiny's Child",
+        "title": "Independent Women, Pt. 1",
+        "detected_at_utc": "2026-12-17T02:53:03.074794+00:00"
+      },
       {
         "artist": "Budapest",
         "title": "Is This the Best It Gets?",
