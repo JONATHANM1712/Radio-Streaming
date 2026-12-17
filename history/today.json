@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:35:00.043535+00:00",
+  "updated_at_utc": "2026-12-17T13:36:02.793603+00:00",
   "stations": {
     "kis": [
       {
@@ -525,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-17T13:35:49.847929+00:00"
+      },
       {
         "artist": "Lady A",
         "title": "Need You Now",
