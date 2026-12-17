@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T11:40:33.338460+00:00",
+  "updated_at_utc": "2026-12-17T11:41:39.428543+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mark McCafferty",
+        "title": "On the Street (III) [II] [I]",
+        "detected_at_utc": "2026-12-17T11:40:40.227028+00:00"
+      },
       {
         "artist": "Nidji",
         "title": "Bila Aku Jatuh Cinta",
