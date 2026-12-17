@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:15:19.958955+00:00",
+  "updated_at_utc": "2026-12-17T15:16:23.041899+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lady A",
+        "title": "Just A Kiss",
+        "detected_at_utc": "2026-12-17T15:15:25.476554+00:00"
+      },
       {
         "artist": "TLC",
         "title": "Unpretty",
