@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T02:56:06.139371+00:00",
+  "updated_at_utc": "2026-12-17T02:57:10.640350+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "OneRepublic",
+        "title": "Good Life",
+        "detected_at_utc": "2026-12-17T02:57:10.313114+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Independent Women, Pt. 1",
@@ -207,6 +212,16 @@
       }
     ],
     "most": [
+      {
+        "artist": "Gucci Girls",
+        "title": "Gucci You're Thru (Acapella)",
+        "detected_at_utc": "2026-12-17T02:57:09.197739+00:00"
+      },
+      {
+        "artist": "Gucci Girls",
+        "title": "Gucci You’re Thru (Vinyl Pimp Mix)",
+        "detected_at_utc": "2026-12-17T02:56:07.618955+00:00"
+      },
       {
         "artist": "Information Society",
         "title": "Running",
