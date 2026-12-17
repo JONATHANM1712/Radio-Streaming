@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T12:26:51.512630+00:00",
+  "updated_at_utc": "2026-12-17T12:28:55.892516+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shawn Mendes",
+        "title": "Stitches",
+        "detected_at_utc": "2026-12-17T12:28:55.712875+00:00"
+      },
       {
         "artist": "Muni Long",
         "title": "Made For Me",
