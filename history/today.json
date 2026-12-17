@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:12:07.065726+00:00",
+  "updated_at_utc": "2026-12-17T08:13:09.681906+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-17T08:13:09.190702+00:00"
+      },
       {
         "artist": "Jungle",
         "title": "Back On 74",
