@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:21:10.273695+00:00",
+  "updated_at_utc": "2026-12-17T16:22:15.185146+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "OneRepublic",
+        "title": "Say (All I Need)",
+        "detected_at_utc": "2026-12-17T16:22:00.415272+00:00"
+      },
       {
         "artist": "Ecoutez",
         "title": "Are You Really The One",
@@ -720,6 +725,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avicii",
+        "title": "The Nights",
+        "detected_at_utc": "2026-12-17T16:22:12.197601+00:00"
+      },
       {
         "artist": "Mamas Gun",
         "title": "Pots of Gold",
