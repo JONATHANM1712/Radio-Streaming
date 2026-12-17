@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:55:36.336497+00:00",
+  "updated_at_utc": "2026-12-17T13:56:39.266401+00:00",
   "stations": {
     "kis": [
       {
@@ -545,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hailee Steinfeld & Alesso",
+        "title": "Let Me Go (feat. Florida Georgia Line & watt)",
+        "detected_at_utc": "2026-12-17T13:56:38.429473+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Lego House",
