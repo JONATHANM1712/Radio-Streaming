@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:32:34.921975+00:00",
+  "updated_at_utc": "2026-12-17T16:34:26.180088+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "John Mayer",
+        "title": "Clarity",
+        "detected_at_utc": "2026-12-17T16:34:25.886046+00:00"
+      },
       {
         "artist": "Little Mix",
         "title": "Secret Love Song (feat. Jason Derulo)",
