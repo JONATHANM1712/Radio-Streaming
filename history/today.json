@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T11:41:39.428543+00:00",
+  "updated_at_utc": "2026-12-17T11:42:47.250238+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lizzo",
+        "title": "About Damn Time",
+        "detected_at_utc": "2026-12-17T11:42:47.136543+00:00"
+      },
       {
         "artist": "Mark McCafferty",
         "title": "On the Street (III) [II] [I]",
