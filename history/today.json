@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:24:46.093767+00:00",
+  "updated_at_utc": "2026-12-17T08:25:48.850450+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Color Me Badd",
+        "title": "Close to Heaven",
+        "detected_at_utc": "2026-12-17T08:25:24.817711+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "Next To You (feat. Justin Bieber)",
