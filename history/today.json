@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:07:24.800845+00:00",
+  "updated_at_utc": "2026-12-17T08:09:24.748723+00:00",
   "stations": {
     "kis": [
       {
@@ -532,6 +532,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Bangles",
+        "title": "Manic Monday",
+        "detected_at_utc": "2026-12-17T08:09:24.641165+00:00"
+      },
       {
         "artist": "Prince",
         "title": "The Most Beautiful Girl In The World",
