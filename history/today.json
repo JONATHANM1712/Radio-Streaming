@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:16:48.865642+00:00",
+  "updated_at_utc": "2026-12-17T07:20:50.848035+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kings Of Convenience",
+        "title": "Cayman Islands (Radio Mix)",
+        "detected_at_utc": "2026-12-17T07:20:50.532815+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "The Fate of Ophelia",
