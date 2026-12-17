@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T03:59:46.224701+00:00",
+  "updated_at_utc": "2026-12-17T04:00:50.434168+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Miley Cyrus",
+        "title": "Wrecking Ball",
+        "detected_at_utc": "2026-12-17T03:59:54.553478+00:00"
+      },
       {
         "artist": "Landon Pigg",
         "title": "Falling In Love At a Coffee Shop",
@@ -352,6 +357,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Alanis Morissette",
+        "title": "You Learn",
+        "detected_at_utc": "2026-12-17T04:00:47.851444+00:00"
+      },
       {
         "artist": "COCA & Villa",
         "title": "La Noche",
