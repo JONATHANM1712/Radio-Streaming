@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:10:27.461981+00:00",
+  "updated_at_utc": "2026-12-17T08:12:07.065726+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sasha",
+        "title": "Owner of My Heart",
+        "detected_at_utc": "2026-12-17T08:12:06.961860+00:00"
+      },
       {
         "artist": "Shontelle",
         "title": "Impossible",
