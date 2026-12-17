@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T12:35:24.901970+00:00",
+  "updated_at_utc": "2026-12-17T12:37:14.270651+00:00",
   "stations": {
     "kis": [
       {
@@ -455,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Train",
+        "title": "Hey, Soul Sister",
+        "detected_at_utc": "2026-12-17T12:37:14.158793+00:00"
+      },
       {
         "artist": "Shawn Mendes",
         "title": "Stitches",
