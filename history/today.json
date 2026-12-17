@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T14:22:56.581088+00:00",
+  "updated_at_utc": "2026-12-17T14:23:59.319688+00:00",
   "stations": {
     "kis": [
       {
@@ -591,6 +591,11 @@
     ],
     "jak": [
       {
+        "artist": "Drake",
+        "title": "Hotline Bling",
+        "detected_at_utc": "2026-12-17T14:23:51.016745+00:00"
+      },
+      {
         "artist": "The Script",
         "title": "Breakeven",
         "detected_at_utc": "2026-12-17T14:17:34.345859+00:00"
@@ -1157,6 +1162,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "311",
+        "title": "Love Song",
+        "detected_at_utc": "2026-12-17T14:22:56.646201+00:00"
+      },
       {
         "artist": "Jimmy Jones",
         "title": "The Boy Has Not Yet Been Brought Home (skit)",
