@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T12:15:15.357341+00:00",
+  "updated_at_utc": "2026-12-17T12:16:19.024459+00:00",
   "stations": {
     "kis": [
       {
@@ -882,6 +882,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "U2",
+        "title": "New Year's Day",
+        "detected_at_utc": "2026-12-17T12:15:44.579414+00:00"
+      },
       {
         "artist": "Roxette",
         "title": "The Look",
