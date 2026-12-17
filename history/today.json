@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:03:15.205519+00:00",
+  "updated_at_utc": "2026-12-17T07:04:19.389277+00:00",
   "stations": {
     "kis": [
       {
@@ -387,6 +387,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stevie Wonder",
+        "title": "Higher Ground",
+        "detected_at_utc": "2026-12-17T07:03:29.076363+00:00"
+      },
       {
         "artist": "The Smiths",
         "title": "There Is a Light That Never Goes Out",
