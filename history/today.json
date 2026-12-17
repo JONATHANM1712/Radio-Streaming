@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T11:03:03.296656+00:00",
+  "updated_at_utc": "2026-12-17T11:04:22.680056+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Clean Bandit Feat. Zara Larsson",
+        "title": "Symphony (Manda Remix)",
+        "detected_at_utc": "2026-12-17T11:04:22.382841+00:00"
+      },
       {
         "artist": "Budapest",
         "title": "Is This the Best It Gets?",
