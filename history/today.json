@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:28:19.425181+00:00",
+  "updated_at_utc": "2026-12-17T15:30:22.851431+00:00",
   "stations": {
     "kis": [
       {
@@ -670,6 +670,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sheila On 7",
+        "title": "Berhenti Berharap",
+        "detected_at_utc": "2026-12-17T15:30:22.715917+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
