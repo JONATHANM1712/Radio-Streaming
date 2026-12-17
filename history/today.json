@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T03:34:33.909013+00:00",
+  "updated_at_utc": "2026-12-17T03:35:39.113321+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Audy",
+        "title": "Arti Hadirmu",
+        "detected_at_utc": "2026-12-17T03:34:38.687267+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Yoü And I",
