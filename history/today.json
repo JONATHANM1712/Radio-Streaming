@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:17:34.697824+00:00",
+  "updated_at_utc": "2026-12-17T13:18:37.591183+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tiara Andini",
+        "title": "Kupu - Kupu",
+        "detected_at_utc": "2026-12-17T13:18:12.730763+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "It Will Rain",
