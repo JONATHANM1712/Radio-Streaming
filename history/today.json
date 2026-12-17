@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:09:24.748723+00:00",
+  "updated_at_utc": "2026-12-17T08:10:27.461981+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jungle",
+        "title": "Back On 74",
+        "detected_at_utc": "2026-12-17T08:10:05.009987+00:00"
+      },
       {
         "artist": "Selena Gomez & The Scene",
         "title": "Love You Like A Love Song",
