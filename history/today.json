@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T14:34:38.949281+00:00",
+  "updated_at_utc": "2026-12-17T14:35:42.657730+00:00",
   "stations": {
     "kis": [
       {
@@ -605,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bow Wow",
+        "title": "Like You (feat. Ciara)",
+        "detected_at_utc": "2026-12-17T14:35:18.709304+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Easy On Me",
