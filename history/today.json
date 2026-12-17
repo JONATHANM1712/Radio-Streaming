@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:15:44.598105+00:00",
+  "updated_at_utc": "2026-12-17T07:16:48.865642+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "The Fate of Ophelia",
+        "detected_at_utc": "2026-12-17T07:16:42.141008+00:00"
+      },
       {
         "artist": "ALEXA",
         "title": "Jangan Kau Lepas",
