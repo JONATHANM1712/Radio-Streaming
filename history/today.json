@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T12:56:23.008962+00:00",
+  "updated_at_utc": "2026-12-17T12:57:25.726771+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "James Blunt",
+        "title": "You're Beautiful",
+        "detected_at_utc": "2026-12-17T12:57:17.350127+00:00"
+      },
       {
         "artist": "Cardi B, Bad Bunny & J Balvin",
         "title": "I Like It",
