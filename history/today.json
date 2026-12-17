@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:19:30.619213+00:00",
+  "updated_at_utc": "2026-12-17T15:21:44.592299+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mandy Moore",
+        "title": "I Wanna Be With You",
+        "detected_at_utc": "2026-12-17T15:21:44.444590+00:00"
+      },
       {
         "artist": "Element",
         "title": "Rahasia Hati",
