@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T03:35:39.113321+00:00",
+  "updated_at_utc": "2026-12-17T03:37:47.897870+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "New Light",
+        "detected_at_utc": "2026-12-17T03:37:47.515852+00:00"
+      },
       {
         "artist": "Audy",
         "title": "Arti Hadirmu",
