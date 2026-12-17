@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:47:53.052936+00:00",
+  "updated_at_utc": "2026-12-17T07:48:55.864402+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ 20 & 20 Feat. Kevin Hart & Various Artists",
+        "title": "One In A Million (Explicit)",
+        "detected_at_utc": "2026-12-17T07:48:33.301266+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "One In a Million",
