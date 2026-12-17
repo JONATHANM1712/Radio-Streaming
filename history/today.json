@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:56:44.302281+00:00",
+  "updated_at_utc": "2026-12-17T07:57:47.454355+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Cardigans",
+        "title": "Carnival",
+        "detected_at_utc": "2026-12-17T07:57:45.896609+00:00"
+      },
       {
         "artist": "Emir Hermono",
         "title": "Autumn",
@@ -230,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Train",
+        "title": "Drive By",
+        "detected_at_utc": "2026-12-17T07:56:45.120451+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
