@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T11:42:47.250238+00:00",
+  "updated_at_utc": "2026-12-17T11:44:45.330469+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Third Eye Blind",
+        "title": "Semi-Charmed Life",
+        "detected_at_utc": "2026-12-17T11:44:45.219130+00:00"
+      },
       {
         "artist": "Dirly & Ghea",
         "title": "Kemenangan Hati",
