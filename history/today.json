@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T14:44:15.343610+00:00",
+  "updated_at_utc": "2026-12-17T14:45:18.392213+00:00",
   "stations": {
     "kis": [
       {
@@ -621,6 +621,11 @@
     ],
     "jak": [
       {
+        "artist": "The 1975",
+        "title": "Robbers",
+        "detected_at_utc": "2026-12-17T14:44:41.566737+00:00"
+      },
+      {
         "artist": "Bow Wow",
         "title": "Like You (feat. Ciara)",
         "detected_at_utc": "2026-12-17T14:35:18.709304+00:00"
@@ -1207,6 +1212,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rod Stewart",
+        "title": "Some Guys Have All the Luck",
+        "detected_at_utc": "2026-12-17T14:44:55.802476+00:00"
+      },
       {
         "artist": "Van Halen",
         "title": "Dreams",
