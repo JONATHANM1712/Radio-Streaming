@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:06:22.111611+00:00",
+  "updated_at_utc": "2026-12-17T08:07:24.800845+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Selena Gomez & The Scene",
+        "title": "Love You Like A Love Song",
+        "detected_at_utc": "2026-12-17T08:07:00.832099+00:00"
+      },
       {
         "artist": "Fifth Harmony",
         "title": "Worth It (feat. Kid Ink)",
