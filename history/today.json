@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:59:49.945571+00:00",
+  "updated_at_utc": "2026-12-17T08:00:52.906201+00:00",
   "stations": {
     "kis": [
       {
@@ -517,6 +517,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "Hold Back the Rain",
+        "detected_at_utc": "2026-12-17T08:00:11.192198+00:00"
+      },
       {
         "artist": "Dire Straits",
         "title": "Money For Nothing (Remastered 1996)",
