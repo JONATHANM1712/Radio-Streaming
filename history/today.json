@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:06:07.026039+00:00",
+  "updated_at_utc": "2026-12-17T15:07:35.769488+00:00",
   "stations": {
     "kis": [
       {
@@ -645,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jonas Blue & William Singe",
+        "title": "Mama",
+        "detected_at_utc": "2026-12-17T15:07:35.667984+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "This Love",
