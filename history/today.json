@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:18:27.777974+00:00",
+  "updated_at_utc": "2026-12-17T15:19:30.619213+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Element",
+        "title": "Rahasia Hati",
+        "detected_at_utc": "2026-12-17T15:18:33.393679+00:00"
+      },
       {
         "artist": "Lady A",
         "title": "Just A Kiss",
@@ -655,6 +660,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "My Happy Ending",
+        "detected_at_utc": "2026-12-17T15:19:04.414200+00:00"
+      },
       {
         "artist": "Nadhif Basalamah",
         "title": "kota ini tak sama tanpamu",
