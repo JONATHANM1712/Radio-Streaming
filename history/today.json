@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:31:15.856950+00:00",
+  "updated_at_utc": "2026-12-17T07:32:18.814389+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-17T07:32:07.877756+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Touch My Body",
