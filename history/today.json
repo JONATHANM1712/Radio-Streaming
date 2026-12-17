@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:29:40.824615+00:00",
+  "updated_at_utc": "2026-12-17T13:30:43.559965+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lighthouse Family",
+        "title": "Ain't No Sunshine",
+        "detected_at_utc": "2026-12-17T13:29:46.535148+00:00"
+      },
       {
         "artist": "Sam Smith",
         "title": "Lay Me Down (feat. John Legend)",
