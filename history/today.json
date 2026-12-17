@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T14:26:16.287403+00:00",
+  "updated_at_utc": "2026-12-17T14:28:02.916067+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-17T14:28:02.807013+00:00"
+      },
       {
         "artist": "Drake",
         "title": "Hotline Bling",
