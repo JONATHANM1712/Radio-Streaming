@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:26:14.547620+00:00",
+  "updated_at_utc": "2026-12-17T16:29:29.361548+00:00",
   "stations": {
     "kis": [
       {
@@ -730,6 +730,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mamas Gun",
+        "title": "Pots of Gold",
+        "detected_at_utc": "2026-12-17T16:29:29.036332+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
