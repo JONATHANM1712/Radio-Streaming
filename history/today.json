@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T09:17:47.253256+00:00",
+  "updated_at_utc": "2026-12-17T09:18:51.821515+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ello",
+        "title": "Gadisku",
+        "detected_at_utc": "2026-12-17T09:18:50.540193+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
