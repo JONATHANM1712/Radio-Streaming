@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:53:57.897586+00:00",
+  "updated_at_utc": "2026-12-17T15:55:18.859370+00:00",
   "stations": {
     "kis": [
       {
@@ -695,6 +695,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "You're Gonna Live Forever in Me",
+        "detected_at_utc": "2026-12-17T15:55:18.531345+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "Try Sleeping With a Broken Heart",
