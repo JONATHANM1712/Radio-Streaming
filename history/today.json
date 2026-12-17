@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:21:19.865081+00:00",
+  "updated_at_utc": "2026-12-17T13:22:22.566635+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mocca",
+        "title": "Once Upon a Time / Secret Admirer",
+        "detected_at_utc": "2026-12-17T13:21:21.756742+00:00"
+      },
       {
         "artist": "Ello",
         "title": "Gadisku",
