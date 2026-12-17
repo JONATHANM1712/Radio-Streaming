@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-17T17:01:29.577379+00:00",
+  "updated_at_utc": "2026-12-17T17:02:34.180955+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Super Furry Animals",
+        "title": "Juxtapozed with U",
+        "detected_at_utc": "2026-12-17T17:02:14.205395+00:00"
+      },
       {
         "artist": "Take That",
         "title": "Patience",
