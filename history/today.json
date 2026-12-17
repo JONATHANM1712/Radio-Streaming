@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T03:24:54.691249+00:00",
+  "updated_at_utc": "2026-12-17T03:26:04.851060+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DNCE",
+        "title": "Toothbrush",
+        "detected_at_utc": "2026-12-17T03:26:04.503661+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Complicated",
