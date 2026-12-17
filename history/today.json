@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:04:19.389277+00:00",
+  "updated_at_utc": "2026-12-17T07:06:21.591646+00:00",
   "stations": {
     "kis": [
       {
@@ -190,6 +190,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Weeknd",
+        "title": "Earned It (DJ Drew Remix)",
+        "detected_at_utc": "2026-12-17T07:06:21.202540+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
