@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T12:38:17.003607+00:00",
+  "updated_at_utc": "2026-12-17T12:39:32.906162+00:00",
   "stations": {
     "kis": [
       {
@@ -917,6 +917,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Collective Soul",
+        "title": "Smashing Young Man",
+        "detected_at_utc": "2026-12-17T12:39:32.795496+00:00"
+      },
       {
         "artist": "Boney M.",
         "title": "Sunny",
