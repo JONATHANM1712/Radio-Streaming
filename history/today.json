@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T11:04:22.680056+00:00",
+  "updated_at_utc": "2026-12-17T11:05:27.198937+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Clean Bandit",
+        "title": "Symphony (feat. Zara Larsson)",
+        "detected_at_utc": "2026-12-17T11:05:26.368270+00:00"
+      },
       {
         "artist": "Clean Bandit Feat. Zara Larsson",
         "title": "Symphony (Manda Remix)",
@@ -747,6 +752,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Guys Next Door",
+        "title": "I've Been Waiting for You",
+        "detected_at_utc": "2026-12-17T11:05:24.297569+00:00"
+      },
       {
         "artist": "Incognito",
         "title": "Deep Waters",
