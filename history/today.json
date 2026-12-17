@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T11:23:32.600926+00:00",
+  "updated_at_utc": "2026-12-17T11:25:36.003764+00:00",
   "stations": {
     "kis": [
       {
@@ -797,6 +797,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "Sparkle",
+        "detected_at_utc": "2026-12-17T11:25:35.736700+00:00"
+      },
       {
         "artist": "Joe Cocker",
         "title": "You Are So Beautiful",
