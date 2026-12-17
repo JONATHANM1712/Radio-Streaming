@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T09:05:26.658820+00:00",
+  "updated_at_utc": "2026-12-17T09:06:31.217644+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-17T09:06:29.795400+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
@@ -642,6 +647,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wild Cherry",
+        "title": "Play That Funky Music",
+        "detected_at_utc": "2026-12-17T09:05:49.335839+00:00"
+      },
       {
         "artist": "Billy Ocean",
         "title": "When the Going Gets Tough, The Tough Get Going",
