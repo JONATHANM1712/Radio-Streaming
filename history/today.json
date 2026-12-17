@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:38:36.553299+00:00",
+  "updated_at_utc": "2026-12-17T07:39:39.160818+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "PUBLIC",
+        "title": "Make You Mine (Radio Edit)",
+        "detected_at_utc": "2026-12-17T07:39:19.035617+00:00"
+      },
       {
         "artist": "Agnes Monica",
         "title": "Cinta Mati (feat. Ahmad Dhani)",
