@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:32:57.650735+00:00",
+  "updated_at_utc": "2026-12-17T08:34:00.366615+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "Beautiful",
+        "detected_at_utc": "2026-12-17T08:33:37.686039+00:00"
+      },
       {
         "artist": "5 Seconds of Summer",
         "title": "Easier",
