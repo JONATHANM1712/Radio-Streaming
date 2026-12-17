@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T11:19:15.442893+00:00",
+  "updated_at_utc": "2026-12-17T11:20:21.122852+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ROSÉ",
+        "title": "new trick",
+        "detected_at_utc": "2026-12-17T11:19:16.014241+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "Your Body Is a Wonderland",
