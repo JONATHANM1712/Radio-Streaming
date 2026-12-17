@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:13:06.248462+00:00",
+  "updated_at_utc": "2026-12-17T13:14:08.931887+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "It Will Rain",
+        "detected_at_utc": "2026-12-17T13:14:01.114445+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
