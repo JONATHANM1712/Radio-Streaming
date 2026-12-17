@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:34:26.180088+00:00",
+  "updated_at_utc": "2026-12-17T16:35:39.859358+00:00",
   "stations": {
     "kis": [
       {
@@ -740,6 +740,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Daniel Bedingfield",
+        "title": "If You're Not the One",
+        "detected_at_utc": "2026-12-17T16:35:39.564710+00:00"
+      },
       {
         "artist": "NewJeans",
         "title": "Ditto",
