@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T12:16:19.024459+00:00",
+  "updated_at_utc": "2026-12-17T12:17:24.339805+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Muni Long",
+        "title": "Made For Me",
+        "detected_at_utc": "2026-12-17T12:17:24.152329+00:00"
+      },
       {
         "artist": "Lil Wayne",
         "title": "Mrs. Officer (feat. Bobby V & Kidd Kidd) [feat. Bobby V & Kidd Kidd]",
