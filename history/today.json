@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T14:00:55.701880+00:00",
+  "updated_at_utc": "2026-12-17T14:04:04.178311+00:00",
   "stations": {
     "kis": [
       {
@@ -560,6 +560,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "Every Teardrop Is a Waterfall",
+        "detected_at_utc": "2026-12-17T14:04:04.043297+00:00"
+      },
       {
         "artist": "Hailee Steinfeld & Alesso",
         "title": "Let Me Go (feat. Florida Georgia Line & watt)",
