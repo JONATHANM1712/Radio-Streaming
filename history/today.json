@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:30:22.851431+00:00",
+  "updated_at_utc": "2026-12-17T15:31:25.547926+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bryan Adams",
+        "title": "Please Forgive Me",
+        "detected_at_utc": "2026-12-17T15:31:06.247848+00:00"
+      },
       {
         "artist": "The Fray",
         "title": "How to Save a Life (Single Mix)",
