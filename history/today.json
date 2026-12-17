@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:43:53.089663+00:00",
+  "updated_at_utc": "2026-12-17T16:44:57.343029+00:00",
   "stations": {
     "kis": [
       {
@@ -746,6 +746,11 @@
     ],
     "jak": [
       {
+        "artist": "Afgan",
+        "title": "Jodoh Pasti Bertemu",
+        "detected_at_utc": "2026-12-17T16:44:54.656336+00:00"
+      },
+      {
         "artist": "SIENNA SPIRO",
         "title": "Die On This Hill",
         "detected_at_utc": "2026-12-17T16:43:52.810479+00:00"
@@ -1482,6 +1487,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "U2",
+        "title": "One",
+        "detected_at_utc": "2026-12-17T16:44:22.157719+00:00"
+      },
       {
         "artist": "Freddie Mercury",
         "title": "Love Me Like There's No Tomorrow (Special Edition)",
