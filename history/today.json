@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:14:39.972731+00:00",
+  "updated_at_utc": "2026-12-17T07:15:44.598105+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Echosmith",
+        "title": "Cool Kids",
+        "detected_at_utc": "2026-12-17T07:15:38.738579+00:00"
+      },
       {
         "artist": "Ott",
         "title": "Let Me In",
