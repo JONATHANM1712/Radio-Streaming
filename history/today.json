@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T12:00:34.905468+00:00",
+  "updated_at_utc": "2026-12-17T12:01:37.425151+00:00",
   "stations": {
     "kis": [
       {
@@ -425,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Duo Bahlul",
+        "title": "Apapun Bisa (feat. Reva Janice)",
+        "detected_at_utc": "2026-12-17T12:00:36.736570+00:00"
+      },
       {
         "artist": "2AM Club",
         "title": "Worry About You",
