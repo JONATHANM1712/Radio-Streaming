@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T10:47:26.184213+00:00",
+  "updated_at_utc": "2026-12-17T10:48:31.120733+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shiran Saliya",
+        "title": "Mage Diwiyata",
+        "detected_at_utc": "2026-12-17T10:48:19.786357+00:00"
+      },
       {
         "artist": "Melly Goeslaw",
         "title": "Jika",
@@ -712,6 +717,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Anita Baker",
+        "title": "Caught Up in the Rapture",
+        "detected_at_utc": "2026-12-17T10:48:28.134566+00:00"
+      },
       {
         "artist": "Anita Baker",
         "title": "Caught Up In the Rapture (Single Version)",
