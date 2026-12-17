@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:09:41.601972+00:00",
+  "updated_at_utc": "2026-12-17T07:10:46.170873+00:00",
   "stations": {
     "kis": [
       {
@@ -190,6 +190,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-17T07:10:28.875116+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Earned It (Fifty Shades of Grey)",
