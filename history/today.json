@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:57:47.454355+00:00",
+  "updated_at_utc": "2026-12-17T07:59:49.945571+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fifth Harmony",
+        "title": "Worth It (feat. Kid Ink)",
+        "detected_at_utc": "2026-12-17T07:59:49.825429+00:00"
+      },
       {
         "artist": "Train",
         "title": "Drive By",
