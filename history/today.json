@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:08:49.567578+00:00",
+  "updated_at_utc": "2026-12-17T13:09:52.852477+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jamiroquai",
+        "title": "Cosmic Girl (Remastered)",
+        "detected_at_utc": "2026-12-17T13:08:52.817593+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "It's Like That (feat. Jermaine Dupri & Fatman Scoop)",
@@ -490,6 +495,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-17T13:09:51.295987+00:00"
+      },
       {
         "artist": "Charlie Puth",
         "title": "Attention",
