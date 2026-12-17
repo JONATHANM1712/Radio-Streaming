@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:43:14.061119+00:00",
+  "updated_at_utc": "2026-12-17T08:44:16.677969+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pitbull & Kesha",
+        "title": "Timber",
+        "detected_at_utc": "2026-12-17T08:43:52.743281+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
