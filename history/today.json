@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:30:43.559965+00:00",
+  "updated_at_utc": "2026-12-17T13:31:46.217903+00:00",
   "stations": {
     "kis": [
       {
@@ -520,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady A",
+        "title": "Need You Now",
+        "detected_at_utc": "2026-12-17T13:31:41.055110+00:00"
+      },
       {
         "artist": "Fifth Harmony",
         "title": "All In My Head (Flex) [feat. Fetty Wap]",
