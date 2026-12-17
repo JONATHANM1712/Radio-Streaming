@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:23:52.531191+00:00",
+  "updated_at_utc": "2026-12-17T07:25:59.030841+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Major Lazer",
+        "title": "Cold Water (feat. Justin Bieber & MØ)",
+        "detected_at_utc": "2026-12-17T07:25:58.898561+00:00"
+      },
       {
         "artist": "Kings Of Convenience",
         "title": "Cayman Islands (Radio Mix)",
