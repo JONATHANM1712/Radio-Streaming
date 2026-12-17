@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:21:44.592299+00:00",
+  "updated_at_utc": "2026-12-17T15:24:13.172499+00:00",
   "stations": {
     "kis": [
       {
@@ -665,6 +665,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Post Malone",
+        "title": "Better Now",
+        "detected_at_utc": "2026-12-17T15:24:13.025721+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "My Happy Ending",
