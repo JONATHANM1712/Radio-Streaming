@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:26:57.752896+00:00",
+  "updated_at_utc": "2026-12-17T15:28:19.425181+00:00",
   "stations": {
     "kis": [
       {
@@ -670,6 +670,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-17T15:28:19.301867+00:00"
+      },
       {
         "artist": "Post Malone",
         "title": "Better Now",
