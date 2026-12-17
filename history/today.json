@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T03:11:33.300317+00:00",
+  "updated_at_utc": "2026-12-17T03:12:38.096856+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "With You",
+        "detected_at_utc": "2026-12-17T03:11:34.030946+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
