@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:01:24.152715+00:00",
+  "updated_at_utc": "2026-12-17T13:05:45.822516+00:00",
   "stations": {
     "kis": [
       {
@@ -962,6 +962,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dance Department",
+        "title": "Hypnotized (Extended Mix)",
+        "detected_at_utc": "2026-12-17T13:05:45.616854+00:00"
+      },
       {
         "artist": "The Blow Monkeys",
         "title": "It Doesn't Have to Be This Way",
