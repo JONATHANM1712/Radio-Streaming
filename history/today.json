@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T10:53:36.449379+00:00",
+  "updated_at_utc": "2026-12-17T10:54:41.180491+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LINKIN PARK",
+        "title": "Heavy (feat. Kiiara)",
+        "detected_at_utc": "2026-12-17T10:53:50.121572+00:00"
+      },
       {
         "artist": "G-Eazy & Kehlani",
         "title": "Good Life",
