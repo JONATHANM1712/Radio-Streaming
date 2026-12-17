@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T03:08:31.183373+00:00",
+  "updated_at_utc": "2026-12-17T03:09:35.538465+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sugar Ray",
+        "title": "Every Morning",
+        "detected_at_utc": "2026-12-17T03:09:27.908541+00:00"
+      },
       {
         "artist": "Aaliyah",
         "title": "More Than A Woman",
