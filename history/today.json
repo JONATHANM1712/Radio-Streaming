@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:52:16.556398+00:00",
+  "updated_at_utc": "2026-12-17T15:53:57.897586+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "Hello",
+        "detected_at_utc": "2026-12-17T15:53:57.547521+00:00"
+      },
       {
         "artist": "Phil Collins",
         "title": "True Colors",
