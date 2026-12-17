@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T09:18:51.821515+00:00",
+  "updated_at_utc": "2026-12-17T09:20:52.482076+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ellie Goulding",
+        "title": "Love Me Like You Do (From \"Fifty Shades of Grey\")",
+        "detected_at_utc": "2026-12-17T09:20:52.121743+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Pilihanku",
