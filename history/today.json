@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:28:04.409825+00:00",
+  "updated_at_utc": "2026-12-17T07:29:10.392592+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Touch My Body",
+        "detected_at_utc": "2026-12-17T07:29:03.297628+00:00"
+      },
       {
         "artist": "Major Lazer",
         "title": "Cold Water (feat. Justin Bieber & MØ)",
