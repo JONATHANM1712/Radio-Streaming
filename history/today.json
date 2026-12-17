@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T14:30:27.477695+00:00",
+  "updated_at_utc": "2026-12-17T14:31:31.347473+00:00",
   "stations": {
     "kis": [
       {
@@ -600,6 +600,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Easy On Me",
+        "detected_at_utc": "2026-12-17T14:31:11.453115+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
