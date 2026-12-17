@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T14:50:29.958535+00:00",
+  "updated_at_utc": "2026-12-17T14:51:32.853297+00:00",
   "stations": {
     "kis": [
       {
@@ -625,6 +625,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Amy Winehouse",
+        "title": "Back To Black",
+        "detected_at_utc": "2026-12-17T14:50:57.189978+00:00"
+      },
       {
         "artist": "Amy Winehouse",
         "title": "Back to Black (Radio Edit)",
