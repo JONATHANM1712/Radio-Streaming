@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T13:41:08.585552+00:00",
+  "updated_at_utc": "2026-12-17T13:44:22.317160+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Céline Dion",
+        "title": "It's All Coming Back to Me Now",
+        "detected_at_utc": "2026-12-17T13:44:22.143013+00:00"
+      },
       {
         "artist": "Adrian Martadinata",
         "title": "Ajari Aku",
