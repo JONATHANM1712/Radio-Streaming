@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:11:22.955211+00:00",
+  "updated_at_utc": "2026-12-17T15:13:54.670508+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nadhif Basalamah",
+        "title": "kota ini tak sama tanpamu",
+        "detected_at_utc": "2026-12-17T15:13:54.540573+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
