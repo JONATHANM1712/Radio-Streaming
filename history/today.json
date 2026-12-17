@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T10:38:56.402085+00:00",
+  "updated_at_utc": "2026-12-17T10:40:01.612286+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "8teen Smokes",
+        "title": "Cinematic Pulse",
+        "detected_at_utc": "2026-12-17T10:39:54.724765+00:00"
+      },
       {
         "artist": "Kings of Convenience",
         "title": "I'd Rather Dance With You",
@@ -330,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "G-Eazy & Kehlani",
+        "title": "Good Life",
+        "detected_at_utc": "2026-12-17T10:39:05.934501+00:00"
+      },
       {
         "artist": "Lydia France",
         "title": "Without You",
