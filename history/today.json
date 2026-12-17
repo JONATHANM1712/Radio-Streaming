@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:25:48.850450+00:00",
+  "updated_at_utc": "2026-12-17T08:26:51.569677+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-17T08:26:27.118520+00:00"
+      },
       {
         "artist": "Hailee Steinfeld & Grey",
         "title": "Starving (feat. Zedd)",
