@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:45:24.717457+00:00",
+  "updated_at_utc": "2026-12-17T15:47:58.520951+00:00",
   "stations": {
     "kis": [
       {
@@ -685,6 +685,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-17T15:47:58.147661+00:00"
+      },
       {
         "artist": "Jason Derulo",
         "title": "In My Head",
