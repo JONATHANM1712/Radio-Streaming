@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T04:03:51.283686+00:00",
+  "updated_at_utc": "2026-12-17T06:57:04.255007+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mario",
+        "title": "Let Me Love You",
+        "detected_at_utc": "2026-12-17T06:57:04.089768+00:00"
+      },
       {
         "artist": "Selena Gomez",
         "title": "Same Old Love",
@@ -175,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jordin Sparks",
+        "title": "Tattoo",
+        "detected_at_utc": "2026-12-17T06:57:04.144292+00:00"
+      },
       {
         "artist": "Miley Cyrus",
         "title": "Wrecking Ball",
@@ -362,6 +372,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Katrina and the Waves",
+        "title": "Walking On Sunshine",
+        "detected_at_utc": "2026-12-17T06:57:04.089798+00:00"
+      },
       {
         "artist": "Alanis Morissette",
         "title": "You Learn",
