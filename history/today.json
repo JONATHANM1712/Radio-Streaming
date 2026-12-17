@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T07:34:24.665822+00:00",
+  "updated_at_utc": "2026-12-17T07:36:14.189698+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Agnes Monica",
+        "title": "Cinta Mati (feat. Ahmad Dhani)",
+        "detected_at_utc": "2026-12-17T07:36:14.069043+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
