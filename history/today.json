@@ -1,8 +1,13 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T15:40:13.482249+00:00",
+  "updated_at_utc": "2026-12-17T15:41:31.285621+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "RAN",
+        "title": "Pandangan Pertama",
+        "detected_at_utc": "2026-12-17T15:41:30.991253+00:00"
+      },
       {
         "artist": "Imogen Heap",
         "title": "Goodnight and Go",
