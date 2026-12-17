@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-17T17:06:03.633185+00:00",
+  "updated_at_utc": "2026-12-17T17:07:34.800331+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Britney Spears",
+        "title": "Lucky",
+        "detected_at_utc": "2026-12-17T17:07:34.424351+00:00"
+      },
       {
         "artist": "Nelly",
         "title": "Just a Dream",
