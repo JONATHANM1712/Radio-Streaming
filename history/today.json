@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T08:28:51.984671+00:00",
+  "updated_at_utc": "2026-12-17T08:30:33.066667+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "5 Seconds of Summer",
+        "title": "Easier",
+        "detected_at_utc": "2026-12-17T08:30:32.957506+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
