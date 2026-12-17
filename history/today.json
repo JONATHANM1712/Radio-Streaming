@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T11:52:10.785064+00:00",
+  "updated_at_utc": "2026-12-17T11:55:21.318037+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "2AM Club",
+        "title": "Worry About You",
+        "detected_at_utc": "2026-12-17T11:55:21.192075+00:00"
+      },
       {
         "artist": "Lizzo",
         "title": "About Damn Time",
