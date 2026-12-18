@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T16:10:08.000265+00:00",
+  "updated_at_utc": "2026-12-18T16:12:14.667091+00:00",
   "stations": {
     "kis": [
       {
@@ -535,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Raisa",
+        "title": "Awal Kisah Selamanya (feat. Barsena Bestandhi)",
+        "detected_at_utc": "2026-12-18T16:12:14.519802+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "With You",
