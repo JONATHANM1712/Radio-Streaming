@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:58:18.265973+00:00",
+  "updated_at_utc": "2026-12-18T18:00:25.419168+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Iyaz",
+        "title": "Solo",
+        "detected_at_utc": "2026-12-18T18:00:25.308794+00:00"
+      },
       {
         "artist": "Hilary Duff",
         "title": "So Yesterday",
