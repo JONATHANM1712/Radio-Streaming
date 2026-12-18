@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:56:49.811703+00:00",
+  "updated_at_utc": "2026-12-18T08:58:00.704350+00:00",
   "stations": {
     "kis": [
       {
@@ -320,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Fray",
+        "title": "How to Save a Life (New Version)",
+        "detected_at_utc": "2026-12-18T08:58:00.588704+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
