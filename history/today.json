@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:05:13.199049+00:00",
+  "updated_at_utc": "2026-12-18T17:06:16.381504+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Imagine Dragons",
+        "title": "Bad Liar",
+        "detected_at_utc": "2026-12-18T17:05:19.486621+00:00"
+      },
       {
         "artist": "Birdy",
         "title": "Skinny Love",
