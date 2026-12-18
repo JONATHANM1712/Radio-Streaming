@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:05:17.838621+00:00",
+  "updated_at_utc": "2026-12-18T04:06:47.854106+00:00",
   "stations": {
     "kis": [
       {
@@ -35,6 +35,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "CAN'T STOP THE FEELING! (Original Song From DreamWorks Animation's \"TROLLS\")",
+        "detected_at_utc": "2026-12-18T04:06:47.718191+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
