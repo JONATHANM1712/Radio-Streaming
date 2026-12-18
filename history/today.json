@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T15:33:20.317478+00:00",
+  "updated_at_utc": "2026-12-18T15:34:22.905009+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Evanescence",
+        "title": "My Immortal",
+        "detected_at_utc": "2026-12-18T15:33:24.881799+00:00"
+      },
       {
         "artist": "Diamond Beats",
         "title": "Evanescence My Immortal (Bootleg;Explicit)",
@@ -485,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "GAYLE",
+        "title": "abcdefu",
+        "detected_at_utc": "2026-12-18T15:33:23.807979+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Selimut Hati",
