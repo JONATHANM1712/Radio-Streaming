@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:33:56.198684+00:00",
+  "updated_at_utc": "2026-12-18T07:35:01.114099+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kaleb J",
+        "title": "It's Only Me (Studio Version)",
+        "detected_at_utc": "2026-12-18T07:35:00.955895+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "No One",
