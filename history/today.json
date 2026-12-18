@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T15:23:15.119274+00:00",
+  "updated_at_utc": "2026-12-18T15:24:17.837477+00:00",
   "stations": {
     "kis": [
       {
@@ -475,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-18T15:24:11.124021+00:00"
+      },
       {
         "artist": "A Great Big World & Christina Aguilera",
         "title": "Say Something",
