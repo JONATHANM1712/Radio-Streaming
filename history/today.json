@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:32:39.674453+00:00",
+  "updated_at_utc": "2026-12-18T14:34:37.572022+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jennifer Lopez",
+        "title": "Get Right",
+        "detected_at_utc": "2026-12-18T14:34:37.458441+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
