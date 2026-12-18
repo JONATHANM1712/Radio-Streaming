@@ -1,9 +1,27 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:00:11.680173+00:00",
+  "updated_at_utc": "2026-12-18T17:01:14.447306+00:00",
   "stations": {
-    "kis": [],
-    "jak": [],
-    "most": []
+    "kis": [
+      {
+        "artist": "Jon B.",
+        "title": "Someone to Love (feat. Babyface) [feat. Babyface]",
+        "detected_at_utc": "2026-12-18T17:00:14.497433+00:00"
+      }
+    ],
+    "jak": [
+      {
+        "artist": "Drake",
+        "title": "Hold On, We're Going Home (feat. Majid Jordan)",
+        "detected_at_utc": "2026-12-18T17:00:13.425968+00:00"
+      }
+    ],
+    "most": [
+      {
+        "artist": "Michael Jackson",
+        "title": "You Are Not Alone (Radio Edit)",
+        "detected_at_utc": "2026-12-18T17:01:08.181083+00:00"
+      }
+    ]
   }
 }
