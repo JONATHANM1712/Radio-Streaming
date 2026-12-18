@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:19:38.371439+00:00",
+  "updated_at_utc": "2026-12-18T17:20:41.122956+00:00",
   "stations": {
     "kis": [
       {
@@ -72,6 +72,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "Electric Barbarella",
+        "detected_at_utc": "2026-12-18T17:20:31.828317+00:00"
+      },
       {
         "artist": "Bananarama",
         "title": "Robert De Niro's Waiting",
