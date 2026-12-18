@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:22:46.697410+00:00",
+  "updated_at_utc": "2026-12-18T06:23:50.617519+00:00",
   "stations": {
     "kis": [
       {
@@ -190,6 +190,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jeremy Zucker",
+        "title": "comethru",
+        "detected_at_utc": "2026-12-18T06:23:38.261877+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
@@ -427,6 +432,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Black Box",
+        "title": "Fall into My Love",
+        "detected_at_utc": "2026-12-18T06:23:12.353902+00:00"
+      },
       {
         "artist": "Jesus Jones",
         "title": "Right Here Right Now",
