@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T03:58:08.850427+00:00",
+  "updated_at_utc": "2026-12-18T03:59:38.040540+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-18T03:59:37.923939+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Wish You Were Here",
