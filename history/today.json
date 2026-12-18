@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:06:54.026958+00:00",
+  "updated_at_utc": "2026-12-18T07:08:13.208614+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tyla",
+        "title": "PUSH 2 START",
+        "detected_at_utc": "2026-12-18T07:08:12.770353+00:00"
+      },
       {
         "artist": "Dashboard Confessional",
         "title": "Belle of the Boulevard",
