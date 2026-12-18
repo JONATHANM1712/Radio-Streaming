@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T16:26:35.863527+00:00",
+  "updated_at_utc": "2026-12-18T16:29:35.388571+00:00",
   "stations": {
     "kis": [
       {
@@ -555,6 +555,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-18T16:29:35.227027+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Go On Girl",
