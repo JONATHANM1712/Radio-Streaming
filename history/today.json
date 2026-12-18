@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:39:05.057281+00:00",
+  "updated_at_utc": "2026-12-18T17:42:03.692900+00:00",
   "stations": {
     "kis": [
       {
@@ -60,6 +60,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Carly Rae Jepsen",
+        "title": "I Really Like You",
+        "detected_at_utc": "2026-12-18T17:42:03.550037+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Azizam",
