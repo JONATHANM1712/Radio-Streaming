@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T11:06:38.653759+00:00",
+  "updated_at_utc": "2026-12-18T11:07:42.921206+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Perunggu",
+        "title": "33x",
+        "detected_at_utc": "2026-12-18T11:07:30.539581+00:00"
+      },
       {
         "artist": "Lenka",
         "title": "The Show",
