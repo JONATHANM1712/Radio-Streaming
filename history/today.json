@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:19:13.739577+00:00",
+  "updated_at_utc": "2026-12-18T08:20:59.513328+00:00",
   "stations": {
     "kis": [
       {
@@ -677,6 +677,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "FireHouse",
+        "title": "Love of a Lifetime (2024 Remaster)",
+        "detected_at_utc": "2026-12-18T08:20:59.403340+00:00"
+      },
       {
         "artist": "Shalamar",
         "title": "I Can Make You Feel Good",
