@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:22:38.282965+00:00",
+  "updated_at_utc": "2026-12-18T07:23:46.264619+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Phillip Phillips",
+        "title": "Gone, Gone, Gone",
+        "detected_at_utc": "2026-12-18T07:23:46.141251+00:00"
+      },
       {
         "artist": "Bayu Risa",
         "title": "Percaya (feat. Rayi)",
