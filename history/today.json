@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:18:10.990929+00:00",
+  "updated_at_utc": "2026-12-18T08:19:13.739577+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jesse McCartney",
+        "title": "Beautiful Soul",
+        "detected_at_utc": "2026-12-18T08:19:10.459667+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "greedy",
