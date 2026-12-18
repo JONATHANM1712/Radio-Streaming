@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:03:39.756939+00:00",
+  "updated_at_utc": "2026-12-18T14:04:44.763024+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mike Posner",
+        "title": "I Took a Pill in Ibiza (Seeb Remix)",
+        "detected_at_utc": "2026-12-18T14:03:47.962767+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
@@ -887,6 +892,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Level 42",
+        "title": "Micro-Kid",
+        "detected_at_utc": "2026-12-18T14:03:50.717113+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Animal Instinct",
