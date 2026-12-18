@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:52:08.188748+00:00",
+  "updated_at_utc": "2026-12-18T04:53:10.847702+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "John Mayer",
+        "title": "Gravity",
+        "detected_at_utc": "2026-12-18T04:52:33.160446+00:00"
+      },
       {
         "artist": "Jordan Hill",
         "title": "Remember Me This Way",
@@ -187,6 +192,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Splasher",
+        "title": "Peacemaker",
+        "detected_at_utc": "2026-12-18T04:52:36.386270+00:00"
+      },
       {
         "artist": "Sananda Maitreya",
         "title": "Delicate (feat. Des'ree)",
