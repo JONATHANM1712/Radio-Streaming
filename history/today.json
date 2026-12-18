@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:57:12.193494+00:00",
+  "updated_at_utc": "2026-12-18T06:58:21.819517+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "All I Ask",
+        "detected_at_utc": "2026-12-18T06:58:21.522185+00:00"
+      },
       {
         "artist": "Jason Mraz",
         "title": "I'm Yours",
