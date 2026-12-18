@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:36:32.869521+00:00",
+  "updated_at_utc": "2026-12-18T06:38:03.100806+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Yura Yunita",
+        "title": "Tutur Batin",
+        "detected_at_utc": "2026-12-18T06:38:02.767537+00:00"
+      },
       {
         "artist": "Five for Fighting",
         "title": "100 Years",
