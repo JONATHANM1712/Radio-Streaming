@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T15:00:24.631298+00:00",
+  "updated_at_utc": "2026-12-18T15:01:27.564506+00:00",
   "stations": {
     "kis": [
       {
@@ -445,6 +445,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Perri",
+        "title": "A Thousand Years",
+        "detected_at_utc": "2026-12-18T15:01:27.436915+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Misery",
