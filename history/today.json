@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:46:04.807789+00:00",
+  "updated_at_utc": "2026-12-18T14:47:07.477372+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Kita Buat Menyenangkan",
+        "detected_at_utc": "2026-12-18T14:47:00.991805+00:00"
+      },
       {
         "artist": "Peach Tree Rascals",
         "title": "Mariposa",
