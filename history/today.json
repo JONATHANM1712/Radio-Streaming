@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:10:26.974136+00:00",
+  "updated_at_utc": "2026-12-18T04:13:02.786106+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lionel Richie",
+        "title": "I Call It Love",
+        "detected_at_utc": "2026-12-18T04:13:02.603608+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
