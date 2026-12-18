@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:53:57.802719+00:00",
+  "updated_at_utc": "2026-12-18T06:55:06.749215+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Mraz",
+        "title": "I'm Yours",
+        "detected_at_utc": "2026-12-18T06:55:06.394922+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
