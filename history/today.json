@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:14:28.073697+00:00",
+  "updated_at_utc": "2026-12-18T07:15:30.712062+00:00",
   "stations": {
     "kis": [
       {
@@ -240,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-18T07:14:32.941684+00:00"
+      },
       {
         "artist": "Shawn Mendes",
         "title": "Lost in Japan",
@@ -537,6 +542,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Annie Lennox",
+        "title": "Walking On Broken Glass",
+        "detected_at_utc": "2026-12-18T07:15:22.619410+00:00"
+      },
       {
         "artist": "EXTREME",
         "title": "Rest In Peace",
