@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:08:54.467781+00:00",
+  "updated_at_utc": "2026-12-18T08:11:45.614059+00:00",
   "stations": {
     "kis": [
       {
@@ -657,6 +657,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Go West",
+        "title": "Faithful",
+        "detected_at_utc": "2026-12-18T08:11:45.518624+00:00"
+      },
       {
         "artist": "Level 42",
         "title": "World Machine",
