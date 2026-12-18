@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T16:21:18.295664+00:00",
+  "updated_at_utc": "2026-12-18T16:22:21.124494+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Secondhand Serenade",
+        "title": "Fall For You",
+        "detected_at_utc": "2026-12-18T16:21:26.827941+00:00"
+      },
       {
         "artist": "Andien",
         "title": "Gemintang",
@@ -545,6 +550,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers",
+        "title": "Roses (feat. ROZES)",
+        "detected_at_utc": "2026-12-18T16:21:25.526487+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "In My Place",
