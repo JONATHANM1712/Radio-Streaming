@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:30:33.651442+00:00",
+  "updated_at_utc": "2026-12-18T14:31:36.540527+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-18T14:31:29.428337+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Rolling In the Deep",
