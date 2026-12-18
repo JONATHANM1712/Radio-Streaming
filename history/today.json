@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:28:50.315292+00:00",
+  "updated_at_utc": "2026-12-18T17:30:49.942196+00:00",
   "stations": {
     "kis": [
       {
@@ -45,6 +45,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Katy Perry",
+        "title": "Hot N Cold",
+        "detected_at_utc": "2026-12-18T17:30:49.821516+00:00"
+      },
       {
         "artist": "Hailee Steinfeld",
         "title": "Love Myself",
