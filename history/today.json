@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:21:43.256451+00:00",
+  "updated_at_utc": "2026-12-18T06:22:46.697410+00:00",
   "stations": {
     "kis": [
       {
@@ -190,6 +190,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-18T06:22:36.518656+00:00"
+      },
       {
         "artist": "blink-182",
         "title": "I Miss You",
