@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T15:44:39.559053+00:00",
+  "updated_at_utc": "2026-12-18T15:45:42.683953+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jordin Sparks",
+        "title": "Tattoo",
+        "detected_at_utc": "2026-12-18T15:45:40.798092+00:00"
+      },
       {
         "artist": "James Arthur",
         "title": "Impossible",
