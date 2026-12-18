@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T10:53:16.919993+00:00",
+  "updated_at_utc": "2026-12-18T10:54:21.295976+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ratu",
+        "title": "Dear Diary",
+        "detected_at_utc": "2026-12-18T10:54:16.457592+00:00"
+      },
       {
         "artist": "Brandy",
         "title": "Have You Ever",
