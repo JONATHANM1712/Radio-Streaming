@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:03:21.621439+00:00",
+  "updated_at_utc": "2026-12-18T04:05:17.838621+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mandy Moore",
+        "title": "Only Hope",
+        "detected_at_utc": "2026-12-18T04:05:17.694770+00:00"
+      },
       {
         "artist": "Enrique Iglesias",
         "title": "Hero",
