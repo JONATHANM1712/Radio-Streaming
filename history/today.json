@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:22:02.117410+00:00",
+  "updated_at_utc": "2026-12-18T08:24:17.449372+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-18T08:24:17.340688+00:00"
+      },
       {
         "artist": "Jesse McCartney",
         "title": "Beautiful Soul",
