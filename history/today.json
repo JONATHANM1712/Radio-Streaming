@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:53:01.235872+00:00",
+  "updated_at_utc": "2026-12-18T08:56:49.811703+00:00",
   "stations": {
     "kis": [
       {
@@ -752,6 +752,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Hot Chocolate",
+        "title": "Every 1's a Winner",
+        "detected_at_utc": "2026-12-18T08:56:49.684332+00:00"
+      },
       {
         "artist": "Scorpions",
         "title": "Under the Same Sun",
