@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:47:36.040828+00:00",
+  "updated_at_utc": "2026-12-18T06:48:41.641050+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Michael Jackson",
+        "title": "You Are Not Alone (Radio Edit)",
+        "detected_at_utc": "2026-12-18T06:48:39.637906+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "Fallin'",
@@ -210,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-18T06:48:41.436077+00:00"
+      },
       {
         "artist": "Pitbull",
         "title": "Give Me Everything (feat. Ne-Yo, Afrojack & Nayer)",
