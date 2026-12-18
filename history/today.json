@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T16:38:48.592899+00:00",
+  "updated_at_utc": "2026-12-18T16:40:50.296256+00:00",
   "stations": {
     "kis": [
       {
@@ -570,6 +570,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mark McCafferty",
+        "title": "On the Street (III) [II] [I]",
+        "detected_at_utc": "2026-12-18T16:40:50.178418+00:00"
+      },
       {
         "artist": "Lewis Capaldi",
         "title": "Someone You Loved",
