@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:13:00.069825+00:00",
+  "updated_at_utc": "2026-12-18T08:16:04.658194+00:00",
   "stations": {
     "kis": [
       {
@@ -285,6 +285,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "greedy",
+        "detected_at_utc": "2026-12-18T08:16:04.515269+00:00"
+      },
       {
         "artist": "Kahitna",
         "title": "Mantan Terindah",
