@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:48:28.355738+00:00",
+  "updated_at_utc": "2026-12-18T04:49:31.011612+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mêlée",
+        "title": "Built to Last",
+        "detected_at_utc": "2026-12-18T04:49:02.507440+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Since U Been Gone",
@@ -177,6 +182,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sananda Maitreya",
+        "title": "Delicate (feat. Des'ree)",
+        "detected_at_utc": "2026-12-18T04:48:31.018974+00:00"
+      },
       {
         "artist": "Skid Row",
         "title": "I Remember You",
