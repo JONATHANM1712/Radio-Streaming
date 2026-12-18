@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:40:11.122919+00:00",
+  "updated_at_utc": "2026-12-18T07:41:14.119726+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruce Springsteen",
+        "title": "Secret Garden",
+        "detected_at_utc": "2026-12-18T07:41:03.363143+00:00"
+      },
       {
         "artist": "Beyoncé",
         "title": "Listen (From the Motion Picture \"Dreamgirls\")",
