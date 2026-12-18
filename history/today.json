@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T10:30:26.965591+00:00",
+  "updated_at_utc": "2026-12-18T10:32:23.220067+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Kita Buat Menyenangkan",
+        "detected_at_utc": "2026-12-18T10:32:22.877012+00:00"
+      },
       {
         "artist": "Good Charlotte",
         "title": "I Just Wanna Live",
