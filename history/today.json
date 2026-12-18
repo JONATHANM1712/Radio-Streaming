@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:24:17.449372+00:00",
+  "updated_at_utc": "2026-12-18T08:25:20.029285+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The 1975",
+        "title": "The Sound",
+        "detected_at_utc": "2026-12-18T08:25:18.629223+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
@@ -687,6 +692,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Heatwave",
+        "title": "Super Soul Sister",
+        "detected_at_utc": "2026-12-18T08:25:05.543898+00:00"
+      },
       {
         "artist": "FireHouse",
         "title": "Love of a Lifetime (2024 Remaster)",
