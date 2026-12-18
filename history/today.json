@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:12:21.005076+00:00",
+  "updated_at_utc": "2026-12-18T06:15:24.787171+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAYE",
+        "title": "WHERE IS MY HUSBAND!",
+        "detected_at_utc": "2026-12-18T06:15:24.648497+00:00"
+      },
       {
         "artist": "Sandhy Sondoro",
         "title": "Tak Pernah Padam",
