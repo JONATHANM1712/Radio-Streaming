@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:36:08.506796+00:00",
+  "updated_at_utc": "2026-12-18T04:37:45.336714+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ari Lasso",
+        "title": "Hampa",
+        "detected_at_utc": "2026-12-18T04:37:45.098677+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
