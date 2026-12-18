@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T05:48:35.874466+00:00",
+  "updated_at_utc": "2026-12-18T05:49:38.529317+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Let Loose",
+        "title": "Make It With You",
+        "detected_at_utc": "2026-12-18T05:48:59.212501+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Satu Hati (Kita Semestinya) [Remastered 2022]",
@@ -150,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Charlie Puth",
+        "title": "Marvin Gaye (feat. Meghan Trainor)",
+        "detected_at_utc": "2026-12-18T05:49:36.236033+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
@@ -327,6 +337,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Pulp",
+        "title": "Something Changed",
+        "detected_at_utc": "2026-12-18T05:49:09.010126+00:00"
+      },
       {
         "artist": "Aerosmith",
         "title": "What It Takes",
