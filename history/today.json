@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:31:50.977811+00:00",
+  "updated_at_utc": "2026-12-18T07:32:53.594827+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Brooklyn Brawler",
+        "title": "No One",
+        "detected_at_utc": "2026-12-18T07:31:56.961078+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "No One",
