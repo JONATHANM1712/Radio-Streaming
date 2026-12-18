@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:49:31.011612+00:00",
+  "updated_at_utc": "2026-12-18T04:52:08.188748+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-18T04:52:08.067936+00:00"
+      },
       {
         "artist": "Mêlée",
         "title": "Built to Last",
