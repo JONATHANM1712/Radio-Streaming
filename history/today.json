@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T18:11:35.227450+00:00",
+  "updated_at_utc": "2026-12-18T18:12:37.873994+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The 1975",
+        "title": "Somebody Else",
+        "detected_at_utc": "2026-12-18T18:11:38.396749+00:00"
+      },
       {
         "artist": "The Corrs",
         "title": "All the Love In the World",
