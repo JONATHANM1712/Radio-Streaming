@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:07:19.010137+00:00",
+  "updated_at_utc": "2026-12-18T17:09:24.225753+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fall Out Boy",
+        "title": "Sugar, We're Goin Down",
+        "detected_at_utc": "2026-12-18T17:09:24.104156+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "Bad Liar",
