@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T18:02:30.318147+00:00",
+  "updated_at_utc": "2026-12-18T18:04:30.207020+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "B.o.B",
+        "title": "Airplanes (feat. Hayley Williams of Paramore)",
+        "detected_at_utc": "2026-12-18T18:04:30.098612+00:00"
+      },
       {
         "artist": "Iyaz",
         "title": "Solo",
