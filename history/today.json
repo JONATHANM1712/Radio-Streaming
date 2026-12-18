@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T16:31:40.819457+00:00",
+  "updated_at_utc": "2026-12-18T16:32:43.471422+00:00",
   "stations": {
     "kis": [
       {
@@ -560,6 +560,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Cokelat",
+        "title": "Karma",
+        "detected_at_utc": "2026-12-18T16:32:38.909546+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
