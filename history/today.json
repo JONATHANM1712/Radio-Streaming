@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T16:17:20.732326+00:00",
+  "updated_at_utc": "2026-12-18T16:18:23.755932+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Andien",
+        "title": "Gemintang",
+        "detected_at_utc": "2026-12-18T16:17:22.024477+00:00"
+      },
       {
         "artist": "Boyz II Men",
         "title": "End of the Road",
