@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:49:24.258119+00:00",
+  "updated_at_utc": "2026-12-18T07:50:28.658732+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Zedd, Maren Morris & Grey",
+        "title": "The Middle",
+        "detected_at_utc": "2026-12-18T07:50:28.454093+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
