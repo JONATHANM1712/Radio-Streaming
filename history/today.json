@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:47:25.785034+00:00",
+  "updated_at_utc": "2026-12-18T04:48:28.355738+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-18T04:48:01.102069+00:00"
+      },
       {
         "artist": "Lizzo",
         "title": "Good As Hell",
