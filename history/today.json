@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T05:19:52.137968+00:00",
+  "updated_at_utc": "2026-12-18T05:20:54.886579+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kygo & Selena Gomez",
+        "title": "It Ain't Me",
+        "detected_at_utc": "2026-12-18T05:20:50.468487+00:00"
+      },
       {
         "artist": "Winky Wiryawan",
         "title": "Aura (feat. Afgan & Maxime Bouttier)",
