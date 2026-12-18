@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T16:51:57.457765+00:00",
+  "updated_at_utc": "2026-12-18T16:53:05.136575+00:00",
   "stations": {
     "kis": [
       {
@@ -580,6 +580,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "I Will Be",
+        "detected_at_utc": "2026-12-18T16:53:05.001924+00:00"
+      },
       {
         "artist": "The Script",
         "title": "The Man Who Can't Be Moved",
