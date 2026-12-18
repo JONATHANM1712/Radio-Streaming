@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:52:16.620085+00:00",
+  "updated_at_utc": "2026-12-18T17:55:22.109735+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "Fighter",
+        "detected_at_utc": "2026-12-18T17:55:21.999809+00:00"
+      },
       {
         "artist": "Alanis Morissette",
         "title": "Ironic",
