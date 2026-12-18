@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-17T17:07:34.800331+00:00",
+  "updated_at_utc": "2026-12-18T03:52:38.480423+00:00",
   "stations": {
     "kis": [
       {
@@ -21,6 +21,21 @@
     ],
     "jak": [
       {
+        "artist": "Maroon 5",
+        "title": "Animals",
+        "detected_at_utc": "2026-12-18T03:52:36.787915+00:00"
+      },
+      {
+        "artist": "Maroon 5",
+        "title": "Animals (feat. J. Cole) [Remix]",
+        "detected_at_utc": "2026-12-18T03:52:14.674760+00:00"
+      },
+      {
+        "artist": "Maroon 5",
+        "title": "Animals",
+        "detected_at_utc": "2026-12-18T03:51:55.720845+00:00"
+      },
+      {
         "artist": "Britney Spears",
         "title": "Lucky",
         "detected_at_utc": "2026-12-17T17:07:34.424351+00:00"
@@ -37,6 +52,16 @@
       }
     ],
     "most": [
+      {
+        "artist": "Philip Bailey",
+        "title": "Walking On the Chinese Wall",
+        "detected_at_utc": "2026-12-18T03:51:47.384609+00:00"
+      },
+      {
+        "artist": "Guns N' Roses",
+        "title": "Don't Cry",
+        "detected_at_utc": "2026-12-18T03:51:40.780852+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "Jam",
