@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T13:57:29.084355+00:00",
+  "updated_at_utc": "2026-12-18T13:58:34.497787+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-18T13:58:29.501328+00:00"
+      },
       {
         "artist": "MAX",
         "title": "Blueberry Eyes (feat. SUGA of BTS, Lil Mosey & Olivia O'brien)",
@@ -877,6 +882,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cranberries",
+        "title": "Animal Instinct",
+        "detected_at_utc": "2026-12-18T13:58:32.045633+00:00"
+      },
       {
         "artist": "Chicago",
         "title": "Song for You",
