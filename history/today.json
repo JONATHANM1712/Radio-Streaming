@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T11:03:24.266739+00:00",
+  "updated_at_utc": "2026-12-18T11:04:28.462228+00:00",
   "stations": {
     "kis": [
       {
@@ -837,6 +837,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Styx",
+        "title": "Show Me the Way",
+        "detected_at_utc": "2026-12-18T11:03:39.437107+00:00"
+      },
       {
         "artist": "Estúdio NoCentro",
         "title": "Rainy Walk",
