@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:30:48.433160+00:00",
+  "updated_at_utc": "2026-12-18T07:31:50.977811+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alicia Keys",
+        "title": "No One",
+        "detected_at_utc": "2026-12-18T07:30:55.602387+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
@@ -572,6 +577,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "My Own Way",
+        "detected_at_utc": "2026-12-18T07:31:48.813896+00:00"
+      },
       {
         "artist": "Annie Lennox",
         "title": "Walking On Broken Glass",
