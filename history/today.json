@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T16:58:06.143538+00:00",
+  "updated_at_utc": "2026-12-18T16:59:09.085539+00:00",
   "stations": {
     "kis": [
       {
@@ -585,6 +585,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Drake",
+        "title": "Hold On, We're Going Home (feat. Majid Jordan)",
+        "detected_at_utc": "2026-12-18T16:58:10.970127+00:00"
+      },
       {
         "artist": "Drake Feat. Majid Jordan",
         "title": "Hold On, We're Going Home",
