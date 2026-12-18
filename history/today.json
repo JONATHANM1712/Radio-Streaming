@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T05:05:50.898592+00:00",
+  "updated_at_utc": "2026-12-18T05:06:54.207618+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fun.",
+        "title": "We Are Young (feat. Janelle Monáe)",
+        "detected_at_utc": "2026-12-18T05:06:30.172886+00:00"
+      },
       {
         "artist": "Lukas Graham",
         "title": "Love Someone",
@@ -217,6 +222,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Doobie Brothers",
+        "title": "What a Fool Believes (2016 Remastered)",
+        "detected_at_utc": "2026-12-18T05:05:56.718040+00:00"
+      },
       {
         "artist": "Billy Idol",
         "title": "Sweet Sixteen",
