@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T05:37:41.877049+00:00",
+  "updated_at_utc": "2026-12-18T05:39:19.161890+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "88rising, Stephanie Poetri & Jackson Wang",
+        "title": "I Love You 3000 II",
+        "detected_at_utc": "2026-12-18T05:39:19.040160+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Secrets",
