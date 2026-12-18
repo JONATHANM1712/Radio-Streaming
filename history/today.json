@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:49:08.821057+00:00",
+  "updated_at_utc": "2026-12-18T17:50:11.368829+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lenka",
+        "title": "Trouble Is a Friend",
+        "detected_at_utc": "2026-12-18T17:49:12.267363+00:00"
+      },
       {
         "artist": "Carly Rae Jepsen",
         "title": "I Really Like You",
