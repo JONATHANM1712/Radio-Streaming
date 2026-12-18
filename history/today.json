@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:55:37.329651+00:00",
+  "updated_at_utc": "2026-12-18T04:57:16.607217+00:00",
   "stations": {
     "kis": [
       {
@@ -90,6 +90,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kesha",
+        "title": "Your Love Is My Drug",
+        "detected_at_utc": "2026-12-18T04:57:16.450993+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
