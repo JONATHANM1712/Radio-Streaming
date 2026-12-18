@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:00:40.736841+00:00",
+  "updated_at_utc": "2026-12-18T04:03:21.621439+00:00",
   "stations": {
     "kis": [
       {
@@ -72,6 +72,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Calloway",
+        "title": "I Wanna Be Rich",
+        "detected_at_utc": "2026-12-18T04:03:21.400235+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Dreams",
