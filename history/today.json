@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T15:46:45.495420+00:00",
+  "updated_at_utc": "2026-12-18T15:49:40.062595+00:00",
   "stations": {
     "kis": [
       {
@@ -1157,6 +1157,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Laura Branigan",
+        "title": "Self Control",
+        "detected_at_utc": "2026-12-18T15:49:39.957487+00:00"
+      },
       {
         "artist": "David Bowie",
         "title": "Space Oddity (UK Single Edit)",
