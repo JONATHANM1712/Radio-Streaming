@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T15:49:40.062595+00:00",
+  "updated_at_utc": "2026-12-18T15:50:42.819000+00:00",
   "stations": {
     "kis": [
       {
@@ -510,6 +510,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Raisa",
+        "title": "Awal Kisah Selamanya (feat. Barsena Bestandhi)",
+        "detected_at_utc": "2026-12-18T15:49:46.156273+00:00"
+      },
       {
         "artist": "Jordin Sparks",
         "title": "Tattoo",
