@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T05:41:48.796116+00:00",
+  "updated_at_utc": "2026-12-18T05:42:51.393154+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Calling",
+        "title": "Adrienne",
+        "detected_at_utc": "2026-12-18T05:42:23.202596+00:00"
+      },
       {
         "artist": "88rising, Stephanie Poetri & Jackson Wang",
         "title": "I Love You 3000 II",
