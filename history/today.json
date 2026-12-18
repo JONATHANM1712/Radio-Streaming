@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:33:55.945434+00:00",
+  "updated_at_utc": "2026-12-18T06:34:59.949478+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "All I Ask",
+        "detected_at_utc": "2026-12-18T06:34:06.722613+00:00"
+      },
       {
         "artist": "Richard Marx",
         "title": "Right Here Waiting",
