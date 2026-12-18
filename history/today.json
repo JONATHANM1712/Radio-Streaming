@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:51:14.023046+00:00",
+  "updated_at_utc": "2026-12-18T17:52:16.620085+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Alanis Morissette",
+        "title": "Ironic",
+        "detected_at_utc": "2026-12-18T17:51:17.317915+00:00"
+      },
       {
         "artist": "Corinne Bailey Rae",
         "title": "Put Your Records On",
@@ -75,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-18T17:52:15.804317+00:00"
+      },
       {
         "artist": "Lenka",
         "title": "Trouble Is a Friend",
