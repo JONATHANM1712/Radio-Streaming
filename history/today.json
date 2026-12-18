@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:15:30.712062+00:00",
+  "updated_at_utc": "2026-12-18T07:17:37.414426+00:00",
   "stations": {
     "kis": [
       {
@@ -240,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bayu Risa",
+        "title": "Percaya (feat. Rayi)",
+        "detected_at_utc": "2026-12-18T07:17:37.285282+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
