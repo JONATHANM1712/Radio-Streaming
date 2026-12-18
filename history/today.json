@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:32:02.395209+00:00",
+  "updated_at_utc": "2026-12-18T04:33:05.092634+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-18T04:32:36.392107+00:00"
+      },
       {
         "artist": "David Guetta",
         "title": "Titanium (feat. Sia)",
