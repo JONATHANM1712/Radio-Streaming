@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:42:03.692900+00:00",
+  "updated_at_utc": "2026-12-18T17:43:06.425373+00:00",
   "stations": {
     "kis": [
       {
@@ -132,6 +132,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "After the Love Has Gone",
+        "detected_at_utc": "2026-12-18T17:42:58.323341+00:00"
+      },
       {
         "artist": "Tania Maria",
         "title": "Come With Me",
