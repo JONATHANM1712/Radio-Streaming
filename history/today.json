@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:30:00.416155+00:00",
+  "updated_at_utc": "2026-12-18T06:31:03.444813+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-18T06:30:51.382003+00:00"
+      },
       {
         "artist": "Fergie",
         "title": "London Bridge (Radio Edit) [Oh Snap]",
