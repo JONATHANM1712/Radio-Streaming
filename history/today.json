@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:01:14.447306+00:00",
+  "updated_at_utc": "2026-12-18T17:02:17.565445+00:00",
   "stations": {
     "kis": [
       {
@@ -10,6 +10,16 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Birdy",
+        "title": "Skinny Love",
+        "detected_at_utc": "2026-12-18T17:02:15.854114+00:00"
+      },
+      {
+        "artist": "Vinayak",
+        "title": "Cartoon network",
+        "detected_at_utc": "2026-12-18T17:01:14.707089+00:00"
+      },
       {
         "artist": "Drake",
         "title": "Hold On, We're Going Home (feat. Majid Jordan)",
