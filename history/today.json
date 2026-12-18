@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:24:56.936056+00:00",
+  "updated_at_utc": "2026-12-18T04:26:24.803932+00:00",
   "stations": {
     "kis": [
       {
@@ -60,6 +60,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "twenty one pilots",
+        "title": "Stressed Out",
+        "detected_at_utc": "2026-12-18T04:26:24.679911+00:00"
+      },
       {
         "artist": "Sophie Ellis-Bextor",
         "title": "Murder On The Dancefloor",
