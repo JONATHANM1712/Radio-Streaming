@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:04:41.448957+00:00",
+  "updated_at_utc": "2026-12-18T07:05:49.197056+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dashboard Confessional",
+        "title": "Belle of the Boulevard",
+        "detected_at_utc": "2026-12-18T07:04:51.547051+00:00"
+      },
       {
         "artist": "Adele",
         "title": "All I Ask",
