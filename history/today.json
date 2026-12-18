@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:02:20.135062+00:00",
+  "updated_at_utc": "2026-12-18T06:04:06.560497+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAUV",
+        "title": "I Like Me Better",
+        "detected_at_utc": "2026-12-18T06:04:06.421405+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
