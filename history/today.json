@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:10:25.573105+00:00",
+  "updated_at_utc": "2026-12-18T07:11:31.290084+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shawn Mendes",
+        "title": "Lost in Japan",
+        "detected_at_utc": "2026-12-18T07:11:28.444120+00:00"
+      },
       {
         "artist": "Tyla",
         "title": "PUSH 2 START",
