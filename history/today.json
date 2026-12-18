@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:24:54.021598+00:00",
+  "updated_at_utc": "2026-12-18T06:26:45.570954+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fergie",
+        "title": "London Bridge (Radio Edit) [Oh Snap]",
+        "detected_at_utc": "2026-12-18T06:26:45.453046+00:00"
+      },
       {
         "artist": "Jeremy Zucker",
         "title": "comethru",
