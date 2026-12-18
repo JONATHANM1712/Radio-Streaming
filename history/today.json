@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:36:42.921420+00:00",
+  "updated_at_utc": "2026-12-18T14:38:44.018760+00:00",
   "stations": {
     "kis": [
       {
@@ -420,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Peach Tree Rascals",
+        "title": "Mariposa",
+        "detected_at_utc": "2026-12-18T14:38:43.907538+00:00"
+      },
       {
         "artist": "Jennifer Lopez",
         "title": "Get Right",
