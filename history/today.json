@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T18:17:45.420643+00:00",
+  "updated_at_utc": "2026-12-18T18:19:48.154391+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Katy Perry",
+        "title": "California Gurls (feat. Snoop Dogg)",
+        "detected_at_utc": "2026-12-18T18:18:49.257064+00:00"
+      },
       {
         "artist": "Rio Febrian",
         "title": "Bukan Untukku",
@@ -227,6 +232,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Break Machine",
+        "title": "Street Dance (Original Version 1984)",
+        "detected_at_utc": "2026-12-18T18:19:43.364973+00:00"
+      },
       {
         "artist": "Bobby Caldwell",
         "title": "Heart of Mine",
