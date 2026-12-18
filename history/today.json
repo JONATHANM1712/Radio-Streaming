@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:50:02.418918+00:00",
+  "updated_at_utc": "2026-12-18T14:51:05.244655+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ryan Cabrera",
+        "title": "True",
+        "detected_at_utc": "2026-12-18T14:50:15.210254+00:00"
+      },
       {
         "artist": "Scarlet",
         "title": "Independent Love Song",
