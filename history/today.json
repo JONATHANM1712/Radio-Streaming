@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T10:14:52.984179+00:00",
+  "updated_at_utc": "2026-12-18T10:16:54.169704+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mr. Big",
+        "title": "Nothing But Love",
+        "detected_at_utc": "2026-12-18T10:16:53.824905+00:00"
+      },
       {
         "artist": "Padi",
         "title": "Begitu Indah",
