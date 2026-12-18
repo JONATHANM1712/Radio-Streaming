@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:23:50.617519+00:00",
+  "updated_at_utc": "2026-12-18T06:24:54.021598+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "A1",
+        "title": "One More Try",
+        "detected_at_utc": "2026-12-18T06:23:52.163063+00:00"
+      },
       {
         "artist": "Mary J. Blige",
         "title": "Everything",
