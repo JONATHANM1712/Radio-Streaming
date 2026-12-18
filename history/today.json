@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:33:28.952650+00:00",
+  "updated_at_utc": "2026-12-18T08:34:31.714881+00:00",
   "stations": {
     "kis": [
       {
@@ -707,6 +707,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Spargo",
+        "title": "Lady",
+        "detected_at_utc": "2026-12-18T08:34:18.798449+00:00"
+      },
       {
         "artist": "Warren G",
         "title": "What's Love Got to Do With It (feat. Adina Howard)",
