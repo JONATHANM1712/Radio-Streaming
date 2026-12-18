@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T06:19:35.885157+00:00",
+  "updated_at_utc": "2026-12-18T06:20:39.423418+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "blink-182",
+        "title": "I Miss You",
+        "detected_at_utc": "2026-12-18T06:20:33.568842+00:00"
+      },
       {
         "artist": "DJ Nicky T",
         "title": "I Miss Work",
@@ -412,6 +417,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Jesus Jones",
+        "title": "Right Here Right Now",
+        "detected_at_utc": "2026-12-18T06:20:04.898980+00:00"
+      },
       {
         "artist": "David Lee Roth",
         "title": "California Girls (2025 Remaster)",
