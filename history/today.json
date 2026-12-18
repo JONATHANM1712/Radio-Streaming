@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:10:04.798150+00:00",
+  "updated_at_utc": "2026-12-18T14:11:09.388035+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "The Lazy Song",
+        "detected_at_utc": "2026-12-18T14:10:13.243499+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
