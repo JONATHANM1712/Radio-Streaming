@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T16:24:30.521247+00:00",
+  "updated_at_utc": "2026-12-18T16:25:33.167437+00:00",
   "stations": {
     "kis": [
       {
@@ -555,6 +555,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Go On Girl",
+        "detected_at_utc": "2026-12-18T16:25:30.278101+00:00"
+      },
       {
         "artist": "The Chainsmokers",
         "title": "Roses (feat. ROZES)",
