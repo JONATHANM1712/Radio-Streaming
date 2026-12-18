@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:51:05.244655+00:00",
+  "updated_at_utc": "2026-12-18T14:52:07.950684+00:00",
   "stations": {
     "kis": [
       {
@@ -435,6 +435,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-18T14:51:10.338009+00:00"
+      },
       {
         "artist": "Adrian Martadinata",
         "title": "Ajari Aku",
