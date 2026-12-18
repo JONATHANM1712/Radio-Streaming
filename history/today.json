@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T17:32:55.527302+00:00",
+  "updated_at_utc": "2026-12-18T17:33:58.258154+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Cathy Jehnsen",
+        "title": "Somewhere Only We Know",
+        "detected_at_utc": "2026-12-18T17:33:53.763806+00:00"
+      },
       {
         "artist": "Katy Perry",
         "title": "Hot N Cold",
