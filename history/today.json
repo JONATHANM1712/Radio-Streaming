@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T15:54:53.953355+00:00",
+  "updated_at_utc": "2026-12-18T15:57:49.982459+00:00",
   "stations": {
     "kis": [
       {
@@ -1177,6 +1177,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Alice Cooper",
+        "title": "Love's a Loaded Gun",
+        "detected_at_utc": "2026-12-18T15:57:49.862035+00:00"
+      },
       {
         "artist": "Sugar Ray",
         "title": "Someday",
