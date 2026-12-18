@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T15:07:47.251284+00:00",
+  "updated_at_utc": "2026-12-18T15:08:50.135661+00:00",
   "stations": {
     "kis": [
       {
@@ -455,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sean Paul",
+        "title": "No Lie (feat. Dua Lipa)",
+        "detected_at_utc": "2026-12-18T15:08:38.730563+00:00"
+      },
       {
         "artist": "Teddy Swims",
         "title": "Mr. Know It All",
