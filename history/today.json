@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:14:29.250527+00:00",
+  "updated_at_utc": "2026-12-18T14:16:37.874900+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "No Doubt",
+        "title": "Underneath It All (feat. Lady Saw)",
+        "detected_at_utc": "2026-12-18T14:16:37.567307+00:00"
+      },
       {
         "artist": "Duo Bahlul",
         "title": "Apapun Bisa (feat. Reva Janice)",
@@ -922,6 +927,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Van Halen",
+        "title": "Love Walks In",
+        "detected_at_utc": "2026-12-18T14:16:37.726125+00:00"
+      },
       {
         "artist": "Eagles",
         "title": "Love Will Keep Us Alive",
