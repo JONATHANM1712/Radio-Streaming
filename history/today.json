@@ -1,8 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T05:43:54.023429+00:00",
+  "updated_at_utc": "2026-12-18T05:44:56.495131+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Dewa 19",
+        "title": "Satu Hati (Kita Semestinya) [Remastered 2022]",
+        "detected_at_utc": "2026-12-18T05:44:52.281674+00:00"
+      },
       {
         "artist": "Armin Van Buuren & Justine Suissa",
         "title": "Burned With Desire (Rising Star Dub;Asot 114)",
@@ -312,6 +317,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Aerosmith",
+        "title": "What It Takes",
+        "detected_at_utc": "2026-12-18T05:44:00.577655+00:00"
+      },
       {
         "artist": "U2",
         "title": "Until the End of the World",
