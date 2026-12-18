@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T04:09:24.379005+00:00",
+  "updated_at_utc": "2026-12-18T04:10:26.974136+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-18T04:09:53.170570+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "CAN'T STOP THE FEELING! (Original Song From DreamWorks Animation's \"TROLLS\")",
@@ -87,6 +92,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Herb Alpert",
+        "title": "Keep Your Eye On Me",
+        "detected_at_utc": "2026-12-18T04:09:30.420326+00:00"
+      },
       {
         "artist": "Calloway",
         "title": "I Wanna Be Rich",
