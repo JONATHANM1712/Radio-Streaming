@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T10:24:11.406833+00:00",
+  "updated_at_utc": "2026-12-18T10:27:14.256358+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Good Charlotte",
+        "title": "I Just Wanna Live",
+        "detected_at_utc": "2026-12-18T10:27:13.910868+00:00"
+      },
       {
         "artist": "Duo Bahlul",
         "title": "Apapun Bisa (feat. Reva Janice)",
