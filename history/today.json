@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T05:29:31.902072+00:00",
+  "updated_at_utc": "2026-12-18T05:31:04.649777+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-18T05:31:04.542416+00:00"
+      },
       {
         "artist": "The Script",
         "title": "For the First Time",
