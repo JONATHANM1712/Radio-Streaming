@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:25:20.029285+00:00",
+  "updated_at_utc": "2026-12-18T08:29:23.960482+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "When You're Gone",
+        "detected_at_utc": "2026-12-18T08:29:23.834033+00:00"
+      },
       {
         "artist": "The 1975",
         "title": "The Sound",
