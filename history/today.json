@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T07:26:42.939570+00:00",
+  "updated_at_utc": "2026-12-18T07:27:51.903848+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-18T07:27:51.749509+00:00"
+      },
       {
         "artist": "Phillip Phillips",
         "title": "Gone, Gone, Gone",
