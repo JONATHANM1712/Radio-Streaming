@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:46:36.289567+00:00",
+  "updated_at_utc": "2026-12-18T08:47:38.944865+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "One Less Lonely Girl",
+        "detected_at_utc": "2026-12-18T08:46:46.864330+00:00"
+      },
       {
         "artist": "Calvin Harris, Charlie Puth & Shenseea",
         "title": "Obsessed",
