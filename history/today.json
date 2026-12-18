@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T14:26:23.077289+00:00",
+  "updated_at_utc": "2026-12-18T14:27:27.476796+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Rolling In the Deep",
+        "detected_at_utc": "2026-12-18T14:27:08.771353+00:00"
+      },
       {
         "artist": "Disclosure & Sam Smith",
         "title": "Latch",
@@ -947,6 +952,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Basia",
+        "title": "Drunk on Love",
+        "detected_at_utc": "2026-12-18T14:27:12.736693+00:00"
+      },
       {
         "artist": "Bee Gees",
         "title": "How Deep Is Your Love",
