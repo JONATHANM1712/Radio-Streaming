@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T13:28:57.205239+00:00",
+  "updated_at_utc": "2026-12-19T13:30:00.022464+00:00",
   "stations": {
     "kis": [
       {
@@ -565,6 +565,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alicia Keys",
+        "title": "Girl On Fire",
+        "detected_at_utc": "2026-12-19T13:29:58.714164+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
@@ -1202,6 +1207,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Megadeth",
+        "title": "Holy Wars... The Punishment Due",
+        "detected_at_utc": "2026-12-19T13:29:03.673697+00:00"
+      },
       {
         "artist": "The Black Crowes",
         "title": "Hard To Handle",
