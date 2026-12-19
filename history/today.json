@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:03:21.059993+00:00",
+  "updated_at_utc": "2026-12-19T05:04:25.388787+00:00",
   "stations": {
     "kis": [
       {
@@ -170,6 +170,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Secondhand Serenade",
+        "title": "Fall For You",
+        "detected_at_utc": "2026-12-19T05:03:46.411427+00:00"
+      },
       {
         "artist": "Gareth Gates",
         "title": "Anyone of Us (Stupid Mistake)",
