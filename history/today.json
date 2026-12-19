@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T13:46:57.946362+00:00",
+  "updated_at_utc": "2026-12-19T13:48:03.513115+00:00",
   "stations": {
     "kis": [
       {
@@ -580,6 +580,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Timbaland",
+        "title": "Give It To Me (feat. Justin Timberlake & Nelly Furtado)",
+        "detected_at_utc": "2026-12-19T13:48:02.472268+00:00"
+      },
       {
         "artist": "Tankurt Manas",
         "title": "Delirmedim (O Ses Türkiye)",
