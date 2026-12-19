@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T12:03:32.640122+00:00",
+  "updated_at_utc": "2026-12-19T13:21:39.324168+00:00",
   "stations": {
     "kis": [
       {
@@ -550,6 +550,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Temper Trap",
+        "title": "Sweet Disposition",
+        "detected_at_utc": "2026-12-19T13:21:39.162521+00:00"
+      },
       {
         "artist": "Disclosure",
         "title": "Omen (feat. Sam Smith)",
