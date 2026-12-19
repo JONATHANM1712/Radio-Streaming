@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T10:50:49.109541+00:00",
+  "updated_at_utc": "2026-12-19T10:52:55.483820+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Regina Spektor",
+        "title": "Fidelity",
+        "detected_at_utc": "2026-12-19T10:52:55.077557+00:00"
+      },
       {
         "artist": "Céline Dion",
         "title": "To Love You More (Inédit)",
