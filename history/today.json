@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T13:25:57.460122+00:00",
+  "updated_at_utc": "2026-12-19T13:27:00.318677+00:00",
   "stations": {
     "kis": [
       {
@@ -560,6 +560,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-19T13:26:51.085275+00:00"
+      },
       {
         "artist": "LAUV",
         "title": "Paris in the Rain",
