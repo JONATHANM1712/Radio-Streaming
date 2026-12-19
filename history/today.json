@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T04:14:00.328968+00:00",
+  "updated_at_utc": "2026-12-19T04:15:04.874978+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ford Myers",
+        "title": "Chasing Shadows",
+        "detected_at_utc": "2026-12-19T04:15:01.987237+00:00"
+      },
       {
         "artist": "Olivia Dean",
         "title": "So Easy (To Fall In Love)",
