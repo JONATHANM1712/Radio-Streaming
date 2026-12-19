@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T10:30:03.405331+00:00",
+  "updated_at_utc": "2026-12-19T10:31:07.795275+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-19T10:30:05.520100+00:00"
+      },
       {
         "artist": "MIKA",
         "title": "Love Today",
@@ -912,6 +917,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Billy Idol",
+        "title": "Rebel Yell",
+        "detected_at_utc": "2026-12-19T10:30:03.613779+00:00"
+      },
       {
         "artist": "Led Zeppelin",
         "title": "Rock and Roll (Alternate Mix)",
