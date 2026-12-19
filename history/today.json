@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T04:32:05.527696+00:00",
+  "updated_at_utc": "2026-12-19T04:33:09.723712+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nelly",
+        "title": "Dilemma (feat. Kelly Rowland)",
+        "detected_at_utc": "2026-12-19T04:32:39.629036+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
@@ -317,6 +322,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Nirvana",
+        "title": "Territorial Pissings",
+        "detected_at_utc": "2026-12-19T04:32:17.375351+00:00"
+      },
       {
         "artist": "Guns N' Roses",
         "title": "Think About You",
