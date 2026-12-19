@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T04:56:19.504849+00:00",
+  "updated_at_utc": "2026-12-19T04:58:20.666029+00:00",
   "stations": {
     "kis": [
       {
@@ -367,6 +367,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Suicidal Tendencies",
+        "title": "Send Me Your Money",
+        "detected_at_utc": "2026-12-19T04:58:20.286266+00:00"
+      },
       {
         "artist": "Foo Fighters",
         "title": "I'll Stick Around",
