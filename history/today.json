@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-18T18:21:50.199558+00:00",
+  "updated_at_utc": "2026-12-19T04:01:04.335035+00:00",
   "stations": {
     "kis": [
       {
@@ -237,6 +237,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Anthrax",
+        "title": "Antisocial",
+        "detected_at_utc": "2026-12-19T04:01:03.108191+00:00"
+      },
       {
         "artist": "Break Machine",
         "title": "Street Dance (Original Version 1984)",
