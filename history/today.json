@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:41:01.731569+00:00",
+  "updated_at_utc": "2026-12-19T05:42:37.042624+00:00",
   "stations": {
     "kis": [
       {
@@ -487,6 +487,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Smashing Pumpkins",
+        "title": "Mayonaise",
+        "detected_at_utc": "2026-12-19T05:42:36.887152+00:00"
+      },
       {
         "artist": "Jane's Addiction",
         "title": "Ain't No Right",
