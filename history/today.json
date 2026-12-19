@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:54:29.320067+00:00",
+  "updated_at_utc": "2026-12-19T05:55:48.287440+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-19T05:55:48.133145+00:00"
+      },
       {
         "artist": "Jason Mraz",
         "title": "I Won't Give Up",
