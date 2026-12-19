@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:08:38.929388+00:00",
+  "updated_at_utc": "2026-12-19T06:11:50.189468+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DEV",
+        "title": "In the Dark (feat. Flo Rida)",
+        "detected_at_utc": "2026-12-19T06:11:50.055255+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
