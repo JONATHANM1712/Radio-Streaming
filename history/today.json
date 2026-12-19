@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:14:13.493046+00:00",
+  "updated_at_utc": "2026-12-19T05:15:18.307596+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Melly Goeslaw",
+        "title": "Gantung",
+        "detected_at_utc": "2026-12-19T05:14:46.466371+00:00"
+      },
       {
         "artist": "Michael Bublé",
         "title": "Everything",
@@ -417,6 +422,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Rolling Stones",
+        "title": "Wild Horses",
+        "detected_at_utc": "2026-12-19T05:14:55.981945+00:00"
+      },
       {
         "artist": "Kiss",
         "title": "I Was Made for Lovin' You",
