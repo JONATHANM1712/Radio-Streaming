@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:06:27.112168+00:00",
+  "updated_at_utc": "2026-12-19T05:07:31.490352+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dua Lipa",
+        "title": "Training Season",
+        "detected_at_utc": "2026-12-19T05:06:53.516262+00:00"
+      },
       {
         "artist": "Secondhand Serenade",
         "title": "Fall For You",
@@ -392,6 +397,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Blur",
+        "title": "Bang",
+        "detected_at_utc": "2026-12-19T05:06:38.403770+00:00"
+      },
       {
         "artist": "LIVE",
         "title": "All Over You",
