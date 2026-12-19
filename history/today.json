@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:11:50.189468+00:00",
+  "updated_at_utc": "2026-12-19T06:12:53.485143+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Michael Learns to Rock",
+        "title": "The Actor",
+        "detected_at_utc": "2026-12-19T06:12:39.397032+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "Say Goodbye",
