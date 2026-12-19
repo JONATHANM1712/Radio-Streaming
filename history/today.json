@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:30:41.940732+00:00",
+  "updated_at_utc": "2026-12-19T06:32:27.753368+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mario Vazquez",
+        "title": "Gallery",
+        "detected_at_utc": "2026-12-19T06:32:27.426175+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Maps",
