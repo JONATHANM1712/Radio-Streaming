@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:05:29.229440+00:00",
+  "updated_at_utc": "2026-12-19T11:07:24.298453+00:00",
   "stations": {
     "kis": [
       {
@@ -475,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tyla",
+        "title": "Truth or Dare",
+        "detected_at_utc": "2026-12-19T11:07:23.911882+00:00"
+      },
       {
         "artist": "Elliott Yamin",
         "title": "Wait for You",
