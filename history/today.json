@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:58:46.001329+00:00",
+  "updated_at_utc": "2026-12-19T05:59:48.908793+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Rock Your Body",
+        "detected_at_utc": "2026-12-19T05:59:00.089995+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
@@ -537,6 +542,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Soundgarden",
+        "title": "Jesus Christ Pose (Remastered 2016)",
+        "detected_at_utc": "2026-12-19T05:59:33.390808+00:00"
+      },
       {
         "artist": "Depeche Mode",
         "title": "It's No Good",
