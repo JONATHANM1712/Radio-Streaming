@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T04:19:34.001701+00:00",
+  "updated_at_utc": "2026-12-19T04:20:38.684514+00:00",
   "stations": {
     "kis": [
       {
@@ -292,6 +292,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Deep Purple",
+        "title": "Soldier of Fortune",
+        "detected_at_utc": "2026-12-19T04:19:46.686284+00:00"
+      },
       {
         "artist": "Ramones",
         "title": "Baby, I Love You",
