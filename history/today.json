@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:45:18.205317+00:00",
+  "updated_at_utc": "2026-12-19T05:46:21.722096+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sun Rai",
+        "title": "San Francisco Street",
+        "detected_at_utc": "2026-12-19T05:46:21.567302+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
