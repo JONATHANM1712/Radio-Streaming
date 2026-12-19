@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:58:24.144147+00:00",
+  "updated_at_utc": "2026-12-19T07:00:25.103240+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lauryn Hill",
+        "title": "Doo Wop (That Thing)",
+        "detected_at_utc": "2026-12-19T07:00:24.754312+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Love Yourself",
