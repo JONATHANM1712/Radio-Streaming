@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:33:32.385132+00:00",
+  "updated_at_utc": "2026-12-19T06:34:49.033522+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lukas Graham",
+        "title": "7 Years",
+        "detected_at_utc": "2026-12-19T06:34:48.693465+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
