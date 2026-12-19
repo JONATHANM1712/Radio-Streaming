@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:56:26.846118+00:00",
+  "updated_at_utc": "2026-12-19T11:57:29.803579+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "DJ Curly",
+        "title": "Gimme Strength",
+        "detected_at_utc": "2026-12-19T11:57:23.684912+00:00"
+      },
       {
         "artist": "Aerosmith",
         "title": "I Don't Want To Miss A Thing (From \"Armageddon\" Soundtrack)",
@@ -535,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Kita Buat Menyenangkan",
+        "detected_at_utc": "2026-12-19T11:57:19.009179+00:00"
+      },
       {
         "artist": "Outkast",
         "title": "Ms. Jackson",
