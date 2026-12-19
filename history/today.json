@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T13:48:03.513115+00:00",
+  "updated_at_utc": "2026-12-19T13:49:08.229840+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ellie Goulding",
+        "title": "Burn",
+        "detected_at_utc": "2026-12-19T13:48:06.215614+00:00"
+      },
       {
         "artist": "Bon Jovi",
         "title": "Always",
@@ -1247,6 +1252,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Social Distortion",
+        "title": "Bad Luck",
+        "detected_at_utc": "2026-12-19T13:48:59.710464+00:00"
+      },
       {
         "artist": "TOOL",
         "title": "Sober",
