@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:42:34.367319+00:00",
+  "updated_at_utc": "2026-12-19T07:43:37.582832+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "3T",
+        "title": "Didn't Mean to Hurt You",
+        "detected_at_utc": "2026-12-19T07:42:40.763718+00:00"
+      },
       {
         "artist": "Raisa",
         "title": "Teka Teki",
@@ -375,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Clean Bandit",
+        "title": "Rather Be (feat. Jess Glynne)",
+        "detected_at_utc": "2026-12-19T07:42:55.977378+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Stand Up for Love",
