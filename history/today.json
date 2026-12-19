@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T10:37:21.292317+00:00",
+  "updated_at_utc": "2026-12-19T10:38:26.696976+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "7 rings",
+        "detected_at_utc": "2026-12-19T10:38:21.184172+00:00"
+      },
       {
         "artist": "Jamie Cullum",
         "title": "Everlasting Love",
