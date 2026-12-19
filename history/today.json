@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:57:29.803579+00:00",
+  "updated_at_utc": "2026-12-19T11:58:32.753894+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "No Doubt",
+        "title": "Running",
+        "detected_at_utc": "2026-12-19T11:58:25.388074+00:00"
+      },
       {
         "artist": "DJ Curly",
         "title": "Gimme Strength",
@@ -540,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "My Life Would Suck Without You",
+        "detected_at_utc": "2026-12-19T11:58:20.782773+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Kita Buat Menyenangkan",
@@ -1147,6 +1157,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Beastie Boys",
+        "title": "Intergalactic",
+        "detected_at_utc": "2026-12-19T11:58:30.155164+00:00"
+      },
       {
         "artist": "Red Hot Chili Peppers",
         "title": "Get Up and Jump",
