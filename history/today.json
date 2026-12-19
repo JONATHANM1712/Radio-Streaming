@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:30:40.682953+00:00",
+  "updated_at_utc": "2026-12-19T07:33:42.970986+00:00",
   "stations": {
     "kis": [
       {
@@ -360,6 +360,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rex Orange County",
+        "title": "AMAZING",
+        "detected_at_utc": "2026-12-19T07:33:42.829106+00:00"
+      },
       {
         "artist": "Calvin Harris",
         "title": "Feel So Close (Radio Edit)",
