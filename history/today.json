@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T10:44:37.687312+00:00",
+  "updated_at_utc": "2026-12-19T10:45:42.311593+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Daniel Powter",
+        "title": "Bad Day",
+        "detected_at_utc": "2026-12-19T10:44:38.374369+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Insomnia",
