@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T04:20:38.684514+00:00",
+  "updated_at_utc": "2026-12-19T04:22:16.603996+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "One Last Time",
+        "detected_at_utc": "2026-12-19T04:22:16.273488+00:00"
+      },
       {
         "artist": "Yovie & Nuno",
         "title": "Indah, Kuingat Dirimu",
