@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T13:44:29.372343+00:00",
+  "updated_at_utc": "2026-12-19T13:46:57.946362+00:00",
   "stations": {
     "kis": [
       {
@@ -580,6 +580,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tankurt Manas",
+        "title": "Delirmedim (O Ses Türkiye)",
+        "detected_at_utc": "2026-12-19T13:46:57.534879+00:00"
+      },
       {
         "artist": "Jonas Blue & JP Cooper",
         "title": "Perfect Strangers",
