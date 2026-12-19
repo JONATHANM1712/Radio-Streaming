@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:29:23.960185+00:00",
+  "updated_at_utc": "2026-12-19T11:32:23.370158+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lyodra & Andi Rianto",
+        "title": "Sang Dewi",
+        "detected_at_utc": "2026-12-19T11:32:22.949049+00:00"
+      },
       {
         "artist": "Muse",
         "title": "Supermassive Black Hole",
