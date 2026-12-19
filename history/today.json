@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T14:00:52.444577+00:00",
+  "updated_at_utc": "2026-12-19T14:01:57.147981+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "a-ha",
+        "title": "Velvet (Remaster 2019)",
+        "detected_at_utc": "2026-12-19T14:00:56.700827+00:00"
+      },
       {
         "artist": "Collective Soul",
         "title": "Run",
