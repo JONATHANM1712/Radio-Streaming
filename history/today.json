@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:11:55.233504+00:00",
+  "updated_at_utc": "2026-12-19T05:12:59.992970+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Snake",
+        "title": "Middle (feat. Bipolar Sunshine)",
+        "detected_at_utc": "2026-12-19T05:12:06.291000+00:00"
+      },
       {
         "artist": "DJ Snake Feat. Bipolar Sunshine",
         "title": "Middle (Flørals Remix)",
