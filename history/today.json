@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:22:11.981433+00:00",
+  "updated_at_utc": "2026-12-19T05:24:39.109395+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "5 Seconds of Summer",
+        "title": "She Looks So Perfect",
+        "detected_at_utc": "2026-12-19T05:24:38.780798+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Mr. Know It All",
