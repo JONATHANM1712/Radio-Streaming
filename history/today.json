@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:55:23.904514+00:00",
+  "updated_at_utc": "2026-12-19T11:56:26.846118+00:00",
   "stations": {
     "kis": [
       {
@@ -1137,6 +1137,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Get Up and Jump",
+        "detected_at_utc": "2026-12-19T11:56:25.520472+00:00"
+      },
       {
         "artist": "Rockin' For Decades",
         "title": "Even Harder Now",
