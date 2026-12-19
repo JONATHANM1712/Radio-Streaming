@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:16:05.030191+00:00",
+  "updated_at_utc": "2026-12-19T06:17:09.859877+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Tulus",
+        "title": "Teman Hidup",
+        "detected_at_utc": "2026-12-19T06:16:52.643737+00:00"
+      },
       {
         "artist": "Michael Learns to Rock",
         "title": "The Actor",
@@ -577,6 +582,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "EXTREME",
+        "title": "Hip Today",
+        "detected_at_utc": "2026-12-19T06:16:45.848576+00:00"
+      },
       {
         "artist": "Beastie Boys",
         "title": "Sure Shot",
