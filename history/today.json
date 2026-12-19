@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:01:12.809952+00:00",
+  "updated_at_utc": "2026-12-19T11:03:15.828654+00:00",
   "stations": {
     "kis": [
       {
@@ -470,6 +470,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Elliott Yamin",
+        "title": "Wait for You",
+        "detected_at_utc": "2026-12-19T11:03:15.503683+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Never Gonna Leave This Bed",
