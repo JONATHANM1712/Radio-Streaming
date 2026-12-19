@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:49:05.312254+00:00",
+  "updated_at_utc": "2026-12-19T11:50:10.017454+00:00",
   "stations": {
     "kis": [
       {
@@ -530,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-19T11:50:04.381582+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Obsessed",
@@ -1122,6 +1127,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Pearl Jam",
+        "title": "Blood (Remastered)",
+        "detected_at_utc": "2026-12-19T11:49:09.872523+00:00"
+      },
       {
         "artist": "Anthrax",
         "title": "Indians",
