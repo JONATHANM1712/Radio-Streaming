@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:01:54.882180+00:00",
+  "updated_at_utc": "2026-12-19T06:04:20.020445+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ella Mai",
+        "title": "Boo'd Up",
+        "detected_at_utc": "2026-12-19T06:04:19.888893+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "Rock Your Body",
