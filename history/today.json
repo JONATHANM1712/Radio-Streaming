@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T04:24:46.688593+00:00",
+  "updated_at_utc": "2026-12-19T04:25:51.295108+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "USHER",
+        "title": "Love In This Club (feat. Young Jeezy)",
+        "detected_at_utc": "2026-12-19T04:25:22.630929+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "One Last Time",
