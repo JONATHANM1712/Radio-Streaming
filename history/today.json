@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T08:03:10.405917+00:00",
+  "updated_at_utc": "2026-12-19T08:04:35.040546+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Naughty Boy",
+        "title": "La La La (feat. Sam Smith)",
+        "detected_at_utc": "2026-12-19T08:04:34.886961+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Wake Up Call",
