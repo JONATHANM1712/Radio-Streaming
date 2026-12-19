@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T04:16:09.635868+00:00",
+  "updated_at_utc": "2026-12-19T04:17:14.231665+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Yovie & Nuno",
+        "title": "Indah, Kuingat Dirimu",
+        "detected_at_utc": "2026-12-19T04:17:05.939509+00:00"
+      },
       {
         "artist": "Olivia Dean",
         "title": "So Easy (To Fall In Love)",
@@ -282,6 +287,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Ramones",
+        "title": "Baby, I Love You",
+        "detected_at_utc": "2026-12-19T04:16:40.596184+00:00"
+      },
       {
         "artist": "U2",
         "title": "Zooropa",
