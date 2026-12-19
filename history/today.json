@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:24:25.757271+00:00",
+  "updated_at_utc": "2026-12-19T07:25:28.759309+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lorde",
+        "title": "Royals",
+        "detected_at_utc": "2026-12-19T07:25:12.301071+00:00"
+      },
       {
         "artist": "Haven",
         "title": "Say Something",
