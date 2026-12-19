@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:38:36.437723+00:00",
+  "updated_at_utc": "2026-12-19T07:39:39.432236+00:00",
   "stations": {
     "kis": [
       {
@@ -802,6 +802,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Social Distortion",
+        "title": "Sick Boys",
+        "detected_at_utc": "2026-12-19T07:39:29.952187+00:00"
+      },
       {
         "artist": "Iron Maiden",
         "title": "Only the Good Die Young",
