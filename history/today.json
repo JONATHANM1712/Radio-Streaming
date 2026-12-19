@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:42:37.042624+00:00",
+  "updated_at_utc": "2026-12-19T05:43:40.218829+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Pitbull & Kesha",
+        "title": "Timber",
+        "detected_at_utc": "2026-12-19T05:42:42.909224+00:00"
+      },
       {
         "artist": "The Wonders",
         "title": "That Thing You Do!",
