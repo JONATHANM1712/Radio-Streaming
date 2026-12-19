@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:39:39.432236+00:00",
+  "updated_at_utc": "2026-12-19T07:42:34.367319+00:00",
   "stations": {
     "kis": [
       {
@@ -802,6 +802,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Green Day",
+        "title": "When I Come Around",
+        "detected_at_utc": "2026-12-19T07:42:34.223110+00:00"
+      },
       {
         "artist": "Social Distortion",
         "title": "Sick Boys",
