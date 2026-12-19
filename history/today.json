@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:35:47.479737+00:00",
+  "updated_at_utc": "2026-12-19T05:36:50.774924+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LAUV & LANY",
+        "title": "Mean It",
+        "detected_at_utc": "2026-12-19T05:36:22.184065+00:00"
+      },
       {
         "artist": "Andity",
         "title": "Semenjak Ada Dirimu",
