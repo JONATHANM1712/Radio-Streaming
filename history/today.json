@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:45:54.292251+00:00",
+  "updated_at_utc": "2026-12-19T06:46:58.679333+00:00",
   "stations": {
     "kis": [
       {
@@ -305,6 +305,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-19T06:46:11.805285+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Closer",
@@ -652,6 +657,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Oasis",
+        "title": "D'You Know What I Mean?",
+        "detected_at_utc": "2026-12-19T06:46:53.377899+00:00"
+      },
       {
         "artist": "Sublime",
         "title": "Doin' Time",
