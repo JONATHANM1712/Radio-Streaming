@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:20:05.892859+00:00",
+  "updated_at_utc": "2026-12-19T11:21:10.351403+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Thalía",
+        "title": "I Want You",
+        "detected_at_utc": "2026-12-19T11:21:01.157905+00:00"
+      },
       {
         "artist": "Andien",
         "title": "Sahabat Setia",
@@ -490,6 +495,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Snakehips",
+        "title": "All My Friends (feat. Tinashe & Chance The Rapper)",
+        "detected_at_utc": "2026-12-19T11:20:54.549600+00:00"
+      },
       {
         "artist": "Akon",
         "title": "Lonely",
