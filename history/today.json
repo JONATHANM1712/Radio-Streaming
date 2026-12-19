@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:47:49.066344+00:00",
+  "updated_at_utc": "2026-12-19T07:49:06.185423+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "USHER",
+        "title": "Scream",
+        "detected_at_utc": "2026-12-19T07:49:06.026875+00:00"
+      },
       {
         "artist": "Clean Bandit",
         "title": "Rather Be (feat. Jess Glynne)",
