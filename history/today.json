@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:37:56.838850+00:00",
+  "updated_at_utc": "2026-12-19T05:39:57.389671+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Imogen Heap",
+        "title": "Goodnight and Go",
+        "detected_at_utc": "2026-12-19T05:39:57.213774+00:00"
+      },
       {
         "artist": "LAUV & LANY",
         "title": "Mean It",
