@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T10:48:55.521155+00:00",
+  "updated_at_utc": "2026-12-19T10:50:49.109541+00:00",
   "stations": {
     "kis": [
       {
@@ -455,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shawn Mendes",
+        "title": "In My Blood",
+        "detected_at_utc": "2026-12-19T10:50:48.783938+00:00"
+      },
       {
         "artist": "Nicole Scherzinger",
         "title": "Baby Love (féat. will.i.am)",
