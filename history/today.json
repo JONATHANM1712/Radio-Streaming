@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:54:13.019364+00:00",
+  "updated_at_utc": "2026-12-19T06:56:15.367735+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Love Yourself",
+        "detected_at_utc": "2026-12-19T06:56:15.046432+00:00"
+      },
       {
         "artist": "Secondhand Serenade",
         "title": "Fall For You",
