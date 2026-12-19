@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T08:07:14.261309+00:00",
+  "updated_at_utc": "2026-12-19T08:08:40.824472+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Patient Zero",
+        "detected_at_utc": "2026-12-19T08:08:40.623201+00:00"
+      },
       {
         "artist": "Naughty Boy",
         "title": "La La La (feat. Sam Smith)",
