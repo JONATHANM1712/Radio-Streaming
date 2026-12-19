@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:28:33.102964+00:00",
+  "updated_at_utc": "2026-12-19T06:29:37.516735+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Maroon 5",
+        "title": "Maps",
+        "detected_at_utc": "2026-12-19T06:29:19.394132+00:00"
+      },
       {
         "artist": "Lina Santiago",
         "title": "Everywhere I Go",
