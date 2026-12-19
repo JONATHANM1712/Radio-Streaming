@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T04:59:25.761575+00:00",
+  "updated_at_utc": "2026-12-19T05:00:30.332733+00:00",
   "stations": {
     "kis": [
       {
@@ -165,6 +165,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gareth Gates",
+        "title": "Anyone of Us (Stupid Mistake)",
+        "detected_at_utc": "2026-12-19T04:59:37.934761+00:00"
+      },
       {
         "artist": "Pia Mia",
         "title": "Do It Again (feat. Chris Brown & Tyga)",
