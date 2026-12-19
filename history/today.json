@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:49:01.920153+00:00",
+  "updated_at_utc": "2026-12-19T06:50:20.390990+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Norah Jones",
+        "title": "Come Away with Me",
+        "detected_at_utc": "2026-12-19T06:50:20.041246+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
