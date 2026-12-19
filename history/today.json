@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:06:43.266173+00:00",
+  "updated_at_utc": "2026-12-19T07:07:47.549634+00:00",
   "stations": {
     "kis": [
       {
@@ -712,6 +712,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sonic Youth",
+        "title": "Sugar Kane",
+        "detected_at_utc": "2026-12-19T07:07:35.108794+00:00"
+      },
       {
         "artist": "Megadeth",
         "title": "Tornado of Souls",
