@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:45:02.729772+00:00",
+  "updated_at_utc": "2026-12-19T11:46:07.229345+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Charlie Puth",
+        "title": "Marvin Gaye (feat. Meghan Trainor)",
+        "detected_at_utc": "2026-12-19T11:45:57.592994+00:00"
+      },
       {
         "artist": "Fastball",
         "title": "The Way",
