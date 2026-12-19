@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T05:30:23.912896+00:00",
+  "updated_at_utc": "2026-12-19T05:31:59.196594+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Andity",
+        "title": "Semenjak Ada Dirimu",
+        "detected_at_utc": "2026-12-19T05:31:58.817961+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
