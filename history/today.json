@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:25:28.759309+00:00",
+  "updated_at_utc": "2026-12-19T07:27:31.557859+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-19T07:27:31.408136+00:00"
+      },
       {
         "artist": "Pharrell Williams",
         "title": "Happy (From \"Despicable Me 2\")",
