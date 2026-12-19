@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:25:11.968762+00:00",
+  "updated_at_utc": "2026-12-19T06:27:28.463363+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mike Posner",
+        "title": "Cooler Than Me (Single Mix)",
+        "detected_at_utc": "2026-12-19T06:27:28.082921+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "Demons",
