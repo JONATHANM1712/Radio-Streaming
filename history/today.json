@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T13:37:25.098764+00:00",
+  "updated_at_utc": "2026-12-19T13:38:29.718377+00:00",
   "stations": {
     "kis": [
       {
@@ -575,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Oasis",
+        "title": "Stop Crying Your Heart Out",
+        "detected_at_utc": "2026-12-19T13:38:26.364760+00:00"
+      },
       {
         "artist": "Metro Boomin, The Weeknd & Diddy",
         "title": "Creepin' (Remix) [feat. 21 Savage]",
