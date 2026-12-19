@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:17:01.601530+00:00",
+  "updated_at_utc": "2026-12-19T11:18:05.819688+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Akon",
+        "title": "Lonely",
+        "detected_at_utc": "2026-12-19T11:17:48.352456+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Arah Labuh",
