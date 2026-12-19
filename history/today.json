@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T13:54:10.657104+00:00",
+  "updated_at_utc": "2026-12-19T13:55:15.461763+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Talking to the Moon",
+        "detected_at_utc": "2026-12-19T13:54:27.672615+00:00"
+      },
       {
         "artist": "Ellie Goulding",
         "title": "Burn",
@@ -585,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-19T13:54:24.499208+00:00"
+      },
       {
         "artist": "Timbaland",
         "title": "Give It To Me (feat. Justin Timberlake & Nelly Furtado)",
