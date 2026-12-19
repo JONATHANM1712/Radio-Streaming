@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T10:33:16.536788+00:00",
+  "updated_at_utc": "2026-12-19T10:34:21.015513+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Suede",
+        "title": "Positivity",
+        "detected_at_utc": "2026-12-19T10:34:11.838648+00:00"
+      },
       {
         "artist": "Keala Settle & The Greatest Showman Ensemble",
         "title": "This Is Me",
@@ -430,6 +435,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Cullum",
+        "title": "Everlasting Love",
+        "detected_at_utc": "2026-12-19T10:34:13.660888+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
