@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T13:57:33.256514+00:00",
+  "updated_at_utc": "2026-12-19T13:58:46.063599+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "will.i.am",
+        "title": "Scream & Shout (feat. Britney Spears)",
+        "detected_at_utc": "2026-12-19T13:58:45.723690+00:00"
+      },
       {
         "artist": "Weezer",
         "title": "Island In the Sun",
