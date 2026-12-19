@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T06:13:58.516711+00:00",
+  "updated_at_utc": "2026-12-19T06:16:05.030191+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "hate that i made you love me",
+        "detected_at_utc": "2026-12-19T06:16:04.662867+00:00"
+      },
       {
         "artist": "DEV",
         "title": "In the Dark (feat. Flo Rida)",
