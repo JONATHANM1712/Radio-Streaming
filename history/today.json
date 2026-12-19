@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:10:42.825046+00:00",
+  "updated_at_utc": "2026-12-19T11:11:47.257444+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "I Just Might",
+        "detected_at_utc": "2026-12-19T11:11:32.813812+00:00"
+      },
       {
         "artist": "Tyla",
         "title": "Truth or Dare",
