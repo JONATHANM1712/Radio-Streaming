@@ -1,8 +1,13 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:58:58.679556+00:00",
+  "updated_at_utc": "2026-12-19T08:00:01.557756+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gwen Stefani",
+        "title": "Hollaback Girl (Remastered 2019)",
+        "detected_at_utc": "2026-12-19T07:59:06.668874+00:00"
+      },
       {
         "artist": "The Goo Goo Dolls",
         "title": "Iris",
@@ -395,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-19T07:59:24.559454+00:00"
+      },
       {
         "artist": "Guy Sebastian",
         "title": "Angels Brought Me Here",
