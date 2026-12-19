@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T08:01:04.492997+00:00",
+  "updated_at_utc": "2026-12-19T08:02:07.577345+00:00",
   "stations": {
     "kis": [
       {
@@ -857,6 +857,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rush",
+        "title": "YYZ",
+        "detected_at_utc": "2026-12-19T08:02:05.249253+00:00"
+      },
       {
         "artist": "Anthrax",
         "title": "Got the Time",
