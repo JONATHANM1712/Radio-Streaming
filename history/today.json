@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T11:36:36.786146+00:00",
+  "updated_at_utc": "2026-12-19T11:37:41.329178+00:00",
   "stations": {
     "kis": [
       {
@@ -515,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Destiny's Child",
+        "title": "Emotion",
+        "detected_at_utc": "2026-12-19T11:37:32.915360+00:00"
+      },
       {
         "artist": "Lyodra & Andi Rianto",
         "title": "Sang Dewi",
