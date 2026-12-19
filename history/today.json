@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T07:14:08.635231+00:00",
+  "updated_at_utc": "2026-12-19T07:17:11.505018+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-19T07:17:11.324628+00:00"
+      },
       {
         "artist": "Selena Gomez",
         "title": "Same Old Love",
