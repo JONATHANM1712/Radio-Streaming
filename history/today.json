@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T13:32:02.901439+00:00",
+  "updated_at_utc": "2026-12-19T13:34:08.502007+00:00",
   "stations": {
     "kis": [
       {
@@ -570,6 +570,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Metro Boomin, The Weeknd & Diddy",
+        "title": "Creepin' (Remix) [feat. 21 Savage]",
+        "detected_at_utc": "2026-12-19T13:34:08.382806+00:00"
+      },
       {
         "artist": "Alicia Keys",
         "title": "Girl On Fire",
