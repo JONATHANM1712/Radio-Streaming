@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:37:33.807903+00:00",
+  "updated_at_utc": "2026-12-20T16:38:36.750241+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashlee Simpson",
+        "title": "Pieces Of Me",
+        "detected_at_utc": "2026-12-20T16:38:20.826578+00:00"
+      },
       {
         "artist": "Sam Smith & Kim Petras",
         "title": "Unholy",
