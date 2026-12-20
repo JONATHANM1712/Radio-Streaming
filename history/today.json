@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:22:11.987658+00:00",
+  "updated_at_utc": "2026-12-20T16:24:01.706682+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ed Sheeran",
+        "title": "Happier",
+        "detected_at_utc": "2026-12-20T16:24:01.581757+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "California King Bed",
