@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:42:13.832225+00:00",
+  "updated_at_utc": "2026-12-20T05:44:33.732844+00:00",
   "stations": {
     "kis": [
       {
@@ -70,6 +70,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-20T05:44:33.423620+00:00"
+      },
       {
         "artist": "Simple Plan",
         "title": "Jet Lag (feat. Natasha Bedingfield)",
