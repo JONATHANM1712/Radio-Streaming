@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:00:55.880873+00:00",
+  "updated_at_utc": "2026-12-20T05:02:00.554442+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "That’s What I Like",
+        "detected_at_utc": "2026-12-20T05:01:51.178706+00:00"
+      },
       {
         "artist": "Pet Shop Boys",
         "title": "To Face the Truth (2018 Remaster)",
