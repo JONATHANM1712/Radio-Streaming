@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:54:54.982111+00:00",
+  "updated_at_utc": "2026-12-20T16:56:43.501923+00:00",
   "stations": {
     "kis": [
       {
@@ -420,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "detected_at_utc": "2026-12-20T16:56:43.381929+00:00"
+      },
       {
         "artist": "The Rasmus",
         "title": "In the Shadows",
