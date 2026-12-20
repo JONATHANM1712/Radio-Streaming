@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T13:40:07.915619+00:00",
+  "updated_at_utc": "2026-12-20T13:42:10.062991+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Snoop Dogg & Wiz Khalifa",
+        "title": "Young, Wild & Free (feat. Bruno Mars)",
+        "detected_at_utc": "2026-12-20T13:42:09.907734+00:00"
+      },
       {
         "artist": "Chris Brown",
         "title": "No Guidance (feat. Drake)",
