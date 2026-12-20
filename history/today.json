@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T15:04:39.055375+00:00",
+  "updated_at_utc": "2026-12-20T15:06:46.097866+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Patient Zero",
+        "detected_at_utc": "2026-12-20T15:06:45.779097+00:00"
+      },
       {
         "artist": "Labrinth",
         "title": "Jealous",
