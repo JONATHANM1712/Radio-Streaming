@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T15:53:33.502931+00:00",
+  "updated_at_utc": "2026-12-20T15:54:36.051250+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "James Bay",
+        "title": "Hold Back the River",
+        "detected_at_utc": "2026-12-20T15:54:21.764532+00:00"
+      },
       {
         "artist": "Landon Pigg",
         "title": "Falling In Love At a Coffee Shop",
