@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:23:12.166218+00:00",
+  "updated_at_utc": "2026-12-20T05:24:31.988095+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bad Meets Evil",
+        "title": "Lighters (feat. Bruno Mars)",
+        "detected_at_utc": "2026-12-20T05:24:31.610515+00:00"
+      },
       {
         "artist": "Anne-Marie",
         "title": "2002",
