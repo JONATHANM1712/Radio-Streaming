@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-20T17:38:36.809019+00:00",
+  "updated_at_utc": "2026-12-20T17:40:38.296268+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Martin Garrix & Troye Sivan",
+        "title": "There for You",
+        "detected_at_utc": "2026-12-20T17:40:38.114342+00:00"
+      },
       {
         "artist": "Yura Yunita",
         "title": "Dunia Tipu-Tipu",
