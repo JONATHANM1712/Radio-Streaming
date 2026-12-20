@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:31:56.067454+00:00",
+  "updated_at_utc": "2026-12-20T05:33:30.861378+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Craig David",
+        "title": "Walking Away",
+        "detected_at_utc": "2026-12-20T05:33:30.486266+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
