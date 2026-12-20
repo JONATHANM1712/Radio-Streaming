@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:40:37.956174+00:00",
+  "updated_at_utc": "2026-12-20T16:41:40.461778+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Dewa 19",
+        "title": "Risalah Hati",
+        "detected_at_utc": "2026-12-20T16:41:38.636084+00:00"
+      },
       {
         "artist": "ADA Band",
         "title": "Setengah Hati",
@@ -862,6 +867,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Annie Lennox",
+        "title": "No More \"I Love You's\"",
+        "detected_at_utc": "2026-12-20T16:41:39.375602+00:00"
+      },
       {
         "artist": "Jimmy Jones",
         "title": "The Boy Has Not Yet Been Brought Home (skit)",
