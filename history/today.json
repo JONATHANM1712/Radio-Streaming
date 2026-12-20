@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:33:30.861378+00:00",
+  "updated_at_utc": "2026-12-20T05:36:46.725478+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bazzi",
+        "title": "Beautiful (feat. Camila Cabello)",
+        "detected_at_utc": "2026-12-20T05:36:46.381495+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Walking Away",
