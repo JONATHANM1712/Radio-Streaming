@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T13:31:49.044322+00:00",
+  "updated_at_utc": "2026-12-20T13:32:52.501365+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sheppard",
+        "title": "Geronimo",
+        "detected_at_utc": "2026-12-20T13:31:49.503554+00:00"
+      },
       {
         "artist": "Lifehouse",
         "title": "You and Me",
@@ -145,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JoJo",
+        "title": "Leave (Get Out)",
+        "detected_at_utc": "2026-12-20T13:32:50.805413+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
@@ -337,6 +347,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Michael Jackson",
+        "title": "I Just Can't Stop Loving You (feat. Siedah Garrett) [2012 Remaster]",
+        "detected_at_utc": "2026-12-20T13:31:49.079703+00:00"
+      },
       {
         "artist": "Warrant",
         "title": "Heaven",
