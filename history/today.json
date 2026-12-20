@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-20T17:29:37.539911+00:00",
+  "updated_at_utc": "2026-12-20T17:30:40.167324+00:00",
   "stations": {
     "kis": [
       {
@@ -45,6 +45,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Khalid",
+        "title": "Young Dumb & Broke",
+        "detected_at_utc": "2026-12-20T17:30:25.315208+00:00"
+      },
       {
         "artist": "LINKIN PARK",
         "title": "The Emptiness Machine",
@@ -92,6 +97,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Disco Funk Karaoke Band",
+        "title": "Boogie Shoes",
+        "detected_at_utc": "2026-12-20T17:29:38.052944+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "Music and Me",
