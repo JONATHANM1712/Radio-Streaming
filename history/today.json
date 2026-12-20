@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:08:41.474574+00:00",
+  "updated_at_utc": "2026-12-20T14:10:49.012357+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gotye",
+        "title": "Somebody That I Used to Know (feat. Kimbra)",
+        "detected_at_utc": "2026-12-20T14:10:48.672753+00:00"
+      },
       {
         "artist": "Duo Bahlul",
         "title": "Apapun Bisa (feat. Reva Janice)",
