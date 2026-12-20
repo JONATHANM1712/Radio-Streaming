@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-20T17:17:23.387093+00:00",
+  "updated_at_utc": "2026-12-20T17:18:25.924088+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chappell Roan",
+        "title": "Good Luck, Babe!",
+        "detected_at_utc": "2026-12-20T17:18:09.871457+00:00"
+      },
       {
         "artist": "50 Cent",
         "title": "In Da Club",
