@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:50:15.949413+00:00",
+  "updated_at_utc": "2026-12-20T14:51:22.237963+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-20T14:51:21.936528+00:00"
+      },
       {
         "artist": "Amy Winehouse",
         "title": "Back to Black",
