@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T13:30:45.660314+00:00",
+  "updated_at_utc": "2026-12-20T13:31:49.044322+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lifehouse",
+        "title": "You and Me",
+        "detected_at_utc": "2026-12-20T13:30:46.086884+00:00"
+      },
       {
         "artist": "Michael Bublé",
         "title": "Home",
@@ -140,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-20T13:30:45.824827+00:00"
+      },
       {
         "artist": "Travis",
         "title": "Closer",
