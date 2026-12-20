@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:20:24.306226+00:00",
+  "updated_at_utc": "2026-12-20T06:21:27.020432+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Boyz II Men",
+        "title": "The Color of Love",
+        "detected_at_utc": "2026-12-20T06:20:29.074728+00:00"
+      },
       {
         "artist": "Monita",
         "title": "Kekasih Sejati",
@@ -115,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kungs & Cookin' On 3 Burners",
+        "title": "This Girl (Kungs Vs. Cookin' On 3 Burners)",
+        "detected_at_utc": "2026-12-20T06:21:08.306207+00:00"
+      },
       {
         "artist": "Kungs & Cookin' On 3 Burners",
         "title": "This Girl",
