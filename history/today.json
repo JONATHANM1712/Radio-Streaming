@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:52:27.383944+00:00",
+  "updated_at_utc": "2026-12-20T14:54:39.366297+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Destiny's Child",
+        "title": "Survivor",
+        "detected_at_utc": "2026-12-20T14:54:39.053881+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
