@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:46:59.858287+00:00",
+  "updated_at_utc": "2026-12-20T14:48:06.902266+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jess Glynne",
+        "title": "Hold My Hand",
+        "detected_at_utc": "2026-12-20T14:47:04.184981+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Dreamlover",
@@ -562,6 +567,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kool & The Gang",
+        "title": "Joanna",
+        "detected_at_utc": "2026-12-20T14:47:12.007620+00:00"
+      },
       {
         "artist": "Shakin' Stevens",
         "title": "Because I Love You",
