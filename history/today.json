@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T04:49:54.688487+00:00",
+  "updated_at_utc": "2026-12-20T04:51:00.927838+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-20T04:51:00.623663+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Every Teardrop Is a Waterfall",
