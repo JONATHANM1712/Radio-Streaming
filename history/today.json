@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-20T17:00:56.289196+00:00",
+  "updated_at_utc": "2026-12-20T17:01:58.960642+00:00",
   "stations": {
     "kis": [
       {
@@ -9,7 +9,19 @@
         "detected_at_utc": "2026-12-20T17:00:01.238510+00:00"
       }
     ],
-    "jak": [],
-    "most": []
+    "jak": [
+      {
+        "artist": "David Guetta",
+        "title": "When Love Takes Over (feat. Kelly Rowland)",
+        "detected_at_utc": "2026-12-20T17:01:50.049910+00:00"
+      }
+    ],
+    "most": [
+      {
+        "artist": "George Benson",
+        "title": "Kisses In the Moonlight",
+        "detected_at_utc": "2026-12-20T17:01:03.335808+00:00"
+      }
+    ]
   }
 }
