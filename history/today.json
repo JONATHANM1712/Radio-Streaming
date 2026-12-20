@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:13:31.750886+00:00",
+  "updated_at_utc": "2026-12-20T06:14:34.379201+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sean Kingston & Justin Bieber",
+        "title": "Eenie Meenie",
+        "detected_at_utc": "2026-12-20T06:13:58.701477+00:00"
+      },
       {
         "artist": "Christina Aguilera",
         "title": "Reflection",
