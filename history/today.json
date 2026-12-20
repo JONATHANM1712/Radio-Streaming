@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:07:34.845705+00:00",
+  "updated_at_utc": "2026-12-20T14:08:41.474574+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Duo Bahlul",
+        "title": "Apapun Bisa (feat. Reva Janice)",
+        "detected_at_utc": "2026-12-20T14:08:37.069589+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Make You Feel My Love",
