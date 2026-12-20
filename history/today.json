@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:56:58.076310+00:00",
+  "updated_at_utc": "2026-12-20T14:58:02.623493+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-20T14:57:59.511940+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Survivor",
