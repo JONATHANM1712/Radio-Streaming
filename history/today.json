@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:34:08.049797+00:00",
+  "updated_at_utc": "2026-12-20T14:35:12.550838+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hindia",
+        "title": "Evaluasi",
+        "detected_at_utc": "2026-12-20T14:35:10.132158+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Touch My Body",
