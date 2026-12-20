@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:24:25.421008+00:00",
+  "updated_at_utc": "2026-12-20T14:25:30.317688+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Bieber",
+        "title": "What Do You Mean?",
+        "detected_at_utc": "2026-12-20T14:24:28.490039+00:00"
+      },
       {
         "artist": "Eric Benét",
         "title": "Spend My Life With You",
@@ -220,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Meghan Trainor",
+        "title": "Me Too",
+        "detected_at_utc": "2026-12-20T14:25:28.619256+00:00"
+      },
       {
         "artist": "OnOffJD",
         "title": "Me Too (OnOffJD Unofficial Remix) [Meghan Trainor]",
@@ -497,6 +507,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dolly Parton & Kenny Rogers",
+        "title": "Islands In the Stream",
+        "detected_at_utc": "2026-12-20T14:25:29.687428+00:00"
+      },
       {
         "artist": "Indecent Obsession",
         "title": "Lady Rain",
