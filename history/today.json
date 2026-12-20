@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:51:52.893698+00:00",
+  "updated_at_utc": "2026-12-20T16:52:56.011343+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Rasmus",
+        "title": "In the Shadows",
+        "detected_at_utc": "2026-12-20T16:52:38.590839+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
