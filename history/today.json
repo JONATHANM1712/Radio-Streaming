@@ -1,9 +1,15 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T04:43:25.893779+00:00",
+  "updated_at_utc": "2026-12-20T04:45:30.606462+00:00",
   "stations": {
     "kis": [],
-    "jak": [],
+    "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "Every Teardrop Is a Waterfall",
+        "detected_at_utc": "2026-12-20T04:45:30.240252+00:00"
+      }
+    ],
     "most": []
   }
 }
