@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-20T17:01:58.960642+00:00",
+  "updated_at_utc": "2026-12-20T17:03:01.445889+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shawn Mendes",
+        "title": "Stitches",
+        "detected_at_utc": "2026-12-20T17:02:03.710588+00:00"
+      },
       {
         "artist": "Kylie Minogue",
         "title": "Can't Get You out of My Head",
