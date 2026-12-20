@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:25:04.375001+00:00",
+  "updated_at_utc": "2026-12-20T16:27:05.557495+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-20T16:27:05.411154+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Happier",
