@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T15:52:30.894051+00:00",
+  "updated_at_utc": "2026-12-20T15:53:33.502931+00:00",
   "stations": {
     "kis": [
       {
@@ -737,6 +737,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "ABBA",
+        "title": "The Winner Takes It All",
+        "detected_at_utc": "2026-12-20T15:52:31.718855+00:00"
+      },
       {
         "artist": "Arjan Brass",
         "title": "Leonie",
