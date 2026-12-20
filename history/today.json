@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:46:31.849018+00:00",
+  "updated_at_utc": "2026-12-20T16:47:34.430870+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "David Guetta",
+        "title": "Titanium (feat. Sia)",
+        "detected_at_utc": "2026-12-20T16:46:44.827605+00:00"
+      },
       {
         "artist": "Nelson",
         "title": "(You Got Me) All Shook Up",
@@ -887,6 +892,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Alice Cooper",
+        "title": "Only My Heart Talkin'",
+        "detected_at_utc": "2026-12-20T16:46:45.329537+00:00"
+      },
       {
         "artist": "Annie Lennox",
         "title": "No More \"I Love You's\"",
