@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:56:43.501923+00:00",
+  "updated_at_utc": "2026-12-20T16:57:46.008562+00:00",
   "stations": {
     "kis": [
       {
@@ -420,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Won't Go Home Without You",
+        "detected_at_utc": "2026-12-20T16:57:44.721697+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Since U Been Gone",
@@ -917,6 +922,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rod Stewart",
+        "title": "Sailing",
+        "detected_at_utc": "2026-12-20T16:56:57.460936+00:00"
+      },
       {
         "artist": "Duran Duran",
         "title": "The Chauffeur (Remastered)",
