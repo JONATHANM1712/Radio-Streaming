@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:03:40.141605+00:00",
+  "updated_at_utc": "2026-12-20T06:04:44.353463+00:00",
   "stations": {
     "kis": [
       {
@@ -95,6 +95,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Diskoria, Laleilmanino & Bunga Citra Lestari",
+        "title": "Badai Telah Berlalu",
+        "detected_at_utc": "2026-12-20T06:04:28.016335+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Hate That I Love You (feat. Ne-Yo)",
@@ -217,6 +222,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madonna",
+        "title": "Causing a Commotion",
+        "detected_at_utc": "2026-12-20T06:03:50.330406+00:00"
+      },
       {
         "artist": "UB40",
         "title": "Higher Ground",
