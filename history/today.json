@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-20T17:34:31.777827+00:00",
+  "updated_at_utc": "2026-12-20T17:37:34.155861+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Yura Yunita",
+        "title": "Dunia Tipu-Tipu",
+        "detected_at_utc": "2026-12-20T17:37:34.033143+00:00"
+      },
       {
         "artist": "Owl City",
         "title": "Vanilla Twilight",
