@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T15:45:17.243550+00:00",
+  "updated_at_utc": "2026-12-20T15:46:19.765947+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kesha",
+        "title": "TiK ToK",
+        "detected_at_utc": "2026-12-20T15:45:18.787055+00:00"
+      },
       {
         "artist": "Barbra Streisand",
         "title": "I Finally Found Someone (Duet with Bryan Adams)",
@@ -325,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-20T15:46:08.112903+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Insomnia",
