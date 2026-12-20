@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:40:04.874355+00:00",
+  "updated_at_utc": "2026-12-20T05:41:09.300096+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Simple Plan",
+        "title": "Jet Lag (feat. Natasha Bedingfield)",
+        "detected_at_utc": "2026-12-20T05:41:07.752829+00:00"
+      },
       {
         "artist": "Estelle",
         "title": "American Boy (feat. Kanye West)",
@@ -147,6 +152,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Oasis",
+        "title": "Cast No Shadow",
+        "detected_at_utc": "2026-12-20T05:40:38.774185+00:00"
+      },
       {
         "artist": "Bryan Adams",
         "title": "Can't Stop This Thing We Started",
