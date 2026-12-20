@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:23:32.158238+00:00",
+  "updated_at_utc": "2026-12-20T06:25:58.953445+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Not a Bad Thing",
+        "detected_at_utc": "2026-12-20T06:25:58.842758+00:00"
+      },
       {
         "artist": "Boyz II Men",
         "title": "The Color of Love",
