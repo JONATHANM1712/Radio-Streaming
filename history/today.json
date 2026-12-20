@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:21:11.922104+00:00",
+  "updated_at_utc": "2026-12-20T14:22:17.399176+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Flight Facilities",
+        "title": "Crave You (feat. Giselle)",
+        "detected_at_utc": "2026-12-20T14:22:15.267715+00:00"
+      },
       {
         "artist": "Pan0ne",
         "title": "Coast",
