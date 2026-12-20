@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-20T17:05:57.326939+00:00",
+  "updated_at_utc": "2026-12-20T17:07:57.710137+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sylvia Verhoeven",
+        "title": "Cabana House Music",
+        "detected_at_utc": "2026-12-20T17:07:57.591684+00:00"
+      },
       {
         "artist": "The Corrs",
         "title": "Breathless",
