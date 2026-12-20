@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:45:29.297662+00:00",
+  "updated_at_utc": "2026-12-20T16:46:31.849018+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gorillaz",
+        "title": "On Melancholy Hill",
+        "detected_at_utc": "2026-12-20T16:46:30.954405+00:00"
+      },
       {
         "artist": "Gorillaz",
         "title": "On Melancholy Hill (Radio Edit)",
