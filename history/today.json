@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T15:57:37.037631+00:00",
+  "updated_at_utc": "2026-12-20T15:58:39.611877+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-20T15:58:27.593807+00:00"
+      },
       {
         "artist": "James Bay",
         "title": "Hold Back the River",
@@ -747,6 +752,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Van Halen",
+        "title": "Not Enough",
+        "detected_at_utc": "2026-12-20T15:57:38.163765+00:00"
+      },
       {
         "artist": "ABBA",
         "title": "The Winner Takes It All",
