@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:50:11.635906+00:00",
+  "updated_at_utc": "2026-12-20T05:52:24.876947+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olly Alexander",
+        "title": "King",
+        "detected_at_utc": "2026-12-20T05:52:24.562996+00:00"
+      },
       {
         "artist": "Gym Class Heroes",
         "title": "Stereo Hearts (feat. Adam Levine)",
