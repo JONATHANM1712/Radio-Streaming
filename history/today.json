@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:18:06.857526+00:00",
+  "updated_at_utc": "2026-12-20T16:19:09.442763+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Hilary Duff",
+        "title": "So Yesterday",
+        "detected_at_utc": "2026-12-20T16:19:07.839441+00:00"
+      },
       {
         "artist": "Yovie & Nuno",
         "title": "Manusia Biasa (CLB)",
@@ -807,6 +812,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Spandau Ballet",
+        "title": "True (Remastered)",
+        "detected_at_utc": "2026-12-20T16:19:07.995725+00:00"
+      },
       {
         "artist": "Yuri Petrovski",
         "title": "True (Remastered)",
