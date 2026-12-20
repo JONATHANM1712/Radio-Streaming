@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:00:27.004702+00:00",
+  "updated_at_utc": "2026-12-20T06:01:31.498875+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "EXTREME",
+        "title": "More Than Words",
+        "detected_at_utc": "2026-12-20T06:00:52.565819+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Love Somebody",
