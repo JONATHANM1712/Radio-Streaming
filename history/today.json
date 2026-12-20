@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:40:42.646914+00:00",
+  "updated_at_utc": "2026-12-20T14:41:47.479482+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Suede",
+        "title": "Beautiful Ones",
+        "detected_at_utc": "2026-12-20T14:41:40.905600+00:00"
+      },
       {
         "artist": "Vierra",
         "title": "Seandainya",
