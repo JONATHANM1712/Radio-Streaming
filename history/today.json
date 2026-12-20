@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:22:17.399176+00:00",
+  "updated_at_utc": "2026-12-20T14:24:25.421008+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "OnOffJD",
+        "title": "Me Too (OnOffJD Unofficial Remix) [Meghan Trainor]",
+        "detected_at_utc": "2026-12-20T14:24:25.137481+00:00"
+      },
       {
         "artist": "Flight Facilities",
         "title": "Crave You (feat. Giselle)",
