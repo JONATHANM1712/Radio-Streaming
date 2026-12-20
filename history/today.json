@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:46:42.331500+00:00",
+  "updated_at_utc": "2026-12-20T05:49:06.934636+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gym Class Heroes",
+        "title": "Stereo Hearts (feat. Adam Levine)",
+        "detected_at_utc": "2026-12-20T05:49:06.564803+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
