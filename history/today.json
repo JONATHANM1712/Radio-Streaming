@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:11:08.302667+00:00",
+  "updated_at_utc": "2026-12-20T06:12:13.808704+00:00",
   "stations": {
     "kis": [
       {
@@ -105,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Die On This Hill",
+        "detected_at_utc": "2026-12-20T06:12:13.685665+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "thank u, next",
