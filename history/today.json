@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:28:13.492998+00:00",
+  "updated_at_utc": "2026-12-20T05:29:17.708911+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Script",
+        "title": "Superheroes",
+        "detected_at_utc": "2026-12-20T05:28:40.287131+00:00"
+      },
       {
         "artist": "M2M",
         "title": "Pretty Boy",
@@ -55,6 +60,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-20T05:29:06.928591+00:00"
+      },
       {
         "artist": "Bad Meets Evil",
         "title": "Lighters (feat. Bruno Mars)",
