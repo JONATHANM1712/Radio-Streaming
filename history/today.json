@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T15:44:14.710067+00:00",
+  "updated_at_utc": "2026-12-20T15:45:17.243550+00:00",
   "stations": {
     "kis": [
       {
@@ -717,6 +717,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bruce Springsteen",
+        "title": "Streets of Philadelphia",
+        "detected_at_utc": "2026-12-20T15:44:17.973331+00:00"
+      },
       {
         "artist": "Twisted Sister",
         "title": "The Price",
