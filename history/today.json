@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T13:45:20.460223+00:00",
+  "updated_at_utc": "2026-12-20T13:46:25.899707+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Akon",
+        "title": "Smack That (feat. Eminem)",
+        "detected_at_utc": "2026-12-20T13:46:18.702094+00:00"
+      },
       {
         "artist": "UnderWHAT?",
         "title": "Smack That (feat. Ddrop) [Remix]",
@@ -170,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-20T13:46:17.735871+00:00"
+      },
       {
         "artist": "Wiz Khalifa & Snoop Dogg",
         "title": "Young, Wild & Free (feat. Bruno Mars) [Radio]",
