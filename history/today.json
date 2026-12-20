@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:19:21.681929+00:00",
+  "updated_at_utc": "2026-12-20T06:20:24.306226+00:00",
   "stations": {
     "kis": [
       {
@@ -115,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kungs & Cookin' On 3 Burners",
+        "title": "This Girl",
+        "detected_at_utc": "2026-12-20T06:20:03.197724+00:00"
+      },
       {
         "artist": "Olly Murs",
         "title": "Troublemaker (feat. Flo Rida)",
