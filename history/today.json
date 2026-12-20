@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:36:46.725478+00:00",
+  "updated_at_utc": "2026-12-20T05:37:50.984003+00:00",
   "stations": {
     "kis": [
       {
@@ -142,6 +142,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bryan Adams",
+        "title": "Can't Stop This Thing We Started",
+        "detected_at_utc": "2026-12-20T05:37:11.393130+00:00"
+      },
       {
         "artist": "Boys Town Gang",
         "title": "Can't Take My Eyes off You (Extended)",
