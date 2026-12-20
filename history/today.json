@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:27:05.557495+00:00",
+  "updated_at_utc": "2026-12-20T16:28:08.317795+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Rod Stewart",
+        "title": "Have I Told You Lately",
+        "detected_at_utc": "2026-12-20T16:27:18.568224+00:00"
+      },
       {
         "artist": "Mike Posner",
         "title": "I Took a Pill in Ibiza (Seeb Remix)",
