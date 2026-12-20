@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:02:35.730939+00:00",
+  "updated_at_utc": "2026-12-20T06:03:40.141605+00:00",
   "stations": {
     "kis": [
       {
@@ -95,6 +95,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Hate That I Love You (feat. Ne-Yo)",
+        "detected_at_utc": "2026-12-20T06:03:24.322011+00:00"
+      },
       {
         "artist": "Grace Nakalema",
         "title": "Kiva Ku Hate That I Love You",
