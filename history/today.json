@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T14:03:04.789436+00:00",
+  "updated_at_utc": "2026-12-20T14:04:09.873989+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Make You Feel My Love",
+        "detected_at_utc": "2026-12-20T14:04:03.891007+00:00"
+      },
       {
         "artist": "Missy Elliott",
         "title": "Get Ur Freak On",
@@ -437,6 +442,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Queen",
+        "title": "Who Needs You",
+        "detected_at_utc": "2026-12-20T14:03:06.661280+00:00"
+      },
       {
         "artist": "Lenny Kravitz",
         "title": "Can't Get You Off My Mind",
