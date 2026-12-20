@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:37:50.984003+00:00",
+  "updated_at_utc": "2026-12-20T05:40:04.874355+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Estelle",
+        "title": "American Boy (feat. Kanye West)",
+        "detected_at_utc": "2026-12-20T05:40:04.518406+00:00"
+      },
       {
         "artist": "Bazzi",
         "title": "Beautiful (feat. Camila Cabello)",
