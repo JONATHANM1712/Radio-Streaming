@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T15:36:55.465578+00:00",
+  "updated_at_utc": "2026-12-20T15:38:57.793161+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande & Justin Bieber",
+        "title": "Stuck with U",
+        "detected_at_utc": "2026-12-20T15:38:57.672730+00:00"
+      },
       {
         "artist": "Stereophonics",
         "title": "Have a Nice Day",
