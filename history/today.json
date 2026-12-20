@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:11:10.419245+00:00",
+  "updated_at_utc": "2026-12-20T05:12:15.339930+00:00",
   "stations": {
     "kis": [
       {
@@ -35,6 +35,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dave & Tems",
+        "title": "Raindance",
+        "detected_at_utc": "2026-12-20T05:12:15.037739+00:00"
+      },
       {
         "artist": "David Guetta",
         "title": "Without You (feat. Usher)",
