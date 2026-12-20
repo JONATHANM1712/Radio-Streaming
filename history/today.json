@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:15:37.275002+00:00",
+  "updated_at_utc": "2026-12-20T06:16:46.331604+00:00",
   "stations": {
     "kis": [
       {
@@ -110,6 +110,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olly Murs",
+        "title": "Troublemaker (feat. Flo Rida)",
+        "detected_at_utc": "2026-12-20T06:16:46.216105+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
