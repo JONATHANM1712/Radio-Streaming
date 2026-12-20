@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:53:29.548858+00:00",
+  "updated_at_utc": "2026-12-20T05:55:45.620244+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Milky",
+        "title": "Just the Way You Are",
+        "detected_at_utc": "2026-12-20T05:55:45.365458+00:00"
+      },
       {
         "artist": "Olly Alexander",
         "title": "King",
