@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-20T17:14:18.982626+00:00",
+  "updated_at_utc": "2026-12-20T17:15:21.617416+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "50 Cent",
+        "title": "In Da Club",
+        "detected_at_utc": "2026-12-20T17:15:06.308565+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
