@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:06:20.522792+00:00",
+  "updated_at_utc": "2026-12-20T06:08:51.585150+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "thank u, next",
+        "detected_at_utc": "2026-12-20T06:08:51.476184+00:00"
+      },
       {
         "artist": "Diskoria, Laleilmanino & Bunga Citra Lestari",
         "title": "Badai Telah Berlalu",
