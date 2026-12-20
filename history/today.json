@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:09:01.153142+00:00",
+  "updated_at_utc": "2026-12-20T05:10:05.668402+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "David Guetta",
+        "title": "Without You (feat. Usher)",
+        "detected_at_utc": "2026-12-20T05:10:04.923397+00:00"
+      },
       {
         "artist": "David Guetta",
         "title": "Without You (Nicky Romero Remix) [feat. Usher]",
