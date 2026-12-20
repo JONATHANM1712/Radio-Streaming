@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T06:21:27.020432+00:00",
+  "updated_at_utc": "2026-12-20T06:22:29.573967+00:00",
   "stations": {
     "kis": [
       {
@@ -120,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-20T06:22:12.915926+00:00"
+      },
       {
         "artist": "Kungs & Cookin' On 3 Burners",
         "title": "This Girl (Kungs Vs. Cookin' On 3 Burners)",
