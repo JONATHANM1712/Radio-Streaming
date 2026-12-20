@@ -1,8 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T05:44:33.732844+00:00",
+  "updated_at_utc": "2026-12-20T05:45:37.955592+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mandy Moore",
+        "title": "Only Hope",
+        "detected_at_utc": "2026-12-20T05:45:03.714556+00:00"
+      },
       {
         "artist": "The Ting Tings",
         "title": "Great DJ",
