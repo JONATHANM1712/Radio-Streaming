@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T13:35:59.134308+00:00",
+  "updated_at_utc": "2026-12-20T13:38:00.835210+00:00",
   "stations": {
     "kis": [
       {
@@ -155,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Chris Brown",
+        "title": "No Guidance (feat. Drake)",
+        "detected_at_utc": "2026-12-20T13:38:00.724446+00:00"
+      },
       {
         "artist": "JoJo",
         "title": "Leave (Get Out)",
