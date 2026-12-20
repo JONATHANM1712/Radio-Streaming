@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-20T17:31:42.765710+00:00",
+  "updated_at_utc": "2026-12-20T17:33:29.182654+00:00",
   "stations": {
     "kis": [
       {
@@ -45,6 +45,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Owl City",
+        "title": "Vanilla Twilight",
+        "detected_at_utc": "2026-12-20T17:33:29.062742+00:00"
+      },
       {
         "artist": "Khalid",
         "title": "Young Dumb & Broke",
