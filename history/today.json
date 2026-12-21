@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T05:45:35.275665+00:00",
+  "updated_at_utc": "2026-12-21T05:46:38.290621+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-21T05:46:35.323204+00:00"
+      },
       {
         "artist": "Shanty",
         "title": "Oh Kasih...",
