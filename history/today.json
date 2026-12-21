@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T12:42:25.379397+00:00",
+  "updated_at_utc": "2026-12-21T12:43:30.028424+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Shaden",
+        "title": "Dunia Belum Berakhir",
+        "detected_at_utc": "2026-12-21T12:42:53.560929+00:00"
+      },
       {
         "artist": "Oasis",
         "title": "Don't Look Back in Anger",
@@ -520,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lenka",
+        "title": "Trouble Is a Friend",
+        "detected_at_utc": "2026-12-21T12:42:32.232900+00:00"
+      },
       {
         "artist": "Duo Bahlul",
         "title": "Apapun Bisa (feat. Reva Janice)",
