@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T16:11:58.685817+00:00",
+  "updated_at_utc": "2026-12-21T16:14:13.540484+00:00",
   "stations": {
     "kis": [
       {
@@ -640,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ari Lasso",
+        "title": "Cinta Terakhir",
+        "detected_at_utc": "2026-12-21T16:14:13.222113+00:00"
+      },
       {
         "artist": "FIFTY FIFTY",
         "title": "Cupid (Twin Version)",
