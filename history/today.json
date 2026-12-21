@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T04:54:47.033140+00:00",
+  "updated_at_utc": "2026-12-21T04:55:51.570275+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-21T04:54:59.677631+00:00"
+      },
       {
         "artist": "Flo Rida",
         "title": "Good Feeling",
