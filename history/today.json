@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T12:32:31.586258+00:00",
+  "updated_at_utc": "2026-12-21T12:33:36.182372+00:00",
   "stations": {
     "kis": [
       {
@@ -515,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Duo Bahlul",
+        "title": "Apapun Bisa (feat. Reva Janice)",
+        "detected_at_utc": "2026-12-21T12:33:08.487100+00:00"
+      },
       {
         "artist": "JENNIE",
         "title": "Less than a Lover",
