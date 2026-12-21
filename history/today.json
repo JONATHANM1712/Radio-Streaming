@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:26:17.435533+00:00",
+  "updated_at_utc": "2026-12-21T15:27:25.298837+00:00",
   "stations": {
     "kis": [
       {
@@ -590,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-21T15:27:25.189388+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Daylight",
