@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T08:52:46.985255+00:00",
+  "updated_at_utc": "2026-12-21T08:53:50.665124+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ed Sheeran",
+        "title": "Photograph",
+        "detected_at_utc": "2026-12-21T08:53:33.151671+00:00"
+      },
       {
         "artist": "Céline Dion",
         "title": "To Love You More (Inédit)",
@@ -722,6 +727,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "Fantasy",
+        "detected_at_utc": "2026-12-21T08:53:49.133516+00:00"
+      },
       {
         "artist": "Morrissey",
         "title": "The More You Ignore Me, The Closer I Get (2014 - Remaster)",
