@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:44:14.013470+00:00",
+  "updated_at_utc": "2026-12-21T15:45:18.678850+00:00",
   "stations": {
     "kis": [
       {
@@ -610,6 +610,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Corinne Bailey Rae",
+        "title": "Put Your Records On",
+        "detected_at_utc": "2026-12-21T15:44:58.645959+00:00"
+      },
       {
         "artist": "Anji",
         "title": "Ternyata Cinta",
