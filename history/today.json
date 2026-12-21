@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T16:31:20.356533+00:00",
+  "updated_at_utc": "2026-12-21T16:33:32.243876+00:00",
   "stations": {
     "kis": [
       {
@@ -660,6 +660,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "GIVĒON",
+        "title": "HEARTBREAK ANNIVERSARY",
+        "detected_at_utc": "2026-12-21T16:33:31.884969+00:00"
+      },
       {
         "artist": "Dido",
         "title": "Thank You",
