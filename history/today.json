@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T05:24:59.126296+00:00",
+  "updated_at_utc": "2026-12-21T05:26:10.295841+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fifth Harmony",
+        "title": "Worth It (feat. Kid Ink)",
+        "detected_at_utc": "2026-12-21T05:26:10.189009+00:00"
+      },
       {
         "artist": "Soulvibe",
         "title": "Biarlah (Hapuslah Cinta)",
