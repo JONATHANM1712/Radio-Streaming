@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T05:53:00.981259+00:00",
+  "updated_at_utc": "2026-12-21T05:56:18.783115+00:00",
   "stations": {
     "kis": [
       {
@@ -417,6 +417,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kiss",
+        "title": "Crazy Crazy Nights",
+        "detected_at_utc": "2026-12-21T05:56:18.662610+00:00"
+      },
       {
         "artist": "Quincy Jones",
         "title": "Tomorrow (A Better You, Better Me) [feat. Tevin Campbell]",
