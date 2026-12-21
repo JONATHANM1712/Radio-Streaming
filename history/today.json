@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T04:36:07.493467+00:00",
+  "updated_at_utc": "2026-12-21T04:37:11.801520+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Agnes Monica",
+        "title": "Indah",
+        "detected_at_utc": "2026-12-21T04:36:15.580762+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
