@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T04:40:24.785156+00:00",
+  "updated_at_utc": "2026-12-21T04:42:19.097538+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "911",
+        "title": "The Day We Find Love",
+        "detected_at_utc": "2026-12-21T04:42:18.768194+00:00"
+      },
       {
         "artist": "Dua",
         "title": "Kau",
