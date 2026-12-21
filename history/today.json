@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T07:45:51.747539+00:00",
+  "updated_at_utc": "2026-12-21T07:46:56.345692+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Because of You (Radio Edit)",
+        "detected_at_utc": "2026-12-21T07:46:43.188600+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Because of You",
@@ -281,6 +286,11 @@
     ],
     "jak": [
       {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-21T07:46:44.931623+00:00"
+      },
+      {
         "artist": "Andien",
         "title": "Sahabat Setia",
         "detected_at_utc": "2026-12-21T07:35:23.602920+00:00"
@@ -552,6 +562,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sting",
+        "title": "Let Your Soul Be Your Pilot",
+        "detected_at_utc": "2026-12-21T07:46:44.927928+00:00"
+      },
       {
         "artist": "Red Hot Chili Peppers",
         "title": "Soul to Squeeze",
