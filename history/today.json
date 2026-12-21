@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:22:09.896100+00:00",
+  "updated_at_utc": "2026-12-21T15:24:20.484765+00:00",
   "stations": {
     "kis": [
       {
@@ -590,6 +590,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Maroon 5",
+        "title": "Daylight",
+        "detected_at_utc": "2026-12-21T15:24:20.384625+00:00"
+      },
       {
         "artist": "Andra And The Backbone",
         "title": "Sempurna",
