@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T13:22:34.565516+00:00",
+  "updated_at_utc": "2026-12-21T15:01:42.770105+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Michael Learns to Rock",
+        "title": "The Actor",
+        "detected_at_utc": "2026-12-21T15:01:42.609059+00:00"
+      },
       {
         "artist": "Matchbox Twenty",
         "title": "Push (Acoustic) [Bonus Track]",
