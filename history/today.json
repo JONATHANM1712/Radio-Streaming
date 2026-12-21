@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T07:46:56.345692+00:00",
+  "updated_at_utc": "2026-12-21T07:48:00.846699+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Humania",
+        "title": "Bersama",
+        "detected_at_utc": "2026-12-21T07:47:44.930253+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Because of You (Radio Edit)",
@@ -285,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Clean Bandit",
+        "title": "Solo (feat. Demi Lovato)",
+        "detected_at_utc": "2026-12-21T07:47:46.698079+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Beauty and a Beat (feat. Nicki Minaj)",
