@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T07:58:04.140612+00:00",
+  "updated_at_utc": "2026-12-21T07:59:08.628433+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-21T07:58:05.257968+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Secrets",
