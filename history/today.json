@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:40:50.659554+00:00",
+  "updated_at_utc": "2026-12-21T15:43:09.313761+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Dewa 19",
+        "title": "Dua Sedjoli",
+        "detected_at_utc": "2026-12-21T15:43:09.002861+00:00"
+      },
       {
         "artist": "Enrique Iglesias",
         "title": "Hero",
