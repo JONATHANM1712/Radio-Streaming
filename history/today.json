@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T16:39:50.915892+00:00",
+  "updated_at_utc": "2026-12-21T16:41:52.679573+00:00",
   "stations": {
     "kis": [
       {
@@ -670,6 +670,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jordin Sparks",
+        "title": "One Step At a Time",
+        "detected_at_utc": "2026-12-21T16:41:52.291906+00:00"
+      },
       {
         "artist": "GIVĒON",
         "title": "HEARTBREAK ANNIVERSARY",
