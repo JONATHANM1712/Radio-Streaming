@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T05:08:26.482345+00:00",
+  "updated_at_utc": "2026-12-21T05:09:30.769602+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Laufey",
+        "title": "Lover Girl",
+        "detected_at_utc": "2026-12-21T05:09:28.346546+00:00"
+      },
       {
         "artist": "John Legend",
         "title": "Save Room",
