@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T07:23:01.205914+00:00",
+  "updated_at_utc": "2026-12-21T07:24:05.808176+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers & Halsey",
+        "title": "Closer",
+        "detected_at_utc": "2026-12-21T07:24:02.551835+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
@@ -492,6 +497,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Tracy Chapman",
+        "title": "Give Me One Reason",
+        "detected_at_utc": "2026-12-21T07:23:01.277849+00:00"
+      },
       {
         "artist": "Lydia France",
         "title": "Without You",
