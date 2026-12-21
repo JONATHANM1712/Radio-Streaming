@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T12:53:51.487314+00:00",
+  "updated_at_utc": "2026-12-21T12:54:55.878176+00:00",
   "stations": {
     "kis": [
       {
@@ -530,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Carly Rae Jepsen",
+        "title": "Call Me Maybe",
+        "detected_at_utc": "2026-12-21T12:53:58.143990+00:00"
+      },
       {
         "artist": "Scott Buckley",
         "title": "Legacy (Special Version)",
