@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T08:03:17.887984+00:00",
+  "updated_at_utc": "2026-12-21T08:05:16.101792+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "A.R. Rahman & The Pussycat Dolls",
+        "title": "Jai Ho! (You Are My Destiny) [feat. Nicole Scherzinger]",
+        "detected_at_utc": "2026-12-21T08:05:15.789213+00:00"
+      },
       {
         "artist": "Iggy Azalea",
         "title": "Fancy (feat. Charli XCX)",
