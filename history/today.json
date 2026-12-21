@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T08:57:38.670079+00:00",
+  "updated_at_utc": "2026-12-21T08:58:42.707838+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pitbull & Ne-Yo",
+        "title": "Time of Our Lives",
+        "detected_at_utc": "2026-12-21T08:57:57.535511+00:00"
+      },
       {
         "artist": "Britney Spears",
         "title": "Womanizer",
