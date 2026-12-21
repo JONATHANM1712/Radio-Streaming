@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T08:30:41.933671+00:00",
+  "updated_at_utc": "2026-12-21T08:31:45.129365+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Core Music Publishing",
+        "title": "Sweet but Psycho + Kings & Queens",
+        "detected_at_utc": "2026-12-21T08:30:53.637571+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
