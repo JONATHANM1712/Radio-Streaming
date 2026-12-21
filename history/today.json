@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T08:50:35.739817+00:00",
+  "updated_at_utc": "2026-12-21T08:52:46.985255+00:00",
   "stations": {
     "kis": [
       {
@@ -365,6 +365,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MokkaMusic",
+        "title": "Christmas Evening",
+        "detected_at_utc": "2026-12-21T08:52:46.865556+00:00"
+      },
       {
         "artist": "SZA & Calvin Harris",
         "title": "The Weekend (Funk Wav Remix)",
