@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T05:19:41.354542+00:00",
+  "updated_at_utc": "2026-12-21T05:20:45.914920+00:00",
   "stations": {
     "kis": [
       {
@@ -171,6 +171,11 @@
     ],
     "jak": [
       {
+        "artist": "Soulvibe",
+        "title": "Biarlah (Hapuslah Cinta)",
+        "detected_at_utc": "2026-12-21T05:19:48.909667+00:00"
+      },
+      {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
         "detected_at_utc": "2026-12-21T05:15:40.139705+00:00"
@@ -337,6 +342,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Patrice Rushen",
+        "title": "Remind Me",
+        "detected_at_utc": "2026-12-21T05:20:44.657618+00:00"
+      },
       {
         "artist": "The Black Crowes",
         "title": "She Talks To Angels",
