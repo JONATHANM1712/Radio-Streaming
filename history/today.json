@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:13:54.063921+00:00",
+  "updated_at_utc": "2026-12-21T15:14:56.704052+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Incognito",
+        "title": "Still a Friend of Mine",
+        "detected_at_utc": "2026-12-21T15:14:07.297818+00:00"
+      },
       {
         "artist": "Ryan Cabrera",
         "title": "True",
@@ -580,6 +585,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tate McRae",
+        "title": "Housewife",
+        "detected_at_utc": "2026-12-21T15:13:57.272740+00:00"
+      },
       {
         "artist": "Selena Gomez & Marshmello",
         "title": "Wolves",
