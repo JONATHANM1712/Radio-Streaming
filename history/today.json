@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T07:39:33.374380+00:00",
+  "updated_at_utc": "2026-12-21T07:42:38.206909+00:00",
   "stations": {
     "kis": [
       {
@@ -537,6 +537,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Red Hot Chili Peppers",
+        "title": "Soul to Squeeze",
+        "detected_at_utc": "2026-12-21T07:42:37.856097+00:00"
+      },
       {
         "artist": "Bread",
         "title": "If",
