@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T08:38:16.231147+00:00",
+  "updated_at_utc": "2026-12-21T08:39:19.563856+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Janet Jackson",
+        "title": "That's the Way Love Goes",
+        "detected_at_utc": "2026-12-21T08:38:23.609188+00:00"
+      },
       {
         "artist": "Jessica Jay",
         "title": "Casablanca",
