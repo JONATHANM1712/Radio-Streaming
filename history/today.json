@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T08:23:09.279714+00:00",
+  "updated_at_utc": "2026-12-21T08:24:12.443842+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "USHER",
+        "title": "DJ Got Us Fallin' in Love (feat. Pitbull)",
+        "detected_at_utc": "2026-12-21T08:23:13.812374+00:00"
+      },
       {
         "artist": "Capital Cities",
         "title": "Safe and Sound",
