@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T09:05:49.416992+00:00",
+  "updated_at_utc": "2026-12-21T09:07:08.879662+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taio Cruz",
+        "title": "Dynamite",
+        "detected_at_utc": "2026-12-21T09:07:08.765093+00:00"
+      },
       {
         "artist": "Pitbull & Ne-Yo",
         "title": "Time of Our Lives",
