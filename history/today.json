@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T04:12:17.333623+00:00",
+  "updated_at_utc": "2026-12-21T04:13:31.526777+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Derulo",
+        "title": "In My Head",
+        "detected_at_utc": "2026-12-21T04:13:31.187725+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
