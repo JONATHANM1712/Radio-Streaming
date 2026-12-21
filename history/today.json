@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:34:36.636834+00:00",
+  "updated_at_utc": "2026-12-21T15:35:39.475120+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Loren Allred",
+        "title": "Never Enough",
+        "detected_at_utc": "2026-12-21T15:34:51.936464+00:00"
+      },
       {
         "artist": "Bon Jovi",
         "title": "Always",
