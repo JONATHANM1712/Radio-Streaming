@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T11:13:35.781946+00:00",
+  "updated_at_utc": "2026-12-21T11:15:47.683613+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Billie Eilish",
+        "title": "bad guy",
+        "detected_at_utc": "2026-12-21T11:15:47.501213+00:00"
+      },
       {
         "artist": "mgk & Camila Cabello",
         "title": "Bad Things",
