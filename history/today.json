@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T16:19:45.725958+00:00",
+  "updated_at_utc": "2026-12-21T16:20:50.391109+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Blank Space",
+        "detected_at_utc": "2026-12-21T16:20:45.758307+00:00"
+      },
       {
         "artist": "Romeo",
         "title": "Bunga Terakhir",
