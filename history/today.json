@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T16:24:06.548195+00:00",
+  "updated_at_utc": "2026-12-21T16:26:59.642700+00:00",
   "stations": {
     "kis": [
       {
@@ -655,6 +655,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-21T16:26:59.265870+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Someone Like You",
