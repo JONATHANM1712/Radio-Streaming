@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T05:56:18.783115+00:00",
+  "updated_at_utc": "2026-12-21T05:57:21.670688+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Grenade",
+        "detected_at_utc": "2026-12-21T05:57:14.424272+00:00"
+      },
       {
         "artist": "Natalie Imbruglia",
         "title": "Wishing I Was There",
