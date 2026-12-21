@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T13:16:02.243776+00:00",
+  "updated_at_utc": "2026-12-21T13:17:11.448448+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Wonders",
+        "title": "That Thing You Do!",
+        "detected_at_utc": "2026-12-21T13:16:11.545004+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Independent Women, Pt. 1",
