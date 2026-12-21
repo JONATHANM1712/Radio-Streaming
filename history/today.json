@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T16:03:56.973765+00:00",
+  "updated_at_utc": "2026-12-21T16:05:16.238925+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-21T16:05:15.924787+00:00"
+      },
       {
         "artist": "Tyler, The Creator",
         "title": "See You Again (feat. Kali Uchis)",
