@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T05:40:15.554260+00:00",
+  "updated_at_utc": "2026-12-21T05:42:19.635035+00:00",
   "stations": {
     "kis": [
       {
@@ -190,6 +190,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shanty",
+        "title": "Oh Kasih...",
+        "detected_at_utc": "2026-12-21T05:42:19.510539+00:00"
+      },
       {
         "artist": "5 Seconds of Summer",
         "title": "Youngblood",
