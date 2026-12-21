@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T04:50:37.250127+00:00",
+  "updated_at_utc": "2026-12-21T04:51:41.899650+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Flo Rida",
+        "title": "Good Feeling",
+        "detected_at_utc": "2026-12-21T04:50:46.943551+00:00"
+      },
       {
         "artist": "Lewis Capaldi",
         "title": "Before You Go",
