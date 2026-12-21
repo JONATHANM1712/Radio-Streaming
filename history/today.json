@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-21T17:01:48.744135+00:00",
+  "updated_at_utc": "2026-12-21T17:02:53.233594+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Meghan Trainor",
+        "title": "Like I'm Gonna Lose You (feat. John Legend)",
+        "detected_at_utc": "2026-12-21T17:02:09.439932+00:00"
+      },
       {
         "artist": "Sting",
         "title": "When We Dance",
@@ -10,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Little Mix",
+        "title": "Hair (feat. Sean Paul)",
+        "detected_at_utc": "2026-12-21T17:02:51.314356+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Earned It (Fifty Shades of Grey)",
