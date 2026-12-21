@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:18:03.173656+00:00",
+  "updated_at_utc": "2026-12-21T15:19:06.011275+00:00",
   "stations": {
     "kis": [
       {
@@ -585,6 +585,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Andra And The Backbone",
+        "title": "Sempurna",
+        "detected_at_utc": "2026-12-21T15:18:08.038055+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
