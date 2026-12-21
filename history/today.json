@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T05:30:16.713825+00:00",
+  "updated_at_utc": "2026-12-21T05:31:19.712518+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-21T05:30:19.400621+00:00"
+      },
       {
         "artist": "Fifth Harmony",
         "title": "Worth It (feat. Kid Ink)",
