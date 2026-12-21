@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T09:18:31.141222+00:00",
+  "updated_at_utc": "2026-12-21T09:21:40.370275+00:00",
   "stations": {
     "kis": [
       {
@@ -400,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Vanessa Carlton",
+        "title": "A Thousand Miles",
+        "detected_at_utc": "2026-12-21T09:21:40.246100+00:00"
+      },
       {
         "artist": "DJ Snake",
         "title": "Let Me Love You (feat. Justin Bieber)",
