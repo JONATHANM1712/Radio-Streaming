@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T04:17:28.917916+00:00",
+  "updated_at_utc": "2026-12-21T04:18:33.145027+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Singiku",
+        "title": "Kebebasan",
+        "detected_at_utc": "2026-12-21T04:18:28.826841+00:00"
+      },
       {
         "artist": "MikkasaBeats",
         "title": "Mirrors of Light",
@@ -197,6 +202,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Jon Bon Jovi",
+        "title": "Blaze of Glory",
+        "detected_at_utc": "2026-12-21T04:18:25.858160+00:00"
+      },
       {
         "artist": "Scorpions",
         "title": "Wind of Change",
