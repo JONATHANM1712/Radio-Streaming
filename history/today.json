@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T04:16:24.782727+00:00",
+  "updated_at_utc": "2026-12-21T04:17:28.917916+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "MikkasaBeats",
+        "title": "Mirrors of Light",
+        "detected_at_utc": "2026-12-21T04:17:26.484829+00:00"
+      },
       {
         "artist": "Singiku",
         "title": "Kebebasan",
@@ -90,6 +95,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Kita Buat Menyenangkan",
+        "detected_at_utc": "2026-12-21T04:16:37.596166+00:00"
+      },
       {
         "artist": "Jason Derulo",
         "title": "In My Head",
