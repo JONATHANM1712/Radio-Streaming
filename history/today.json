@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T07:07:35.155597+00:00",
+  "updated_at_utc": "2026-12-21T07:08:40.329905+00:00",
   "stations": {
     "kis": [
       {
@@ -452,6 +452,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Mary Griffin",
+        "title": "Can't Take My Eyes Off You (with Frankie Valli)",
+        "detected_at_utc": "2026-12-21T07:08:36.367863+00:00"
+      },
       {
         "artist": "Heatwave",
         "title": "Dreamin' You",
