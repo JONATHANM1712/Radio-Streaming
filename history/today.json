@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T16:57:23.914868+00:00",
+  "updated_at_utc": "2026-12-21T16:58:29.680324+00:00",
   "stations": {
     "kis": [
       {
@@ -696,6 +696,11 @@
     ],
     "jak": [
       {
+        "artist": "The Weeknd",
+        "title": "Earned It (DJ Drew Remix)",
+        "detected_at_utc": "2026-12-21T16:57:25.872867+00:00"
+      },
+      {
         "artist": "Christina Perri",
         "title": "A Thousand Years",
         "detected_at_utc": "2026-12-21T16:52:14.226749+00:00"
@@ -1312,6 +1317,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Guns N' Roses",
+        "title": "Since I Don't Have You",
+        "detected_at_utc": "2026-12-21T16:57:41.473259+00:00"
+      },
       {
         "artist": "Rick Price",
         "title": "Heaven Knows",
