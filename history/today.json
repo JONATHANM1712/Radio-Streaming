@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:05:51.800045+00:00",
+  "updated_at_utc": "2026-12-21T15:07:45.946503+00:00",
   "stations": {
     "kis": [
       {
@@ -575,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Selfish",
+        "detected_at_utc": "2026-12-21T15:07:45.829003+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "When You're Gone",
