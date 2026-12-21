@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T07:59:08.628433+00:00",
+  "updated_at_utc": "2026-12-21T08:01:08.682650+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Iggy Azalea",
+        "title": "Fancy (feat. Charli XCX)",
+        "detected_at_utc": "2026-12-21T08:01:08.290886+00:00"
+      },
       {
         "artist": "John Legend",
         "title": "P.D.A. (We Just Don't Care)",
