@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T12:22:59.504196+00:00",
+  "updated_at_utc": "2026-12-21T12:26:50.955590+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-21T12:26:50.647853+00:00"
+      },
       {
         "artist": "Westlife",
         "title": "World of Our Own",
