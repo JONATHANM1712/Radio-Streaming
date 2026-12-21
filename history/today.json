@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T05:20:45.914920+00:00",
+  "updated_at_utc": "2026-12-21T05:23:54.784552+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Foo Fighters",
+        "title": "Walking After You (Single Mix)",
+        "detected_at_utc": "2026-12-21T05:23:54.657443+00:00"
+      },
       {
         "artist": "The Fray",
         "title": "You Found Me (Acoustic Version)",
