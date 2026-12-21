@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T07:29:20.205530+00:00",
+  "updated_at_utc": "2026-12-21T07:32:18.095377+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fergie",
+        "title": "Clumsy",
+        "detected_at_utc": "2026-12-21T07:32:17.805330+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
