@@ -1,8 +1,13 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:08:48.717463+00:00",
+  "updated_at_utc": "2026-12-21T15:09:58.868081+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ryan Cabrera",
+        "title": "True",
+        "detected_at_utc": "2026-12-21T15:09:58.752020+00:00"
+      },
       {
         "artist": "Paloma Faith",
         "title": "Only Love Can Hurt Like This",
