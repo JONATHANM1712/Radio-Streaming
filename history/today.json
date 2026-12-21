@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T16:20:50.391109+00:00",
+  "updated_at_utc": "2026-12-21T16:21:55.148606+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Someone Like You",
+        "detected_at_utc": "2026-12-21T16:21:50.271605+00:00"
+      },
       {
         "artist": "LINKIN PARK",
         "title": "Heavy (feat. Kiiara)",
