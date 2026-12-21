@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T11:59:33.040449+00:00",
+  "updated_at_utc": "2026-12-21T12:00:35.883853+00:00",
   "stations": {
     "kis": [
       {
@@ -486,6 +486,11 @@
     ],
     "jak": [
       {
+        "artist": "Stephen Sanchez & Em Beihold",
+        "title": "Until I Found You (Em Beihold Version)",
+        "detected_at_utc": "2026-12-21T12:00:11.946827+00:00"
+      },
+      {
         "artist": "peterpan",
         "title": "Cobalah Mengerti",
         "detected_at_utc": "2026-12-21T11:47:22.323111+00:00"
@@ -907,6 +912,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Police",
+        "title": "So Lonely (Remastered 2003)",
+        "detected_at_utc": "2026-12-21T12:00:20.512911+00:00"
+      },
       {
         "artist": "Matt Bianco",
         "title": "Dancing in the Street",
