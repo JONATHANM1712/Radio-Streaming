@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:58:56.444660+00:00",
+  "updated_at_utc": "2026-12-21T16:00:57.546983+00:00",
   "stations": {
     "kis": [
       {
@@ -625,6 +625,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tyler, The Creator",
+        "title": "See You Again (feat. Kali Uchis)",
+        "detected_at_utc": "2026-12-21T16:00:57.443359+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Brown Eyes",
