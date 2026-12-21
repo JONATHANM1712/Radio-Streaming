@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T15:03:32.541052+00:00",
+  "updated_at_utc": "2026-12-21T15:04:35.480005+00:00",
   "stations": {
     "kis": [
       {
@@ -570,6 +570,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "When You're Gone",
+        "detected_at_utc": "2026-12-21T15:03:35.742613+00:00"
+      },
       {
         "artist": "The Fray",
         "title": "How to Save a Life (New Version)",
