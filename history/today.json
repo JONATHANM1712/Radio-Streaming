@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T07:12:48.566876+00:00",
+  "updated_at_utc": "2026-12-21T07:14:47.518966+00:00",
   "stations": {
     "kis": [
       {
@@ -230,6 +230,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman",
+        "detected_at_utc": "2026-12-21T07:14:47.160399+00:00"
+      },
       {
         "artist": "Adam Levine",
         "title": "Lost Stars",
