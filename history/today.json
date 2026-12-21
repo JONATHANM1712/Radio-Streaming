@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T16:50:11.369139+00:00",
+  "updated_at_utc": "2026-12-21T16:52:14.549598+00:00",
   "stations": {
     "kis": [
       {
@@ -685,6 +685,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Christina Perri",
+        "title": "A Thousand Years",
+        "detected_at_utc": "2026-12-21T16:52:14.226749+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
