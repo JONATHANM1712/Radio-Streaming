@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T08:49:54.724252+00:00",
+  "updated_at_utc": "2026-12-22T08:50:59.590973+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Raisa",
+        "title": "Teka Teki",
+        "detected_at_utc": "2026-12-22T08:49:55.497396+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Kita Buat Menyenangkan",
@@ -612,6 +617,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "White Lion",
+        "title": "Broken Heart",
+        "detected_at_utc": "2026-12-22T08:49:57.866330+00:00"
+      },
       {
         "artist": "Garbage",
         "title": "Stupid Girl (2015 - Remaster)",
