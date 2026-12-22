@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T15:34:25.005935+00:00",
+  "updated_at_utc": "2026-12-22T15:35:28.299982+00:00",
   "stations": {
     "kis": [
       {
@@ -525,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-22T15:34:43.493933+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Paradise",
