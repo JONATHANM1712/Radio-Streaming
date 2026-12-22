@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T16:00:46.790602+00:00",
+  "updated_at_utc": "2026-12-22T16:04:26.150221+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "James Arthur",
+        "title": "Impossible",
+        "detected_at_utc": "2026-12-22T16:04:25.962505+00:00"
+      },
       {
         "artist": "Frente!",
         "title": "Bizarre Love Triangle (2014 remaster)",
