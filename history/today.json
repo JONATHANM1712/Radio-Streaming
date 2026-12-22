@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T16:41:44.069398+00:00",
+  "updated_at_utc": "2026-12-22T16:43:44.233751+00:00",
   "stations": {
     "kis": [
       {
@@ -605,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Kita Buat Menyenangkan",
+        "detected_at_utc": "2026-12-22T16:43:44.079911+00:00"
+      },
       {
         "artist": "The Weeknd",
         "title": "Out of Time",
