@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T06:26:33.010988+00:00",
+  "updated_at_utc": "2026-12-22T06:27:35.772211+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jikustik",
+        "title": "Seribu Tahun Lamanya",
+        "detected_at_utc": "2026-12-22T06:27:09.615853+00:00"
+      },
       {
         "artist": "Robin Thicke",
         "title": "Lost Without U",
@@ -160,6 +165,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mark Ronson",
+        "title": "Uptown Funk (feat. Bruno Mars)",
+        "detected_at_utc": "2026-12-22T06:27:34.926238+00:00"
+      },
       {
         "artist": "Mark Ronson",
         "title": "Uptown Funk",
