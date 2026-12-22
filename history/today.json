@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T07:11:34.724429+00:00",
+  "updated_at_utc": "2026-12-22T07:12:39.029160+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady A",
+        "title": "Need You Now",
+        "detected_at_utc": "2026-12-22T07:12:12.799027+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "Patient Zero",
