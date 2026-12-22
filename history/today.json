@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T07:13:43.649247+00:00",
+  "updated_at_utc": "2026-12-22T07:16:21.326578+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sal Priadi",
+        "title": "Ada titik-titik di ujung doa",
+        "detected_at_utc": "2026-12-22T07:16:21.010891+00:00"
+      },
       {
         "artist": "Lady A",
         "title": "Need You Now",
