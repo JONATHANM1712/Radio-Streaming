@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T08:39:40.418275+00:00",
+  "updated_at_utc": "2026-12-22T08:40:45.048009+00:00",
   "stations": {
     "kis": [
       {
@@ -597,6 +597,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Erasure",
+        "title": "Always (2009 Remaster)",
+        "detected_at_utc": "2026-12-22T08:40:42.491367+00:00"
+      },
       {
         "artist": "The Cure",
         "title": "Boys Don't Cry (86 Mix / 2026 Remaster)",
