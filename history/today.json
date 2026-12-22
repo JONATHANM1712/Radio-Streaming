@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T06:05:24.979695+00:00",
+  "updated_at_utc": "2026-12-22T06:07:57.097219+00:00",
   "stations": {
     "kis": [
       {
@@ -145,6 +145,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "Moonlit Floor (Kiss Me)",
+        "detected_at_utc": "2026-12-22T06:07:56.935404+00:00"
+      },
       {
         "artist": "David Cook",
         "title": "Always Be My Baby (American Idol Studio Version)",
