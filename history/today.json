@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T15:05:19.538132+00:00",
+  "updated_at_utc": "2026-12-22T15:07:03.464982+00:00",
   "stations": {
     "kis": [
       {
@@ -1102,6 +1102,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "George Michael",
+        "title": "Careless Whisper",
+        "detected_at_utc": "2026-12-22T15:07:03.117572+00:00"
+      },
       {
         "artist": "Prince",
         "title": "Head",
