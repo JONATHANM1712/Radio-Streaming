@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T04:18:23.542610+00:00",
+  "updated_at_utc": "2026-12-22T04:21:29.780307+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Robin Thicke",
+        "title": "The Sweetest Love",
+        "detected_at_utc": "2026-12-22T04:21:29.429459+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
