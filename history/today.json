@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T12:54:30.021397+00:00",
+  "updated_at_utc": "2026-12-22T12:55:33.408225+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Marion Jola & Laleilmanino",
+        "title": "Rayu",
+        "detected_at_utc": "2026-12-22T12:54:32.754998+00:00"
+      },
       {
         "artist": "CeeLo Green",
         "title": "F**k You",
@@ -807,6 +812,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madonna",
+        "title": "Vogue (Edit Version)",
+        "detected_at_utc": "2026-12-22T12:55:31.650477+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "Vogue (Bette Davis Dub)",
