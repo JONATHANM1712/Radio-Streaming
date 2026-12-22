@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T14:10:24.121100+00:00",
+  "updated_at_utc": "2026-12-22T14:11:28.969256+00:00",
   "stations": {
     "kis": [
       {
@@ -420,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sun Rai",
+        "title": "San Francisco Street",
+        "detected_at_utc": "2026-12-22T14:11:19.490117+00:00"
+      },
       {
         "artist": "James Morrison",
         "title": "You Give Me Something (Eg Version)",
