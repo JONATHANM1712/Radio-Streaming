@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T04:44:56.910823+00:00",
+  "updated_at_utc": "2026-12-22T04:46:03.467628+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "I'MIN",
+        "title": "Be My Lover",
+        "detected_at_utc": "2026-12-22T04:46:03.338107+00:00"
+      },
       {
         "artist": "The Temper Trap",
         "title": "Sweet Disposition",
