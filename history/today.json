@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-22T17:28:57.817484+00:00",
+  "updated_at_utc": "2026-12-22T17:30:34.196076+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jewel",
+        "title": "Stand",
+        "detected_at_utc": "2026-12-22T17:30:34.042047+00:00"
+      },
       {
         "artist": "Stevie B",
         "title": "Waiting for Your Love",
