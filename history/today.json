@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T16:32:11.990757+00:00",
+  "updated_at_utc": "2026-12-22T16:34:11.274443+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Cry Me a River",
+        "detected_at_utc": "2026-12-22T16:34:11.128206+00:00"
+      },
       {
         "artist": "Gotye",
         "title": "Somebody That I Used to Know (feat. Kimbra)",
