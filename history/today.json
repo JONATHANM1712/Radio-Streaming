@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T06:25:08.488781+00:00",
+  "updated_at_utc": "2026-12-22T06:26:33.010988+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mark Ronson",
+        "title": "Uptown Funk",
+        "detected_at_utc": "2026-12-22T06:26:32.885276+00:00"
+      },
       {
         "artist": "Mark Ronson",
         "title": "Uptown Funk (feat. Bruno Mars)",
