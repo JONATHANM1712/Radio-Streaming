@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T05:17:52.538293+00:00",
+  "updated_at_utc": "2026-12-22T05:19:22.505569+00:00",
   "stations": {
     "kis": [
       {
@@ -120,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jennifer Lopez",
+        "title": "Get Right",
+        "detected_at_utc": "2026-12-22T05:19:22.360194+00:00"
+      },
       {
         "artist": "Henry Moodie",
         "title": "drunk text",
