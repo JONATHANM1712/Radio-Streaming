@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-22T17:57:10.461706+00:00",
+  "updated_at_utc": "2026-12-22T17:58:28.410494+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Drake",
+        "title": "Hold On, We're Going Home (feat. Majid Jordan)",
+        "detected_at_utc": "2026-12-22T17:58:28.302304+00:00"
+      },
       {
         "artist": "Cobra Starship",
         "title": "You Make Me Feel ... (feat. Sabi)",
