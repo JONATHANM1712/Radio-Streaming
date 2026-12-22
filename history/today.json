@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T05:05:35.329697+00:00",
+  "updated_at_utc": "2026-12-22T05:06:38.321391+00:00",
   "stations": {
     "kis": [
       {
@@ -282,6 +282,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Peter Gabriel",
+        "title": "Sledgehammer",
+        "detected_at_utc": "2026-12-22T05:06:35.420882+00:00"
+      },
       {
         "artist": "Men Without Hats",
         "title": "The Safety Dance (Video Version)",
