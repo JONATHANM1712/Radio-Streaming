@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T08:38:35.988807+00:00",
+  "updated_at_utc": "2026-12-22T08:39:40.418275+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Andien",
+        "title": "Gemilang",
+        "detected_at_utc": "2026-12-22T08:39:34.216753+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Let Me Love You (Until You Learn to Love Yourself)",
@@ -220,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Natasha Bedingfield",
+        "title": "Unwritten",
+        "detected_at_utc": "2026-12-22T08:38:36.265701+00:00"
+      },
       {
         "artist": "Lil Nas X",
         "title": "Old Town Road (feat. Billy Ray Cyrus) [Remix]",
