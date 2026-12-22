@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T05:06:38.321391+00:00",
+  "updated_at_utc": "2026-12-22T05:08:03.610420+00:00",
   "stations": {
     "kis": [
       {
@@ -120,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-22T05:08:03.468276+00:00"
+      },
       {
         "artist": "Zedd, Maren Morris & Grey",
         "title": "The Middle",
