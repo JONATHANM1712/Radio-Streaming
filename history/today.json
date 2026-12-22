@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T15:20:57.522193+00:00",
+  "updated_at_utc": "2026-12-22T15:22:00.678635+00:00",
   "stations": {
     "kis": [
       {
@@ -510,6 +510,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Simple Plan",
+        "title": "Welcome to My Life",
+        "detected_at_utc": "2026-12-22T15:21:21.048132+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Untungnya, Hidup Harus Tetap Berjalan",
