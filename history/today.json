@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T12:34:49.790167+00:00",
+  "updated_at_utc": "2026-12-22T12:35:53.439927+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The 1975",
+        "title": "Somebody Else",
+        "detected_at_utc": "2026-12-22T12:35:48.109750+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Kita Buat Menyenangkan",
