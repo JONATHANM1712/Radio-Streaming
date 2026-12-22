@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T04:55:15.328722+00:00",
+  "updated_at_utc": "2026-12-22T04:56:18.228737+00:00",
   "stations": {
     "kis": [
       {
@@ -110,6 +110,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Obsessed",
+        "detected_at_utc": "2026-12-22T04:55:39.322479+00:00"
+      },
       {
         "artist": "Charlie Puth",
         "title": "Attention",
