@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T06:54:02.606386+00:00",
+  "updated_at_utc": "2026-12-22T06:55:07.086808+00:00",
   "stations": {
     "kis": [
       {
@@ -502,6 +502,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Smashing Pumpkins",
+        "title": "Bullet With Butterfly Wings (Remastered 2012)",
+        "detected_at_utc": "2026-12-22T06:54:15.027650+00:00"
+      },
       {
         "artist": "The Cranberries",
         "title": "Bosnia",
