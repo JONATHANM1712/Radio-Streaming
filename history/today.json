@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T04:31:41.286335+00:00",
+  "updated_at_utc": "2026-12-22T04:32:45.569946+00:00",
   "stations": {
     "kis": [
       {
@@ -217,6 +217,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Eric B. & Rakim",
+        "title": "Paid In Full (Mini Madness) [The Coldcut Remix]",
+        "detected_at_utc": "2026-12-22T04:32:34.081452+00:00"
+      },
       {
         "artist": "Milli Vanilli",
         "title": "All or Nothing",
