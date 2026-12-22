@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T15:37:35.906126+00:00",
+  "updated_at_utc": "2026-12-22T15:38:39.200018+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "RAN",
+        "title": "Dekat Di Hati",
+        "detected_at_utc": "2026-12-22T15:38:34.974499+00:00"
+      },
       {
         "artist": "Christina Aguilera",
         "title": "I Turn To You (Radio Edit)",
@@ -530,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sia",
+        "title": "Snowman",
+        "detected_at_utc": "2026-12-22T15:37:54.103892+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
