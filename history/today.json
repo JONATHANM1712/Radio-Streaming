@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T14:54:21.198343+00:00",
+  "updated_at_utc": "2026-12-22T14:55:25.498705+00:00",
   "stations": {
     "kis": [
       {
@@ -475,6 +475,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-22T14:55:19.792071+00:00"
+      },
       {
         "artist": "Jesse Beaman",
         "title": "Angel (2018) [feat. Jesse Patrick Beaman]",
