@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T13:57:55.242946+00:00",
+  "updated_at_utc": "2026-12-22T13:59:45.664527+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ZAYN",
+        "title": "Let Me",
+        "detected_at_utc": "2026-12-22T13:59:45.284005+00:00"
+      },
       {
         "artist": "Lady Gaga",
         "title": "Bad Romance",
