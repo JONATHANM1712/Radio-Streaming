@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T06:46:59.381055+00:00",
+  "updated_at_utc": "2026-12-22T06:50:48.093675+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Clean Bandit",
+        "title": "Rather Be (feat. Jess Glynne)",
+        "detected_at_utc": "2026-12-22T06:50:47.684025+00:00"
+      },
       {
         "artist": "Az Yet",
         "title": "Last Night",
