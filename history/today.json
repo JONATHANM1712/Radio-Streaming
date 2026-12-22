@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T14:24:02.259066+00:00",
+  "updated_at_utc": "2026-12-22T14:25:07.341207+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Christina Perri",
+        "title": "Jar of Hearts",
+        "detected_at_utc": "2026-12-22T14:24:38.544424+00:00"
+      },
       {
         "artist": "All-4-One",
         "title": "I Can Love You Like That",
@@ -435,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sam Smith",
+        "title": "Lay Me Down (feat. John Legend)",
+        "detected_at_utc": "2026-12-22T14:25:05.703701+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
@@ -1002,6 +1012,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Shade K",
+        "title": "Funk the Police",
+        "detected_at_utc": "2026-12-22T14:24:06.103715+00:00"
+      },
       {
         "artist": "Level 42",
         "title": "Something About You (7\" Version)",
