@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-22T17:24:28.229264+00:00",
+  "updated_at_utc": "2026-12-22T17:25:31.163239+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Fly",
+        "title": "Terbang",
+        "detected_at_utc": "2026-12-22T17:25:23.907890+00:00"
+      },
       {
         "artist": "Passenger",
         "title": "Let Her Go",
@@ -30,6 +35,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Skyfall",
+        "detected_at_utc": "2026-12-22T17:24:42.911048+00:00"
+      },
       {
         "artist": "Iur Jetto",
         "title": "Outro",
@@ -87,6 +97,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wyclef Jean",
+        "title": "Gone Till November (feat. New York Philharmonic)",
+        "detected_at_utc": "2026-12-22T17:24:48.078046+00:00"
+      },
       {
         "artist": "Genesis",
         "title": "Never a Time",
