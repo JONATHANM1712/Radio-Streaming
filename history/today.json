@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T15:27:48.845180+00:00",
+  "updated_at_utc": "2026-12-22T15:28:51.870935+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "New Edition",
+        "title": "I'm Still In Love With You",
+        "detected_at_utc": "2026-12-22T15:28:13.548376+00:00"
+      },
       {
         "artist": "Vertical Horizon",
         "title": "Best I Ever Had (Grey Sky Morning)",
