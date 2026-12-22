@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T09:05:21.224961+00:00",
+  "updated_at_utc": "2026-12-22T09:08:23.190824+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Junior Senior",
+        "title": "Move Your Feet (Rascal Extended Club)",
+        "detected_at_utc": "2026-12-22T09:08:22.832873+00:00"
+      },
       {
         "artist": "Spice Girls",
         "title": "Mama (Radio Version)",
