@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-22T17:17:13.019611+00:00",
+  "updated_at_utc": "2026-12-22T17:18:34.559486+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Madonna",
+        "title": "Hung Up",
+        "detected_at_utc": "2026-12-22T17:18:34.410027+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
