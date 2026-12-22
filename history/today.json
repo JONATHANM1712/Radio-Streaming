@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T13:29:34.807455+00:00",
+  "updated_at_utc": "2026-12-22T13:30:43.991138+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bunglon",
+        "title": "Dulu",
+        "detected_at_utc": "2026-12-22T13:30:43.847918+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
