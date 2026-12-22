@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T08:54:06.370216+00:00",
+  "updated_at_utc": "2026-12-22T08:56:06.499632+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-22T08:56:06.183275+00:00"
+      },
       {
         "artist": "Owl City & Carly Rae Jepsen",
         "title": "Good Time",
