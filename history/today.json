@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T09:57:39.634571+00:00",
+  "updated_at_utc": "2026-12-22T09:58:42.747455+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lighthouse Family",
+        "title": "High",
+        "detected_at_utc": "2026-12-22T09:58:38.817705+00:00"
+      },
       {
         "artist": "Kris Dayanti",
         "title": "Mahadaya Cinta",
@@ -742,6 +747,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bee Gees",
+        "title": "Stayin’ Alive (Serban Mix)",
+        "detected_at_utc": "2026-12-22T09:58:38.796358+00:00"
+      },
       {
         "artist": "The Cardigans",
         "title": "Carnival",
