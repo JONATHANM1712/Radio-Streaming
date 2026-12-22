@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-22T17:23:24.656563+00:00",
+  "updated_at_utc": "2026-12-22T17:24:28.229264+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Iur Jetto",
+        "title": "Outro",
+        "detected_at_utc": "2026-12-22T17:23:41.616905+00:00"
+      },
       {
         "artist": "Danny Brown",
         "title": "Lift You Up",
