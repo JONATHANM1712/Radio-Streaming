@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-22T18:01:15.431834+00:00",
+  "updated_at_utc": "2026-12-22T18:02:18.444158+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sajan Yadav",
+        "title": "Naihar Wala Maza",
+        "detected_at_utc": "2026-12-22T18:01:32.088241+00:00"
+      },
       {
         "artist": "Drake",
         "title": "Hold On, We're Going Home (feat. Majid Jordan)",
@@ -197,6 +202,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "St. Paul",
+        "title": "Only Reminds Me of You",
+        "detected_at_utc": "2026-12-22T18:01:41.316672+00:00"
+      },
       {
         "artist": "Michael Jackson",
         "title": "Black or White",
