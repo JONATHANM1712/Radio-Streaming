@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T05:32:21.799580+00:00",
+  "updated_at_utc": "2026-12-22T05:33:25.034849+00:00",
   "stations": {
     "kis": [
       {
@@ -125,6 +125,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jikustik",
+        "title": "Seribu Tahun Lamanya",
+        "detected_at_utc": "2026-12-22T05:32:47.157094+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
