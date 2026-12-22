@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T09:42:24.804052+00:00",
+  "updated_at_utc": "2026-12-22T09:56:36.153636+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kris Dayanti",
+        "title": "Mahadaya Cinta",
+        "detected_at_utc": "2026-12-22T09:56:36.029076+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
@@ -732,6 +737,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cardigans",
+        "title": "Carnival",
+        "detected_at_utc": "2026-12-22T09:56:35.954127+00:00"
+      },
       {
         "artist": "M People",
         "title": "Moving on Up",
