@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T15:49:27.560208+00:00",
+  "updated_at_utc": "2026-12-22T15:50:30.573803+00:00",
   "stations": {
     "kis": [
       {
@@ -545,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-22T15:50:21.337296+00:00"
+      },
       {
         "artist": "Gym Class Heroes",
         "title": "The Fighter (feat. Ryan Tedder)",
