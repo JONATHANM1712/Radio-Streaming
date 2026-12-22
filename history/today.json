@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T08:27:30.119141+00:00",
+  "updated_at_utc": "2026-12-22T08:28:34.783890+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-22T08:28:29.387499+00:00"
+      },
       {
         "artist": "The Chainsmokers",
         "title": "Don't Let Me Down (feat. Daya)",
@@ -572,6 +577,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Madonna",
+        "title": "Justify My Love",
+        "detected_at_utc": "2026-12-22T08:28:31.951299+00:00"
+      },
       {
         "artist": "Mark McCafferty",
         "title": "On the Street (III) [II] [I]",
