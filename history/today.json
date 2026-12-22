@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T09:38:19.043092+00:00",
+  "updated_at_utc": "2026-12-22T09:39:23.910057+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-22T09:39:15.042390+00:00"
+      },
       {
         "artist": "Backstreet Boys",
         "title": "The Call",
@@ -295,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "peterpan",
+        "title": "Walau Habis Terang",
+        "detected_at_utc": "2026-12-22T09:39:18.641212+00:00"
+      },
       {
         "artist": "Doja Cat",
         "title": "Say So",
