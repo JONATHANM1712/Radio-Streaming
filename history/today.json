@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T16:14:02.142255+00:00",
+  "updated_at_utc": "2026-12-22T16:15:05.340477+00:00",
   "stations": {
     "kis": [
       {
@@ -575,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Troye Sivan",
+        "title": "YOUTH",
+        "detected_at_utc": "2026-12-22T16:14:59.469670+00:00"
+      },
       {
         "artist": "Billie Eilish",
         "title": "What Was I Made For? (From The Motion Picture \"Barbie\")",
