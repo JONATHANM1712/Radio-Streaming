@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T14:57:35.474463+00:00",
+  "updated_at_utc": "2026-12-22T14:59:31.457212+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shaggy",
+        "title": "Angel (feat. Rayvon)",
+        "detected_at_utc": "2026-12-22T14:59:31.134473+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
