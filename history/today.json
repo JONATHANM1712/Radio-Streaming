@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T15:18:51.360507+00:00",
+  "updated_at_utc": "2026-12-22T15:19:54.382665+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Untungnya, Hidup Harus Tetap Berjalan",
+        "detected_at_utc": "2026-12-22T15:19:15.510317+00:00"
+      },
       {
         "artist": "Sean Kingston",
         "title": "Beautiful Girls",
@@ -1132,6 +1137,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Pearl Jam",
+        "title": "Black",
+        "detected_at_utc": "2026-12-22T15:19:32.820915+00:00"
+      },
       {
         "artist": "Daryl Hall & John Oates",
         "title": "I Can't Go for That (No Can Do) [Remastered]",
