@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T04:46:03.467628+00:00",
+  "updated_at_utc": "2026-12-22T04:47:07.550178+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Five",
+        "title": "Until the Time Is Through",
+        "detected_at_utc": "2026-12-22T04:47:05.786379+00:00"
+      },
       {
         "artist": "I'MIN",
         "title": "Be My Lover",
