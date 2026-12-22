@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T07:23:26.315317+00:00",
+  "updated_at_utc": "2026-12-22T08:22:14.547460+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Efek Rumah Kaca",
+        "title": "Desember",
+        "detected_at_utc": "2026-12-22T08:22:14.433868+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Complicated",
@@ -557,6 +562,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wham!",
+        "title": "Last Christmas (Single Version)",
+        "detected_at_utc": "2026-12-22T08:22:14.462367+00:00"
+      },
       {
         "artist": "ABBA",
         "title": "Fernando",
