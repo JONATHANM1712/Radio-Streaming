@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T04:15:10.868325+00:00",
+  "updated_at_utc": "2026-12-22T04:18:23.542610+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-22T04:18:23.224346+00:00"
+      },
       {
         "artist": "Taylor Swift",
         "title": "...Ready For It?",
