@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-21T17:48:24.382416+00:00",
+  "updated_at_utc": "2026-12-22T03:45:57.972235+00:00",
   "stations": {
     "kis": [
       {
@@ -142,6 +142,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Hole",
+        "title": "Malibu",
+        "detected_at_utc": "2026-12-22T03:45:56.056497+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Fantasy",
