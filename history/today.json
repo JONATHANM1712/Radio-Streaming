@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T09:20:43.610258+00:00",
+  "updated_at_utc": "2026-12-22T09:21:48.214904+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Binocular",
+        "title": "Deep",
+        "detected_at_utc": "2026-12-22T09:20:47.717506+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
