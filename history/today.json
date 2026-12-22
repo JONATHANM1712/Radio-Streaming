@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T16:10:54.469977+00:00",
+  "updated_at_utc": "2026-12-22T16:12:36.887067+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "FireHouse",
+        "title": "I Live My Life for You",
+        "detected_at_utc": "2026-12-22T16:12:36.742263+00:00"
+      },
       {
         "artist": "All Saints",
         "title": "Black Coffee",
