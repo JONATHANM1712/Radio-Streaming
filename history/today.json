@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T15:52:02.670857+00:00",
+  "updated_at_utc": "2026-12-22T15:54:35.086121+00:00",
   "stations": {
     "kis": [
       {
@@ -1227,6 +1227,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Saigon Kick",
+        "title": "Love Is On the Way",
+        "detected_at_utc": "2026-12-22T15:54:34.925683+00:00"
+      },
       {
         "artist": "Aerosmith",
         "title": "I Don't Want To Miss A Thing (From \"Armageddon\" Soundtrack)",
