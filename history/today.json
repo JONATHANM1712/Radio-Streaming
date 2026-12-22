@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T07:20:12.692895+00:00",
+  "updated_at_utc": "2026-12-22T07:21:17.116306+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "M2M",
+        "title": "Pretty Boy",
+        "detected_at_utc": "2026-12-22T07:20:53.052899+00:00"
+      },
       {
         "artist": "Akon",
         "title": "Right Now (Na Na Na) [Radio Edit]",
