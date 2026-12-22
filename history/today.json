@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T06:23:01.893202+00:00",
+  "updated_at_utc": "2026-12-22T06:24:04.686383+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-22T06:23:28.235755+00:00"
+      },
       {
         "artist": "Andra And The Backbone",
         "title": "Tak Ada Yang Bisa",
@@ -417,6 +422,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Frankie Valli",
+        "title": "Grease",
+        "detected_at_utc": "2026-12-22T06:23:54.805468+00:00"
+      },
       {
         "artist": "Freak Power",
         "title": "Turn On, Tune In, Cop Out (Radio Mix)",
