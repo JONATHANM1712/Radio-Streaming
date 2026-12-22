@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T14:47:06.726941+00:00",
+  "updated_at_utc": "2026-12-22T14:49:05.839891+00:00",
   "stations": {
     "kis": [
       {
@@ -470,6 +470,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Only Girl (In the World)",
+        "detected_at_utc": "2026-12-22T14:49:05.415837+00:00"
+      },
       {
         "artist": "The Adams",
         "title": "Timur",
