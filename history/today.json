@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T14:43:53.359249+00:00",
+  "updated_at_utc": "2026-12-22T14:44:57.840632+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Ting Tings",
+        "title": "Shut Up and Let Me Go",
+        "detected_at_utc": "2026-12-22T14:44:21.986367+00:00"
+      },
       {
         "artist": "POTRET",
         "title": "Bunda",
