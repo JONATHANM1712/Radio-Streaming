@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T15:13:04.312618+00:00",
+  "updated_at_utc": "2026-12-22T15:15:05.287173+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sean Kingston",
+        "title": "Beautiful Girls",
+        "detected_at_utc": "2026-12-22T15:15:05.143098+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
