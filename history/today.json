@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T04:33:49.991007+00:00",
+  "updated_at_utc": "2026-12-22T04:34:54.354478+00:00",
   "stations": {
     "kis": [
       {
@@ -95,6 +95,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Ratu Lebah",
+        "detected_at_utc": "2026-12-22T04:33:59.391733+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
@@ -217,6 +222,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Blur",
+        "title": "Star Shaped",
+        "detected_at_utc": "2026-12-22T04:34:39.237381+00:00"
+      },
       {
         "artist": "Milli Vanilli",
         "title": "Girl You Know It's True (Maxi Version) [Super Club Mix]",
