@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T16:27:21.159950+00:00",
+  "updated_at_utc": "2026-12-22T16:30:05.788734+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Gotye",
+        "title": "Somebody That I Used to Know (feat. Kimbra)",
+        "detected_at_utc": "2026-12-22T16:30:05.637902+00:00"
+      },
       {
         "artist": "Boyzone",
         "title": "Every Day I Love You",
