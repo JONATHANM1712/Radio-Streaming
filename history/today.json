@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T08:59:16.988842+00:00",
+  "updated_at_utc": "2026-12-22T09:00:21.534248+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Señorita",
+        "detected_at_utc": "2026-12-22T09:00:13.249091+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
