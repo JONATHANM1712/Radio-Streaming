@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-22T17:10:02.583479+00:00",
+  "updated_at_utc": "2026-12-22T17:11:05.626633+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Meghan Trainor",
+        "title": "NO",
+        "detected_at_utc": "2026-12-22T17:10:24.421689+00:00"
+      },
       {
         "artist": "Sugar Ray",
         "title": "When It's Over (David Kahne Main)",
