@@ -1,8 +1,13 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T04:26:22.306504+00:00",
+  "updated_at_utc": "2026-12-22T04:29:32.452803+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Temper Trap",
+        "title": "Sweet Disposition",
+        "detected_at_utc": "2026-12-22T04:29:32.109270+00:00"
+      },
       {
         "artist": "Neri per Caso",
         "title": "Le ragazze",
