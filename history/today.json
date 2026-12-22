@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T08:50:59.590973+00:00",
+  "updated_at_utc": "2026-12-22T08:53:01.368305+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Owl City & Carly Rae Jepsen",
+        "title": "Good Time",
+        "detected_at_utc": "2026-12-22T08:53:00.957583+00:00"
+      },
       {
         "artist": "Raisa",
         "title": "Teka Teki",
