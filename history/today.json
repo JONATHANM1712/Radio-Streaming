@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T16:57:47.107690+00:00",
+  "updated_at_utc": "2026-12-22T16:58:53.134940+00:00",
   "stations": {
     "kis": [
       {
@@ -625,6 +625,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Stereophonics",
+        "title": "Maybe Tomorrow",
+        "detected_at_utc": "2026-12-22T16:58:08.904757+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "stupid song",
