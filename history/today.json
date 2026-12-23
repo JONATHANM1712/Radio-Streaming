@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T08:09:52.137122+00:00",
+  "updated_at_utc": "2026-12-23T08:10:55.210796+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Green Day",
+        "title": "Wake Me Up When September Ends",
+        "detected_at_utc": "2026-12-23T08:10:23.801374+00:00"
+      },
       {
         "artist": "Flight Facilities",
         "title": "Crave You (feat. Giselle)",
@@ -892,6 +897,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Daryl Hall & John Oates",
+        "title": "Kiss on My List",
+        "detected_at_utc": "2026-12-23T08:10:54.442655+00:00"
+      },
       {
         "artist": "Salt-N-Pepa",
         "title": "Let's Talk About Sex",
