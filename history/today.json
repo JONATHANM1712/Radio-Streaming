@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-23T17:04:39.722696+00:00",
+  "updated_at_utc": "2026-12-23T17:05:48.050816+00:00",
   "stations": {
     "kis": [
       {
@@ -15,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Glass Animals",
+        "title": "Heat Waves",
+        "detected_at_utc": "2026-12-23T17:05:47.671498+00:00"
+      },
       {
         "artist": "Tove Lo",
         "title": "Talking Body",
