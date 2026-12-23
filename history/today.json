@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:57:24.789894+00:00",
+  "updated_at_utc": "2026-12-23T12:58:29.298867+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hozier",
+        "title": "Too Sweet",
+        "detected_at_utc": "2026-12-23T12:58:26.767944+00:00"
+      },
       {
         "artist": "Hayashii",
         "title": "Acerta, Treyarch",
