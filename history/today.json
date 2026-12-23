@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T15:29:35.349846+00:00",
+  "updated_at_utc": "2026-12-23T15:30:38.759210+00:00",
   "stations": {
     "kis": [
       {
@@ -675,6 +675,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bondan Prakoso & Fade2black",
+        "title": "Ya Sudahlah",
+        "detected_at_utc": "2026-12-23T15:29:58.722931+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
