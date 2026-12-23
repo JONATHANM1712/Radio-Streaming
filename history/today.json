@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T04:22:38.984488+00:00",
+  "updated_at_utc": "2026-12-23T04:23:43.445489+00:00",
   "stations": {
     "kis": [
       {
@@ -165,6 +165,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pitbull & Kesha",
+        "title": "Timber",
+        "detected_at_utc": "2026-12-23T04:22:47.781582+00:00"
+      },
       {
         "artist": "Backstreet Boys",
         "title": "Shape of My Heart",
@@ -357,6 +362,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Paul Young",
+        "title": "Come Back and Stay",
+        "detected_at_utc": "2026-12-23T04:22:40.381016+00:00"
+      },
       {
         "artist": "Poison",
         "title": "Something to Believe In",
