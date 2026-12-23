@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:28:34.509215+00:00",
+  "updated_at_utc": "2026-12-23T07:31:38.136737+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nadin Amizah",
+        "title": "Bertaut",
+        "detected_at_utc": "2026-12-23T07:31:38.007577+00:00"
+      },
       {
         "artist": "Akon",
         "title": "Lonely",
