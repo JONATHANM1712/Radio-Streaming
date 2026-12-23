@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T14:25:32.823380+00:00",
+  "updated_at_utc": "2026-12-23T14:27:14.632815+00:00",
   "stations": {
     "kis": [
       {
@@ -605,6 +605,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Selena Gomez",
+        "title": "Same Old Love",
+        "detected_at_utc": "2026-12-23T14:27:14.512123+00:00"
+      },
       {
         "artist": "Kyrania",
         "title": "Sepenuh Hati",
