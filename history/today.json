@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:20:44.748990+00:00",
+  "updated_at_utc": "2026-12-23T06:22:43.467287+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Selena Gomez",
+        "title": "Hands to Myself",
+        "detected_at_utc": "2026-12-23T06:22:43.098632+00:00"
+      },
       {
         "artist": "Kahitna",
         "title": "Tentang Diriku",
