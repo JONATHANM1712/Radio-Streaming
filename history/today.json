@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T16:08:25.405226+00:00",
+  "updated_at_utc": "2026-12-23T16:09:29.884499+00:00",
   "stations": {
     "kis": [
       {
@@ -720,6 +720,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Travis",
+        "title": "Closer",
+        "detected_at_utc": "2026-12-23T16:09:27.023499+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "Mirrors (Radio Edit)",
@@ -1507,6 +1512,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Johnny Hates Jazz",
+        "title": "Shattered Dreams",
+        "detected_at_utc": "2026-12-23T16:09:12.191246+00:00"
+      },
       {
         "artist": "Barbra Streisand",
         "title": "Woman In Love",
