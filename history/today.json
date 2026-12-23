@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T08:28:55.911801+00:00",
+  "updated_at_utc": "2026-12-23T08:29:58.809475+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jason Mraz",
+        "title": "I'm Yours",
+        "detected_at_utc": "2026-12-23T08:29:57.194976+00:00"
+      },
       {
         "artist": "Bridal Zone",
         "title": "Im Yours",
@@ -425,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "As Long As You Love Me (feat. Big Sean)",
+        "detected_at_utc": "2026-12-23T08:29:27.422769+00:00"
+      },
       {
         "artist": "Meghan Trainor",
         "title": "All About That Bass",
@@ -932,6 +942,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Whispers",
+        "title": "And the Beat Goes On",
+        "detected_at_utc": "2026-12-23T08:29:22.060902+00:00"
+      },
       {
         "artist": "SHAKATAK",
         "title": "Day by Day (feat. Al Jarreau)",
