@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T14:55:09.044218+00:00",
+  "updated_at_utc": "2026-12-23T14:56:12.334256+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Michael Jackson",
+        "title": "Remember the Time",
+        "detected_at_utc": "2026-12-23T14:55:43.435457+00:00"
+      },
       {
         "artist": "Natasha Bedingfield",
         "title": "Unwritten",
@@ -635,6 +640,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Mayer",
+        "title": "Say",
+        "detected_at_utc": "2026-12-23T14:55:27.040187+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
