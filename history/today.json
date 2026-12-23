@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:03:04.060424+00:00",
+  "updated_at_utc": "2026-12-23T06:05:21.924004+00:00",
   "stations": {
     "kis": [
       {
@@ -295,6 +295,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "HONNE",
+        "title": "Crying Over You ◐ (feat. BEKA)",
+        "detected_at_utc": "2026-12-23T06:05:21.781273+00:00"
+      },
       {
         "artist": "Duo Bahlul",
         "title": "Apapun Bisa (feat. Reva Janice)",
