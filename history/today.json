@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:27:37.062426+00:00",
+  "updated_at_utc": "2026-12-23T12:30:04.228807+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé & Shakira",
+        "title": "BEAUTIFUL LIAR",
+        "detected_at_utc": "2026-12-23T12:30:04.068519+00:00"
+      },
       {
         "artist": "Shawn Mendes",
         "title": "If I Can't Have You",
