@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T16:21:04.436954+00:00",
+  "updated_at_utc": "2026-12-23T16:22:09.550401+00:00",
   "stations": {
     "kis": [
       {
@@ -740,6 +740,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Alessia Cara",
+        "title": "Scars to Your Beautiful",
+        "detected_at_utc": "2026-12-23T16:21:55.663875+00:00"
+      },
       {
         "artist": "Saybia",
         "title": "The Second You Sleep",
@@ -1547,6 +1552,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Sister Sledge",
+        "title": "Thinking of You",
+        "detected_at_utc": "2026-12-23T16:21:43.481611+00:00"
+      },
       {
         "artist": "Night Ranger",
         "title": "Sister Christian",
