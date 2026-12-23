@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:06:20.542226+00:00",
+  "updated_at_utc": "2026-12-23T07:07:25.258553+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Salah Tingkah",
+        "detected_at_utc": "2026-12-23T07:07:12.691819+00:00"
+      },
       {
         "artist": "Lady Gaga & Bruno Mars",
         "title": "Die With A Smile",
