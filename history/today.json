@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:30:16.471789+00:00",
+  "updated_at_utc": "2026-12-23T06:31:24.754840+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Poker Face",
+        "detected_at_utc": "2026-12-23T06:31:24.423152+00:00"
+      },
       {
         "artist": "Take That",
         "title": "How Deep Is Your Love",
