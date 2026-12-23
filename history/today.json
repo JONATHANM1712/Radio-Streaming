@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:22:43.394752+00:00",
+  "updated_at_utc": "2026-12-23T13:24:50.302522+00:00",
   "stations": {
     "kis": [
       {
@@ -535,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-23T13:24:49.960989+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
