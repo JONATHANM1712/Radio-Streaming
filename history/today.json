@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T08:16:01.800204+00:00",
+  "updated_at_utc": "2026-12-23T08:18:06.753631+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Nonsense",
+        "detected_at_utc": "2026-12-23T08:18:06.644163+00:00"
+      },
       {
         "artist": "David Archuleta",
         "title": "Crush",
