@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T03:31:07.372669+00:00",
+  "updated_at_utc": "2026-12-23T03:32:12.066962+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Michael Jackson",
+        "title": "Will You Be There (Single Version)",
+        "detected_at_utc": "2026-12-23T03:32:02.499874+00:00"
+      },
       {
         "artist": "Ali Sabah",
         "title": "Sabah",
@@ -100,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lizzo",
+        "title": "Good As Hell",
+        "detected_at_utc": "2026-12-23T03:32:03.397978+00:00"
+      },
       {
         "artist": "Madonna",
         "title": "4 Minutes (feat. Justin Timberlake & Timbaland)",
