@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T16:35:47.838944+00:00",
+  "updated_at_utc": "2026-12-23T16:37:52.876342+00:00",
   "stations": {
     "kis": [
       {
@@ -760,6 +760,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mark McCafferty",
+        "title": "On the Street (III) [II] [I]",
+        "detected_at_utc": "2026-12-23T16:37:52.586657+00:00"
+      },
       {
         "artist": "Khalid",
         "title": "Outta My Head (with John Mayer)",
