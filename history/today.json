@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T05:37:14.904955+00:00",
+  "updated_at_utc": "2026-12-23T05:38:17.925406+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Shut Up",
+        "detected_at_utc": "2026-12-23T05:37:30.229812+00:00"
+      },
       {
         "artist": "Sandhy Sondoro",
         "title": "Malam Biru (Kasihku)",
@@ -542,6 +547,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Aerosmith",
+        "title": "Water Song / Janie's Got a Gun",
+        "detected_at_utc": "2026-12-23T05:37:19.784272+00:00"
+      },
       {
         "artist": "Oscar Harris",
         "title": "Song for the Children",
