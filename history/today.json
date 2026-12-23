@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T03:53:34.814493+00:00",
+  "updated_at_utc": "2026-12-23T03:54:43.155822+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-23T03:54:42.770715+00:00"
+      },
       {
         "artist": "Michael Bublé",
         "title": "It's Beginning To Look a Lot Like Christmas",
