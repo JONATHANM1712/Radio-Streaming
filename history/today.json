@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T15:43:05.362129+00:00",
+  "updated_at_utc": "2026-12-23T15:44:08.362901+00:00",
   "stations": {
     "kis": [
       {
@@ -690,6 +690,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lamia Battouche",
+        "title": "Dirha Fi Balek",
+        "detected_at_utc": "2026-12-23T15:43:28.652525+00:00"
+      },
       {
         "artist": "Jet",
         "title": "Look What You've Done",
