@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T05:29:15.094370+00:00",
+  "updated_at_utc": "2026-12-23T05:30:20.058224+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-23T05:30:15.818223+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Something I Need",
