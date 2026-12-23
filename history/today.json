@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T08:25:16.021145+00:00",
+  "updated_at_utc": "2026-12-23T08:26:19.214456+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Human League",
+        "title": "One Man In My Heart",
+        "detected_at_utc": "2026-12-23T08:25:51.643415+00:00"
+      },
       {
         "artist": "Gabrielle",
         "title": "Sunshine",
