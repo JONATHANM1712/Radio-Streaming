@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T03:19:38.321102+00:00",
+  "updated_at_utc": "2026-12-23T03:21:42.705138+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "Here's to Never Growing Up",
+        "detected_at_utc": "2026-12-23T03:21:42.353728+00:00"
+      },
       {
         "artist": "Sajan Yadav",
         "title": "Naihar Wala Maza",
