@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:37:00.143993+00:00",
+  "updated_at_utc": "2026-12-23T12:40:07.170412+00:00",
   "stations": {
     "kis": [
       {
@@ -1037,6 +1037,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "spring gang",
+        "title": "Weird Uncle",
+        "detected_at_utc": "2026-12-23T12:40:06.986838+00:00"
+      },
       {
         "artist": "Queen",
         "title": "Mustapha",
