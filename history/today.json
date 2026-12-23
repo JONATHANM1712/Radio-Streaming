@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T14:19:17.266682+00:00",
+  "updated_at_utc": "2026-12-23T14:20:20.412610+00:00",
   "stations": {
     "kis": [
       {
@@ -595,6 +595,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kendrick Lamar",
+        "title": "luther",
+        "detected_at_utc": "2026-12-23T14:19:54.157824+00:00"
+      },
       {
         "artist": "Lenka",
         "title": "The Show",
