@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-23T17:08:55.407067+00:00",
+  "updated_at_utc": "2026-12-23T17:10:00.831957+00:00",
   "stations": {
     "kis": [
       {
@@ -37,6 +37,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "Skin Trade",
+        "detected_at_utc": "2026-12-23T17:09:52.335966+00:00"
+      },
       {
         "artist": "Sting",
         "title": "A Thousand Years",
