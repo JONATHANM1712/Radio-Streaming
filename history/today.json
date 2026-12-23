@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-23T17:22:22.806344+00:00",
+  "updated_at_utc": "2026-12-23T17:24:24.047708+00:00",
   "stations": {
     "kis": [
       {
@@ -77,6 +77,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Yazoo",
+        "title": "Nobody's Diary",
+        "detected_at_utc": "2026-12-23T17:24:23.686512+00:00"
+      },
       {
         "artist": "Depeche Mode",
         "title": "Leave in Silence",
