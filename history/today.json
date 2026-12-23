@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:07:15.258955+00:00",
+  "updated_at_utc": "2026-12-23T06:08:27.602566+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-23T06:08:27.472267+00:00"
+      },
       {
         "artist": "HONNE",
         "title": "Crying Over You ◐ (feat. BEKA)",
