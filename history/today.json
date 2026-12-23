@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:48:03.041204+00:00",
+  "updated_at_utc": "2026-12-23T13:49:06.401755+00:00",
   "stations": {
     "kis": [
       {
@@ -560,6 +560,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dee Lestari",
+        "title": "Malaikat Juga Tahu",
+        "detected_at_utc": "2026-12-23T13:48:47.033937+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "Demons",
@@ -1192,6 +1197,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Third Eye Blind",
+        "title": "Deep Inside of You",
+        "detected_at_utc": "2026-12-23T13:48:36.844573+00:00"
+      },
       {
         "artist": "DNA",
         "title": "Tom's Diner (feat. Suzanne Vega) [7\" Version]",
