@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:23:30.283927+00:00",
+  "updated_at_utc": "2026-12-23T07:27:31.628194+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Akon",
+        "title": "Lonely",
+        "detected_at_utc": "2026-12-23T07:27:31.507119+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
