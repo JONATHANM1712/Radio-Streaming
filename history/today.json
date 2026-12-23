@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T16:43:53.954730+00:00",
+  "updated_at_utc": "2026-12-23T16:46:08.136595+00:00",
   "stations": {
     "kis": [
       {
@@ -780,6 +780,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adrian Khalif",
+        "title": "2001x",
+        "detected_at_utc": "2026-12-23T16:46:07.704582+00:00"
+      },
       {
         "artist": "Akon",
         "title": "Don't Matter",
