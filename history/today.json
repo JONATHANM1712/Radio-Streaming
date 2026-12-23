@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T04:46:45.274292+00:00",
+  "updated_at_utc": "2026-12-23T04:47:49.623679+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kahitna",
+        "title": "Bila Saya",
+        "detected_at_utc": "2026-12-23T04:47:45.432252+00:00"
+      },
       {
         "artist": "The Corrs",
         "title": "Irresistible",
@@ -190,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Colbie Caillat",
+        "title": "Bubbly",
+        "detected_at_utc": "2026-12-23T04:47:40.879006+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
