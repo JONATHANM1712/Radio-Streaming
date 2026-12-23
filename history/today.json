@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:49:54.558701+00:00",
+  "updated_at_utc": "2026-12-23T06:50:59.283110+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "RAN",
+        "title": "Salah Tingkah",
+        "detected_at_utc": "2026-12-23T06:50:37.755617+00:00"
+      },
       {
         "artist": "Dominic Fike",
         "title": "Babydoll",
