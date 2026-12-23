@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:31:36.835078+00:00",
+  "updated_at_utc": "2026-12-23T13:32:42.701488+00:00",
   "stations": {
     "kis": [
       {
@@ -545,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "HONNE",
+        "title": "Day 1 ◑",
+        "detected_at_utc": "2026-12-23T13:32:05.901687+00:00"
+      },
       {
         "artist": "Grace Nakalema",
         "title": "Kiva Ku Hate That I Love You",
