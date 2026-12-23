@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:04:39.452331+00:00",
+  "updated_at_utc": "2026-12-23T12:06:56.481520+00:00",
   "stations": {
     "kis": [
       {
@@ -460,6 +460,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "In My Place",
+        "detected_at_utc": "2026-12-23T12:06:56.319742+00:00"
+      },
       {
         "artist": "Landon Pigg",
         "title": "Falling In Love At a Coffee Shop",
