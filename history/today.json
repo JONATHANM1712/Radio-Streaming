@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:11:14.880449+00:00",
+  "updated_at_utc": "2026-12-23T13:12:19.583786+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sam Smith",
+        "title": "Like I Can",
+        "detected_at_utc": "2026-12-23T13:11:46.049149+00:00"
+      },
       {
         "artist": "Milky",
         "title": "Just the Way You Are",
@@ -515,6 +520,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "5 Seconds of Summer",
+        "title": "She Looks So Perfect",
+        "detected_at_utc": "2026-12-23T13:12:18.916607+00:00"
+      },
       {
         "artist": "Benson Boone",
         "title": "Mystical Magical",
