@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:22:27.164830+00:00",
+  "updated_at_utc": "2026-12-23T07:23:30.283927+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-23T07:23:25.484083+00:00"
+      },
       {
         "artist": "Ariana Grande",
         "title": "Santa Tell Me",
