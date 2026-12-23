@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:14:00.933274+00:00",
+  "updated_at_utc": "2026-12-23T12:15:21.916147+00:00",
   "stations": {
     "kis": [
       {
@@ -465,6 +465,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "JENNIE",
+        "title": "Less than a Lover",
+        "detected_at_utc": "2026-12-23T12:15:21.755851+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "In My Place",
