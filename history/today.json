@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:28:21.698685+00:00",
+  "updated_at_utc": "2026-12-23T13:29:26.836983+00:00",
   "stations": {
     "kis": [
       {
@@ -540,6 +540,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Hate That I Love You (feat. Ne-Yo)",
+        "detected_at_utc": "2026-12-23T13:28:59.079371+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
