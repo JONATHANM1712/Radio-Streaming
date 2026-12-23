@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T04:33:06.473938+00:00",
+  "updated_at_utc": "2026-12-23T04:34:13.286315+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Groove",
+        "title": "Khayalan",
+        "detected_at_utc": "2026-12-23T04:34:12.939355+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
