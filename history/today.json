@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:21:35.084914+00:00",
+  "updated_at_utc": "2026-12-23T12:22:38.133807+00:00",
   "stations": {
     "kis": [
       {
@@ -1017,6 +1017,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wham!",
+        "title": "Bad Boys",
+        "detected_at_utc": "2026-12-23T12:22:18.546931+00:00"
+      },
       {
         "artist": "U2",
         "title": "Desire",
