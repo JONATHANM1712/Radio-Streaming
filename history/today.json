@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T15:20:45.002986+00:00",
+  "updated_at_utc": "2026-12-23T15:21:48.292201+00:00",
   "stations": {
     "kis": [
       {
@@ -670,6 +670,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "All I Ask",
+        "detected_at_utc": "2026-12-23T15:21:27.951573+00:00"
+      },
       {
         "artist": "The Wanted",
         "title": "Glad You Came",
