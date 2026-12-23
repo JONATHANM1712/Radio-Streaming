@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:23:56.200770+00:00",
+  "updated_at_utc": "2026-12-23T06:25:47.744353+00:00",
   "stations": {
     "kis": [
       {
@@ -315,6 +315,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Closer",
+        "detected_at_utc": "2026-12-23T06:25:47.419157+00:00"
+      },
       {
         "artist": "Selena Gomez",
         "title": "Hands to Myself",
