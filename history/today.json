@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T05:12:41.308699+00:00",
+  "updated_at_utc": "2026-12-23T05:13:44.407091+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ZAYN",
+        "title": "Dusk Till Dawn (feat. Sia)",
+        "detected_at_utc": "2026-12-23T05:13:40.063549+00:00"
+      },
       {
         "artist": "GAXIN",
         "title": "Jack Harlow Lovin On Me (freestyle)",
