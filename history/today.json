@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-23T17:01:06.120243+00:00",
+  "updated_at_utc": "2026-12-23T17:02:10.377802+00:00",
   "stations": {
     "kis": [
       {
@@ -9,7 +9,19 @@
         "detected_at_utc": "2026-12-23T17:00:22.800320+00:00"
       }
     ],
-    "jak": [],
-    "most": []
+    "jak": [
+      {
+        "artist": "Tove Lo",
+        "title": "Talking Body",
+        "detected_at_utc": "2026-12-23T17:01:40.352513+00:00"
+      }
+    ],
+    "most": [
+      {
+        "artist": "Phil Collins",
+        "title": "Why Can't It Wait Til Morning",
+        "detected_at_utc": "2026-12-23T17:01:31.536853+00:00"
+      }
+    ]
   }
 }
