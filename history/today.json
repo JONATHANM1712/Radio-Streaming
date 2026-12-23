@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T05:11:38.193551+00:00",
+  "updated_at_utc": "2026-12-23T05:12:41.308699+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Roxette",
+        "title": "Wish I Could Fly",
+        "detected_at_utc": "2026-12-23T05:12:35.305180+00:00"
+      },
       {
         "artist": "Ellie Goulding",
         "title": "Love Me Like You Do (From \"Fifty Shades Of Grey\")",
@@ -220,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "GAXIN",
+        "title": "Jack Harlow Lovin On Me (freestyle)",
+        "detected_at_utc": "2026-12-23T05:12:37.402999+00:00"
+      },
       {
         "artist": "Jack Harlow",
         "title": "Lovin On Me",
