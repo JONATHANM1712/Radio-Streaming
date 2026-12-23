@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:31:44.820023+00:00",
+  "updated_at_utc": "2026-12-23T12:34:39.362511+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Brad Kane & Lea Salonga w",
+        "title": "We Could Be In Love",
+        "detected_at_utc": "2026-12-23T12:34:39.227140+00:00"
+      },
       {
         "artist": "Spice Girls",
         "title": "Goodbye",
