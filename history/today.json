@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T05:01:15.424137+00:00",
+  "updated_at_utc": "2026-12-23T05:05:20.296659+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Duffy",
+        "title": "Mercy",
+        "detected_at_utc": "2026-12-23T05:05:20.168375+00:00"
+      },
       {
         "artist": "Caught In the Act",
         "title": "Let This Love Begin",
