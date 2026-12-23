@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T16:55:28.045206+00:00",
+  "updated_at_utc": "2026-12-23T16:56:32.611886+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Paramore",
+        "title": "The Only Exception",
+        "detected_at_utc": "2026-12-23T16:56:15.429307+00:00"
+      },
       {
         "artist": "Toto",
         "title": "I Will Remember",
