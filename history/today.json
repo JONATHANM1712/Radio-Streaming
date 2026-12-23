@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T15:45:32.063321+00:00",
+  "updated_at_utc": "2026-12-23T15:46:35.130762+00:00",
   "stations": {
     "kis": [
       {
@@ -690,6 +690,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mario",
+        "title": "How Do I Breathe",
+        "detected_at_utc": "2026-12-23T15:46:33.807705+00:00"
+      },
       {
         "artist": "Bernadya",
         "title": "Kita Buat Menyenangkan",
