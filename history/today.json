@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T04:01:52.916406+00:00",
+  "updated_at_utc": "2026-12-23T04:03:01.626858+00:00",
   "stations": {
     "kis": [
       {
@@ -140,6 +140,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "WALK THE MOON",
+        "title": "Shut Up and Dance",
+        "detected_at_utc": "2026-12-23T04:03:01.283927+00:00"
+      },
       {
         "artist": "USHER",
         "title": "Yeah! (feat. Lil Jon & Ludacris)",
