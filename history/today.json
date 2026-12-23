@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:59:31.003995+00:00",
+  "updated_at_utc": "2026-12-23T08:00:34.627013+00:00",
   "stations": {
     "kis": [
       {
@@ -400,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Nicky T",
+        "title": "I Miss Work",
+        "detected_at_utc": "2026-12-23T08:00:34.489303+00:00"
+      },
       {
         "artist": "blink-182",
         "title": "I Miss You",
