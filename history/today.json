@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T15:44:08.362901+00:00",
+  "updated_at_utc": "2026-12-23T15:45:32.063321+00:00",
   "stations": {
     "kis": [
       {
@@ -690,6 +690,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bernadya",
+        "title": "Kita Buat Menyenangkan",
+        "detected_at_utc": "2026-12-23T15:45:31.902863+00:00"
+      },
       {
         "artist": "Lamia Battouche",
         "title": "Dirha Fi Balek",
