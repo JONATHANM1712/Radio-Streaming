@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T14:22:51.836225+00:00",
+  "updated_at_utc": "2026-12-23T14:25:32.823380+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Merril Bainbridge",
+        "title": "Mouth",
+        "detected_at_utc": "2026-12-23T14:25:32.664758+00:00"
+      },
       {
         "artist": "Secondhand Serenade",
         "title": "Fall For You",
