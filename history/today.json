@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:44:06.682247+00:00",
+  "updated_at_utc": "2026-12-23T07:45:09.619502+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Mr. Brightside",
+        "detected_at_utc": "2026-12-23T07:45:00.300705+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "What's Your Flava? (Radio Edit)",
