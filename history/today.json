@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:51:20.794083+00:00",
+  "updated_at_utc": "2026-12-23T07:52:23.725293+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Céline Dion",
+        "title": "Because You Loved Me",
+        "detected_at_utc": "2026-12-23T07:51:52.256373+00:00"
+      },
       {
         "artist": "USHER & Alicia Keys",
         "title": "My Boo",
