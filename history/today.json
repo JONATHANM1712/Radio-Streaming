@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:15:21.916147+00:00",
+  "updated_at_utc": "2026-12-23T12:16:25.186106+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Kylie Minogue",
+        "title": "Slow",
+        "detected_at_utc": "2026-12-23T12:15:51.313554+00:00"
+      },
       {
         "artist": "Daft Punk",
         "title": "One More Time",
