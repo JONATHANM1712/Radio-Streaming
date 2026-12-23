@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T08:10:55.210796+00:00",
+  "updated_at_utc": "2026-12-23T08:13:58.713077+00:00",
   "stations": {
     "kis": [
       {
@@ -410,6 +410,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "David Archuleta",
+        "title": "Crush",
+        "detected_at_utc": "2026-12-23T08:13:58.556606+00:00"
+      },
       {
         "artist": "MALIQ & D'Essentials",
         "title": "Arah Labuh",
@@ -897,6 +902,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Echo & The Bunnymen",
+        "title": "The Killing Moon",
+        "detected_at_utc": "2026-12-23T08:13:58.667815+00:00"
+      },
       {
         "artist": "Daryl Hall & John Oates",
         "title": "Kiss on My List",
