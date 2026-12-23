@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T15:51:24.952877+00:00",
+  "updated_at_utc": "2026-12-23T15:52:49.063320+00:00",
   "stations": {
     "kis": [
       {
@@ -700,6 +700,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dominic Fike",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-23T15:52:48.735270+00:00"
+      },
       {
         "artist": "Mario",
         "title": "How Do I Breathe",
