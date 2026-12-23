@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T05:08:32.751994+00:00",
+  "updated_at_utc": "2026-12-23T05:10:35.081657+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jack Harlow",
+        "title": "Lovin On Me",
+        "detected_at_utc": "2026-12-23T05:10:34.844199+00:00"
+      },
       {
         "artist": "Miley Cyrus",
         "title": "Party In the U.S.A.",
