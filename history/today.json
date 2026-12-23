@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T04:58:03.522612+00:00",
+  "updated_at_utc": "2026-12-23T05:00:11.058787+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shawn Mendes & Camila Cabello",
+        "title": "I Know What You Did Last Summer",
+        "detected_at_utc": "2026-12-23T05:00:10.690046+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Human",
