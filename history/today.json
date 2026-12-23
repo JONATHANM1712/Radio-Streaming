@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:29:11.410967+00:00",
+  "updated_at_utc": "2026-12-23T06:30:16.471789+00:00",
   "stations": {
     "kis": [
       {
@@ -320,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-23T06:29:56.185730+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Closer",
