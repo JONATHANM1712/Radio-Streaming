@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T14:29:43.354094+00:00",
+  "updated_at_utc": "2026-12-23T14:31:21.865616+00:00",
   "stations": {
     "kis": [
       {
@@ -610,6 +610,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Fray",
+        "title": "You Found Me",
+        "detected_at_utc": "2026-12-23T14:31:21.709064+00:00"
+      },
       {
         "artist": "Selena Gomez",
         "title": "Same Old Love",
