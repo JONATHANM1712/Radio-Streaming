@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T14:47:53.710683+00:00",
+  "updated_at_utc": "2026-12-23T14:49:12.513759+00:00",
   "stations": {
     "kis": [
       {
@@ -630,6 +630,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tulus",
+        "title": "Teh Hijau",
+        "detected_at_utc": "2026-12-23T14:49:12.347405+00:00"
+      },
       {
         "artist": "BTS",
         "title": "Boy With Luv (feat. Halsey)",
