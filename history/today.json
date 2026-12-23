@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:55:40.242891+00:00",
+  "updated_at_utc": "2026-12-23T12:57:24.789894+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hayashii",
+        "title": "Acerta, Treyarch",
+        "detected_at_utc": "2026-12-23T12:57:24.460282+00:00"
+      },
       {
         "artist": "The Killers",
         "title": "Mr. Brightside",
