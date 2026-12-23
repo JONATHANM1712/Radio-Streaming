@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T04:13:22.697797+00:00",
+  "updated_at_utc": "2026-12-23T04:14:29.226306+00:00",
   "stations": {
     "kis": [
       {
@@ -155,6 +155,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Dean",
+        "title": "A Couple Minutes",
+        "detected_at_utc": "2026-12-23T04:14:28.887529+00:00"
+      },
       {
         "artist": "peterpan",
         "title": "Di Balik Awan",
