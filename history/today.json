@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T15:00:22.748314+00:00",
+  "updated_at_utc": "2026-12-23T15:02:45.287625+00:00",
   "stations": {
     "kis": [
       {
@@ -645,6 +645,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Flo Rida",
+        "title": "Wild Ones (feat. Sia)",
+        "detected_at_utc": "2026-12-23T15:02:45.127581+00:00"
+      },
       {
         "artist": "John Mayer",
         "title": "Say",
