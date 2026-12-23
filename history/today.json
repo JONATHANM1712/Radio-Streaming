@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-23T17:31:36.271907+00:00",
+  "updated_at_utc": "2026-12-23T17:32:44.244752+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Beyoncé",
+        "title": "Baby Boy (feat. Sean Paul)",
+        "detected_at_utc": "2026-12-23T17:31:40.240291+00:00"
+      },
       {
         "artist": "LFO",
         "title": "Summer Girls",
@@ -45,6 +50,16 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Breakaway",
+        "detected_at_utc": "2026-12-23T17:32:41.346026+00:00"
+      },
+      {
+        "artist": "Bruno Mars",
+        "title": "Grenade",
+        "detected_at_utc": "2026-12-23T17:31:39.740478+00:00"
+      },
       {
         "artist": "Naughty Boy",
         "title": "La La La (Running Trax 2014 Edit) [feat. Sam Smith]",
