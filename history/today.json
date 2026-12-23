@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:16:46.282334+00:00",
+  "updated_at_utc": "2026-12-23T06:17:51.380977+00:00",
   "stations": {
     "kis": [
       {
@@ -310,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kahitna",
+        "title": "Tentang Diriku",
+        "detected_at_utc": "2026-12-23T06:17:24.939225+00:00"
+      },
       {
         "artist": "Ashe",
         "title": "Stop The Wedding!",
