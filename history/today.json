@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:50:59.283110+00:00",
+  "updated_at_utc": "2026-12-23T06:52:04.599405+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Adele",
+        "title": "Make You Feel My Love",
+        "detected_at_utc": "2026-12-23T06:51:39.732967+00:00"
+      },
       {
         "artist": "RAN",
         "title": "Salah Tingkah",
@@ -722,6 +727,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cure",
+        "title": "Just Like Heaven",
+        "detected_at_utc": "2026-12-23T06:51:52.803411+00:00"
+      },
       {
         "artist": "Stevie Wonder",
         "title": "You Are the Sunshine of My Life",
