@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:35:14.597709+00:00",
+  "updated_at_utc": "2026-12-23T07:36:46.846522+00:00",
   "stations": {
     "kis": [
       {
@@ -390,6 +390,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Craig David",
+        "title": "What's Your Flava? (Radio Edit)",
+        "detected_at_utc": "2026-12-23T07:36:46.696110+00:00"
+      },
       {
         "artist": "Nadin Amizah",
         "title": "Bertaut",
