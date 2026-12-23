@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:31:38.136737+00:00",
+  "updated_at_utc": "2026-12-23T07:32:41.036107+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Simple Plan",
+        "title": "Welcome to My Life",
+        "detected_at_utc": "2026-12-23T07:32:08.636954+00:00"
+      },
       {
         "artist": "Vanessa Williams",
         "title": "Save the Best for Last",
