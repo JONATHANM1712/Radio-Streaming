@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-23T17:15:12.446124+00:00",
+  "updated_at_utc": "2026-12-23T17:17:10.626302+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Mraz",
+        "title": "I Won't Give Up",
+        "detected_at_utc": "2026-12-23T17:17:10.300824+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
