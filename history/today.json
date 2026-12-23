@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:57:56.905488+00:00",
+  "updated_at_utc": "2026-12-23T06:59:58.807530+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Derulo",
+        "title": "It Girl",
+        "detected_at_utc": "2026-12-23T06:59:58.475657+00:00"
+      },
       {
         "artist": "Michael Jackson & Justin Timberlake",
         "title": "Love Never Felt So Good",
