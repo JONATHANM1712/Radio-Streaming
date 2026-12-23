@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T16:53:27.399227+00:00",
+  "updated_at_utc": "2026-12-23T16:55:28.045206+00:00",
   "stations": {
     "kis": [
       {
@@ -785,6 +785,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kodaline",
+        "title": "High Hopes",
+        "detected_at_utc": "2026-12-23T16:55:27.683524+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Take a Bow (Main)",
