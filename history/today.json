@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T15:05:33.631662+00:00",
+  "updated_at_utc": "2026-12-23T15:06:53.021754+00:00",
   "stations": {
     "kis": [
       {
@@ -650,6 +650,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Duo Bahlul",
+        "title": "Apapun Bisa (feat. Reva Janice)",
+        "detected_at_utc": "2026-12-23T15:06:52.857425+00:00"
+      },
       {
         "artist": "Flo Rida",
         "title": "Wild Ones (feat. Sia)",
