@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T16:00:14.711196+00:00",
+  "updated_at_utc": "2026-12-23T16:04:16.967893+00:00",
   "stations": {
     "kis": [
       {
@@ -715,6 +715,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Mirrors",
+        "detected_at_utc": "2026-12-23T16:04:16.661571+00:00"
+      },
       {
         "artist": "The Corrs",
         "title": "All the Love In the World",
