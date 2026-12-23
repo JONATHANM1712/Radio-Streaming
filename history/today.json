@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:47:24.611346+00:00",
+  "updated_at_utc": "2026-12-23T12:48:45.000863+00:00",
   "stations": {
     "kis": [
       {
@@ -495,6 +495,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dewi Sandra",
+        "title": "Buktikan",
+        "detected_at_utc": "2026-12-23T12:48:44.806847+00:00"
+      },
       {
         "artist": "Ed Sheeran",
         "title": "Thinking Out Loud",
