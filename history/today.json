@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:56:59.478238+00:00",
+  "updated_at_utc": "2026-12-23T13:58:02.554484+00:00",
   "stations": {
     "kis": [
       {
@@ -570,6 +570,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-23T13:57:10.536623+00:00"
+      },
       {
         "artist": "Dee Lestari",
         "title": "Malaikat Juga Tahu",
