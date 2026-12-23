@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T04:03:01.626858+00:00",
+  "updated_at_utc": "2026-12-23T04:04:06.375567+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Tulus",
+        "title": "Monokrom",
+        "detected_at_utc": "2026-12-23T04:03:55.947712+00:00"
+      },
       {
         "artist": "Destiny's Child",
         "title": "Independent Women, Pt. 1",
@@ -312,6 +317,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wham!",
+        "title": "Wham Rap! (Enjoy What You Do?)",
+        "detected_at_utc": "2026-12-23T04:03:53.752144+00:00"
+      },
       {
         "artist": "Rick Astley",
         "title": "Hopelessly",
