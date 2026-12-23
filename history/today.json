@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T07:19:17.428897+00:00",
+  "updated_at_utc": "2026-12-23T07:20:20.869663+00:00",
   "stations": {
     "kis": [
       {
@@ -370,6 +370,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "Santa Tell Me",
+        "detected_at_utc": "2026-12-23T07:20:18.270328+00:00"
+      },
       {
         "artist": "The Click Five",
         "title": "Jenny",
