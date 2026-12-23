@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:30:04.228807+00:00",
+  "updated_at_utc": "2026-12-23T12:31:44.820023+00:00",
   "stations": {
     "kis": [
       {
@@ -1032,6 +1032,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "John Travolta & Olivia Newton-John",
+        "title": "Summer Nights",
+        "detected_at_utc": "2026-12-23T12:31:44.684243+00:00"
+      },
       {
         "artist": "Ultra",
         "title": "Say It Once (Single Edit)",
