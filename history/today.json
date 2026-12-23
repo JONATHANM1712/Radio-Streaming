@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T05:06:23.265566+00:00",
+  "updated_at_utc": "2026-12-23T05:07:29.642668+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Miley Cyrus",
+        "title": "Party In the U.S.A.",
+        "detected_at_utc": "2026-12-23T05:07:29.505712+00:00"
+      },
       {
         "artist": "Shawn Mendes & Camila Cabello",
         "title": "I Know What You Did Last Summer",
