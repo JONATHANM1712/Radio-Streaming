@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T03:57:46.110161+00:00",
+  "updated_at_utc": "2026-12-23T03:58:50.435544+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "USHER",
+        "title": "Yeah! (feat. Lil Jon & Ludacris)",
+        "detected_at_utc": "2026-12-23T03:57:50.363503+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
