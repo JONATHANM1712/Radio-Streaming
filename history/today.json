@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T11:42:29.409284+00:00",
+  "updated_at_utc": "2026-12-23T11:45:01.824759+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Taio Cruz",
+        "title": "Higher (feat. Kylie Minogue)",
+        "detected_at_utc": "2026-12-23T11:45:01.675626+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
