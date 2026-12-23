@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T04:55:54.911116+00:00",
+  "updated_at_utc": "2026-12-23T04:56:59.319085+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Killers",
+        "title": "Human",
+        "detected_at_utc": "2026-12-23T04:56:00.737578+00:00"
+      },
       {
         "artist": "Tulus",
         "title": "Teh Hijau",
