@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T05:33:09.626025+00:00",
+  "updated_at_utc": "2026-12-23T05:34:24.819089+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sandhy Sondoro",
+        "title": "Malam Biru (Kasihku)",
+        "detected_at_utc": "2026-12-23T05:34:24.653312+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
