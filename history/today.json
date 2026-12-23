@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:52:04.599405+00:00",
+  "updated_at_utc": "2026-12-23T06:55:48.257769+00:00",
   "stations": {
     "kis": [
       {
@@ -340,6 +340,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Michael Jackson & Justin Timberlake",
+        "title": "Love Never Felt So Good",
+        "detected_at_utc": "2026-12-23T06:55:47.929833+00:00"
+      },
       {
         "artist": "Adele",
         "title": "Make You Feel My Love",
