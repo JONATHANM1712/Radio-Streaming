@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T15:38:19.509815+00:00",
+  "updated_at_utc": "2026-12-23T15:40:30.105144+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Kangen",
+        "detected_at_utc": "2026-12-23T15:40:29.949687+00:00"
+      },
       {
         "artist": "Lara Fabian",
         "title": "Broken Vow",
