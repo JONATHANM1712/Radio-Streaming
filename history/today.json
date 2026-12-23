@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T14:00:04.445745+00:00",
+  "updated_at_utc": "2026-12-23T14:01:07.320390+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jordin Sparks",
+        "title": "Tattoo",
+        "detected_at_utc": "2026-12-23T14:00:36.899440+00:00"
+      },
       {
         "artist": "Westlife",
         "title": "Seasons In the Sun",
@@ -570,6 +575,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Muse",
+        "title": "Starlight",
+        "detected_at_utc": "2026-12-23T14:00:17.046107+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Ain't In LA",
