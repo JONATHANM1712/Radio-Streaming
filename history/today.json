@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T16:29:03.476659+00:00",
+  "updated_at_utc": "2026-12-23T16:30:08.255797+00:00",
   "stations": {
     "kis": [
       {
@@ -750,6 +750,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-23T16:29:13.078581+00:00"
+      },
       {
         "artist": "Secondhand Serenade",
         "title": "Fall For You",
