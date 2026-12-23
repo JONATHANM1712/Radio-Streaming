@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-23T17:14:07.997507+00:00",
+  "updated_at_utc": "2026-12-23T17:15:12.446124+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Bunglon",
+        "title": "Kau",
+        "detected_at_utc": "2026-12-23T17:14:54.545738+00:00"
+      },
       {
         "artist": "The All-American Rejects",
         "title": "Gives You Hell",
@@ -52,6 +57,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Prince",
+        "title": "Why You Wanna Treat Me So Bad?",
+        "detected_at_utc": "2026-12-23T17:15:03.415301+00:00"
+      },
       {
         "artist": "Duran Duran",
         "title": "Skin Trade",
