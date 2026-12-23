@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T12:41:10.132585+00:00",
+  "updated_at_utc": "2026-12-23T12:42:12.947770+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ed Sheeran",
+        "title": "Thinking Out Loud",
+        "detected_at_utc": "2026-12-23T12:41:30.323016+00:00"
+      },
       {
         "artist": "Beyoncé & Shakira",
         "title": "BEAUTIFUL LIAR",
@@ -1042,6 +1047,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Real Thing",
+        "title": "You To Me Are Everything",
+        "detected_at_utc": "2026-12-23T12:41:13.255755+00:00"
+      },
       {
         "artist": "spring gang",
         "title": "Weird Uncle",
