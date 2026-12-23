@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T14:06:51.637455+00:00",
+  "updated_at_utc": "2026-12-23T14:08:32.470528+00:00",
   "stations": {
     "kis": [
       {
@@ -580,6 +580,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "Last Christmas",
+        "detected_at_utc": "2026-12-23T14:08:32.321389+00:00"
+      },
       {
         "artist": "Muse",
         "title": "Starlight",
