@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T11:41:26.402947+00:00",
+  "updated_at_utc": "2026-12-23T11:42:29.409284+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "K-Ci & JoJo",
+        "title": "All My Life",
+        "detected_at_utc": "2026-12-23T11:42:27.935143+00:00"
+      },
       {
         "artist": "Andien",
         "title": "Moving On",
@@ -435,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-23T11:41:55.284343+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "As Long As You Love Me (feat. Big Sean)",
