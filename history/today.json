@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T05:47:48.461650+00:00",
+  "updated_at_utc": "2026-12-23T05:48:51.427261+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lauryn Hill",
+        "title": "Can't Take My Eyes Off of You (I Love You Baby)",
+        "detected_at_utc": "2026-12-23T05:48:34.650875+00:00"
+      },
       {
         "artist": "Sam Smith",
         "title": "I'm Not the Only One",
@@ -265,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "DJ Snake",
+        "title": "Middle (feat. Bipolar Sunshine)",
+        "detected_at_utc": "2026-12-23T05:48:49.460970+00:00"
+      },
       {
         "artist": "Cam Meekins",
         "title": "Snakes",
