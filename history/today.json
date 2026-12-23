@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T08:06:48.174066+00:00",
+  "updated_at_utc": "2026-12-23T08:09:52.137122+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "MALIQ & D'Essentials",
+        "title": "Arah Labuh",
+        "detected_at_utc": "2026-12-23T08:09:51.950679+00:00"
+      },
       {
         "artist": "Zara Larsson",
         "title": "Lush Life",
