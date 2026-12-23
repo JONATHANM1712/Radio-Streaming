@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T04:08:13.833458+00:00",
+  "updated_at_utc": "2026-12-23T04:10:16.764294+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "peterpan",
+        "title": "Di Balik Awan",
+        "detected_at_utc": "2026-12-23T04:10:16.393659+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
