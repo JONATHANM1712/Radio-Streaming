@@ -1,8 +1,13 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T06:59:58.807530+00:00",
+  "updated_at_utc": "2026-12-23T07:01:03.276529+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Christina Aguilera",
+        "title": "Reflection",
+        "detected_at_utc": "2026-12-23T07:00:25.719427+00:00"
+      },
       {
         "artist": "Brian McKnight",
         "title": "My Kind of Girl (feat. Justin Timberlake)",
