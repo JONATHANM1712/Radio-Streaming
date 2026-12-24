@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:26:37.438392+00:00",
+  "updated_at_utc": "2026-12-24T06:28:38.931326+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Jess Glynne",
+        "title": "Hold My Hand",
+        "detected_at_utc": "2026-12-24T06:28:38.582454+00:00"
+      },
       {
         "artist": "Guy Sebastian",
         "title": "Angels Brought Me Here",
