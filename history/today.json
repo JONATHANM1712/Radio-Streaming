@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:08:12.720528+00:00",
+  "updated_at_utc": "2026-12-24T11:09:15.770480+00:00",
   "stations": {
     "kis": [
       {
@@ -400,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tyla",
+        "title": "PUSH 2 START",
+        "detected_at_utc": "2026-12-24T11:08:33.775787+00:00"
+      },
       {
         "artist": "Mamas Gun",
         "title": "Pots of Gold",
