@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T03:47:04.850618+00:00",
+  "updated_at_utc": "2026-12-24T03:48:07.532635+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Favorite Girl",
+        "detected_at_utc": "2026-12-24T03:48:05.097411+00:00"
+      },
       {
         "artist": "Yura Yunita",
         "title": "Harus Bahagia",
