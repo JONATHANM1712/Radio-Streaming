@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T05:57:56.589659+00:00",
+  "updated_at_utc": "2026-12-24T05:58:59.179135+00:00",
   "stations": {
     "kis": [
       {
@@ -255,6 +255,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lifehouse",
+        "title": "You and Me",
+        "detected_at_utc": "2026-12-24T05:58:56.041087+00:00"
+      },
       {
         "artist": "Daya",
         "title": "Hide Away",
