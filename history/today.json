@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:29:47.146947+00:00",
+  "updated_at_utc": "2026-12-24T17:30:50.267560+00:00",
   "stations": {
     "kis": [
       {
@@ -51,6 +51,11 @@
     ],
     "jak": [
       {
+        "artist": "Jennifer Lopez",
+        "title": "On the Floor (feat. Pitbull)",
+        "detected_at_utc": "2026-12-24T17:29:52.700572+00:00"
+      },
+      {
         "artist": "Olly Alexander",
         "title": "King",
         "detected_at_utc": "2026-12-24T17:24:45.300264+00:00"
@@ -92,6 +97,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Duran Duran",
+        "title": "Fame",
+        "detected_at_utc": "2026-12-24T17:30:48.819583+00:00"
+      },
       {
         "artist": "Queen",
         "title": "Innuendo",
