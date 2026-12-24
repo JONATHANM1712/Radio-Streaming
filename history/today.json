@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T07:30:24.674678+00:00",
+  "updated_at_utc": "2026-12-24T07:31:27.293396+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-24T07:31:20.391219+00:00"
+      },
       {
         "artist": "Gnarls Barkley",
         "title": "Crazy",
@@ -707,6 +712,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Tony! Toni! Toné!",
+        "title": "If I Had No Loot",
+        "detected_at_utc": "2026-12-24T07:30:56.813761+00:00"
+      },
       {
         "artist": "Boney M.",
         "title": "Sunny (feat. Connor Price)",
