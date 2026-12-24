@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:53:27.432390+00:00",
+  "updated_at_utc": "2026-12-24T17:55:29.718295+00:00",
   "stations": {
     "kis": [
       {
@@ -75,6 +75,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dawin",
+        "title": "Dessert (feat. Silentó) [Remix]",
+        "detected_at_utc": "2026-12-24T17:55:29.495841+00:00"
+      },
       {
         "artist": "Amy Winehouse",
         "title": "Back To Black",
