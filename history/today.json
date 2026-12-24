@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T15:36:25.564270+00:00",
+  "updated_at_utc": "2026-12-24T15:37:30.500167+00:00",
   "stations": {
     "kis": [
       {
@@ -987,6 +987,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Jose Mari Chan",
+        "title": "Beautiful Girl",
+        "detected_at_utc": "2026-12-24T15:37:17.844509+00:00"
+      },
       {
         "artist": "Third Eye Blind",
         "title": "How's It Going To Be",
