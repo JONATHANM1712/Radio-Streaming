@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T15:35:12.547956+00:00",
+  "updated_at_utc": "2026-12-24T15:36:25.564270+00:00",
   "stations": {
     "kis": [
       {
@@ -470,6 +470,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "34+35",
+        "detected_at_utc": "2026-12-24T15:36:25.105156+00:00"
+      },
       {
         "artist": "Reza Artamevia",
         "title": "Biar Menjadi Kenangan",
