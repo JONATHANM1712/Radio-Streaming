@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T09:59:09.509485+00:00",
+  "updated_at_utc": "2026-12-24T10:00:12.561537+00:00",
   "stations": {
     "kis": [
       {
@@ -375,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fergie",
+        "title": "London Bridge (Radio Edit) [Oh Snap]",
+        "detected_at_utc": "2026-12-24T10:00:08.958514+00:00"
+      },
       {
         "artist": "Yellowcard",
         "title": "Only One",
@@ -792,6 +797,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Deejay Sven & MC Miker G",
+        "title": "Holiday Rap",
+        "detected_at_utc": "2026-12-24T10:00:04.851647+00:00"
+      },
       {
         "artist": "Robert Palmer",
         "title": "Mercy Mercy Me / I Want You",
