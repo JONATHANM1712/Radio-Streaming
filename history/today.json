@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T15:56:17.496133+00:00",
+  "updated_at_utc": "2026-12-24T15:57:22.080845+00:00",
   "stations": {
     "kis": [
       {
@@ -500,6 +500,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "B.o.B",
+        "title": "Airplanes (feat. Hayley Williams of Paramore)",
+        "detected_at_utc": "2026-12-24T15:57:13.760202+00:00"
+      },
       {
         "artist": "USHER",
         "title": "Confessions, Pt. II",
