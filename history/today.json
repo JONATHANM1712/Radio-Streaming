@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T03:51:38.368261+00:00",
+  "updated_at_utc": "2026-12-24T03:52:41.088968+00:00",
   "stations": {
     "kis": [
       {
@@ -85,6 +85,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song",
+        "detected_at_utc": "2026-12-24T03:52:14.061491+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Favorite Girl",
