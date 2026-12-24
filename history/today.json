@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T04:26:35.859773+00:00",
+  "updated_at_utc": "2026-12-24T04:27:38.395344+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande",
+        "title": "Last Christmas",
+        "detected_at_utc": "2026-12-24T04:27:19.015487+00:00"
+      },
       {
         "artist": "OneRepublic",
         "title": "Secrets",
