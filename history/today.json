@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:37:26.173013+00:00",
+  "updated_at_utc": "2026-12-24T11:39:39.608554+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Beauty and a Beat (feat. Nicki Minaj)",
+        "detected_at_utc": "2026-12-24T11:39:39.422545+00:00"
+      },
       {
         "artist": "Glenn Fredly",
         "title": "Kisah Romantis",
