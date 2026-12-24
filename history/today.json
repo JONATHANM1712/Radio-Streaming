@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T05:24:28.559883+00:00",
+  "updated_at_utc": "2026-12-24T05:26:02.788663+00:00",
   "stations": {
     "kis": [
       {
@@ -407,6 +407,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Warren G",
+        "title": "Regulate (feat. Nate Dogg)",
+        "detected_at_utc": "2026-12-24T05:26:02.669857+00:00"
+      },
       {
         "artist": "Black Sabbath",
         "title": "Changes (2021 Remaster)",
