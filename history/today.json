@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:30:06.052896+00:00",
+  "updated_at_utc": "2026-12-24T11:31:08.997883+00:00",
   "stations": {
     "kis": [
       {
@@ -430,6 +430,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Halsey",
+        "title": "Without Me",
+        "detected_at_utc": "2026-12-24T11:30:21.873857+00:00"
+      },
       {
         "artist": "Sean Kingston & Justin Bieber",
         "title": "Eenie Meenie",
@@ -902,6 +907,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Eric B. & Rakim",
+        "title": "Paid In Full",
+        "detected_at_utc": "2026-12-24T11:30:54.415287+00:00"
+      },
       {
         "artist": "Massive Attack",
         "title": "Be Thankful For What You've Got (feat. Tony Bryan) [2012 Mix/Master]",
