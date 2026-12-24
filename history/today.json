@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T05:29:36.271447+00:00",
+  "updated_at_utc": "2026-12-24T05:30:38.922539+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Eminem",
+        "title": "The Monster (feat. Rihanna)",
+        "detected_at_utc": "2026-12-24T05:30:04.107107+00:00"
+      },
       {
         "artist": "Eminem Feat. Rihanna",
         "title": "The Monster",
