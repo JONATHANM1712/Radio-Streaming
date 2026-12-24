@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T15:51:59.066573+00:00",
+  "updated_at_utc": "2026-12-24T15:53:03.826249+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Pussycat Dolls & Busta Rhymes",
+        "title": "Don't Cha",
+        "detected_at_utc": "2026-12-24T15:52:03.725081+00:00"
+      },
       {
         "artist": "Daniel Caesar",
         "title": "Best Part (feat. H.E.R.)",
