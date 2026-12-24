@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:12:24.357994+00:00",
+  "updated_at_utc": "2026-12-24T17:13:31.564881+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Salma Salsabil",
+        "title": "Boleh Juga",
+        "detected_at_utc": "2026-12-24T17:13:31.371068+00:00"
+      },
       {
         "artist": "Stereophonics",
         "title": "Dakota",
