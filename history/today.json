@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:02:06.039962+00:00",
+  "updated_at_utc": "2026-12-24T06:03:13.715373+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pitbull",
+        "title": "International Love (feat. Chris Brown)",
+        "detected_at_utc": "2026-12-24T06:03:13.428672+00:00"
+      },
       {
         "artist": "Lifehouse",
         "title": "You and Me",
