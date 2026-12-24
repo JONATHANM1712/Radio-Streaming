@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:33:52.223283+00:00",
+  "updated_at_utc": "2026-12-24T17:34:55.183206+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Feby Putri & Fiersa Besari",
+        "title": "Runtuh",
+        "detected_at_utc": "2026-12-24T17:33:58.864661+00:00"
+      },
       {
         "artist": "Jennifer Lopez",
         "title": "On the Floor (feat. Pitbull)",
