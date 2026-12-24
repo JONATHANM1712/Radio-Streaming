@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T03:37:44.746692+00:00",
+  "updated_at_utc": "2026-12-24T03:40:48.994042+00:00",
   "stations": {
     "kis": [
       {
@@ -65,6 +65,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Yura Yunita",
+        "title": "Harus Bahagia",
+        "detected_at_utc": "2026-12-24T03:40:48.871986+00:00"
+      },
       {
         "artist": "Craig David",
         "title": "Unbelievable (Radio Edit)",
