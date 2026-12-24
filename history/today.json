@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:25:44.097638+00:00",
+  "updated_at_utc": "2026-12-24T17:26:47.102749+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Sorry",
+        "detected_at_utc": "2026-12-24T17:26:43.272601+00:00"
+      },
       {
         "artist": "Space",
         "title": "Me & You Vs. the World (Radio Edit)",
