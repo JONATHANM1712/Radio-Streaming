@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:28:12.304012+00:00",
+  "updated_at_utc": "2026-12-24T16:30:20.158212+00:00",
   "stations": {
     "kis": [
       {
@@ -535,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kerispatih",
+        "title": "Lagu Rindu",
+        "detected_at_utc": "2026-12-24T16:30:19.871784+00:00"
+      },
       {
         "artist": "Joji",
         "title": "Glimpse of Us",
