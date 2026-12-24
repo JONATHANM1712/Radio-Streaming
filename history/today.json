@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:36:26.428088+00:00",
+  "updated_at_utc": "2026-12-24T16:37:30.841757+00:00",
   "stations": {
     "kis": [
       {
@@ -545,6 +545,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Script",
+        "title": "Breakeven",
+        "detected_at_utc": "2026-12-24T16:36:31.503992+00:00"
+      },
       {
         "artist": "Kerispatih",
         "title": "Lagu Rindu",
