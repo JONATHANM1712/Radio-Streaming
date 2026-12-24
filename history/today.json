@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T09:44:37.290340+00:00",
+  "updated_at_utc": "2026-12-24T09:45:42.503228+00:00",
   "stations": {
     "kis": [
       {
@@ -355,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "Keep Holding On",
+        "detected_at_utc": "2026-12-24T09:45:42.351260+00:00"
+      },
       {
         "artist": "Shanty",
         "title": "Hanya Memuji",
