@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:26:47.102749+00:00",
+  "updated_at_utc": "2026-12-24T17:29:47.146947+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lady Gaga",
+        "title": "Bad Romance",
+        "detected_at_utc": "2026-12-24T17:29:47.005436+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Sorry",
