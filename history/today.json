@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:39:28.627701+00:00",
+  "updated_at_utc": "2026-12-24T16:40:33.474623+00:00",
   "stations": {
     "kis": [
       {
@@ -1162,6 +1162,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Frente!",
+        "title": "Bizarre Love Triangle (2014 remaster)",
+        "detected_at_utc": "2026-12-24T16:39:29.395339+00:00"
+      },
       {
         "artist": "Ozzy Osbourne",
         "title": "Mama, I'm Coming Home",
