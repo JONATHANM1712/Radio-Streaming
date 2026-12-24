@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T10:49:21.057419+00:00",
+  "updated_at_utc": "2026-12-24T10:50:25.053795+00:00",
   "stations": {
     "kis": [
       {
@@ -380,6 +380,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tangga",
+        "title": "Cinta Begini",
+        "detected_at_utc": "2026-12-24T10:50:24.918100+00:00"
+      },
       {
         "artist": "Fergie",
         "title": "London Bridge (Radio Edit) [Oh Snap]",
