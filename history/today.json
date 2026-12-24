@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:29:43.596656+00:00",
+  "updated_at_utc": "2026-12-24T06:30:48.335715+00:00",
   "stations": {
     "kis": [
       {
@@ -582,6 +582,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Earth, Wind & Fire",
+        "title": "Let's Groove",
+        "detected_at_utc": "2026-12-24T06:30:39.539074+00:00"
+      },
       {
         "artist": "Suede",
         "title": "So Young",
