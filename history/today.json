@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T09:37:29.166220+00:00",
+  "updated_at_utc": "2026-12-24T09:40:30.925456+00:00",
   "stations": {
     "kis": [
       {
@@ -350,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Shanty",
+        "title": "Hanya Memuji",
+        "detected_at_utc": "2026-12-24T09:40:30.795396+00:00"
+      },
       {
         "artist": "BTS",
         "title": "Permission to Dance",
