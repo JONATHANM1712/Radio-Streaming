@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:09:15.770480+00:00",
+  "updated_at_utc": "2026-12-24T11:10:18.564964+00:00",
   "stations": {
     "kis": [
       {
@@ -852,6 +852,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Chris de Burgh",
+        "title": "The Lady In Red",
+        "detected_at_utc": "2026-12-24T11:10:04.355338+00:00"
+      },
       {
         "artist": "Bad English",
         "title": "The Time Alone With You",
