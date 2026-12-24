@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T18:04:41.647295+00:00",
+  "updated_at_utc": "2026-12-24T18:05:44.527909+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "R.E.M.",
+        "title": "Losing My Religion",
+        "detected_at_utc": "2026-12-24T18:04:43.076410+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "This Love",
