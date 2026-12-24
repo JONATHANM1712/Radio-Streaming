@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T15:55:12.799183+00:00",
+  "updated_at_utc": "2026-12-24T15:56:17.496133+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "P!nk",
+        "title": "Just Give Me a Reason (feat. Nate Ruess)",
+        "detected_at_utc": "2026-12-24T15:55:58.319109+00:00"
+      },
       {
         "artist": "Gorillaz",
         "title": "On Melancholy Hill",
