@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T07:24:46.766665+00:00",
+  "updated_at_utc": "2026-12-24T07:26:19.638737+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Chris Brown",
+        "title": "With You",
+        "detected_at_utc": "2026-12-24T07:26:19.517661+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Pupus",
