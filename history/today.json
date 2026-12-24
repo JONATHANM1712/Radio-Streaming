@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T10:55:40.560022+00:00",
+  "updated_at_utc": "2026-12-24T10:56:43.464984+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Coldplay",
+        "title": "Magic",
+        "detected_at_utc": "2026-12-24T10:56:42.307535+00:00"
+      },
       {
         "artist": "Glenn Fredly",
         "title": "Kisah Romantis",
@@ -817,6 +822,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Robby Valentine",
+        "title": "Over And Over Again",
+        "detected_at_utc": "2026-12-24T10:56:34.805821+00:00"
+      },
       {
         "artist": "a-ha",
         "title": "Hunting High and Low (2015 Remastered Version)",
