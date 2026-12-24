@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:52:53.261960+00:00",
+  "updated_at_utc": "2026-12-24T16:53:57.926934+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Travis",
+        "title": "Closer",
+        "detected_at_utc": "2026-12-24T16:53:55.395244+00:00"
+      },
       {
         "artist": "Gotye",
         "title": "Somebody That I Used to Know (feat. Kimbra)",
@@ -560,6 +565,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Khalid",
+        "title": "Better",
+        "detected_at_utc": "2026-12-24T16:53:00.897235+00:00"
+      },
       {
         "artist": "JoJo",
         "title": "Too Little Too Late",
