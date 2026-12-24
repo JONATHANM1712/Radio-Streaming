@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:25:32.478635+00:00",
+  "updated_at_utc": "2026-12-24T06:26:37.438392+00:00",
   "stations": {
     "kis": [
       {
@@ -275,6 +275,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-24T06:26:30.275508+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Mistletoe",
