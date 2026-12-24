@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T05:33:10.002207+00:00",
+  "updated_at_utc": "2026-12-24T05:36:13.690097+00:00",
   "stations": {
     "kis": [
       {
@@ -225,6 +225,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Michelle Branch",
+        "title": "All You Wanted",
+        "detected_at_utc": "2026-12-24T05:36:13.566547+00:00"
+      },
       {
         "artist": "Harry Styles",
         "title": "Coming Up Roses",
