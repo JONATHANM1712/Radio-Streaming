@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:37:57.683781+00:00",
+  "updated_at_utc": "2026-12-24T17:39:00.492630+00:00",
   "stations": {
     "kis": [
       {
@@ -60,6 +60,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Icona Pop",
+        "title": "All Night",
+        "detected_at_utc": "2026-12-24T17:38:05.612919+00:00"
+      },
       {
         "artist": "Feby Putri & Fiersa Besari",
         "title": "Runtuh",
