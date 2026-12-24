@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:18:52.196413+00:00",
+  "updated_at_utc": "2026-12-24T16:22:06.291310+00:00",
   "stations": {
     "kis": [
       {
@@ -525,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Joji",
+        "title": "Glimpse of Us",
+        "detected_at_utc": "2026-12-24T16:22:05.915288+00:00"
+      },
       {
         "artist": "Andra And The Backbone",
         "title": "Main Hati",
