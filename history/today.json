@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T05:30:38.922539+00:00",
+  "updated_at_utc": "2026-12-24T05:32:07.320960+00:00",
   "stations": {
     "kis": [
       {
@@ -220,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-24T05:32:07.194448+00:00"
+      },
       {
         "artist": "Eminem",
         "title": "The Monster (feat. Rihanna)",
