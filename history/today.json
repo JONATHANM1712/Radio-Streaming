@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:22:06.291310+00:00",
+  "updated_at_utc": "2026-12-24T16:23:10.972633+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Steps",
+        "title": "It's the Way You Make Me Feel",
+        "detected_at_utc": "2026-12-24T16:22:56.702420+00:00"
+      },
       {
         "artist": "Dewa 19",
         "title": "Larut",
@@ -525,6 +530,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-24T16:23:07.505486+00:00"
+      },
       {
         "artist": "Joji",
         "title": "Glimpse of Us",
@@ -1117,6 +1127,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Debbie Gibson",
+        "title": "Foolish Beat",
+        "detected_at_utc": "2026-12-24T16:22:57.930541+00:00"
+      },
       {
         "artist": "Bruce Springsteen",
         "title": "Secret Garden",
