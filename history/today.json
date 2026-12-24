@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T15:43:33.527860+00:00",
+  "updated_at_utc": "2026-12-24T15:44:38.180061+00:00",
   "stations": {
     "kis": [
       {
@@ -480,6 +480,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "California King Bed",
+        "detected_at_utc": "2026-12-24T15:43:42.868586+00:00"
+      },
       {
         "artist": "Adrian Khalif",
         "title": "2001x",
