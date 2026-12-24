@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:02:58.881621+00:00",
+  "updated_at_utc": "2026-12-24T17:04:14.435064+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sondre Lerche",
+        "title": "Two Way Monologue",
+        "detected_at_utc": "2026-12-24T17:04:14.098213+00:00"
+      },
       {
         "artist": "海潮哥",
         "title": "萬人呐喊海潮哥",
@@ -27,6 +32,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Suede",
+        "title": "We Are the Pigs",
+        "detected_at_utc": "2026-12-24T17:04:14.157270+00:00"
+      },
       {
         "artist": "John Lennon",
         "title": "Watching The Wheels",
