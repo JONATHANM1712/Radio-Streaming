@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T07:39:12.427896+00:00",
+  "updated_at_utc": "2026-12-24T07:40:41.486995+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nick Jonas",
+        "title": "Jealous",
+        "detected_at_utc": "2026-12-24T07:40:41.370164+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Heartbreaker (feat. JAŸ-Z)",
