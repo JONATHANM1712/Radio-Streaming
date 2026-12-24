@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T09:36:24.247823+00:00",
+  "updated_at_utc": "2026-12-24T09:37:29.166220+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Glenn Fredly",
+        "title": "Cukup Sudah",
+        "detected_at_utc": "2026-12-24T09:37:25.113024+00:00"
+      },
       {
         "artist": "Fun.",
         "title": "We Are Young (feat. Janelle Monáe)",
@@ -345,6 +350,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "BTS",
+        "title": "Permission to Dance",
+        "detected_at_utc": "2026-12-24T09:37:26.121611+00:00"
+      },
       {
         "artist": "Rita Ora",
         "title": "How We Do (Party)",
