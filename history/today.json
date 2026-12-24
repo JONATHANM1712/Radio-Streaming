@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:07:25.838302+00:00",
+  "updated_at_utc": "2026-12-24T06:09:31.195439+00:00",
   "stations": {
     "kis": [
       {
@@ -265,6 +265,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Camila Cabello",
+        "title": "Havana (feat. Young Thug)",
+        "detected_at_utc": "2026-12-24T06:09:30.855914+00:00"
+      },
       {
         "artist": "Laufey",
         "title": "Lover Girl",
