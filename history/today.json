@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T09:48:47.375304+00:00",
+  "updated_at_utc": "2026-12-24T09:49:50.331888+00:00",
   "stations": {
     "kis": [
       {
@@ -772,6 +772,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Van McCoy",
+        "title": "The Hustle",
+        "detected_at_utc": "2026-12-24T09:49:45.144316+00:00"
+      },
       {
         "artist": "Merril Bainbridge",
         "title": "Mouth",
