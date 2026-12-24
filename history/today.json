@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T03:32:36.042638+00:00",
+  "updated_at_utc": "2026-12-24T03:33:40.399372+00:00",
   "stations": {
     "kis": [
       {
@@ -55,6 +55,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane",
+        "detected_at_utc": "2026-12-24T03:33:37.267469+00:00"
+      },
       {
         "artist": "Owl City",
         "title": "Vanilla Twilight",
@@ -117,6 +122,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Kool & The Gang",
+        "title": "Jungle Boogie",
+        "detected_at_utc": "2026-12-24T03:33:39.048335+00:00"
+      },
       {
         "artist": "The Brand New Heavies",
         "title": "Dream On Dreamer",
