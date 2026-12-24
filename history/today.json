@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:00:08.947707+00:00",
+  "updated_at_utc": "2026-12-24T16:02:29.366438+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fort Minor",
+        "title": "Believe Me (feat. Bobo & Styles of Beyond)",
+        "detected_at_utc": "2026-12-24T16:02:29.002932+00:00"
+      },
       {
         "artist": "B.o.B",
         "title": "Airplanes (feat. Hayley Williams of Paramore)",
