@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T07:31:27.293396+00:00",
+  "updated_at_utc": "2026-12-24T07:34:26.052271+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fort Minor",
+        "title": "Where'd You Go (feat. Holly Brook & Jonah Matranga)",
+        "detected_at_utc": "2026-12-24T07:34:25.927735+00:00"
+      },
       {
         "artist": "Jamie Miller",
         "title": "Babydoll",
