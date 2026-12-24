@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:27:07.857003+00:00",
+  "updated_at_utc": "2026-12-24T16:28:12.304012+00:00",
   "stations": {
     "kis": [
       {
@@ -535,6 +535,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Joji",
+        "title": "Glimpse of Us",
+        "detected_at_utc": "2026-12-24T16:27:14.762602+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
