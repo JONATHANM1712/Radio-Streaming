@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:40:42.530433+00:00",
+  "updated_at_utc": "2026-12-24T11:43:51.060453+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Paris Hilton",
+        "title": "Stars Are Blind",
+        "detected_at_utc": "2026-12-24T11:43:50.907212+00:00"
+      },
       {
         "artist": "Michael Bublé",
         "title": "It's Beginning To Look a Lot Like Christmas",
