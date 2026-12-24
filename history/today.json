@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T10:48:17.447856+00:00",
+  "updated_at_utc": "2026-12-24T10:49:21.057419+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Sting",
+        "title": "Desert Rose (feat. Cheb Mami)",
+        "detected_at_utc": "2026-12-24T10:48:23.300876+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Nothing Lasts Forever",
