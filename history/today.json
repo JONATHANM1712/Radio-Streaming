@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:50:06.146758+00:00",
+  "updated_at_utc": "2026-12-24T11:51:08.943041+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ROSÉ",
+        "title": "new trick",
+        "detected_at_utc": "2026-12-24T11:51:08.657925+00:00"
+      },
       {
         "artist": "JoJo",
         "title": "Leave (Get Out)",
