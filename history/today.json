@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T18:27:16.294984+00:00",
+  "updated_at_utc": "2026-12-24T18:28:19.308510+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Natasha Bedingfield",
+        "title": "These Words",
+        "detected_at_utc": "2026-12-24T18:28:17.978213+00:00"
+      },
       {
         "artist": "The Heights",
         "title": "How Do You Talk to an Angel",
@@ -110,6 +115,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mêlée",
+        "title": "Built to Last",
+        "detected_at_utc": "2026-12-24T18:28:15.120062+00:00"
+      },
       {
         "artist": "Demi Lovato",
         "title": "Heart Attack",
