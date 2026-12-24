@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:22:34.141541+00:00",
+  "updated_at_utc": "2026-12-24T11:23:37.025568+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Laufey",
+        "title": "Winter Wonderland",
+        "detected_at_utc": "2026-12-24T11:22:49.186915+00:00"
+      },
       {
         "artist": "Jaz",
         "title": "Dari Mata",
@@ -415,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "expectations",
+        "detected_at_utc": "2026-12-24T11:23:07.029456+00:00"
+      },
       {
         "artist": "Shawn Mendes",
         "title": "Mercy",
