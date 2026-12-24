@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:04:18.013269+00:00",
+  "updated_at_utc": "2026-12-24T06:06:21.242697+00:00",
   "stations": {
     "kis": [
       {
@@ -260,6 +260,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Laufey",
+        "title": "Lover Girl",
+        "detected_at_utc": "2026-12-24T06:06:20.908499+00:00"
+      },
       {
         "artist": "Pitbull",
         "title": "International Love (feat. Chris Brown)",
