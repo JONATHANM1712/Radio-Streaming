@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T07:35:28.606837+00:00",
+  "updated_at_utc": "2026-12-24T07:37:30.886543+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jawsh 685 x Jason Derulo",
+        "title": "Savage Love (Laxed - Siren Beat)",
+        "detected_at_utc": "2026-12-24T07:37:30.773897+00:00"
+      },
       {
         "artist": "Fort Minor",
         "title": "Where'd You Go (feat. Holly Brook & Jonah Matranga)",
