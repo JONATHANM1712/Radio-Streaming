@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T18:23:14.102866+00:00",
+  "updated_at_utc": "2026-12-24T18:25:10.817758+00:00",
   "stations": {
     "kis": [
       {
@@ -105,6 +105,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Demi Lovato",
+        "title": "Heart Attack",
+        "detected_at_utc": "2026-12-24T18:25:10.686030+00:00"
+      },
       {
         "artist": "Kelis",
         "title": "Milkshake (Radio Mix)",
