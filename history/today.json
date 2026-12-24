@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:54:07.595808+00:00",
+  "updated_at_utc": "2026-12-24T15:28:57.012914+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coldplay",
+        "title": "Up&Up",
+        "detected_at_utc": "2026-12-24T15:28:56.490580+00:00"
+      },
       {
         "artist": "Westlife",
         "title": "My Love (Radio Edit)",
@@ -962,6 +967,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Chic",
+        "title": "Good Times",
+        "detected_at_utc": "2026-12-24T15:28:56.673323+00:00"
+      },
       {
         "artist": "Scorpions",
         "title": "Holiday (2015 - Remaster)",
