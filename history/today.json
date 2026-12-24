@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T05:28:33.665741+00:00",
+  "updated_at_utc": "2026-12-24T05:29:36.271447+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Selena Gomez & The Scene",
+        "title": "Love You Like A Love Song",
+        "detected_at_utc": "2026-12-24T05:29:36.253115+00:00"
+      },
       {
         "artist": "Ali Sabah",
         "title": "Sabah",
@@ -215,6 +220,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Eminem Feat. Rihanna",
+        "title": "The Monster",
+        "detected_at_utc": "2026-12-24T05:29:02.778107+00:00"
+      },
       {
         "artist": "Eminem",
         "title": "The Monster (feat. Rihanna)",
