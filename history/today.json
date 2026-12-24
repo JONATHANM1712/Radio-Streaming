@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-23T17:33:47.304307+00:00",
+  "updated_at_utc": "2026-12-24T03:29:57.066089+00:00",
   "stations": {
     "kis": [
       {
@@ -50,6 +50,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Dj Nutscratch",
+        "title": "Lovin Life!",
+        "detected_at_utc": "2026-12-24T03:29:56.876012+00:00"
+      },
       {
         "artist": "Kelly Clarkson",
         "title": "Breakaway",
