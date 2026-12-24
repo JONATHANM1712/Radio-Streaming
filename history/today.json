@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:17:47.238558+00:00",
+  "updated_at_utc": "2026-12-24T16:18:52.196413+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Dewa 19",
+        "title": "Larut",
+        "detected_at_utc": "2026-12-24T16:18:46.776223+00:00"
+      },
       {
         "artist": "BRKNRBTZ",
         "title": "Marry Your Daughter",
@@ -520,6 +525,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Andra And The Backbone",
+        "title": "Main Hati",
+        "detected_at_utc": "2026-12-24T16:17:56.515443+00:00"
+      },
       {
         "artist": "Tate McRae",
         "title": "Housewife",
