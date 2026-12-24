@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:57:35.576622+00:00",
+  "updated_at_utc": "2026-12-24T17:58:38.359552+00:00",
   "stations": {
     "kis": [
       {
@@ -80,6 +80,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Oasis",
+        "title": "Stop Crying Your Heart Out",
+        "detected_at_utc": "2026-12-24T17:58:33.205332+00:00"
+      },
       {
         "artist": "Dawin",
         "title": "Dessert (feat. Silentó) [Remix]",
