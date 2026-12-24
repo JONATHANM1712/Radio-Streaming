@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T07:40:41.486995+00:00",
+  "updated_at_utc": "2026-12-24T09:36:24.247823+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Fun.",
+        "title": "We Are Young (feat. Janelle Monáe)",
+        "detected_at_utc": "2026-12-24T09:36:23.794786+00:00"
+      },
       {
         "artist": "Nick Jonas",
         "title": "Jealous",
@@ -340,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rita Ora",
+        "title": "How We Do (Party)",
+        "detected_at_utc": "2026-12-24T09:36:23.711764+00:00"
+      },
       {
         "artist": "Jawsh 685 x Jason Derulo",
         "title": "Savage Love (Laxed - Siren Beat)",
@@ -727,6 +737,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Stryper",
+        "title": "Honestly",
+        "detected_at_utc": "2026-12-24T09:36:23.711866+00:00"
+      },
       {
         "artist": "Roxette",
         "title": "Crash! Boom! Bang!",
