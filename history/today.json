@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:08:56.360576+00:00",
+  "updated_at_utc": "2026-12-24T16:10:01.283779+00:00",
   "stations": {
     "kis": [
       {
@@ -515,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Legend",
+        "title": "All of Me",
+        "detected_at_utc": "2026-12-24T16:09:41.864602+00:00"
+      },
       {
         "artist": "Creve",
         "title": "Put Her In Chanel",
