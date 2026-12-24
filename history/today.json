@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T04:34:54.067159+00:00",
+  "updated_at_utc": "2026-12-24T04:36:35.577942+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Melanie Martinez",
+        "title": "Play Date",
+        "detected_at_utc": "2026-12-24T04:36:35.473998+00:00"
+      },
       {
         "artist": "MIKA",
         "title": "Grace Kelly",
