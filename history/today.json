@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:26:40.791859+00:00",
+  "updated_at_utc": "2026-12-24T11:27:43.808450+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Chainsmokers & Coldplay",
+        "title": "Something Just Like This",
+        "detected_at_utc": "2026-12-24T11:26:58.025382+00:00"
+      },
       {
         "artist": "Laufey",
         "title": "Winter Wonderland",
@@ -420,6 +425,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sean Kingston & Justin Bieber",
+        "title": "Eenie Meenie",
+        "detected_at_utc": "2026-12-24T11:27:14.890455+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
