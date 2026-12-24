@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T11:03:01.369428+00:00",
+  "updated_at_utc": "2026-12-24T11:04:25.433116+00:00",
   "stations": {
     "kis": [
       {
@@ -395,6 +395,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Mamas Gun",
+        "title": "Pots of Gold",
+        "detected_at_utc": "2026-12-24T11:04:25.296210+00:00"
+      },
       {
         "artist": "Imogen Heap",
         "title": "Goodnight and Go",
