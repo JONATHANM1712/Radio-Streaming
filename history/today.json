@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T05:04:27.283889+00:00",
+  "updated_at_utc": "2026-12-24T05:06:25.956335+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Steve Aoki & Louis Tomlinson",
+        "title": "Just Hold On",
+        "detected_at_utc": "2026-12-24T05:06:25.780939+00:00"
+      },
       {
         "artist": "Dido",
         "title": "White Flag",
