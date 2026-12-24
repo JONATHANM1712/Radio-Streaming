@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T18:17:06.744663+00:00",
+  "updated_at_utc": "2026-12-24T18:18:09.790311+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Ting Tings",
+        "title": "Great DJ",
+        "detected_at_utc": "2026-12-24T18:18:01.496967+00:00"
+      },
       {
         "artist": "SIENNA SPIRO",
         "title": "Great Expectation",
