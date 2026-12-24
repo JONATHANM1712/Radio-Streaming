@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:11:48.467674+00:00",
+  "updated_at_utc": "2026-12-24T06:12:55.371830+00:00",
   "stations": {
     "kis": [
       {
@@ -270,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Winky Wiryawan",
+        "title": "Aura (feat. Afgan & Maxime Bouttier)",
+        "detected_at_utc": "2026-12-24T06:12:47.660935+00:00"
+      },
       {
         "artist": "Camila Cabello",
         "title": "Havana (feat. Young Thug)",
@@ -547,6 +552,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bon Jovi",
+        "title": "You Give Love a Bad Name",
+        "detected_at_utc": "2026-12-24T06:12:47.928758+00:00"
+      },
       {
         "artist": "Dino",
         "title": "I Like It",
