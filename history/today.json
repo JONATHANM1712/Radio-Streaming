@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:21:37.069178+00:00",
+  "updated_at_utc": "2026-12-24T17:22:40.052114+00:00",
   "stations": {
     "kis": [
       {
@@ -40,6 +40,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "NewJeans",
+        "title": "OMG",
+        "detected_at_utc": "2026-12-24T17:21:41.546997+00:00"
+      },
       {
         "artist": "Nelly",
         "title": "Just a Dream",
