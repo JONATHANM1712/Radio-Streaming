@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T03:41:51.720539+00:00",
+  "updated_at_utc": "2026-12-24T03:42:54.549037+00:00",
   "stations": {
     "kis": [
       {
@@ -147,6 +147,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Slaughter",
+        "title": "Days Gone By (Remastered 2003)",
+        "detected_at_utc": "2026-12-24T03:41:54.182056+00:00"
+      },
       {
         "artist": "Pet Shop Boys",
         "title": "Dreaming of the Queen (2018 Remaster)",
