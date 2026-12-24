@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T16:07:51.760417+00:00",
+  "updated_at_utc": "2026-12-24T16:08:56.360576+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Céline Dion",
+        "title": "It's All Coming Back to Me Now",
+        "detected_at_utc": "2026-12-24T16:08:27.172764+00:00"
+      },
       {
         "artist": "Vertical Horizon",
         "title": "Best I Ever Had (Grey Sky Morning)",
@@ -510,6 +515,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Creve",
+        "title": "Put Her In Chanel",
+        "detected_at_utc": "2026-12-24T16:08:40.284180+00:00"
+      },
       {
         "artist": "Tyla",
         "title": "CHANEL",
