@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T05:54:18.924798+00:00",
+  "updated_at_utc": "2026-12-24T05:55:51.148960+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Daya",
+        "title": "Hide Away",
+        "detected_at_utc": "2026-12-24T05:55:51.035332+00:00"
+      },
       {
         "artist": "Pitbull",
         "title": "International Love (feat. Chris Brown)",
