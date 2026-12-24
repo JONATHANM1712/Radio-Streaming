@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T04:02:55.228280+00:00",
+  "updated_at_utc": "2026-12-24T04:03:57.883639+00:00",
   "stations": {
     "kis": [
       {
@@ -100,6 +100,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lil Wayne",
+        "title": "Mrs. Officer (feat. Bobby V & Kidd Kidd) [feat. Bobby V & Kidd Kidd]",
+        "detected_at_utc": "2026-12-24T04:03:34.703388+00:00"
+      },
       {
         "artist": "Dua Lipa",
         "title": "New Rules",
