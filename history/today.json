@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:06:21.242697+00:00",
+  "updated_at_utc": "2026-12-24T06:07:25.838302+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Cher",
+        "title": "Strong Enough",
+        "detected_at_utc": "2026-12-24T06:07:16.093693+00:00"
+      },
       {
         "artist": "Mario Winans",
         "title": "I Don't Wanna Know",
@@ -532,6 +537,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Dino",
+        "title": "I Like It",
+        "detected_at_utc": "2026-12-24T06:07:24.895541+00:00"
+      },
       {
         "artist": "Tina Turner",
         "title": "Typical Male",
