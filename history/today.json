@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:54:38.654186+00:00",
+  "updated_at_utc": "2026-12-24T06:55:43.370547+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Adele",
+        "title": "When We Were Young",
+        "detected_at_utc": "2026-12-24T06:55:08.279691+00:00"
+      },
       {
         "artist": "Boyz II Men",
         "title": "4 Seasons of Loneliness",
@@ -295,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-24T06:54:49.595842+00:00"
+      },
       {
         "artist": "Kanye West",
         "title": "Heartless",
