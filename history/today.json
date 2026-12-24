@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-24T17:01:54.548009+00:00",
+  "updated_at_utc": "2026-12-24T17:02:58.881621+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "海潮哥",
+        "title": "萬人呐喊海潮哥",
+        "detected_at_utc": "2026-12-24T17:02:10.655740+00:00"
+      },
       {
         "artist": "Anggun",
         "title": "Snow On the Sahara",
@@ -10,6 +15,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kungs & Cookin' On 3 Burners",
+        "title": "This Girl",
+        "detected_at_utc": "2026-12-24T17:02:16.047646+00:00"
+      },
       {
         "artist": "Nelly",
         "title": "Dilemma (feat. Kelly Rowland)",
