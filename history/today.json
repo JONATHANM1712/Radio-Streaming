@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T07:16:58.848690+00:00",
+  "updated_at_utc": "2026-12-24T07:18:01.996131+00:00",
   "stations": {
     "kis": [
       {
@@ -325,6 +325,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Tompi",
+        "title": "Selalu Denganmu",
+        "detected_at_utc": "2026-12-24T07:17:45.327546+00:00"
+      },
       {
         "artist": "Miley Cyrus",
         "title": "Flowers",
@@ -682,6 +687,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "A Flock of Seagulls",
+        "title": "Space Age Love Song",
+        "detected_at_utc": "2026-12-24T07:17:32.721064+00:00"
+      },
       {
         "artist": "Chaka Khan",
         "title": "Ain't Nobody",
