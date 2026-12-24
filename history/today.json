@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T10:50:25.053795+00:00",
+  "updated_at_utc": "2026-12-24T10:51:28.156893+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Warna",
+        "title": "Rindu Ini",
+        "detected_at_utc": "2026-12-24T10:50:28.322121+00:00"
+      },
       {
         "artist": "Sting",
         "title": "Desert Rose (feat. Cheb Mami)",
