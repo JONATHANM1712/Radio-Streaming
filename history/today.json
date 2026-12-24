@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T10:52:31.239393+00:00",
+  "updated_at_utc": "2026-12-24T10:55:40.560022+00:00",
   "stations": {
     "kis": [
       {
@@ -385,6 +385,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Glenn Fredly",
+        "title": "Kisah Romantis",
+        "detected_at_utc": "2026-12-24T10:55:40.394498+00:00"
+      },
       {
         "artist": "Tangga",
         "title": "Cinta Begini",
