@@ -1,8 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T07:02:57.485723+00:00",
+  "updated_at_utc": "2026-12-24T07:04:01.981865+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Christina Perri",
+        "title": "be my forever (feat. Ed Sheeran)",
+        "detected_at_utc": "2026-12-24T07:03:27.117881+00:00"
+      },
       {
         "artist": "Robin Thicke",
         "title": "The Sweetest Love",
@@ -305,6 +310,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "James Arthur",
+        "title": "Say You Won't Let Go",
+        "detected_at_utc": "2026-12-24T07:03:11.648652+00:00"
+      },
       {
         "artist": "Coldplay",
         "title": "Yellow",
