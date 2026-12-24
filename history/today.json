@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T07:27:51.464136+00:00",
+  "updated_at_utc": "2026-12-24T07:28:54.632181+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Gnarls Barkley",
+        "title": "Crazy",
+        "detected_at_utc": "2026-12-24T07:28:10.916183+00:00"
+      },
       {
         "artist": "Jess Glynne",
         "title": "Hold My Hand",
