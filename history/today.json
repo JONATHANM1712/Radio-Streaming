@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T15:07:07.737564+00:00",
+  "updated_at_utc": "2026-12-25T15:08:10.582967+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mariah Carey",
+        "title": "Against All Odds (Take A Look at Me Now) [feat. Westlife]",
+        "detected_at_utc": "2026-12-25T15:08:08.043496+00:00"
+      },
       {
         "artist": "Céline Dion",
         "title": "The Christmas Song (Chestnuts Roasting On an Open Fire)",
@@ -440,6 +445,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Diamonds",
+        "detected_at_utc": "2026-12-25T15:07:11.076985+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Diamonds (Remix) [feat. Kanye West]",
