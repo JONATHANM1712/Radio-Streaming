@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:57:14.414715+00:00",
+  "updated_at_utc": "2026-12-25T13:59:26.333814+00:00",
   "stations": {
     "kis": [
       {
@@ -345,6 +345,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pentatonix",
+        "title": "It's the Most Wonderful Time of the Year",
+        "detected_at_utc": "2026-12-25T13:59:26.222801+00:00"
+      },
       {
         "artist": "Rob Thomas",
         "title": "Lonely No More",
