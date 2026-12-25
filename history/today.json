@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T16:21:20.359866+00:00",
+  "updated_at_utc": "2026-12-25T16:22:35.936099+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Dave Koz",
+        "title": "Careless Whisper",
+        "detected_at_utc": "2026-12-25T16:22:35.816077+00:00"
+      },
       {
         "artist": "Michael Bublé",
         "title": "I'll Be Home For Christmas",
