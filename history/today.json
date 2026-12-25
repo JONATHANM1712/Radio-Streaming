@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T16:39:44.801022+00:00",
+  "updated_at_utc": "2026-12-25T16:40:47.399217+00:00",
   "stations": {
     "kis": [
       {
@@ -555,6 +555,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Lady A",
+        "title": "Need You Now",
+        "detected_at_utc": "2026-12-25T16:40:45.863520+00:00"
+      },
       {
         "artist": "Sajan Yadav",
         "title": "Naihar Wala Maza",
