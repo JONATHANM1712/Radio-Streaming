@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:30:37.660410+00:00",
+  "updated_at_utc": "2026-12-25T12:31:40.819429+00:00",
   "stations": {
     "kis": [
       {
@@ -240,6 +240,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Five for Fighting",
+        "title": "Superman (It's Not Easy)",
+        "detected_at_utc": "2026-12-25T12:31:40.659453+00:00"
+      },
       {
         "artist": "Olivia Rodrigo",
         "title": "expectations",
