@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:44:18.050903+00:00",
+  "updated_at_utc": "2026-12-25T14:45:20.946818+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Bruno Mars",
+        "title": "Risk It All",
+        "detected_at_utc": "2026-12-25T14:44:22.406154+00:00"
+      },
       {
         "artist": "Moony",
         "title": "I Don't Know Why (Viale, Dj Ross New Radio Mix)",
