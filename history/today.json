@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T15:49:31.741790+00:00",
+  "updated_at_utc": "2026-12-25T15:50:34.351924+00:00",
   "stations": {
     "kis": [
       {
@@ -490,6 +490,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "Listen (From the Motion Picture \"Dreamgirls\")",
+        "detected_at_utc": "2026-12-25T15:50:33.135480+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "I Just Might",
