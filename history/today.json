@@ -1,15 +1,32 @@
 {
   "date": "2026-12-26",
-  "updated_at_utc": "2026-12-25T17:00:52.683172+00:00",
+  "updated_at_utc": "2026-12-25T17:01:55.372951+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Black Eyed Peas",
+        "title": "Don't Lie",
+        "detected_at_utc": "2026-12-25T17:01:24.088218+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "Wish You Were Here",
         "detected_at_utc": "2026-12-25T17:00:22.656011+00:00"
       }
     ],
-    "jak": [],
-    "most": []
+    "jak": [
+      {
+        "artist": "Sia",
+        "title": "Chandelier",
+        "detected_at_utc": "2026-12-25T17:01:10.379327+00:00"
+      }
+    ],
+    "most": [
+      {
+        "artist": "Guns N' Roses",
+        "title": "You're Crazy",
+        "detected_at_utc": "2026-12-25T17:01:17.767201+00:00"
+      }
+    ]
   }
 }
