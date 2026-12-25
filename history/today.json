@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:58:28.400443+00:00",
+  "updated_at_utc": "2026-12-25T12:59:30.941084+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Nicole Scherzinger",
+        "title": "Baby Love (féat. will.i.am)",
+        "detected_at_utc": "2026-12-25T12:58:51.177739+00:00"
+      },
       {
         "artist": "Color Me Badd",
         "title": "Close to Heaven",
@@ -265,6 +270,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Eve",
+        "title": "Let Me Blow Ya Mind (feat. Gwen Stefani & Stevie J.)",
+        "detected_at_utc": "2026-12-25T12:58:52.299751+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Let Me Love You (Until You Learn to Love Yourself)",
