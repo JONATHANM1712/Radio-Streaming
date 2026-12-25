@@ -1,8 +1,13 @@
 {
   "date": "2026-12-26",
-  "updated_at_utc": "2026-12-25T17:16:28.909003+00:00",
+  "updated_at_utc": "2026-12-25T17:17:31.448986+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Louchie Lou & Michie One",
+        "title": "10 Out of 10",
+        "detected_at_utc": "2026-12-25T17:16:42.301080+00:00"
+      },
       {
         "artist": "Raisa",
         "title": "Jatuh Hati",
@@ -57,6 +62,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "George Benson",
+        "title": "Kisses In the Moonlight",
+        "detected_at_utc": "2026-12-25T17:16:36.729090+00:00"
+      },
       {
         "artist": "Nikka Costa",
         "title": "First Love",
