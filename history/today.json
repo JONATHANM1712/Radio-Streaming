@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:28:43.877612+00:00",
+  "updated_at_utc": "2026-12-25T14:29:46.425896+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "USHER",
+        "title": "Separated",
+        "detected_at_utc": "2026-12-25T14:29:38.341198+00:00"
+      },
       {
         "artist": "Lorde",
         "title": "Royals",
@@ -395,6 +400,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Pamungkas",
+        "title": "To the Bone",
+        "detected_at_utc": "2026-12-25T14:28:48.679830+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "I'm with You",
