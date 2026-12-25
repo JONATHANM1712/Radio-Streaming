@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T16:17:26.750410+00:00",
+  "updated_at_utc": "2026-12-25T16:18:29.440225+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Michael Bublé",
+        "title": "I'll Be Home For Christmas",
+        "detected_at_utc": "2026-12-25T16:17:29.307257+00:00"
+      },
       {
         "artist": "Kris Dayanti",
         "title": "Menghitung Hari",
@@ -1127,6 +1132,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Wham!",
+        "title": "Where Did Your Heart Go?",
+        "detected_at_utc": "2026-12-25T16:18:23.934379+00:00"
+      },
       {
         "artist": "Fugees",
         "title": "Killing Me Softly with His Song",
