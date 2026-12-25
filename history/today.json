@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T16:44:03.331699+00:00",
+  "updated_at_utc": "2026-12-25T16:45:06.361529+00:00",
   "stations": {
     "kis": [
       {
@@ -560,6 +560,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ariana Grande & Nathan Sykes",
+        "title": "Almost Is Never Enough",
+        "detected_at_utc": "2026-12-25T16:44:50.713054+00:00"
+      },
       {
         "artist": "Lady A",
         "title": "Need You Now",
@@ -1192,6 +1197,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Elton John",
+        "title": "Nikita",
+        "detected_at_utc": "2026-12-25T16:44:57.461075+00:00"
+      },
       {
         "artist": "Electric Light Orchestra",
         "title": "Telephone Line",
