@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:50:33.056852+00:00",
+  "updated_at_utc": "2026-12-25T14:51:35.866155+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "Keep Holding On",
+        "detected_at_utc": "2026-12-25T14:51:35.401450+00:00"
+      },
       {
         "artist": "Wet Wet Wet",
         "title": "Julia Says",
@@ -902,6 +907,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bon Jovi",
+        "title": "Always",
+        "detected_at_utc": "2026-12-25T14:51:32.300292+00:00"
+      },
       {
         "artist": "Gloria Estefan",
         "title": "Reach (NBC Olympic Version)",
