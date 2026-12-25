@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:13:52.645949+00:00",
+  "updated_at_utc": "2026-12-25T11:14:56.461714+00:00",
   "stations": {
     "kis": [
       {
@@ -150,6 +150,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jason Mraz",
+        "title": "I'm Yours",
+        "detected_at_utc": "2026-12-25T11:14:45.351859+00:00"
+      },
       {
         "artist": "Dave & Tems",
         "title": "Raindance",
