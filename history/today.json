@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:49:30.500595+00:00",
+  "updated_at_utc": "2026-12-25T14:50:33.056852+00:00",
   "stations": {
     "kis": [
       {
@@ -420,6 +420,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Plain White T's",
+        "title": "Hey There Delilah",
+        "detected_at_utc": "2026-12-25T14:49:35.082724+00:00"
+      },
       {
         "artist": "Jennifer Lopez",
         "title": "All I Have",
