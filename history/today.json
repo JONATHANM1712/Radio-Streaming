@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at_utc": "2026-12-25T17:10:36.292329+00:00",
+  "updated_at_utc": "2026-12-25T17:12:23.965246+00:00",
   "stations": {
     "kis": [
       {
@@ -25,6 +25,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Missy Elliott",
+        "title": "Get Ur Freak On",
+        "detected_at_utc": "2026-12-25T17:12:23.843196+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Go On Girl",
