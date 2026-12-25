@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T16:45:06.361529+00:00",
+  "updated_at_utc": "2026-12-25T16:48:08.176463+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Joe",
+        "title": "I Wanna Know",
+        "detected_at_utc": "2026-12-25T16:48:08.054143+00:00"
+      },
       {
         "artist": "Fort Minor",
         "title": "Where'd You Go (feat. Holly Brook & Jonah Matranga)",
