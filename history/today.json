@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:15:27.169387+00:00",
+  "updated_at_utc": "2026-12-25T13:16:29.679498+00:00",
   "stations": {
     "kis": [
       {
@@ -290,6 +290,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "USHER",
+        "title": "DJ Got Us Fallin' in Love (feat. Pitbull)",
+        "detected_at_utc": "2026-12-25T13:15:37.708551+00:00"
+      },
       {
         "artist": "One Direction",
         "title": "Story Of My Life",
@@ -652,6 +657,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Crowded House",
+        "title": "Don't Dream It's Over",
+        "detected_at_utc": "2026-12-25T13:16:12.028103+00:00"
+      },
       {
         "artist": "Snap!",
         "title": "Ooops Up",
