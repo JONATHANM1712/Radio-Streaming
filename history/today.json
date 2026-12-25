@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:10:48.389628+00:00",
+  "updated_at_utc": "2026-12-25T14:12:53.929663+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "RAN",
+        "title": "Jadi Gila",
+        "detected_at_utc": "2026-12-25T14:12:53.806174+00:00"
+      },
       {
         "artist": "Bryan Adams",
         "title": "When You're Gone (feat. Melanie C)",
