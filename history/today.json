@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:07:56.333870+00:00",
+  "updated_at_utc": "2026-12-25T13:08:58.952211+00:00",
   "stations": {
     "kis": [
       {
@@ -280,6 +280,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "OKAAY",
+        "title": "Peneman Malam Sepi",
+        "detected_at_utc": "2026-12-25T13:08:18.052831+00:00"
+      },
       {
         "artist": "Maroon 5",
         "title": "Nothing Lasts Forever",
@@ -632,6 +637,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Snap!",
+        "title": "Ooops Up",
+        "detected_at_utc": "2026-12-25T13:08:57.632764+00:00"
+      },
       {
         "artist": "Man Parrish",
         "title": "Boogie Down (Bronx)",
