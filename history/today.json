@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:34:03.663550+00:00",
+  "updated_at_utc": "2026-12-25T13:35:13.860211+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Babyface",
+        "title": "Have Yourself A Merry Little Christmas",
+        "detected_at_utc": "2026-12-25T13:35:13.741169+00:00"
+      },
       {
         "artist": "No Doubt",
         "title": "Don't Speak",
