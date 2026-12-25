@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T16:28:36.790176+00:00",
+  "updated_at_utc": "2026-12-25T16:29:39.334547+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ed Sheeran",
+        "title": "Thinking Out Loud",
+        "detected_at_utc": "2026-12-25T16:28:43.477737+00:00"
+      },
       {
         "artist": "Dave Koz",
         "title": "Careless Whisper",
