@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T15:57:56.790958+00:00",
+  "updated_at_utc": "2026-12-25T16:00:51.155041+00:00",
   "stations": {
     "kis": [
       {
@@ -505,6 +505,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Ashe",
+        "title": "Stop The Wedding!",
+        "detected_at_utc": "2026-12-25T16:00:51.043934+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "The Christmas Song (Chestnuts Roasting On an Open Fire) (feat. Usher)",
