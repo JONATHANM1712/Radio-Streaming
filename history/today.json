@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:25:00.757459+00:00",
+  "updated_at_utc": "2026-12-25T13:26:03.669241+00:00",
   "stations": {
     "kis": [
       {
@@ -677,6 +677,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Simply Red",
+        "title": "Wonderland",
+        "detected_at_utc": "2026-12-25T13:25:39.147575+00:00"
+      },
       {
         "artist": "Steelheart",
         "title": "She's Gone",
