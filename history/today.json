@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:13:24.765464+00:00",
+  "updated_at_utc": "2026-12-25T12:15:00.209306+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Underdog Project",
+        "title": "Summer Jam (Radio Edit)",
+        "detected_at_utc": "2026-12-25T12:15:00.092576+00:00"
+      },
       {
         "artist": "Sabrina Carpenter",
         "title": "Espresso",
