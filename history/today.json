@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:42:43.368468+00:00",
+  "updated_at_utc": "2026-12-25T11:43:48.387495+00:00",
   "stations": {
     "kis": [
       {
@@ -185,6 +185,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Beyoncé",
+        "title": "Love On Top",
+        "detected_at_utc": "2026-12-25T11:42:44.691431+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "CAN'T STOP THE FEELING! (Original Song From DreamWorks Animation's \"TROLLS\")",
