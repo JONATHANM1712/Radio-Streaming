@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:50:02.242484+00:00",
+  "updated_at_utc": "2026-12-25T11:51:05.622612+00:00",
   "stations": {
     "kis": [
       {
@@ -195,6 +195,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "KATSEYE",
+        "title": "Animal",
+        "detected_at_utc": "2026-12-25T11:51:01.850284+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
