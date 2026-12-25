@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:20:52.035899+00:00",
+  "updated_at_utc": "2026-12-25T13:22:42.635498+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coldplay",
+        "title": "Adventure of a Lifetime",
+        "detected_at_utc": "2026-12-25T13:22:42.527970+00:00"
+      },
       {
         "artist": "Robbie Williams & Nicole Kidman",
         "title": "Somethin' Stupid",
