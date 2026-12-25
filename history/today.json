@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:20:21.260029+00:00",
+  "updated_at_utc": "2026-12-25T14:21:24.373542+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Ne-Yo",
+        "title": "Because of You",
+        "detected_at_utc": "2026-12-25T14:21:22.965005+00:00"
+      },
       {
         "artist": "Toni Braxton",
         "title": "Let It Flow (From \"Waiting to Exhale\" Original Soundtrack)",
@@ -370,6 +375,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "I'm with You",
+        "detected_at_utc": "2026-12-25T14:20:29.848415+00:00"
+      },
       {
         "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
         "title": "Flower In A Hurricane",
