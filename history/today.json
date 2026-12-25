@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:58:54.997054+00:00",
+  "updated_at_utc": "2026-12-25T14:59:57.653483+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Coolio",
+        "title": "Gangsta's Paradise (feat. L.V.)",
+        "detected_at_utc": "2026-12-25T14:59:50.093913+00:00"
+      },
       {
         "artist": "Zedd & Alessia Cara",
         "title": "Stay",
@@ -430,6 +435,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Thee Sacred Souls",
+        "title": "Can I Call You Rose?",
+        "detected_at_utc": "2026-12-25T14:59:56.457784+00:00"
+      },
       {
         "artist": "Dom Kennedy",
         "title": "Come Back Home",
