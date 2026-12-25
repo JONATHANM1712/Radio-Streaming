@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T16:31:34.124938+00:00",
+  "updated_at_utc": "2026-12-25T16:32:36.936072+00:00",
   "stations": {
     "kis": [
       {
@@ -1157,6 +1157,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Ugly Kid Joe",
+        "title": "Cats in the Cradle",
+        "detected_at_utc": "2026-12-25T16:31:40.627214+00:00"
+      },
       {
         "artist": "Barry Manilow",
         "title": "Can't Smile Without You",
