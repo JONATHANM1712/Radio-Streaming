@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:22:42.635498+00:00",
+  "updated_at_utc": "2026-12-25T13:25:00.757459+00:00",
   "stations": {
     "kis": [
       {
@@ -300,6 +300,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jamie Miller",
+        "title": "Babydoll",
+        "detected_at_utc": "2026-12-25T13:25:00.645412+00:00"
+      },
       {
         "artist": "Liam Payne & Rita Ora",
         "title": "For You (Fifty Shades Freed)",
