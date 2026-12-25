@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T10:57:01.715114+00:00",
+  "updated_at_utc": "2026-12-25T10:58:05.157025+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Goo Goo Dolls",
+        "title": "Iris",
+        "detected_at_utc": "2026-12-25T10:57:58.674921+00:00"
+      },
       {
         "artist": "Rihanna",
         "title": "Diamonds (Remix) [feat. Kanye West]",
