@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T15:17:33.448715+00:00",
+  "updated_at_utc": "2026-12-25T15:18:36.081412+00:00",
   "stations": {
     "kis": [
       {
@@ -455,6 +455,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Demi Lovato",
+        "title": "Give Your Heart a Break",
+        "detected_at_utc": "2026-12-25T15:18:32.612284+00:00"
+      },
       {
         "artist": "sombr",
         "title": "My Body Isn't Ready",
