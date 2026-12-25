@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T15:06:05.188908+00:00",
+  "updated_at_utc": "2026-12-25T15:07:07.737564+00:00",
   "stations": {
     "kis": [
       {
@@ -440,6 +440,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rihanna",
+        "title": "Diamonds (Remix) [feat. Kanye West]",
+        "detected_at_utc": "2026-12-25T15:06:09.461494+00:00"
+      },
       {
         "artist": "Jonas Blue",
         "title": "Fast Car (feat. Dakota) [Radio Edit]",
