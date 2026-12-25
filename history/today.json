@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:49:54.389316+00:00",
+  "updated_at_utc": "2026-12-25T13:50:56.971108+00:00",
   "stations": {
     "kis": [
       {
@@ -335,6 +335,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Rob Thomas",
+        "title": "Lonely No More",
+        "detected_at_utc": "2026-12-25T13:49:59.344421+00:00"
+      },
       {
         "artist": "LISA",
         "title": "SaWaDiKa",
