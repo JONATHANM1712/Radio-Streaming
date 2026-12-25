@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:09:46.803977+00:00",
+  "updated_at_utc": "2026-12-25T12:11:53.412059+00:00",
   "stations": {
     "kis": [
       {
@@ -215,6 +215,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Espresso",
+        "detected_at_utc": "2026-12-25T12:11:53.291171+00:00"
+      },
       {
         "artist": "ALEXA",
         "title": "Wajahmu Indahkan Duniaku",
