@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:24:32.239729+00:00",
+  "updated_at_utc": "2026-12-25T14:25:35.047561+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Lorde",
+        "title": "Royals",
+        "detected_at_utc": "2026-12-25T14:25:29.989717+00:00"
+      },
       {
         "artist": "Ne-Yo",
         "title": "Because of You (Radio Edit)",
