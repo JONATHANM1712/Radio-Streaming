@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:34:45.987656+00:00",
+  "updated_at_utc": "2026-12-25T12:35:51.873550+00:00",
   "stations": {
     "kis": [
       {
@@ -245,6 +245,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Core Music Publishing",
+        "title": "Sweet but Psycho + Kings & Queens",
+        "detected_at_utc": "2026-12-25T12:35:51.766063+00:00"
+      },
       {
         "artist": "Five for Fighting",
         "title": "Superman (It's Not Easy)",
