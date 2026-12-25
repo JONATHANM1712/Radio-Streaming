@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:33:48.134446+00:00",
+  "updated_at_utc": "2026-12-25T11:34:52.771074+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Wannadies",
+        "title": "You And Me Song",
+        "detected_at_utc": "2026-12-25T11:34:23.840109+00:00"
+      },
       {
         "artist": "Robbie Williams",
         "title": "Rock DJ (From Better Man: Original Motion Picture Soundtrack)",
@@ -170,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers",
+        "title": "Closer (feat. Halsey)",
+        "detected_at_utc": "2026-12-25T11:34:28.358853+00:00"
+      },
       {
         "artist": "The Chainsmokers & Halsey",
         "title": "Closer",
