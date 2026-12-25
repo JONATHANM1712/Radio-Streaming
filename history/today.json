@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:05:38.547184+00:00",
+  "updated_at_utc": "2026-12-25T12:07:41.257209+00:00",
   "stations": {
     "kis": [
       {
@@ -210,6 +210,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ALEXA",
+        "title": "Wajahmu Indahkan Duniaku",
+        "detected_at_utc": "2026-12-25T12:07:41.133182+00:00"
+      },
       {
         "artist": "ADÉLA",
         "title": "Nicole Kidman",
