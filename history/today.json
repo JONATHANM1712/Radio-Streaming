@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T15:15:28.033828+00:00",
+  "updated_at_utc": "2026-12-25T15:16:30.702256+00:00",
   "stations": {
     "kis": [
       {
@@ -450,6 +450,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "sombr",
+        "title": "My Body Isn't Ready",
+        "detected_at_utc": "2026-12-25T15:15:28.060258+00:00"
+      },
       {
         "artist": "Imagine Dragons",
         "title": "On Top of the World",
