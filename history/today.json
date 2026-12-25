@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:59:57.653483+00:00",
+  "updated_at_utc": "2026-12-25T15:03:02.374931+00:00",
   "stations": {
     "kis": [
       {
@@ -435,6 +435,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jonas Blue",
+        "title": "Fast Car (feat. Dakota) [Radio Edit]",
+        "detected_at_utc": "2026-12-25T15:03:02.263213+00:00"
+      },
       {
         "artist": "Thee Sacred Souls",
         "title": "Can I Call You Rose?",
