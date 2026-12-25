@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:56:47.282673+00:00",
+  "updated_at_utc": "2026-12-25T11:57:49.893954+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "The Ting Tings",
+        "title": "Great DJ",
+        "detected_at_utc": "2026-12-25T11:57:18.141863+00:00"
+      },
       {
         "artist": "MAGIC!",
         "title": "Rude",
@@ -200,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Avril Lavigne",
+        "title": "When You're Gone",
+        "detected_at_utc": "2026-12-25T11:57:13.548448+00:00"
+      },
       {
         "artist": "Hoobastank",
         "title": "The Reason",
