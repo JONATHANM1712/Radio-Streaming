@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:45:20.946818+00:00",
+  "updated_at_utc": "2026-12-25T14:46:23.546161+00:00",
   "stations": {
     "kis": [
       {
@@ -415,6 +415,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Jennifer Lopez",
+        "title": "All I Have",
+        "detected_at_utc": "2026-12-25T14:45:24.353808+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
