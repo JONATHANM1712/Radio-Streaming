@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:14:56.461714+00:00",
+  "updated_at_utc": "2026-12-25T11:16:01.283073+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Vanessa Carlton",
+        "title": "A Thousand Miles",
+        "detected_at_utc": "2026-12-25T11:15:43.831428+00:00"
+      },
       {
         "artist": "Mishari Rashid Alafasy",
         "title": "Recitation 1",
