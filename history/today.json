@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:24:24.005127+00:00",
+  "updated_at_utc": "2026-12-25T12:25:26.565451+00:00",
   "stations": {
     "kis": [
       {
@@ -235,6 +235,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "John Legend",
+        "title": "Save Room",
+        "detected_at_utc": "2026-12-25T12:24:25.654310+00:00"
+      },
       {
         "artist": "Jessie J",
         "title": "Flashlight (From \"Pitch Perfect 2\" Soundtrack)",
@@ -527,6 +532,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Tone-Lōc",
+        "title": "Wild Thing",
+        "detected_at_utc": "2026-12-25T12:24:59.672868+00:00"
+      },
       {
         "artist": "Donna Summer",
         "title": "Breakaway",
