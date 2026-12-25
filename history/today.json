@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T10:51:57.143749+00:00",
+  "updated_at_utc": "2026-12-25T10:53:01.601447+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Mêlée",
+        "title": "Built to Last",
+        "detected_at_utc": "2026-12-25T10:52:46.785584+00:00"
+      },
       {
         "artist": "Natasha Bedingfield",
         "title": "These Words",
@@ -115,6 +120,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "David Cook",
+        "title": "Always Be My Baby (American Idol Studio Version)",
+        "detected_at_utc": "2026-12-25T10:52:53.175094+00:00"
+      },
       {
         "artist": "G-Eazy & Kehlani",
         "title": "Good Life",
@@ -262,6 +272,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Garbage",
+        "title": "Milk (2015 - Remaster)",
+        "detected_at_utc": "2026-12-25T10:52:54.288109+00:00"
+      },
       {
         "artist": "UB40",
         "title": "(I Can't Help) Falling In Love With You",
