@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:44:45.357286+00:00",
+  "updated_at_utc": "2026-12-25T13:45:47.974477+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Charlie Puth",
+        "title": "Attention",
+        "detected_at_utc": "2026-12-25T13:45:43.640062+00:00"
+      },
       {
         "artist": "Natalie Imbruglia",
         "title": "Wishing I Was There",
