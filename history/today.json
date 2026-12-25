@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:05:34.971487+00:00",
+  "updated_at_utc": "2026-12-25T14:06:37.521799+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Blaque",
+        "title": "As If",
+        "detected_at_utc": "2026-12-25T14:05:36.158515+00:00"
+      },
       {
         "artist": "Justin Bieber",
         "title": "Mistletoe",
@@ -350,6 +355,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Kehlani",
+        "title": "Folded",
+        "detected_at_utc": "2026-12-25T14:05:40.785240+00:00"
+      },
       {
         "artist": "Gtrazy83",
         "title": "FOLDED",
