@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:32:17.868142+00:00",
+  "updated_at_utc": "2026-12-25T13:34:03.663550+00:00",
   "stations": {
     "kis": [
       {
@@ -697,6 +697,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Bangles",
+        "title": "Manic Monday",
+        "detected_at_utc": "2026-12-25T13:34:03.557585+00:00"
+      },
       {
         "artist": "Alphaville",
         "title": "Big In Japan",
