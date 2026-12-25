@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:00:56.093164+00:00",
+  "updated_at_utc": "2026-12-25T12:03:33.328848+00:00",
   "stations": {
     "kis": [
       {
@@ -205,6 +205,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Michael Bublé",
+        "title": "Holly Jolly Christmas",
+        "detected_at_utc": "2026-12-25T12:03:33.184147+00:00"
+      },
       {
         "artist": "Avril Lavigne",
         "title": "When You're Gone",
