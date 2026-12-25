@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:17:06.896386+00:00",
+  "updated_at_utc": "2026-12-25T12:19:43.066031+00:00",
   "stations": {
     "kis": [
       {
@@ -512,6 +512,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Lenny Kravitz",
+        "title": "Sugar",
+        "detected_at_utc": "2026-12-25T12:19:42.955766+00:00"
+      },
       {
         "artist": "Danzig",
         "title": "Mother",
