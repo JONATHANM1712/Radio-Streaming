@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:00:28.872086+00:00",
+  "updated_at_utc": "2026-12-25T14:02:26.418067+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Bieber",
+        "title": "Mistletoe",
+        "detected_at_utc": "2026-12-25T14:02:26.271065+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "Cry Me a River",
