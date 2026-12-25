@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T10:55:57.311681+00:00",
+  "updated_at_utc": "2026-12-25T10:57:01.715114+00:00",
   "stations": {
     "kis": [
       {
@@ -130,6 +130,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hailee Steinfeld & Grey",
+        "title": "Starving (feat. Zedd)",
+        "detected_at_utc": "2026-12-25T10:56:00.034283+00:00"
+      },
       {
         "artist": "David Cook",
         "title": "Always Be My Baby (American Idol Studio Version)",
