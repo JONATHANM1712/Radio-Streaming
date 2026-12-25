@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:34:51.378528+00:00",
+  "updated_at_utc": "2026-12-25T14:35:53.916824+00:00",
   "stations": {
     "kis": [
       {
@@ -405,6 +405,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "ADÉLA",
+        "title": "Ain't In LA",
+        "detected_at_utc": "2026-12-25T14:35:03.396658+00:00"
+      },
       {
         "artist": "Pamungkas",
         "title": "To the Bone",
