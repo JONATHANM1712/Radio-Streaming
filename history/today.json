@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:34:52.771074+00:00",
+  "updated_at_utc": "2026-12-25T11:35:57.368472+00:00",
   "stations": {
     "kis": [
       {
@@ -175,6 +175,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "The Chainsmokers & Halsey",
+        "title": "Closer (Shaun Frank Remix)",
+        "detected_at_utc": "2026-12-25T11:35:30.264258+00:00"
+      },
       {
         "artist": "The Chainsmokers",
         "title": "Closer (feat. Halsey)",
@@ -382,6 +387,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "The Cardigans",
+        "title": "Iron Man",
+        "detected_at_utc": "2026-12-25T11:35:49.448728+00:00"
+      },
       {
         "artist": "David Lee Roth",
         "title": "California Girls (2025 Remaster)",
