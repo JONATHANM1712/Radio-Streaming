@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:45:47.974477+00:00",
+  "updated_at_utc": "2026-12-25T13:46:50.641994+00:00",
   "stations": {
     "kis": [
       {
@@ -330,6 +330,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "LISA",
+        "title": "SaWaDiKa",
+        "detected_at_utc": "2026-12-25T13:45:50.645235+00:00"
+      },
       {
         "artist": "Phillip Phillips",
         "title": "Home",
