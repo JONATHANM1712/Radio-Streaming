@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:28:54.228930+00:00",
+  "updated_at_utc": "2026-12-25T13:29:57.146895+00:00",
   "stations": {
     "kis": [
       {
@@ -687,6 +687,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Alphaville",
+        "title": "Big In Japan",
+        "detected_at_utc": "2026-12-25T13:29:50.641687+00:00"
+      },
       {
         "artist": "Simply Red",
         "title": "Wonderland",
