@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:53:39.038196+00:00",
+  "updated_at_utc": "2026-12-25T11:54:41.779092+00:00",
   "stations": {
     "kis": [
       {
@@ -200,6 +200,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Hoobastank",
+        "title": "The Reason",
+        "detected_at_utc": "2026-12-25T11:54:08.845084+00:00"
+      },
       {
         "artist": "KATSEYE",
         "title": "Animal",
