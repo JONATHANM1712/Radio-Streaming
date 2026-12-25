@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T14:47:26.150158+00:00",
+  "updated_at_utc": "2026-12-25T14:49:30.500595+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Wet Wet Wet",
+        "title": "Julia Says",
+        "detected_at_utc": "2026-12-25T14:49:30.378601+00:00"
+      },
       {
         "artist": "Musiq Soulchild",
         "title": "Just Friends (Sunny)",
