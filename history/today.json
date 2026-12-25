@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:40:44.177092+00:00",
+  "updated_at_utc": "2026-12-25T12:41:46.792806+00:00",
   "stations": {
     "kis": [
       {
@@ -250,6 +250,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Fun.",
+        "title": "We Are Young (feat. Janelle Monáe)",
+        "detected_at_utc": "2026-12-25T12:41:05.377773+00:00"
+      },
       {
         "artist": "Bruno Mars",
         "title": "Risk It All",
@@ -572,6 +577,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "P.M. Dawn",
+        "title": "Set Adrift On Memory Bliss",
+        "detected_at_utc": "2026-12-25T12:41:46.490923+00:00"
+      },
       {
         "artist": "SHAKATAK",
         "title": "Night Birds",
