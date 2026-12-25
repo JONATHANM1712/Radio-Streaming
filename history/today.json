@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T15:18:36.081412+00:00",
+  "updated_at_utc": "2026-12-25T15:19:38.634301+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Rock Your Body",
+        "detected_at_utc": "2026-12-25T15:19:37.285690+00:00"
+      },
       {
         "artist": "The Groove",
         "title": "Sepi",
@@ -992,6 +997,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Bobby Brown",
+        "title": "Good Enough",
+        "detected_at_utc": "2026-12-25T15:19:38.537467+00:00"
+      },
       {
         "artist": "The Boomtown Rats",
         "title": "I Don't Like Mondays",
