@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T16:05:06.267251+00:00",
+  "updated_at_utc": "2026-12-25T16:06:09.185761+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Spice Girls",
+        "title": "Let Love Lead the Way",
+        "detected_at_utc": "2026-12-25T16:05:06.996986+00:00"
+      },
       {
         "artist": "DJ Snake",
         "title": "Middle (feat. Bipolar Sunshine)",
