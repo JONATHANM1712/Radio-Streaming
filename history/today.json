@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at_utc": "2026-12-25T17:14:29.477029+00:00",
+  "updated_at_utc": "2026-12-25T17:16:28.909003+00:00",
   "stations": {
     "kis": [
       {
@@ -30,6 +30,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Nico & Vinz",
+        "title": "Am I Wrong (Radio Edit)",
+        "detected_at_utc": "2026-12-25T17:16:28.781500+00:00"
+      },
       {
         "artist": "Missy Elliott",
         "title": "Get Ur Freak On",
