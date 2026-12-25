@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:19:04.878682+00:00",
+  "updated_at_utc": "2026-12-25T11:23:04.131560+00:00",
   "stations": {
     "kis": [
       {
@@ -160,6 +160,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Harry Styles",
+        "title": "Coming Up Roses",
+        "detected_at_utc": "2026-12-25T11:23:03.817896+00:00"
+      },
       {
         "artist": "Mariah Carey",
         "title": "Oh Santa! (feat. Ariana Grande & Jennifer Hudson)",
