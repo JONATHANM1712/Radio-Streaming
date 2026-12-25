@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T11:39:11.502307+00:00",
+  "updated_at_utc": "2026-12-25T11:40:16.812622+00:00",
   "stations": {
     "kis": [
       {
@@ -180,6 +180,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Justin Timberlake",
+        "title": "Can't Stop the Feeling! (Original Song From Dreamworks Animation \"Trolls\")",
+        "detected_at_utc": "2026-12-25T11:39:38.799417+00:00"
+      },
       {
         "artist": "Justin Timberlake",
         "title": "CAN'T STOP THE FEELING! (Original Song From DreamWorks Animation's \"TROLLS\")",
@@ -402,6 +407,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Seal",
+        "title": "Prayer for the Dying",
+        "detected_at_utc": "2026-12-25T11:39:59.209012+00:00"
+      },
       {
         "artist": "The Cardigans",
         "title": "Iron Man",
