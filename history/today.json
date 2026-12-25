@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at_utc": "2026-12-25T17:04:27.694369+00:00",
+  "updated_at_utc": "2026-12-25T17:05:30.313553+00:00",
   "stations": {
     "kis": [
       {
@@ -20,6 +20,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation",
+        "detected_at_utc": "2026-12-25T17:05:15.094954+00:00"
+      },
       {
         "artist": "Sia",
         "title": "Chandelier",
