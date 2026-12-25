@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:11:53.412059+00:00",
+  "updated_at_utc": "2026-12-25T12:13:24.765464+00:00",
   "stations": {
     "kis": [
       {
@@ -497,6 +497,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Danzig",
+        "title": "Mother",
+        "detected_at_utc": "2026-12-25T12:13:24.648706+00:00"
+      },
       {
         "artist": "John Lennon",
         "title": "Jealous Guy",
