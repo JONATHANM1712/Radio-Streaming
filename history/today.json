@@ -1,8 +1,13 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T15:03:02.374931+00:00",
+  "updated_at_utc": "2026-12-25T15:04:05.235441+00:00",
   "stations": {
     "kis": [
+      {
+        "artist": "Céline Dion",
+        "title": "The Christmas Song (Chestnuts Roasting On an Open Fire)",
+        "detected_at_utc": "2026-12-25T15:03:59.898579+00:00"
+      },
       {
         "artist": "Coolio",
         "title": "Gangsta's Paradise (feat. L.V.)",
@@ -937,6 +942,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Rod Stewart",
+        "title": "Have I Told You Lately",
+        "detected_at_utc": "2026-12-25T15:03:56.129098+00:00"
+      },
       {
         "artist": "Eric Clapton",
         "title": "Cocaine",
