@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T13:40:41.070303+00:00",
+  "updated_at_utc": "2026-12-25T13:41:43.600302+00:00",
   "stations": {
     "kis": [
       {
@@ -320,6 +320,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Phillip Phillips",
+        "title": "Home",
+        "detected_at_utc": "2026-12-25T13:41:42.017894+00:00"
+      },
       {
         "artist": "Drake",
         "title": "One Dance (feat. Wizkid & Kyla)",
