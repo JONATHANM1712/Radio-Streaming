@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T10:58:05.157025+00:00",
+  "updated_at_utc": "2026-12-25T10:59:09.924582+00:00",
   "stations": {
     "kis": [
       {
@@ -135,6 +135,11 @@
       }
     ],
     "jak": [
+      {
+        "artist": "Robin Thicke",
+        "title": "Lost Without U",
+        "detected_at_utc": "2026-12-25T10:59:08.081940+00:00"
+      },
       {
         "artist": "Hailee Steinfeld & Grey",
         "title": "Starving (feat. Zedd)",
@@ -292,6 +297,11 @@
       }
     ],
     "most": [
+      {
+        "artist": "Daryl Hall & John Oates",
+        "title": "One on One",
+        "detected_at_utc": "2026-12-25T10:58:09.413633+00:00"
+      },
       {
         "artist": "Garbage",
         "title": "Milk (2015 - Remaster)",
