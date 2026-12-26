@@ -803,6 +803,8 @@ function applyMostMetadata(
   artist,
   title
 ) {
+  // Local detector owns Now Playing; browser playback must not overwrite it.
+  if (window.RADIO_METADATA_MODE === "local" || window.RADIO_METADATA_MODE === "firebase") return;
 
   if (
     !artist &&

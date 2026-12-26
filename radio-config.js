@@ -1,2 +1,3 @@
-// Local metadata API only; daily history is served directly by GitHub Pages.
-window.RADIO_API_BASE = "";
+// Recognition metadata is owned by the local detector. Firebase is history only.
+window.RADIO_METADATA_MODE = "local";
+window.RADIO_LOCAL_BACKEND = "http://127.0.0.1:8765";

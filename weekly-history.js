@@ -25,10 +25,36 @@ function status(msg) { $("weeklyCloudStatus").textContent=msg; }
 function message(msg) { $("weeklyMessage").hidden=!msg; $("weeklyMessage").textContent=msg; }
 let today=dateKey(), days=week(today), selected=days[0], songs=[], currentTotal=0, loaded=false, unsub=null, generation=0;
 let api=null, timer=null, authUser=null, authUnsub=null, disposed=false;
+let expectedTotal=null, retryAt=0, retryDelay=15000, historyState="loading";
+const MAX_OVERFLOW=3;
+function resetRetry() {retryAt=0;retryDelay=15000;}
+function scheduleRetry() {
+  retryAt=Date.now()+retryDelay;
+  retryDelay=Math.min(120000,retryDelay*2);
+}
+function parseSongs(rows,day) {
+  const unique=new Map();
+  for(const song of rows) {
+    if(!song || typeof song.artist!=="string" || !song.artist.trim() ||
+       typeof song.title!=="string" || !song.title.trim() ||
+       typeof song.detected_at_utc!=="string")continue;
+    const parsed=new Date(song.detected_at_utc);
+    if(!Number.isFinite(parsed.getTime()) || dateKey(parsed)!==day)continue;
+    const key=JSON.stringify([song.detected_at_utc,song.artist.toLowerCase(),song.title.toLowerCase()]);
+    unique.set(key,song);
+  }
+  return [...unique.values()].sort((a,b)=>Date.parse(b.detected_at_utc)-Date.parse(a.detected_at_utc) ||
+      b.detected_at_utc.localeCompare(a.detected_at_utc));
+}
+function daySignature(data) {
+  const u=data.updatedAt;
+  return JSON.stringify([data.date,data.count,data.overflowCount,data.songs,
+    u?.seconds??u??null,u?.nanoseconds??null]);
+}
 function clearHistory() {
   ++generation; ++snapshotRevision;
   if (unsub) {unsub();unsub=null;}
-  songs=[];currentTotal=0;loaded=false;
+  songs=[];currentTotal=0;expectedTotal=null;loaded=false;historyState="loading";resetRetry();
   $("weeklyRows").replaceChildren();$("weeklyTable").hidden=true;
   $("weeklySearch").value="";
   $("weeklyCount").textContent="";message("");
@@ -63,7 +89,9 @@ function drawRows() {
   if (!authUser || !loaded) return;
   const q=$("weeklySearch").value.trim().toLocaleLowerCase();
   const shown=songs.filter(s=>!q || (String(s.artist)+" "+String(s.title)).toLocaleLowerCase().includes(q));
-  $("weeklyCount").textContent=(q ? shown.length+" of "+currentTotal : currentTotal)+" recorded plays";
+  $("weeklyCount").textContent=(q ? shown.length+" of "+currentTotal :
+    expectedTotal!==null && expectedTotal>currentTotal ? currentTotal+" of "+expectedTotal+" available" :
+    currentTotal)+" recorded plays";
   const body=$("weeklyRows"); body.replaceChildren();
   $("weeklyTable").hidden=!shown.length;
   for(const song of shown) {
@@ -73,48 +101,99 @@ function drawRows() {
     }
     body.append(tr);
   }
-  message(shown.length?"":q?"No matching songs.": "No published detections for this date.");
+  message(shown.length?"":q?"No matching songs.":
+    historyState==="cached"?"No cached records. Waiting for Firebase…":
+    historyState==="incomplete"?"Some history may be missing. Retrying…":
+    "No published detections for this date.");
 }
-function selectDay(day, force=false) {
+function selectDay(day, force=false, retry=false) {
   if (!authUser || disposed || !days.includes(day) || (!force && day===selected && unsub)) return;
   selected=day; drawTabs(); $("weeklySelectedDate").textContent=fullLabel.format(dateFromKey(day));
   if (location.protocol!=="file:") {
     const url=new URL(location.href); url.searchParams.set("date",day);
     history.replaceState(null,"",url);
   }
-  songs=[]; currentTotal=0; loaded=false; $("weeklyRows").replaceChildren(); $("weeklyTable").hidden=true;
-  $("weeklyCount").textContent="Loading history…"; message("Waiting for the selected date…");
+  if(!retry) {
+    resetRetry(); songs=[]; currentTotal=0; expectedTotal=null; loaded=false; historyState="loading";
+    $("weeklyRows").replaceChildren(); $("weeklyTable").hidden=true;
+    $("weeklyCount").textContent="Loading history…"; message("Waiting for the selected date…");
+  }
   if (unsub) {unsub();unsub=null;}
   const token=++generation;
   if (!api) {message("Firebase is not connected yet.");return;}
   const ref=api.doc(api.db,"radioStations",station,"days",day);
   unsub=api.onSnapshot(ref,{includeMetadataChanges:true},async snap=>{
     if (!authUser || token!==generation) return;
-    const data=snap.exists()?snap.data():{};
-    const recent=data.date===day&&Array.isArray(data.songs)?data.songs:[];
-    status(snap.metadata.fromCache?"Signed in · cached data":"Signed in · Firebase synced");
-    // Older overflow segments are immutable except for late metadata or the growing final segment.
-    // Read exact documents together, then render only if the user's selected date is still current.
     const revision=++snapshotRevision;
+    const active=()=>authUser && token===generation && revision===snapshotRevision;
+    const data=snap.exists()?snap.data():{};
+    const recent=data.date===day && Array.isArray(data.songs)?data.songs:[];
+    let cached=snap.metadata.fromCache, incomplete=false, older=[];
+    if(snap.exists()) {
+      incomplete=data.date!==day || !Array.isArray(data.songs) ||
+        !Number.isInteger(data.count) || data.count<0 ||
+        !Number.isInteger(data.overflowCount ?? 0) ||
+        (data.overflowCount??0)<0 || (data.overflowCount??0)>MAX_OVERFLOW;
+    }
+    const n=Number.isInteger(data.overflowCount) && data.overflowCount>=0 &&
+       data.overflowCount<=MAX_OVERFLOW?data.overflowCount:0;
     try {
-      let older=[];
-      const n=Math.min(3, Math.max(0, Number(data.overflowCount)||0));
-      if (n) {
-        const snapshots=await Promise.all(Array.from({length:n},(_,i)=>api.getDoc(api.doc(api.db,"radioStations",station,"days",day,"overflow",String(i)))));
-        older=snapshots.flatMap(s=>s.exists()&&Array.isArray(s.data().songs)?s.data().songs:[]);
+      if(n) {
+        const chunks=await Promise.all(Array.from({length:n},(_,i)=>
+          api.getDoc(api.doc(api.db,"radioStations",station,"days",day,"overflow",String(i)))));
+        if(!active())return;
+        for(const chunk of chunks) {
+          cached=cached||chunk.metadata.fromCache;
+          const rows=chunk.exists()?chunk.data().songs:null;
+          if(!Array.isArray(rows))incomplete=true;
+          else older.push(...rows);
+        }
+        // Confirm the parent did not change during overflow reads. A late
+        // listener callback otherwise can mix two different Firestore revisions.
+        const confirm=await api.getDoc(ref);
+        if(!active())return;
+        cached=cached||confirm.metadata.fromCache;
+        if(!confirm.exists() || daySignature(confirm.data())!==daySignature(data)) {
+          status("History changed during read · retrying");
+          scheduleRetry();return;
+        }
       }
-      if(!authUser||token!==generation||revision!==snapshotRevision)return;
-      songs=[...recent,...older].sort((a,b)=>String(b.detected_at_utc).localeCompare(String(a.detected_at_utc)));
-      currentTotal=songs.length;loaded=true;drawRows();
-      if (Number(data.count)>songs.length) status("Cloud · incomplete history");
     } catch(err) {
-      if(!authUser||token!==generation||revision!==snapshotRevision)return;
-      songs=recent;currentTotal=recent.length;loaded=true;drawRows();status("Cloud · older entries unavailable");
+      if(!active())return;
+      incomplete=true;
+      console.warn("History overflow read failed",err.code||err.message);
+    }
+    if(!active())return;
+    const rows=[...recent,...older], valid=parseSongs(rows,day);
+    expectedTotal=Number.isInteger(data.count)&&data.count>=0?data.count:null;
+    incomplete=incomplete || valid.length!==rows.length ||
+      (expectedTotal!==null && expectedTotal!==valid.length);
+    // Retain a previously complete view of this date during a partial read.
+    if(!loaded || (!cached&&!incomplete) || valid.length>=songs.length) songs=valid;
+    currentTotal=songs.length;loaded=true;
+    historyState=incomplete?"incomplete":cached?"cached":"complete";
+    drawRows();
+    if(incomplete) {
+      status("Cloud · incomplete history · retrying");
+      message("Some records could not be verified. Retrying automatically.");
+      scheduleRetry();
+    } else if(cached) {
+      status("Signed in · cached data");
+      // The normal parent snapshot listener reconnects automatically. Overflow
+      // documents fetched separately also need a fresh read when online again.
+      if(n)scheduleRetry();else resetRetry();
+    } else {
+      status("Signed in · Firebase synced");
+      resetRetry();
     }
   },err=>{
     if(!authUser||token!==generation)return;
-    clearHistory();status("Firebase unavailable"); $("weeklyCount").textContent="History unavailable";
-    message("Could not read this date ("+err.code+"). Check configuration and rules.");
+    ++snapshotRevision;
+    if(unsub){unsub();unsub=null;}
+    status("Firebase unavailable · retrying");
+    if(!loaded)$("weeklyCount").textContent="History unavailable";
+    message("Could not read this date ("+(err.code||"connection error")+"). Retrying; check internet, Firebase rules and Google sign-in.");
+    scheduleRetry();
   });
 }
 let snapshotRevision=0;
@@ -180,8 +259,14 @@ async function start() {
       lockHistory("Unable to check Google sign-in. Try again.");
       status("Sign-in unavailable");
     });
-    timer=setInterval(checkMidnight,1000);
-    document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkMidnight();});
+    function refresh() {
+      checkMidnight();
+      if(authUser && retryAt && Date.now()>=retryAt) {
+        retryAt=0;selectDay(selected,true,true);
+      }
+    }
+    timer=setInterval(refresh,1000);
+    document.addEventListener("visibilitychange",()=>{if(!document.hidden)refresh();});
   } catch(e) {
     status("Firebase unavailable");authMessage("Connection failed. Check internet access and Firebase configuration.");
   }
