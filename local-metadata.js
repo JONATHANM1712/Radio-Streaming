@@ -17,10 +17,7 @@
     put("lastChecked","--");
     put("recognitionSource","Local FFmpeg / ShazamIO");
   }
-  if (!local) {
-    unavailable("Now Playing requires the detector PC and its local website. Open 7-day history to see Firebase records on this device.");
-    return;
-  }
+
   let timer=null, stopped=false, controller=null;
   async function poll(){
     if(stopped)return;
