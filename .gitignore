@@ -18,3 +18,24 @@ radio-history.sqlite3-*
 
 backend-output.txt
 backend-error.txt
+
+# Firebase server credentials and local configuration
+.firebase/
+.firebaserc
+firebase-service-account.json
+*service-account*.json
+.env
+firebase-debug.log
+
+*-firebase-adminsdk-*.json
+private/
+# Local Firebase publisher credential
+firebase-admin-key.json
+Radio-MARI-Private/
+radio-streaming-mari-*.json
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+.env.*
+.venv/

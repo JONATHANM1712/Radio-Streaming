@@ -29,7 +29,7 @@
 
     .container {
       width: 100%;
-      max-width: 900px;
+      max-width: 1160px;
       text-align: center;
     }
 
@@ -46,7 +46,7 @@
 
     .station-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 22px;
     }
 
@@ -96,6 +96,21 @@
       color: rgba(255, 255, 255, 0.5);
     }
 
+    .home-tabs { display:flex; justify-content:center; gap:10px; margin:0 0 22px; flex-wrap:wrap; }
+    .home-tabs a { color:white; font-weight:600; text-decoration:none; padding:12px 18px;
+      background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.2); border-radius:12px; }
+    .home-tabs a[aria-current="page"] { color:#161616; background:white; }
+    .home-tabs a:hover:not([aria-current]) { background:rgba(255,255,255,.18); }
+    .home-tabs a:focus-visible { outline:3px solid white; outline-offset:3px; }
+    .hot-card {
+      background: linear-gradient(145deg, #d84315, #8e240e);
+    }
+    .hot-card:hover {
+      background: linear-gradient(145deg, #ec5226, #a33014);
+    }
+    @media (max-width: 900px) {
+      .station-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     @media (max-width: 650px) {
       .station-grid {
         grid-template-columns: 1fr;
@@ -118,9 +133,13 @@
     <h1>📻 Radio Streaming</h1>
 
     <div class="subtitle">
-      MOST 105.8 FM, KIS 95.1 FM, and JAK 101 FM live radio.
+      MOST 105.8 FM, KIS 95.1 FM, JAK 101 FM, and HOT 93.2 FM.
     </div>
 
+    <nav class="home-tabs" aria-label="Radio Streaming navigation">
+      <a href="index.html" aria-current="page">Radio stations</a>
+      <a href="most-history.html">📜 7-day history</a>
+    </nav>
     <div class="station-grid">
 
       <a href="most-streaming.html" class="station-card">
@@ -165,6 +184,11 @@
   </p>
 </a>
 
+      <a href="hot-streaming.html" class="station-card hot-card">
+        <div class="frequency">93.2 FM</div>
+        <div class="station-name">HOT FM</div>
+        <div class="description">Listen to HOT 93.2 FM with local automatic song recognition.</div>
+      </a>
     </div>
 
     <div class="footer">

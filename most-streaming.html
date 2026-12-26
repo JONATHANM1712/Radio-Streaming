@@ -21,10 +21,14 @@
 
     <header class="header">
       <h1>📻 MOST 105.8 FM</h1>
-      <p>Automatic Song Recognition Every 60 Seconds</p>
+      <p>Automatic Local Song Recognition</p>
     </header>
+    <nav class="weekly-navigation player-navigation" aria-label="Radio navigation">
+      <a class="weekly-nav-link" href="index.html">← All stations</a>
+      <a class="weekly-nav-link" href="most-history.html">📜 7-day history →</a>
+    </nav>
 
-    <div class="station-layout">
+    <div class="station-player-layout">
     <main class="card">
 
       <div class="station-top">
@@ -83,7 +87,7 @@
   class="detail"
   id="detectorDetail"
 >
-  MOST song information is detected automatically from the radio stream metadata.
+  Waiting for the local FFmpeg / ShazamIO detector.
 </div>
 
         <div class="grid">
@@ -108,7 +112,7 @@
           </div>
 
           <div class="box">
-            <small>Last Checked</small>
+            <small>Last Recognized</small>
             <strong id="lastChecked">
               --
             </strong>
@@ -119,23 +123,20 @@
       </section>
 
       <section class="help">
-        <strong>How to run:</strong>
-        start <code>run-backend.bat</code>. The Python service detects all three stations in the background without a browser or extension. The daily history is stored in SQLite and resets at midnight WIB.
-      </section>
+          <strong>Local recognition:</strong>
+          Start <code>StartRadioDetector.bat</code> on the detector computer.
+          The local Python/FFmpeg/ShazamIO service runs even when browser playback is paused,
+          but must remain on to recognize new songs. Saved song history is synchronized to Firebase
+          and available on other devices after Google sign-in.
+        </section>
     </main>
-    <aside class="history-sidebar">
-<section class="daily-history" aria-label="Today's played songs">
-        <h2>📜 Today's Played Songs</h2>
-        <p id="dailyHistoryStatus" role="status">Loading today's history (WIB)...</p>
-        <ol id="dailyHistoryList"></ol>
-      </section>
-    </aside>
   </div>
 
   </div>
 
   <script src="radio-config.js"></script>
 <script src="most-streaming.js"></script>
-<script src="daily-history.js"></script>
+<script src="website-startup.js"></script>
+  <script src="local-metadata.js"></script>
 </body>
 </html>

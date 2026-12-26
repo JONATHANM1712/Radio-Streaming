@@ -47,17 +47,21 @@
       </h1>
 
       <p>
-        Automatic Noice Direct-Stream Song Recognition
+        Automatic Local Song Recognition
       </p>
 
     </header>
+    <nav class="weekly-navigation player-navigation" aria-label="Radio navigation">
+      <a class="weekly-nav-link" href="index.html">← All stations</a>
+      <a class="weekly-nav-link" href="jak-history.html">📜 7-day history →</a>
+    </nav>
 
 
     <!-- ================================================== -->
     <!-- MAIN CARD                                          -->
     <!-- ================================================== -->
 
-    <div class="station-layout">
+    <div class="station-player-layout">
     <main class="card">
 
 
@@ -150,8 +154,8 @@
           class="detail"
           id="detectorDetail"
         >
-          Python listens directly to the KIS stream.
-          Browser tab audio capture is not used.
+          Waiting for the local FFmpeg / ShazamIO detector.
+          Playback is independent of recognition.
         </div>
 
 
@@ -199,7 +203,7 @@
             <strong
               id="recognitionSource"
             >
-              JAK Noice Direct Stream
+              Local computer
             </strong>
 
           </div>
@@ -233,7 +237,7 @@
           <div class="box">
 
             <small>
-              Backend
+              Local computer
             </small>
 
             <strong
@@ -294,38 +298,13 @@
       <!-- ================================================= -->
 
       <section class="help">
-
-        <strong>
-          Automatic operation:
-        </strong>
-
-        Start
-        <code>
-          Start Radio Detector.bat
-        </code>.
-
-        The Python backend connects directly to the
-        JAK 101 FM stream, captures a short sample,
-        identifies the song through ShazamIO,
-        and updates this dashboard automatically.
-
-        <br><br>
-
-        You do not need to press
-        <strong>
-          Start Automatic Detection
-        </strong>
-        in the Chrome extension.
-
-      </section>
+          <strong>Local recognition:</strong>
+          Start <code>StartRadioDetector.bat</code> on the detector computer.
+          The local Python/FFmpeg/ShazamIO service runs even when browser playback is paused,
+          but must remain on to recognize new songs. Saved song history is synchronized to Firebase
+          and available on other devices after Google sign-in.
+        </section>
     </main>
-    <aside class="history-sidebar">
-<section class="daily-history" aria-label="Today's played songs">
-        <h2>📜 Today's Played Songs</h2>
-        <p id="dailyHistoryStatus" role="status">Loading today's history (WIB)...</p>
-        <ol id="dailyHistoryList"></ol>
-      </section>
-    </aside>
   </div>
 
   </div>
@@ -334,7 +313,8 @@
   <script src="radio-config.js"></script>
   <script src="jak-streaming.js"></script>
 
-<script src="daily-history.js"></script>
+<script src="website-startup.js"></script>
+  <script src="local-metadata.js"></script>
 </body>
 
 </html>

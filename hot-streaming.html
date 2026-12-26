@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <title>HOT 93.2 FM - Automatic Local Song Recognition</title>
+
+  <!-- HLS Streaming Library -->
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+
+  <!-- Existing Shared Stylesheet -->
+  <link rel="stylesheet" href="shared.css">
+
+  <style>
+
+    :root {
+      --accent: #e34412;
+      --accent-dark: #79210c;
+    }
+
+    body {
+      background: linear-gradient(
+        135deg,
+        #e34412,
+        #79210c
+      );
+      background-attachment: fixed;
+      min-height: 100vh;
+    }
+
+    #radioPlayer {
+      display: none;
+    }
+
+  </style>
+
+</head>
+
+<body data-station="hot" data-history-station="hot">
+
+  <div class="container">
+
+    <!-- PAGE HEADER -->
+
+    <header class="header">
+
+      <h1>📻 HOT 93.2 FM</h1>
+
+      <p>Automatic Local Song Recognition</p>
+
+    </header>
+    <nav class="weekly-navigation player-navigation" aria-label="Radio navigation">
+      <a class="weekly-nav-link" href="index.html">← All stations</a>
+      <a class="weekly-nav-link" href="hot-history.html">📜 7-day history →</a>
+    </nav>
+
+
+    <div class="station-player-layout">
+
+      <!-- MAIN RADIO CARD -->
+
+      <main class="card">
+
+        <!-- STATION INFORMATION -->
+
+        <div class="station-top">
+
+          <div>
+
+            <div class="station-name">
+              HOT 93.2 FM
+            </div>
+
+            <div class="station-location">
+              Jakarta, Indonesia
+            </div>
+
+          </div>
+
+          <div class="live">
+            🔴 LIVE
+          </div>
+
+        </div>
+
+
+        <!-- CUSTOM RADIO PLAYER -->
+
+        <div class="custom-radio-player">
+
+          <button
+            id="playPauseButton"
+            class="play-pause-button"
+            type="button"
+            aria-label="Play radio"
+          >
+            ▶
+          </button>
+
+
+          <div class="volume-control">
+
+            <button
+              id="volumeButton"
+              class="volume-button"
+              type="button"
+              aria-label="Mute radio"
+            >
+              🔉
+            </button>
+
+            <input
+              id="volumeSlider"
+              class="volume-slider"
+              type="range"
+              min="0"
+              max="100"
+              step="1"
+              value="40"
+              aria-label="Radio volume"
+            >
+
+          </div>
+
+        </div>
+
+
+        <!-- DIRECT HLS AUDIO ELEMENT -->
+
+        <audio
+          id="radioPlayer"
+          preload="none"
+        ></audio>
+
+
+        <!-- STREAM STATUS -->
+
+        <div
+          id="playerStatus"
+          class="stream-status"
+          aria-live="polite"
+        >
+          Connecting to HOT 93.2 FM...
+        </div>
+
+
+        <!-- NOW PLAYING -->
+
+        <section class="now">
+
+          <div class="kicker">
+            🎵 NOW PLAYING
+          </div>
+
+          <div id="songTitle">
+            Automatic recognition starting...
+          </div>
+
+          <div id="artist">
+            Waiting for HOT FM recognition...
+          </div>
+
+          <div
+            id="album"
+            class="detail"
+          >
+            Waiting for album information...
+          </div>
+
+          <div
+            id="detectorDetail"
+            class="detail"
+          >
+            Connecting to the local radio detector.
+          </div>
+
+
+          <!-- RECOGNITION INFORMATION -->
+
+          <div class="grid">
+
+            <div class="box">
+
+              <small>Station</small>
+
+              <strong>
+                HOT 93.2 FM
+              </strong>
+
+            </div>
+
+
+            <div class="box">
+
+              <small>Recognition</small>
+
+              <strong id="detectorStatus">
+                Loading
+              </strong>
+
+            </div>
+
+
+            <div class="box">
+
+              <small>Source</small>
+
+              <strong id="recognitionSource">
+                Local computer
+              </strong>
+
+            </div>
+
+
+            <div class="box">
+
+              <small>Last Recognized</small>
+
+              <strong id="lastChecked">
+                --
+              </strong>
+
+            </div>
+
+          </div>
+
+
+          <!-- LOCAL BACKEND INFORMATION -->
+
+          <div class="grid">
+
+            <div class="box">
+
+              <small>Backend</small>
+
+              <strong id="backendStatus">
+                Connecting...
+              </strong>
+
+            </div>
+
+
+            <div class="box">
+
+              <small>Recognition Type</small>
+
+              <strong>
+                ShazamIO
+              </strong>
+
+            </div>
+
+
+            <div class="box">
+
+              <small>Audio Source</small>
+
+              <strong>
+                HOT FM HLS
+              </strong>
+
+            </div>
+
+
+            <div class="box">
+
+              <small>Browser Capture</small>
+
+              <strong>
+                Not Used
+              </strong>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+        <!-- LOCAL RECOGNITION INFORMATION -->
+
+        <section class="help">
+          <strong>Local recognition:</strong>
+          Start <code>StartRadioDetector.bat</code> on the detector computer.
+          The local Python/FFmpeg/ShazamIO service runs even when browser playback is paused,
+          but must remain on to recognize new songs. Saved song history is synchronized to Firebase
+          and available on other devices after Google sign-in.
+        </section>
+
+      </main>
+
+
+      
+
+    </div>
+
+  </div>
+
+
+  <!-- STATION IDENTIFICATION -->
+
+  <script>
+
+    window.RADIO_STATION = "hot";
+    window.RADIO_STATION_ID = "hot";
+
+  </script>
+
+
+  <!-- SHARED RADIO CONFIGURATION -->
+
+  <script src="radio-config.js"></script>
+
+
+  
+
+
+  <!-- DIRECT HOT FM HLS PLAYBACK -->
+
+  <script src="hot-streaming.js"></script>
+
+
+  <!-- WEBSITE INITIALIZATION -->
+
+  <script src="website-startup.js"></script>
+
+
+  <!-- LOCAL RECOGNITION METADATA -->
+
+  <script src="local-metadata.js"></script>
+
+</body>
+
+</html>

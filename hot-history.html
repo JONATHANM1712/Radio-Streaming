@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#751e09">
+  <title>HOT 93.2 FM – 7-Day Song History</title>
+  <link rel="stylesheet" href="shared.css">
+  <style>:root { --accent: #e44718; --accent-dark: #751e09; }</style>
+</head>
+<body data-history-station="hot">
+  <div class="container weekly-container">
+    <header class="header">
+      <h1>📻 HOT 93.2 FM</h1>
+      <p>7-Day Song History · Jakarta, Indonesia (WIB)</p>
+    </header>
+    <nav class="weekly-navigation" aria-label="Radio navigation">
+      <a class="weekly-nav-link" href="hot-streaming.html">← Back to HOT radio</a>
+      <a class="weekly-nav-link" href="index.html">All stations</a>
+    </nav>
+    <nav class="station-history-tabs" aria-label="Station history">
+      <a href="most-history.html">MOST 105.8 FM</a>
+      <a href="kis-history.html">KIS 95.1 FM</a>
+      <a href="jak-history.html">JAK 101 FM</a>
+      <a href="hot-history.html" aria-current="page">HOT 93.2 FM</a>
+    </nav>
+
+    <main class="card weekly-card">
+      <div class="weekly-heading">
+        <div>
+          <h2>Played songs</h2>
+          <p id="weeklyRange">Last seven calendar days · WIB</p>
+        </div>
+        <div class="weekly-account">
+          <span id="weeklyCloudStatus" class="weekly-status" role="status">Checking Google sign-in…</span>
+          <button type="button" class="weekly-auth-button" id="historyLogin" hidden>Sign in with Google</button>
+          <button type="button" class="weekly-auth-button" id="historyLogout" hidden>Sign out</button>
+        </div>
+      </div>
+      <p id="weeklyAuthMessage" class="weekly-message" role="status">Checking Google sign-in…</p>
+      <div id="weeklyProtectedContent" hidden>
+      <div id="weeklyDates" class="weekly-dates" role="group" aria-label="Select a history date"></div>
+      <div class="weekly-toolbar">
+        <div>
+          <h3 id="weeklySelectedDate">Today</h3>
+          <p id="weeklyCount" aria-live="polite">Loading history…</p>
+        </div>
+        <label class="weekly-search-label">
+          <span>Search songs</span>
+          <input id="weeklySearch" type="search" placeholder="Artist or title" autocomplete="off">
+        </label>
+      </div>
+      <p id="weeklyMessage" class="weekly-message" role="status">Waiting for Firebase Cloud…</p>
+      <div class="weekly-table-wrap">
+        <table class="weekly-table" id="weeklyTable" hidden>
+          <thead><tr><th scope="col">Time (WIB)</th><th scope="col">Artist</th><th scope="col">Song title</th></tr></thead>
+          <tbody id="weeklyRows"></tbody>
+        </table>
+      </div>
+      </div>
+    </main>
+    <footer class="weekly-footer">Sign in on any device to view synced song metadata. New detections require the local detector PC.</footer>
+  </div>
+  <script src="firebase-config.js"></script>
+  <script src="website-startup.js"></script>
+  <script type="module" src="weekly-history.js"></script>
+</body>
+</html>
